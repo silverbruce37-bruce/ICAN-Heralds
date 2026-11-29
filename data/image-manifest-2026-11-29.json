@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "date": "2026-11-29",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-11-29/cover.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Philippines health preparedness planning",
+   "prompt": "Subject: Philippines health preparedness planning. Story context: The Department of Health says it needs more than P1 billion for El Niño preparedness. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/11/29/2573426/doh-needs-over-p1-billion-el-nio-preparedness",
+   "image_url": "",
+   "bytes": 120738,
+   "width": 1440,
+   "height": 960,
+   "luma": 129.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.1s]"
+    }
+   ],
+   "created_at": "2026-11-29T00:22:18Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-11-29/feat.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "satellite internet military security",
+   "prompt": "Subject: satellite internet military security. Story context: GMA News reports that Iran used Starlink in attacks on US forces, citing a report. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1011084/iran-used-starlink-in-attacks-on-us-forces-report/story/",
+   "image_url": "",
+   "bytes": 127534,
+   "width": 1200,
+   "height": 800,
+   "luma": 99.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [15.1s]"
+    }
+   ],
+   "created_at": "2026-11-29T00:22:19Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-11-29/news1.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "senate budget debate",
+   "prompt": "Subject: senate budget debate. Story context: Philstar reports that the Senate has concluded budget debates, with further proceedings ahead. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/11/29/2573438/senate-wraps-budget-debates-bloodbath-looms",
+   "image_url": "",
+   "bytes": 71122,
+   "width": 960,
+   "height": 720,
+   "luma": 84.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [15.6s]"
+    }
+   ],
+   "created_at": "2026-11-29T00:22:33Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-11-29/news2.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Bicol band live performance",
+   "prompt": "Subject: Bicol band live performance. Story context: Rappler reports that Kilyab addresses ‘ayuda’ politics and climate neglect in its song ‘Shux.’ The story connects music with public concerns. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.rappler.com/people/artists/bicol-band-kilyab-shux-ayuda-politics-climate-neglect/",
+   "image_url": "",
+   "bytes": 90677,
+   "width": 960,
+   "height": 720,
+   "luma": 117.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.6s]"
+    }
+   ],
+   "created_at": "2026-11-29T00:22:33Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-11-29/news3.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Philippines defense partnership talks",
+   "prompt": "Subject: Philippines defense partnership talks. Story context: Philstar reports that China is not opposed to the Philippines' defense partnerships, while the headline's trailing qualification signals that the position has further context. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/11/29/2573435/china-not-opposed-philippines-defense-partnerships-but",
+   "image_url": "",
+   "bytes": 68277,
+   "width": 960,
+   "height": 720,
+   "luma": 123.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.0s]"
+    }
+   ],
+   "created_at": "2026-11-29T00:22:47Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-11-29/news4.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "coast guard cargo ship rescue",
+   "prompt": "Subject: coast guard cargo ship rescue. Story context: GMA News reports that the Philippine Coast Guard rescued 11 crew members from a partially submerged cargo vessel off Cagayancillo, Palawan. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1011070/pcg-rescues-11-crew-of-partially-submerged-cargo-vessel-off-cagayancillo-palawan/story/",
+   "image_url": "",
+   "bytes": 88146,
+   "width": 960,
+   "height": 720,
+   "luma": 102.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.9s]"
+    }
+   ],
+   "created_at": "2026-11-29T00:22:48Z"
+  }
+ },
+ "generated_at": "2026-11-29T00:22:48Z"
+}

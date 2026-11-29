@@ -1,0 +1,461 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:19:44.052449+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Iran used Starlink in attacks on US forces --report",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011084/iran-used-starlink-in-attacks-on-us-forces-report/story/",
+      "summary": "Iran used SpaceX's Starlink satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, the Washington Post said in a report on Saturday, citing sources.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-29T07:36:20+08:00",
+      "cite": true
+    },
+    {
+      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011083/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/story/",
+      "summary": "Saudi Arabia's air defenses intercepted several projectiles fired towards the kingdom on Saturday, including a cruise missile aimed at Riyadh overnight and further attacks targeting the south, the Saudi-led coalition said, as the Iran-align",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-29T06:51:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "Comelec proclaims ex-gov Cayco as Batanes representative",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1011081/comelec-proclaims-ex-gov-cayco-as-batanes-representative/story/",
+      "summary": "The Commission on Elections (Comelec) has proclaimed former Batanes Governor Marilou Cayco as the new representative of the province\"s lone congressional district following the November 28 special election.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-29T01:38:58+08:00",
+      "cite": true
+    },
+    {
+      "title": "Angara orders stronger mental health programs in schools",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573423/angara-orders-stronger-mental-health-programs-schools",
+      "summary": "Education Secretary Sonny Angara has issued an order aimed at boosting mental health programs in schools amid the increase in the incidents of suicide among learners.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandigan grants exclusion of Romualdez co-accused",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573425/sandigan-grants-exclusion-romualdez-co-accused",
+      "summary": "The Sandiganbayan Third Division has allowed the exclusion of a co-accused of former House speaker Martin Romualdez from a P7.4-billion plunder case involving alleged kickbacks from government infrastructure projects.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH needs over P1 billion for El Niño preparedness",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573426/doh-needs-over-p1-billion-el-nio-preparedness",
+      "summary": "The Department of Health said it will need a budget of over P1 billion for operational activities within a six-month period to help it address the ongoing super El Niño.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hybrid Electric Road Train rolled out in Cotabato",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573427/hybrid-electric-road-train-rolled-out-cotabato",
+      "summary": "Will a bus that looks like a train help solve Metro Manila’s transport woes?",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Duterte camp hit for using Truth Commission in defense",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573428/duterte-camp-hit-using-truth-commission-defense",
+      "summary": "The civil-society led Truth Commission has called out the defense team of former president Rodrigo Duterte for using the initiative as part of its defense in the upcoming crimes against humanity trial at the International Criminal Court.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "30,000 expected to attend rally vs corruption",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573429/30000-expected-attend-rally-vs-corruption",
+      "summary": "Around 30,000 people are expected to gather at the People Power Monument on Dec. 9 for an anti-corruption rally organized by the Inter-Religious Leaders Council for National Transformation-White Ribbon Movement.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecutors preparing for VP showdown",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573430/prosecutors-preparing-vp-showdown",
+      "summary": "Preparing for a potential showdown with Vice President Sara Duterte at her impeachment trial, the House prosecution panel said it is ready to cross-examine her should she decide to take the witness stand.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara won’t campaign for any senatorial bet",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573432/sara-wont-campaign-any-senatorial-bet",
+      "summary": "Vice President Sara Duterte said she won’t be campaigning for any senatorial aspirant in 2028. “I will not campaign for senators. I am already tired of campaigning for senators in 2019 and 2022,” she said at a press briefing.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "China not opposed to Philippines defense partnerships, but...",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573435/china-not-opposed-philippines-defense-partnerships-but",
+      "summary": "China, through its embassy in Manila, clarified yesterday that it is not against cooperation agreements between the Philippines and other countries.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate wraps up budget debates; bloodbath looms",
+      "link": "https://www.philstar.com/headlines/2026/11/29/2573438/senate-wraps-budget-debates-bloodbath-looms",
+      "summary": "The Senate wrapped up yesterday its marathon plenary deliberations on the proposed P7.2-trillion budget after five days, marked by the shortest interpellation period in Senate history, according to Senate President Sherwin Gatchalian.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-11-29T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bojie Dy defends multi-purpose buildings in 2027 budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011074/bojie-dy-defends-multi-purpose-buildings-in-2027-budget/story/",
+      "summary": "House Speaker Faustino \"Bojie\" Dy III has defended the inclusion of multi-purpose buildings in the House-approved version of the proposed 2027 national budget, saying these structures could serve various community needs.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-28T22:21:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lalaking nahuli sa drug buy-bust sa Marikina: 'Pag nakagamit po ako, feeling ko ang guwapo-guwapo ko'",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1011072/lalaking-nahuli-sa-drug-buy-bust-sa-marikina-pag-nakagamit-po-ako-feeling-ko-ang-guwapo-guwapo-k/story/",
+      "summary": "Timbog ang tatlong lalaki at dalawang babae dahil sa pagtutulak at paggamit umano ng ilegal na droga sa Barangay Malanday, Marikina City. Ang suspek, ginagamit umano ang kaniyang tindahan bilang front sa pagbebenta ng shabu umano.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-28T21:53:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senado, tinapos ang deliberasyon sa panukalang P7.2-T pambansang badyet para sa 2027",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1011071/senado-tinapos-ang-deliberasyon-sa-panukalang-p7-2-t-pambansang-badyet-para-sa-2027/story/",
+      "summary": "Tinapos na ng Senado ang deliberasyon nito para sa panukalang pambansang badyet na P7.2 trilyon para sa susunod na taon.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-28T21:47:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCG rescues 11 crew of partially submerged cargo vessel off Cagayancillo, Palawan",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1011070/pcg-rescues-11-crew-of-partially-submerged-cargo-vessel-off-cagayancillo-palawan/story/",
+      "summary": "The Philippine Coast Guard (PCG) on Saturday said it rescued all 11 crew members of a cargo vessel after the vessel sustained hull damage and became partially submerged about 300 meters off Santa Cruz, Cagayancillo, Palawan, on Thursday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-28T21:26:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "EXPLAINER | Duterte at ICC: Inside the Prosecution's trial brief -- Who died, when, and where?",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011024/explainer-duterte-at-icc-inside-the-prosecution-s-trial-brief-who-died-when-and-where/story/",
+      "summary": "In the continuation of this Explainer series, GMA News Online examines the trial briefs of the different parties in the crimes against humanity case confronting former president Rodrigo Duterte before the International Criminal Court (ICC).",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-28T18:10:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Buklod: Songs of an unfinished struggle",
+      "link": "https://www.rappler.com/people/artists/buklod-songs-unfinished-struggle/",
+      "summary": "Forty years after the EDSA Revolution, the music of folk group Buklod remains a haunting reminder of a promise left unfulfilled — and a fight that is far from over",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman Remulla dismisses rumors Romualdez set to post bail",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011060/remulla-dismisses-rumors-romualdez-set-to-post-bail/story/",
+      "summary": "Ombudsman Jesus Crispin Remulla on Saturday quashed rumors that former House speaker Martin Romualdez would be able to post bail soon in relation to the detained leader's P7.4-billion plunder case.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-28T17:53:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Will Sara Duterte finally attend her impeachment trial?",
+      "link": "https://www.rappler.com/newsbreak/inside-track/sara-duterte-impeachment-trial-attendance/",
+      "summary": "Vice President Sara Duterte says she had repeatedly told her defense lawyer, Michael Poa, 'Allow me to lawyer for myself and stand there as a lawyer'",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T17:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lacson urges Marcos: 'Referee' Senate, House during bicam for 2027 budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011057/lacson-urges-marcos-referee-senate-house-during-bicam-for-2027-budget/story/",
+      "summary": "Senator Panfilo \"Ping\" Lacson on Saturday urged President Ferdinand \"Bongbong\" Marcos Jr. to mediate between the House of Representatives and the Senate as the 2027 budget process reaches the bicameral conference.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-28T16:40:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "What are AI chips, and what’s so special about Nvidia’s?",
+      "link": "https://www.rappler.com/technology/features/what-are-ai-chips-whats-so-special-about-nvidias/",
+      "summary": "How Nvidia’s GPUs evolved from powering video games to becoming the backbone of the global AI race",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T16:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marawi court issues arrest order vs. Levito Baligod, others for cyber libel",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011055/marawi-court-issues-arrest-order-vs-levito-baligod-for-cyber-libel/story/",
+      "summary": "A Marawi Regional Trial Court (RTC) issued an arrest warrant against lawyer Levito Baligod and 18 others in connection to a cyber libel case, with a bail set at P30,000 each.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-28T16:00:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+      "link": "https://www.rappler.com/philippines/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+      "summary": "The breach of Cloud One, a one-stop shop for the US Air Force's IT needs, raises concerns over sensitive military data security and operational disruptions",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T15:53:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "In ‘Shux,’ Bicol band Kilyab calls out ‘ayuda’ politics, climate neglect",
+      "link": "https://www.rappler.com/people/artists/bicol-band-kilyab-shux-ayuda-politics-climate-neglect/",
+      "summary": "Drawn from a Gen Z expression of disappointment, the track urges voters in Camarines Sur and across Bicol to look beyond band-aid relief efforts",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T15:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DBM chief urges public to monitor public funds via 'COMPASS' spending tracking platform",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011050/dbm-chief-urges-public-to-monitor-public-funds-via-compass-spending-tracking-platform/story/",
+      "summary": "Department of Budget and Management (DBM) Secretary Kim Robert De Leon urged the public to use the government's unified budget transparency platform to monitor how public funds are released and spent, and to ensure that the institutions man",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-28T14:34:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan drops Samchan exec as co-accused in Martin Romualdez plunder case",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011047/sandiganbayan-drops-samchan-exec-as-co-accused-in-martin-romualdez-plunder-case/story/",
+      "summary": "The Sandiganbayan Third Division has removed a businessman as a co-accused in the plunder case against former House speaker Ferdinand Martin Romualdez, clearing the way for the former to testify for the prosecution.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-28T14:18:31+08:00",
+      "cite": true
+    },
+    {
+      "title": "House prosecutors ready to cross-examine Sara Duterte if she takes witness stand",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011041/house-prosecutors-ready-to-cross-examine-sara-duterte-if-she-takes-witness-stand/story/",
+      "summary": "The House prosecution panel is prepared to cross-examine Vice President Sara Duterte if she decides to take the witness stand in her Senate impeachment trial.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-28T13:28:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Food for feed: The price paid beyond the plate",
+      "link": "https://www.rappler.com/environment/food-for-feed-price-paid-beyond-plate/",
+      "summary": "Much of the fishmeal and fish oil that support imported farmed seafood consumed in the Philippines comes from global supply chains linked to pollution, labor abuses, overfishing, and food insecurity in other countries",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T13:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "The week in photos: November 21-27, 2026",
+      "link": "https://www.rappler.com/world/the-week-in-photos-november-21-27-2026/",
+      "summary": "A recap of news, sports, lifestyle, entertainment, and human interest images from the Philippines and around the globe",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T12:45:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIST: December 2026 special non-working days in PH provinces, cities, towns",
+      "link": "https://www.rappler.com/philippines/special-non-working-days-proclamations-provinces-cities-towns-december-2026/",
+      "summary": "Here are the December 2026 special non-working days in various localities, as proclaimed by the President",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-28T12:28:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "EXPLAINER | Duterte at ICC: The legal feud ahead of the trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011023/explainer-duterte-at-icc-the-legal-feud-ahead-of-the-trial/story/",
+      "summary": "This GMA News Online Explainer series breaks down the legal developments in the nine months leading to the trial\"s opening on November 30, the Prosecution\"s allegations against the former president, the Defense\"s arguments for dismissal or ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-28T11:50:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate concludes P7.2-T proposed 2027 budget deliberations",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011017/senate-concludes-p7-2t-proposed-2027-budget-deliberations/story/",
+      "summary": "In a news release posted on its Facebook page, the upper chamber announced it finished marathon deliberations on next year\"s budget “after days of rigorous plenary debate.”",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-28T08:29:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Quimbo: 3-in-1 coffee may be taxed if sugar content remains high",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011001/quimbo-3-in-1-coffee-may-be-taxed-if-sugar-content-remains-high/story/",
+      "summary": "House Committee on Ways and Means Chairperson Miro Quimbo on Friday warned that 3-in-1 coffee could be subjected to taxation in three years if manufacturers fail to reduce the sugar content of their products.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-28T00:13:10+08:00",
+      "cite": true
+    },
+    {
+      "title": "DICT: No money stolen from accounts in reported government data breaches",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011000/dict-no-money-stolen-from-accounts-in-reported-government-data-breaches/story/",
+      "summary": "No money was stolen from accounts in connection with reported data breaches involving several government agencies, based on the information currently available to the Department of Information and Communications Technology (DICT), Secretary",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-27T23:46:07+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace, several senators reject proposed coffee tax",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1010998/palace-several-senators-reject-proposed-coffee-tax/story/",
+      "summary": "Malacañang and several senators on Friday expressed opposition to a proposal to impose taxes on coffee products.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-27T23:33:42+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte to Claire Castro: Are you admitting Marcos ordered 'kidnapping' of FPRRD?",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1010997/sara-duterte-to-claire-castro-are-you-admitting-marcos-ordered-kidnapping-of-fprrd/story/",
+      "summary": "Vice President Sara Duterte on Friday questioned the supposed contrasting statements of Palace Press Officer Usec. Claire Castro with those of President Ferdinand “Bongbong” Marcos regarding the arrest and transfer of former President Rodri",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-27T23:29:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Baste Duterte leads Arkipelago Senate survey with 53 percent; Robredo leads in Metro Manila and the rest of Luzon, while Baste Duterte posts the highest ratings in the Visayas and Mindanao.",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQLU85WHVKVTdOQ1JqY2pXUThjNS05M2ZCamUzejRnTGRPcUthTEY1a0Jpa1Bzd1hMLVdla2lmSHl4WjdoMld4UHlrTVh1RTlBcHM0UmsxUlh0VFVwb2RUN1o0Z050dUJ6bm5Nc0NkYUN5dE1ESkloQUNUSU5sQkpYTnA0cVVXcWlQblFtTlY2VDRuVEhHM3dnaTFDS3pLMjdhNEg1WmtXZDBXcnl3NkYwT1BEZHdyemVmSEQ5M3Q0eE9aX2RhQzk5SFg0WWdnaGNCTWJ3X1J2RGFfajcxWFBCZGZfcmZwek9qM2lxeTU3bHNrb29WR3J4RlVhNl8zUlJ2VHUwSW05R0RqRGp5N0NzeHZpYmxucEw3ZU5QRXNVY0p2TFZ0ZXFCNElhUkxaMkRJVmthZGZkSzU?oc=5",
+      "summary": "Baste Duterte leads Arkipelago Senate survey with 53 percent; Robredo leads in Metro Manila and the rest of Luzon, while Baste Duterte posts the highest ratings in the Visayas and Mindanao. Panay News",
+      "source": "Panay News",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-28T23:00:06+00:00",
+      "cite": false
+    },
+    {
+      "title": "WATCH: 'Disney on Ice' skates to Cebu in first-ever show outside Metro Manila",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEVWQ0pKUVVYWmdBaTlhVUx1ZnpBTDRYdEh6c196aFhGSUhNWWVEUW5EQzhrX2U2RXp0dVZIdm5IbDdaalpYaDdjcWE1VEg4NEQ1UVRyR3c5WHhiY0FTczltY3MzWV83eGM5SWtFSzFxRXdlT1lKVWRzRWdVTmwwbGM2YlNtZnl4UFloYTBsSEVGU3NIN2VKS0paTW0xYkVaUmd0RVQ1MTRkdFlwUEt4ei1zQllCYmd3bnBrTFNoSVRPcTM3UkVB0gHMAUFVX3lxTFBMdXBhNjhpMXFmQmtvWGE5dkVyRElKM3RzUGM1dWJUZW1DMUk3YzUxc0dMMkhWYlg3aW41RHQ4MHYwWWVYQ3FacFptakUxU2ZpZkFfRjJObmJoZElkRllDWGlOUFA1cXpRc3JiRmpiYjdZeDIyTlczMFBTVTRjdWRVWGU4a3RFcklUMVRFVDhkQjlkTEM3bEJ3R3FxLVNVeWE1bWJvdDRoSXJpRlNSOExIY0J4b09XRkxVMmQzYXBGdE5EQ05kZllXd05scg?oc=5",
+      "summary": "WATCH: 'Disney on Ice' skates to Cebu in first-ever show outside Metro Manila The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-28T20:51:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Police beefed up for Bonifacio Day",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jdXFBNXRwQWpyTGQ4VlV3c0M1eDAzdjFxRlBKcUR6aHpzRFRjY0pjTDNQWEtDZHJSRVZBT3l2Y2JIazRSNEZPZFUwS2dwRzlEQkJFYTZ5N2dzSXR3aGhpQTV0WDRVcUZ4RGxEX3BIempoQkRwVUx3?oc=5",
+      "summary": "Police beefed up for Bonifacio Day Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-28T17:25:15+00:00",
+      "cite": false
+    },
+    {
+      "title": "Dutertes dominate senatorial survey",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGFWUHBaTm5ST0VtTi1KSnprdllScjFZbDdWRGNkZXBzdkNUakk0R2dXaE1PSi02YmIzUkpRNVV4bEpGcHEyNG83ZEZOZTlFQ1VPUmlMaWVHYzNyQ2RHNlU1MVplejRGT1NILWZKQlYyZ0x0em9rMDJZcTk1MzBnLV9zNlJaNzhQV2I4MVA4N1QyRDk4TGdxWmFJamLSAaIBQVVfeXFMUHE3YnNGYWlBS05XUlRKWkpmcW5mcmUwZ0tHd3MzWi1NN0hKVHBNeHQwSHBiX2Vsa0tad0tvZ2ZkdTk1THRqQjJXRGo4cEc1TFM0Y2tZc1psVUQ5aEZPMmJJSDV4UU1ZZzd5TGdMS01DLTFaTjZMV0IzSjYtMmM4RXhmNHpyMVdWalhrZ0tjU1JoYzhxOFhTcDloZ3NDVFhUTzRR?oc=5",
+      "summary": "Dutertes dominate senatorial survey The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-28T16:11:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "The paradox of Metro Manila’s busy giant malls",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMU9nUmdldEFLMENkM245RXRRUmZMMTltNk5QTkwxRlhqc0lZZ3VBVGg3aHV0Mm4xYTZmVzdQb2ZIN1ZlclJVVXpFaFJDOEtsTTREQWpZZ1AtMW1CamhnRlRzVlhNVU9JU1V6bElfZkd6S1BnVFVGQmVKRnNjb05xSHB6aUNTTWxhakNvOWZ0WnU?oc=5",
+      "summary": "The paradox of Metro Manila’s busy giant malls BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-28T16:07:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippines suspends pork imports for 60 days",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3NlUW0yTndpREJ2d0MxZDVrMkJCLUp2YWVaMGxDRXBDMEhfRm1PRkVZSnlHUW1hbXJ0NGU3eHk4U1BlN3gxVm5NOUE5ZW9WdVQxYmxERWMtQTRoUU9Pc1FVRGFRUW9hWHp0TDlueGRuZktoMWNsZmZQaGR6MkhxTGhQdnFHRDF1czRNMXQ2dm4xbk5jWkE?oc=5",
+      "summary": "Philippines suspends pork imports for 60 days National Hog Farmer",
+      "source": "National Hog Farmer",
+      "feed": "Google News · Philippines",
+      "published": "2026-11-28T16:06:53+00:00",
+      "cite": false
+    }
+  ]
+}

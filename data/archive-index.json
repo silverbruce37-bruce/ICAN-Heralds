@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-11-29",
+    "vol": 211,
+    "cover_en": "DOH says El Niño preparedness needs over P1 billion",
+    "cover_kr": "보건부, 엘니뇨 대비에 10억 페소 이상 필요",
+    "headlines_en": [
+      "Report says Iran used Starlink in attacks on US forces",
+      "Senate wraps up debate on proposed 2027 budget",
+      "Bicol band Kilyab calls out aid politics and climate neglect",
+      "China says it is not opposed to Philippine defense partnerships",
+      "PCG rescues 11 crew from partly submerged cargo vessel"
+    ],
+    "headlines_kr": [
+      "이란, 미군 공격에 스타링크 이용했다는 보도",
+      "상원, 2027년도 예산안 심의 마무리",
+      "비콜 밴드 킬리압, 지원금 정치와 기후 방치 비판",
+      "중국, 필리핀의 국방 협력에 반대하지 않는다고 밝혀",
+      "해안경비대, 일부 침수 화물선 선원 11명 구조"
+    ],
+    "tags": [
+      "Cooperation",
+      "Economy",
+      "Culture",
+      "Security",
+      "Safety"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "vol": 210,
     "cover_en": "Coffee tax proposal draws pushback in the Philippines",

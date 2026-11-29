@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ican-heralds-2026-11-28-conundrum';
+const CACHE_NAME = 'ican-heralds-2026-11-29';
 const STATIC_ASSETS = [
     './css/style.css',
     './css/food-hunter.css',

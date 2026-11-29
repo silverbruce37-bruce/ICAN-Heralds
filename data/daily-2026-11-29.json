@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-11-29",
+  "header_date_line": "SUNDAY, NOVEMBER 29, 2026 | PHILIPPINES | VOL. 211",
+  "dashboard": {
+    "php_krw_rate": "20.92",
+    "weather_en": "28°C Partly Cloudy",
+    "weather_kr": "28°C 구름 조금",
+    "date": "2026.11.29",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:2",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 26°",
+    "weather_range_kr": "최고 32° / 최저 26°",
+    "weather_pop": 33,
+    "date_iso": "2026-11-29",
+    "updated_at_pht": "2026-11-29 08:20 PHT"
+  },
+  "cover_story": {
+    "headline_en": "DOH says El Niño preparedness needs over P1 billion",
+    "headline_kr": "보건부, 엘니뇨 대비에 10억 페소 이상 필요",
+    "subtitle_en": "The Department of Health says it needs more than P1 billion for El Niño preparedness. The request puts funding for readiness in focus as the country considers its proposed national budget.",
+    "subtitle_kr": "보건부는 엘니뇨 대비를 위해 10억 페소 이상이 필요하다고 밝혔습니다. 정부가 국가 예산안을 검토하는 가운데 대비를 위한 재원 마련이 주목됩니다.",
+    "body_en": [
+      "The Department of Health says it needs over P1 billion for El Niño preparedness, according to Philstar. The headline does not detail how the money would be spent, but it makes clear that the department is seeking substantial funding before the effects of the weather phenomenon.",
+      "The request comes as the Senate has wrapped up deliberations on the proposed 2027 national budget, reported by Philstar. The headlines do not say how the DOH request will be treated in the budget process. For residents, including Koreans living in the Philippines, the practical point is that preparedness depends on decisions about resources as well as warnings.",
+      "Preparedness means being ready before a problem arrives. That readiness is meaningful only if plans and resources can be put to use; the headline leaves those details unanswered. The next question is how decision-makers will explain the request and the choices made about it."
+    ],
+    "body_kr": [
+      "필스타에 따르면 보건부는 엘니뇨 대비를 위해 10억 페소 이상이 필요하다고 밝혔습니다. 기사 제목에는 구체적인 지출 항목이 나오지 않지만, 기상 현상에 대비해 상당한 재원을 요청했다는 점은 분명합니다.",
+      "필스타는 상원이 2027년도 국가 예산안 심의를 마쳤다고 보도했습니다. 보건부의 요청이 예산 절차에서 어떻게 다뤄질지는 헤드라인만으로 알 수 없습니다. 필리핀에 거주하는 한국인을 포함한 주민에게 중요한 점은 대비에 경보뿐 아니라 자원 배분에 관한 결정도 필요하다는 것입니다.",
+      "‘대비’란 문제가 닥치기 전에 준비하는 것을 뜻합니다. 계획과 자원을 실제로 활용할 수 있어야 대비가 의미를 갖지만, 헤드라인에는 구체적인 내용이 담기지 않았습니다. 이제 의사결정자들이 요청의 근거와 재원 배분 선택을 어떻게 설명할지가 관건입니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/11/29/2573426/doh-needs-over-p1-billion-el-nio-preparedness",
+    "image_seed": "cover-2026-11-29",
+    "image_query": "Philippines health preparedness planning",
+    "image_caption": "Illustration: Public health preparedness planning in the Philippines (AI-generated, November 29, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Report says Iran used Starlink in attacks on US forces",
+    "headline_kr": "이란, 미군 공격에 스타링크 이용했다는 보도",
+    "lead_en": "GMA News reports that Iran used Starlink in attacks on US forces, citing a report. The headline does not provide further details, so the claim should be read as a reported allegation rather than a fully described account.",
+    "lead_kr": "GMA 뉴스는 한 보고서를 인용해 이란이 미군 공격에 스타링크를 이용했다고 전했습니다. 헤드라인에 더 자세한 내용은 없어, 구체적으로 확인된 전모가 아니라 보도된 주장으로 읽어야 합니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1011084/iran-used-starlink-in-attacks-on-us-forces-report/story/",
+    "image_seed": "feat-2026-11-29",
+    "image_query": "satellite internet military security",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Senate wraps up debate on proposed 2027 budget",
+      "headline_kr": "상원, 2027년도 예산안 심의 마무리",
+      "summary_en": "Philstar reports that the Senate has concluded budget debates, with further proceedings ahead. The headline describes a proposed budget, not a final enacted measure.",
+      "summary_kr": "필스타는 상원이 예산안 심의를 마쳤다고 보도했습니다. 헤드라인은 제안된 예산안에 관한 내용이며, 최종 확정된 법안이라고 밝히지는 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/11/29/2573438/senate-wraps-budget-debates-bloodbath-looms",
+      "image_seed": "news1-2026-11-29",
+      "image_query": "senate budget debate",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Bicol band Kilyab calls out aid politics and climate neglect",
+      "headline_kr": "비콜 밴드 킬리압, 지원금 정치와 기후 방치 비판",
+      "summary_en": "Rappler reports that Kilyab addresses ‘ayuda’ politics and climate neglect in its song ‘Shux.’ The story connects music with public concerns.",
+      "summary_kr": "래플러에 따르면 킬리압은 노래 ‘Shux’에서 지원금 정치와 기후 문제 방치를 비판합니다. 음악을 통해 공공 현안을 다룬 이야기입니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/people/artists/bicol-band-kilyab-shux-ayuda-politics-climate-neglect/",
+      "image_seed": "news2-2026-11-29",
+      "image_query": "Bicol band live performance",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "China says it is not opposed to Philippine defense partnerships",
+      "headline_kr": "중국, 필리핀의 국방 협력에 반대하지 않는다고 밝혀",
+      "summary_en": "Philstar reports that China is not opposed to the Philippines' defense partnerships, while the headline's trailing qualification signals that the position has further context. The headline does not specify the conditions.",
+      "summary_kr": "필스타는 중국이 필리핀의 국방 협력에 반대하지 않는다고 보도했습니다. 다만 헤드라인에는 조건을 덧붙이는 표현이 있으며, 구체적인 조건은 제시되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/11/29/2573435/china-not-opposed-philippines-defense-partnerships-but",
+      "image_seed": "news3-2026-11-29",
+      "image_query": "Philippines defense partnership talks",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "PCG rescues 11 crew from partly submerged cargo vessel",
+      "headline_kr": "해안경비대, 일부 침수 화물선 선원 11명 구조",
+      "summary_en": "GMA News reports that the Philippine Coast Guard rescued 11 crew members from a partially submerged cargo vessel off Cagayancillo, Palawan. The headline does not give further details about the vessel or the rescue.",
+      "summary_kr": "GMA 뉴스에 따르면 필리핀 해안경비대는 팔라완주 카가얀실로 인근에서 일부 침수된 화물선의 선원 11명을 구조했습니다. 선박과 구조 과정에 관한 추가 내용은 헤드라인에 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/regions/1011070/pcg-rescues-11-crew-of-partially-submerged-cargo-vessel-off-cagayancillo-palawan/story/",
+      "image_seed": "news4-2026-11-29",
+      "image_query": "coast guard cargo ship rescue",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions and expected to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태",
+    "example_en": "Accountability means explaining how preparedness funds are used.",
+    "example_kr": "책임성이란 대비 예산을 어떻게 사용하는지 설명하는 것을 뜻합니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — When people share a task, they need a clear way to ask who is responsible and who must explain a choice. Accountability names that shared rule.",
+      "rule_kr": "01단계 — 사람들이 함께 일을 맡으면 누가 책임자인지, 누가 선택의 이유를 설명해야 하는지 분명히 정해야 합니다. ‘책임성’은 그 약속을 가리킵니다.",
+      "reality_en": "Step 02 — The value is trust. It becomes real when people can see who made a decision and get an explanation for it.",
+      "reality_kr": "02단계 — 이 약속이 지키려는 가치는 신뢰입니다. 누가 결정했는지 알 수 있고 설명을 들을 수 있을 때 신뢰가 현실이 됩니다.",
+      "sandcastle_en": "Step 03 — The rule cracks if nobody can explain what happened or take responsibility when a plan fails. Then the promise of accountability is only words.",
+      "sandcastle_kr": "03단계 — 일이 어떻게 됐는지 아무도 설명하지 않거나 계획이 실패해도 책임지는 사람이 없으면 약속은 무너집니다. 책임성은 말뿐인 성이 됩니다.",
+      "new_axis_en": "Step 04 — For the DOH request in today's story, ask not only whether funding is provided but also whether the request and its use can be explained clearly.",
+      "new_axis_kr": "04단계 — 오늘 보도된 보건부의 요청을 볼 때, 예산이 마련되는지만 묻지 말고 요청의 근거와 사용 내역을 분명히 설명할 수 있는지도 살펴보세요.",
+      "kid_prompt_en": "Write one line about how decision-makers could show accountability for El Niño preparedness funds; what would you ask them to explain?",
+      "kid_prompt_kr": "엘니뇨 대비 예산에 대해 의사결정자가 책임성을 어떻게 보여 줄 수 있을지 한 문장으로 써 보세요. 무엇을 설명해 달라고 묻고 싶나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that public agencies should explain how they plan to use preparedness funding? Use today's DOH story and the word accountability to support your opinion.",
+    "det_question_kr": "공공기관은 대비 예산을 어떻게 사용할 계획인지 설명해야 한다는 의견에 동의하나요, 동의하지 않나요? 오늘 보건부 기사와 ‘책임성’이라는 단어를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use the DOH request as evidence. 4. Close by explaining how accountability matters.",
+    "det_structure_kr": "1. 입장을 밝히세요. 2. 이유 하나를 제시하세요. 3. 보건부의 요청을 근거로 활용하세요. 4. 책임성이 왜 중요한지 설명하며 마무리하세요.",
+    "det_link_en": "Use the cover story's report that the DOH says it needs over P1 billion for El Niño preparedness, and note that the headline does not detail the spending plan.",
+    "det_link_kr": "커버 스토리에서 보건부가 엘니뇨 대비에 10억 페소 이상이 필요하다고 밝혔다는 점을 활용하고, 헤드라인에는 지출 계획의 세부 내용이 없다는 점도 언급하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the availability of an explanation affect what we can reasonably know about a public funding request?",
+    "tok_question_kr": "설명을 들을 수 있는지는 공공 예산 요청에 대해 우리가 합리적으로 알 수 있는 범위에 어떤 영향을 줄까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A careful reader can know from the headline that the DOH says it needs over P1 billion for El Niño preparedness, but not how that amount would be spent.",
+    "claim_kr": "주의 깊은 독자는 헤드라인을 통해 보건부가 엘니뇨 대비에 10억 페소 이상이 필요하다고 밝혔다는 점은 알 수 있지만, 그 돈을 어떻게 쓸지는 알 수 없습니다.",
+    "counterclaim_en": "A headline may omit details that are available in the full report or underlying documents, so the headline alone may not show the limits of the available evidence.",
+    "counterclaim_kr": "헤드라인에서 빠진 내용이 기사 본문이나 원자료에 담겨 있을 수 있으므로, 헤드라인만으로는 확인 가능한 근거의 범위를 모두 알기 어렵습니다.",
+    "teded_keyword": "public budgeting",
+    "teded_why_en": "Look for a lesson explaining how public budgets are proposed, reviewed, and made accountable to the public.",
+    "teded_why_kr": "공공 예산이 제안되고 심의되며 시민에게 설명되는 과정을 다루는 학습 자료를 찾아보세요.",
+    "think_task_en": "Separate what the headline states from what it leaves unanswered, then write one question a reader should ask before judging the DOH request.",
+    "think_task_kr": "헤드라인에 명시된 내용과 답하지 않은 내용을 구분한 뒤, 보건부의 요청을 판단하기 전에 독자가 물어야 할 질문 하나를 써 보세요.",
+    "dig_deeper_en": "Find a primary source, such as an official DOH statement or budget document, and check what it says about the preparedness request and its proposed use.",
+    "dig_deeper_kr": "보건부의 공식 발표나 예산 문서 같은 1차 자료를 찾아 대비 요청과 제안된 사용처에 무엇이 적혀 있는지 확인하세요.",
+    "essay_task_en": "In about 150 words, examine what a reader can know from a report that the DOH needs over P1 billion for El Niño preparedness. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing. Distinguish the reported claim from unanswered questions and explain how accountability could improve public understanding.",
+    "essay_task_kr": "보건부가 엘니뇨 대비에 10억 페소 이상이 필요하다고 보도된 사실만으로 독자가 무엇을 알 수 있는지 약 150단어로 살펴보세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 언어를 활용하세요. 보도된 주장과 아직 답을 모르는 질문을 구분하고, 책임성이 공공의 이해를 어떻게 높일 수 있는지 설명하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The DOH says it needs over P1 billion for El Niño preparedness. Budget decision-makers must consider that request while making choices about the proposed national budget. Residents want preparedness that can be put into practice, and they also need clear explanations of how public money is used. The headline does not describe the request's spending plan or say how it will fare in the budget process. With limited public resources and incomplete information in the headline, these needs cannot all be settled by simply repeating the request.",
+      "scenario_kr": "보건부는 엘니뇨 대비에 10억 페소 이상이 필요하다고 밝혔습니다. 예산을 결정하는 사람들은 국가 예산안을 검토하면서 이 요청도 고려해야 합니다. 주민들은 실제로 실행할 수 있는 대비를 원하며 공공 자금이 어떻게 쓰이는지도 분명히 알기를 바랍니다. 헤드라인에는 지출 계획이 나오지 않고, 예산 절차에서 요청이 어떻게 처리될지도 나와 있지 않습니다. 공공 자원이 한정되고 정보가 충분하지 않은 상황에서 요청을 되풀이하는 것만으로는 이 요구를 모두 해결할 수 없습니다.",
+      "constraints": [
+        {
+          "en": "Funding the DOH request competes with other choices decision-makers must consider in the proposed national budget.",
+          "kr": "보건부 요청에 재원을 배정하면 국가 예산안에서 검토해야 할 다른 선택과 경쟁하게 됩니다."
+        },
+        {
+          "en": "The headline gives no spending plan, so decision-makers and residents lack those details while considering the request.",
+          "kr": "헤드라인에는 지출 계획이 없어 의사결정자와 주민은 요청을 검토할 때 필요한 세부 내용을 알 수 없습니다."
+        },
+        {
+          "en": "If decision-makers prioritize other budget needs, residents may bear the cost of less funding for the preparedness request; if they prioritize the request, other budget choices may receive less room.",
+          "kr": "다른 예산 필요를 우선하면 주민들이 대비 요청에 배정되는 재원이 줄어드는 부담을 질 수 있고, 요청을 우선하면 다른 예산 선택의 여지가 좁아질 수 있습니다."
+        }
+      ],
+      "question_en": "Design a plan for how decision-makers should handle the DOH request while considering competing budget needs and the lack of detail in the headline. Explain the trade-offs, what you would sacrifice, and what you would safeguard first.",
+      "question_kr": "예산의 다른 필요와 헤드라인에 드러나지 않은 세부 사항을 고려해 의사결정자가 보건부의 요청을 어떻게 다뤄야 할지 계획을 세우세요. 상충하는 선택을 설명하고, 무엇을 포기하며 무엇을 먼저 지킬지 근거를 들어 쓰세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility to explain one's actions",
+          "meaning_kr": "자신의 행동을 설명할 책임",
+          "role_in_dilemma_en": "Accountability asks budget decision-makers to explain how they treat the DOH request and what they choose to fund.",
+          "role_in_dilemma_kr": "책임성은 예산 결정자에게 보건부의 요청을 어떻게 다루고 무엇에 재원을 배정하는지 설명하도록 요구합니다."
+        },
+        {
+          "word": "allocation",
+          "meaning_en": "The act of distributing resources",
+          "meaning_kr": "자원을 배분하는 일",
+          "role_in_dilemma_en": "Allocation names the choice between setting resources aside for the request and leaving room for other budget needs.",
+          "role_in_dilemma_kr": "배분은 요청에 재원을 마련할지, 다른 예산 필요를 위한 여지를 남길지 선택하는 문제를 가리킵니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "Openness about actions and decisions",
+          "meaning_kr": "행동과 결정 내용을 공개하는 것",
+          "role_in_dilemma_en": "Transparency points to the missing spending details residents would need to understand the request.",
+          "role_in_dilemma_kr": "투명성은 주민들이 요청을 이해하는 데 필요한 지출 세부 내용이 아직 드러나지 않았다는 점을 짚습니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use allocation to name the competition for resources, transparency to identify missing spending details, and accountability to name who must explain the choice. These words clarify why preparedness and other budget needs may pull in different directions.",
+          "body_kr": "‘배분’으로 재원을 둘러싼 경쟁을, ‘투명성’으로 부족한 지출 정보를, ‘책임성’으로 선택을 설명해야 할 주체를 짚으세요. 이 단어들은 대비와 다른 예산 필요가 서로 다른 방향을 요구할 수 있는 이유를 보여 줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The DOH is seeking funding, decision-makers must consider the proposed budget, and residents need both preparedness and an explanation. The current information cracks at the missing spending plan: the headline does not show how the requested funds would be used or how the request will be handled.",
+          "body_kr": "보건부는 재원을 요청하고, 의사결정자는 예산안을 검토하며, 주민은 대비와 설명을 모두 필요로 합니다. 현재 정보의 한계는 지출 계획이 없다는 점입니다. 헤드라인만으로는 요청된 자금의 사용처나 예산 절차에서의 처리 방식을 알 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF decision-makers prioritize the request, THEN allocation may support preparedness, but other budget choices may have less room and accountability requires an explanation. IF they hold back funding while seeking more detail, THEN transparency may improve, but the request may receive less support in the meantime.",
+          "body_kr": "IF 의사결정자가 요청을 우선하면, THEN 재원 배분이 대비를 뒷받침할 수 있지만 다른 예산 선택의 여지가 줄 수 있으므로 책임성 있는 설명이 필요합니다. IF 더 자세한 내용을 기다리며 재원 배정을 보류하면, THEN 투명성은 높아질 수 있지만 그동안 요청에 대한 지원은 줄어들 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose by balancing readiness with explainable allocation: protect a clear account of the request and the public's ability to understand the decision, rather than treating either spending or delay as automatically best. State what evidence would change your decision.",
+          "body_kr": "대비의 필요와 설명 가능한 재원 배분을 함께 따져 결정하세요. 지출이나 지연 중 하나가 무조건 옳다고 여기기보다 요청의 근거와 주민이 결정을 이해할 수 있는 여지를 우선 지키고, 어떤 근거가 있으면 판단을 바꿀지도 밝히세요."
+        }
+      ]
+    }
+  }
+}
