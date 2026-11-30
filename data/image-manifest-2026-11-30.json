@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "date": "2026-11-30",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-11-30/cover.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "International court courtroom trial",
+   "prompt": "Subject: International court courtroom trial. Story context: The former Philippine a government official’s trial has begun at the International Criminal Court. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/11/30/2573646/dutertes-icc-trial-begins",
+   "image_url": "",
+   "bytes": 106798,
+   "width": 1440,
+   "height": 960,
+   "luma": 102.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.7s]"
+    }
+   ],
+   "created_at": "2026-11-30T00:24:04Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-11-30/feat.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Senate hearing witness stand",
+   "prompt": "Subject: Senate hearing witness stand. Story context: Philstar reports that a government official a government official is set to testify in her impeachment trial on December 4. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/11/30/2573637/sara-testify-impeachment-trial-december-4",
+   "image_url": "",
+   "bytes": 77141,
+   "width": 1200,
+   "height": 800,
+   "luma": 87.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.8s]"
+    }
+   ],
+   "created_at": "2026-11-30T00:24:04Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-11-30/news1.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Coffee cup tax discussion",
+   "prompt": "Subject: Coffee cup tax discussion. Story context: Philstar reports an argument that coffee’s health benefits mean it should not be subject to sin tax. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/11/30/2573625/coffee-boosts-health-so-sin-tax-does-not-apply",
+   "image_url": "",
+   "bytes": 77650,
+   "width": 960,
+   "height": 720,
+   "luma": 132.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.4s]"
+    }
+   ],
+   "created_at": "2026-11-30T00:24:18Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-11-30/news2.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Bonifacio Day Filipino remembrance",
+   "prompt": "Subject: Bonifacio Day Filipino remembrance. Story context: On Bonifacio Day, a government official Ferdinand a government official Jr. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011160/on-bonifacio-day-marcos-advocates-heroic-deeds-among-filipinos/story/",
+   "image_url": "",
+   "bytes": 97990,
+   "width": 960,
+   "height": 720,
+   "luma": 104.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [13.3s]"
+    }
+   ],
+   "created_at": "2026-11-30T00:24:17Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-11-30/news3.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Small business AI technology",
+   "prompt": "Subject: Small business AI technology. Story context: The Daily Guardian headline reports that the Philippines and South Korea are pushing wider access to artificial intelligence for micro, small and medium enterprises. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "",
+   "image_url": "",
+   "bytes": 68748,
+   "width": 960,
+   "height": 720,
+   "luma": 151.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [15.0s]"
+    }
+   ],
+   "created_at": "2026-11-30T00:24:32Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-11-30/news4.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Makati city traffic road",
+   "prompt": "Subject: Makati city traffic road. Story context: GMA News reports that Makati City suspended its number-coding scheme on Monday, November 30, 2026. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1011152/traffic-advisory-makati-city-suspends-number-coding-on-monday-nov-30-2026/story/",
+   "image_url": "",
+   "bytes": 114995,
+   "width": 960,
+   "height": 720,
+   "luma": 115.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [13.2s]"
+    }
+   ],
+   "created_at": "2026-11-30T00:24:31Z"
+  }
+ },
+ "generated_at": "2026-11-30T00:24:32Z"
+}

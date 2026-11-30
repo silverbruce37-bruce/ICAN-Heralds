@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-11-30",
+    "vol": 212,
+    "cover_en": "Duterte’s ICC trial begins as victims’ kin seek justice",
+    "cover_kr": "두테르테 ICC 재판 시작…피해자 유족은 정의를 기대",
+    "headlines_en": [
+      "Sara Duterte to testify in impeachment trial on December 4",
+      "‘Coffee boosts health, so sin tax does not apply’",
+      "Marcos urges Filipinos to live out the spirit of heroism",
+      "Philippines and South Korea push wider AI access for MSMEs",
+      "Makati suspends number coding on Monday, November 30"
+    ],
+    "headlines_kr": [
+      "사라 두테르테, 12월 4일 탄핵 재판 증인 출석 예정",
+      "“커피는 건강에 도움”…죄악세 적용 제외 주장",
+      "마르코스, 필리핀 국민에게 영웅 정신 실천 촉구",
+      "필리핀과 한국, 중소기업의 AI 접근 확대 추진",
+      "마카티, 11월 30일 차량 번호 코딩제 중단"
+    ],
+    "tags": [
+      "Cooperation",
+      "Culture",
+      "Safety",
+      "Security",
+      "Economy"
+    ]
+  },
+  {
     "date": "2026-11-29",
     "vol": 211,
     "cover_en": "DOH says El Niño preparedness needs over P1 billion",

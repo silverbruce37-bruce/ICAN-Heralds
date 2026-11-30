@@ -1,0 +1,250 @@
+{
+  "edition_date": "2026-11-30",
+  "header_date_line": "MONDAY, NOVEMBER 30, 2026 | PHILIPPINES | VOL. 212",
+  "dashboard": {
+    "php_krw_rate": "20.90",
+    "weather_en": "28°C Partly Cloudy",
+    "weather_kr": "28°C 구름 조금",
+    "date": "2026.11.30",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:2",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 26°",
+    "weather_range_kr": "최고 32° / 최저 26°",
+    "weather_pop": 94,
+    "date_iso": "2026-11-30",
+    "updated_at_pht": "2026-11-30 08:21 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Duterte’s ICC trial begins as victims’ kin seek justice",
+    "headline_kr": "두테르테 ICC 재판 시작…피해자 유족은 정의를 기대",
+    "subtitle_en": "The former Philippine president’s trial has begun at the International Criminal Court. Coverage also examines what victims’ families want from the proceedings.",
+    "subtitle_kr": "전 필리핀 대통령의 국제형사재판소 재판이 시작됐습니다. 피해자 가족들이 재판에서 바라는 점도 보도됐습니다.",
+    "body_en": [
+      "Rodrigo Duterte’s trial at the International Criminal Court began, according to Philstar. The case is being tried at the ICC; the headline identifies crimes against humanity charges, which remain allegations to be determined through the proceedings.",
+      "GMA News published an explainer on the CLRV’s trial brief and what victims’ kin want from the trial. Rappler also reported that drug war victims were awaiting its start. These headlines establish that families are looking to the proceedings, but do not specify every family’s request.",
+      "For Korean residents in the Philippines, the trial is a major national legal story to follow through verified reporting rather than rumor. Accountability means that people and institutions must answer for their actions through a process; the trial’s opening is a beginning, not a verdict."
+    ],
+    "body_kr": [
+      "필스타에 따르면 로드리고 두테르테 전 대통령의 국제형사재판소 재판이 시작됐습니다. 기사 제목은 반인도적 범죄 혐의를 언급하지만, 이는 재판에서 판단할 혐의이지 확정된 유죄 판결이 아닙니다.",
+      "GMA 뉴스는 CLRV의 재판 요약서와 피해자 유족들이 재판에서 바라는 점을 설명하는 기사를 냈습니다. 래플러도 마약과의 전쟁 피해자들이 재판 시작을 기다렸다고 보도했습니다. 다만 각 가족의 구체적인 요구가 무엇인지는 제공된 제목만으로 확인할 수 없습니다.",
+      "필리핀에 거주하는 한국인에게도 이번 재판은 확인된 보도를 통해 지켜볼 주요 국내 법률 사안입니다. ‘책임성’은 개인과 기관이 자신의 행동에 대해 절차에 따라 설명하고 답해야 한다는 뜻입니다. 재판의 시작은 결론이 아니라 그 과정의 출발점입니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/11/30/2573646/dutertes-icc-trial-begins",
+    "image_seed": "cover-2026-11-30",
+    "image_query": "International court courtroom trial",
+    "image_caption": "Photo: Illustrative image of an international courtroom; AI-generated for ICAN Herald, November 30, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Sara Duterte to testify in impeachment trial on December 4",
+    "headline_kr": "사라 두테르테, 12월 4일 탄핵 재판 증인 출석 예정",
+    "lead_en": "Philstar reports that Vice President Sara Duterte is set to testify in her impeachment trial on December 4. GMA News says the Senate impeachment court received a manifestation concerning her appearance; the Senate may impose a lockdown if she takes the witness stand.",
+    "lead_kr": "필스타는 사라 두테르테 부통령이 12월 4일 탄핵 재판에서 증언할 예정이라고 보도했습니다. GMA 뉴스에 따르면 상원 탄핵재판부는 출석 의사를 담은 문서를 받았으며, 부통령이 증인석에 서면 상원이 출입 통제를 시행할 가능성이 있습니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/11/30/2573637/sara-testify-impeachment-trial-december-4",
+    "image_seed": "feat-2026-11-30",
+    "image_query": "Senate hearing witness stand",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "‘Coffee boosts health, so sin tax does not apply’",
+      "headline_kr": "“커피는 건강에 도움”…죄악세 적용 제외 주장",
+      "summary_en": "Philstar reports an argument that coffee’s health benefits mean it should not be subject to sin tax. The headline does not specify the proposal’s details or outcome.",
+      "summary_kr": "필스타는 커피가 건강에 도움이 되므로 죄악세를 적용하면 안 된다는 주장을 보도했습니다. 제목만으로는 제안의 세부 내용이나 결론을 확인할 수 없습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/11/30/2573625/coffee-boosts-health-so-sin-tax-does-not-apply",
+      "image_seed": "news1-2026-11-30",
+      "image_query": "Coffee cup tax discussion",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Marcos urges Filipinos to live out the spirit of heroism",
+      "headline_kr": "마르코스, 필리핀 국민에게 영웅 정신 실천 촉구",
+      "summary_en": "On Bonifacio Day, President Ferdinand Marcos Jr. called on Filipinos to embody heroic deeds, according to GMA News. Philstar also reported his appeal to live out the spirit of heroism.",
+      "summary_kr": "GMA 뉴스에 따르면 보니파시오 데이를 맞아 페르디난드 마르코스 주니어 대통령은 필리핀 국민에게 영웅적 행동을 실천하라고 당부했습니다. 필스타도 영웅 정신을 살아내자는 그의 메시지를 전했습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011160/on-bonifacio-day-marcos-advocates-heroic-deeds-among-filipinos/story/",
+      "image_seed": "news2-2026-11-30",
+      "image_query": "Bonifacio Day Filipino remembrance",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines and South Korea push wider AI access for MSMEs",
+      "headline_kr": "필리핀과 한국, 중소기업의 AI 접근 확대 추진",
+      "summary_en": "The Daily Guardian headline reports that the Philippines and South Korea are pushing wider access to artificial intelligence for micro, small and medium enterprises. The headline provides no further details.",
+      "summary_kr": "데일리 가디언은 필리핀과 한국이 중소기업의 인공지능 접근 확대를 추진한다고 보도했습니다. 제공된 제목에는 구체적인 추진 방안이 담겨 있지 않습니다.",
+      "image_seed": "news3-2026-11-30",
+      "image_query": "Small business AI technology",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Makati suspends number coding on Monday, November 30",
+      "headline_kr": "마카티, 11월 30일 차량 번호 코딩제 중단",
+      "summary_en": "GMA News reports that Makati City suspended its number-coding scheme on Monday, November 30, 2026. Drivers should check current local advisories for applicable traffic rules.",
+      "summary_kr": "GMA 뉴스에 따르면 마카티시는 2026년 11월 30일 월요일 차량 번호 코딩제를 중단했습니다. 운전자는 적용되는 교통 규정을 확인하기 위해 최신 시 당국 안내를 살펴보는 것이 좋습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1011152/traffic-advisory-makati-city-suspends-number-coding-on-monday-nov-30-2026/story/",
+      "image_seed": "news4-2026-11-30",
+      "image_query": "Makati city traffic road",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The condition of being responsible for actions and expected to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "The trial puts accountability and a fair legal process in public view.",
+    "example_kr": "이번 재판은 책임성과 공정한 법적 절차를 공론의 장에 올려놓습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A group needs a clear rule for who must answer when harm is alleged. Accountability names the duty to explain one’s actions.",
+      "rule_kr": "01단계 — 피해가 주장될 때 누가 답해야 하는지 공동체에는 분명한 규칙이 필요합니다. ‘책임성’은 자신의 행동을 설명할 의무를 가리킵니다.",
+      "reality_en": "Step 02 — That rule can support trust and fairness. In real life, people can see it when a process asks questions and considers evidence before reaching a decision.",
+      "reality_kr": "02단계 — 그런 규칙은 신뢰와 공정성을 뒷받침할 수 있습니다. 실제로는 결론을 내리기 전에 절차가 질문을 하고 증거를 살필 때 그 모습을 볼 수 있습니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people demand a verdict before evidence is considered, or if no one has to explain a decision.",
+      "sandcastle_kr": "03단계 — 증거를 살피기도 전에 유죄나 무죄를 요구하거나, 결정에 대해 아무도 설명하지 않는다면 이 규칙은 모래성처럼 무너집니다.",
+      "new_axis_en": "Step 04 — In today’s ICC trial, accountability must sit beside a fair process: listen to victims’ families while letting the court assess the case.",
+      "new_axis_kr": "04단계 — 오늘 시작된 ICC 재판에서는 책임성과 공정한 절차가 함께 가야 합니다. 피해자 가족의 목소리를 듣되, 사건은 법원이 심리하도록 해야 합니다.",
+      "kid_prompt_en": "After reading about the trial, write one line about how people can seek accountability while respecting a fair process—what would you say?",
+      "kid_prompt_kr": "재판 기사를 읽고 공정한 절차를 존중하면서 책임을 요구하는 방법을 한 문장으로 써 보세요. 여러분은 어떻게 말하겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that a fair trial is an important way to pursue accountability? Use today’s report about Duterte’s ICC trial and the word accountability to explain your view.",
+    "det_question_kr": "공정한 재판이 책임을 묻는 중요한 방법이라는 의견에 동의하나요, 동의하지 않나요? 오늘의 두테르테 ICC 재판 보도와 오늘의 단어 ‘책임성’을 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use a detail from today’s coverage. 4. Explain how accountability supports or complicates your view.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 오늘 보도의 내용을 근거로 듭니다. 4. 책임성이 자신의 주장에 어떤 영향을 주는지 설명합니다.",
+    "det_link_en": "Use the cover story’s account of the trial’s start and its reporting on victims’ families as your evidence.",
+    "det_link_kr": "커버 스토리에서 다룬 재판의 시작과 피해자 가족에 관한 보도를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do legal procedures shape what we can know about responsibility when a trial is still underway?",
+    "tok_question_kr": "재판이 진행 중일 때 법적 절차는 책임에 관해 우리가 알 수 있는 것을 어떻게 형성하나요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Emotion",
+    "wok_kr": "이성 · 감정",
+    "claim_en": "A trial can create a structured way to examine responsibility, while its opening alone does not establish guilt.",
+    "claim_kr": "재판은 책임을 체계적으로 살펴볼 절차를 마련할 수 있지만, 재판이 시작됐다는 사실만으로 유죄가 입증되는 것은 아닙니다.",
+    "counterclaim_en": "A formal process may not answer every question victims’ families bring to it, so procedural progress and a sense of justice may not be the same.",
+    "counterclaim_kr": "공식 절차가 피해자 가족이 제기하는 모든 질문에 답하지 못할 수 있으므로, 절차의 진전과 정의가 실현됐다는 느낌은 같지 않을 수 있습니다.",
+    "teded_keyword": "Presumption of innocence",
+    "teded_why_en": "Look for a lesson explaining why a person is treated as not guilty until a court reaches a decision.",
+    "teded_why_kr": "법원이 판단을 내릴 때까지 피고인을 무죄로 추정하는 원칙이 왜 필요한지 설명하는 수업을 찾아보세요.",
+    "think_task_en": "Separate what today’s headlines establish from what they leave undecided: list one confirmed development and one conclusion that cannot yet be drawn.",
+    "think_task_kr": "오늘의 제목이 확인해 주는 사실과 아직 판단하지 않는 내용을 구분해 보세요. 확인된 진행 상황 하나와 아직 내릴 수 없는 결론 하나를 적으세요.",
+    "dig_deeper_en": "Find a primary source from the ICC about the case or its proceedings, then compare its wording with the news headline without treating an allegation as a verdict.",
+    "dig_deeper_kr": "사건이나 재판 절차에 관한 ICC의 1차 자료를 찾아 뉴스 제목의 표현과 비교하세요. 혐의를 판결처럼 다루지 않도록 주의하세요.",
+    "essay_task_en": "Write about 150 words on how knowledge about responsibility should be built during a trial. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Emotion as your Ways of Knowing. Refer to the ICC trial’s start and consider what the headlines do and do not establish.",
+    "essay_task_kr": "재판 중 책임에 관한 지식을 어떻게 쌓아야 하는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 감정을 활용하세요. ICC 재판의 시작을 언급하고 보도 제목이 확인하는 것과 확인하지 않는 것을 함께 살펴보세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The ICC trial of former Philippine president Rodrigo Duterte has begun, and the headlines identify crimes against humanity charges. Victims’ families are looking to the proceedings, and GMA News has reported on what their kin want from the trial. The court must conduct a trial in which the allegations are examined, while families seek a meaningful hearing of their concerns. These needs can pull in different directions when time and attention in a proceeding are limited. The headlines do not tell us what measures the court will choose or what outcome it will reach.",
+      "scenario_kr": "로드리고 두테르테 전 필리핀 대통령의 ICC 재판이 시작됐으며, 보도 제목은 반인도적 범죄 혐의를 언급합니다. 피해자 가족들은 재판을 지켜보고 있고, GMA 뉴스는 가족들이 재판에서 바라는 점을 다뤘습니다. 법원은 혐의를 심리하는 재판을 진행해야 하며, 가족들은 자신들의 우려가 의미 있게 다뤄지기를 바랍니다. 재판에서 사용할 수 있는 시간과 관심이 한정돼 있다면 두 요구는 서로 긴장 관계에 놓일 수 있습니다. 보도 제목만으로는 법원이 어떤 조치를 택할지, 어떤 결론에 이를지 알 수 없습니다.",
+      "constraints": [
+        {
+          "en": "Victims’ families want their concerns heard, while the court must examine the allegations through a fair proceeding.",
+          "kr": "피해자 가족은 자신들의 우려가 다뤄지길 바라지만, 법원은 공정한 절차를 통해 혐의를 심리해야 합니다."
+        },
+        {
+          "en": "The proceeding has limited time and attention, so giving more space to one need may leave less for another.",
+          "kr": "재판에 쓸 수 있는 시간과 관심은 한정돼 있어 한쪽 요구에 더 배정하면 다른 쪽에 돌아갈 몫이 줄 수 있습니다."
+        },
+        {
+          "en": "If the process focuses only on the parties presenting the case, families may feel unheard; if it diverts too much attention from examining the allegations, confidence in a fair process may suffer.",
+          "kr": "절차가 사건을 제시하는 당사자들에게만 집중되면 가족들은 소외감을 느낄 수 있고, 혐의 심리에서 지나치게 관심을 돌리면 공정한 절차에 대한 신뢰가 흔들릴 수 있습니다."
+        }
+      ],
+      "question_en": "Design a plan for balancing the court’s examination of the allegations with victims’ families’ wish to be heard. Explain the trade-offs, and state what you would sacrifice and what you would protect first when time and attention are limited.",
+      "question_kr": "법원이 혐의를 심리하는 일과 피해자 가족이 목소리를 내고 싶어 하는 바람 사이의 균형을 맞출 방안을 설계하세요. 선택에 따른 대가를 설명하고, 시간과 관심이 제한될 때 무엇을 먼저 포기하고 무엇을 지킬지 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Accountability",
+          "meaning_en": "Responsibility for actions and answerability for them",
+          "meaning_kr": "행동에 대한 책임과 그에 대한 설명 의무",
+          "role_in_dilemma_en": "Accountability asks how the court’s process and decisions can be explained to both the families seeking justice and those following the trial.",
+          "role_in_dilemma_kr": "책임성은 정의를 바라는 가족과 재판을 지켜보는 사람들에게 법원의 절차와 결정을 어떻게 설명할지 보게 합니다."
+        },
+        {
+          "word": "Impartiality",
+          "meaning_en": "Fairness that does not favor one side",
+          "meaning_kr": "어느 한쪽 편도 들지 않는 공정성",
+          "role_in_dilemma_en": "Impartiality highlights the court’s need to hear families’ concerns without prejudging the allegations.",
+          "role_in_dilemma_kr": "공정성은 혐의를 미리 판단하지 않으면서 가족들의 우려를 듣는 법원의 과제를 드러냅니다."
+        },
+        {
+          "word": "Capacity",
+          "meaning_en": "The ability or space available to do something",
+          "meaning_kr": "어떤 일을 해낼 수 있는 능력이나 여력",
+          "role_in_dilemma_en": "Capacity makes the limited time and attention available for both examining the case and hearing families visible.",
+          "role_in_dilemma_kr": "수용력은 사건을 심리하고 가족의 목소리를 듣는 데 쓸 수 있는 시간과 관심의 한계를 보여 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability names the duty to explain the process; impartiality names the need not to prejudge the allegations; capacity names the limited time and attention. Together, they show why hearing families and examining the case are competing demands.",
+          "body_kr": "Accountability는 절차를 설명할 의무를, impartiality는 혐의를 미리 판단하지 않을 필요를, capacity는 한정된 시간과 관심을 가리킵니다. 이 세 단어는 가족의 목소리를 듣는 일과 사건을 심리하는 일이 왜 맞부딪치는지 보여 줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Victims’ families want their concerns heard, while the court must examine the allegations fairly with limited capacity. The headlines do not settle how families’ wishes will be addressed or what verdict the trial will reach.",
+          "body_kr": "피해자 가족은 자신의 우려가 다뤄지길 바라며, 법원은 제한된 여력 안에서 혐의를 공정하게 심리해야 합니다. 보도 제목은 가족의 바람을 어떻게 다룰지, 재판이 어떤 결론에 이를지 정해 주지 않습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the plan gives families a clear way to present concerns, THEN it may strengthen accountability, but it uses capacity that could go to examining the allegations. IF the plan protects more time for the case, THEN it may support impartiality, but families may feel their concerns are not heard.",
+          "body_kr": "IF 계획에 가족들이 우려를 전할 분명한 방법을 마련하면 THEN 책임성이 강화될 수 있지만, 혐의를 심리하는 데 쓸 여력이 줄 수 있습니다. IF 사건 심리에 더 많은 시간을 보장하면 THEN 공정성에 도움이 될 수 있지만, 가족들은 자신의 우려가 다뤄지지 않는다고 느낄 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of transparent, impartial attention: make clear how families’ concerns are handled while protecting the court’s examination of the allegations. Judge the plan by whether it explains its choices and does not mistake hearing a concern for deciding the case.",
+          "body_kr": "투명하고 공정하게 관심을 배분하는 기준을 세우세요. 가족의 우려를 어떻게 다루는지 분명히 하면서 법원이 혐의를 심리할 여력을 지키는 것입니다. 선택의 이유를 설명하고, 우려를 듣는 일을 사건의 결론을 내리는 일과 혼동하지 않는지를 기준으로 계획을 평가하세요."
+        }
+      ]
+    }
+  }
+}
