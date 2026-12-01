@@ -1,0 +1,956 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Court’s Jurisdiction?",
+        "title_kr": "법원의 관할권이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A court’s <span class=kw>jurisdiction</span> is its legal authority to hear a case. The defense in Duterte’s case argues that the International Criminal Court (ICC) should not hear it. This is a legal challenge, not a decision about whether the allegations are true. The court must consider the challenge through legal procedures.",
+        "text_kr": "법원의 <span class=kw>관할권</span>은 특정 사건을 심리할 수 있는 법적 권한입니다. 두테르테 전 대통령 측 변호인단은 국제형사재판소(ICC)가 이 사건을 심리해서는 안 된다고 주장합니다. 이는 혐의가 사실인지에 대한 판결이 아니라 법적 문제 제기입니다. 법원은 정해진 절차에 따라 이 주장을 검토해야 합니다.",
+        "bilingual_en": "A challenge to a court’s authority is not the same as a verdict on the allegations.",
+        "bilingual_kr": "법원의 권한에 이의를 제기하는 것과 혐의에 대해 판결하는 것은 다릅니다.",
+        "speaking_en": "Explain in one sentence what jurisdiction means.",
+        "speaking_kr": "관할권이 무엇인지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write one sentence distinguishing a legal challenge from a verdict.",
+        "writing_kr": "법적 이의 제기와 판결의 차이를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "jurisdiction",
+            "kr": "관할권"
+          },
+          {
+            "en": "verdict",
+            "kr": "판결"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Jurisdiction Matters",
+        "title_kr": "관할권은 왜 중요할까?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Before a court decides the facts of a case, it may need to decide whether it has authority to hear it. The defense’s challenge asks the ICC to examine that legal question. A jurisdiction argument can involve rules about the court’s powers and the case before it. The headline alone does not tell us how the judges will rule.",
+        "text_kr": "법원은 사건의 사실관계를 판단하기 전에 자신에게 그 사건을 심리할 권한이 있는지 검토해야 할 수 있습니다. 변호인단의 이의 제기는 ICC에 이런 법적 쟁점을 살펴 달라는 것입니다. 관할권 문제는 법원의 권한과 해당 사건에 적용되는 규칙을 따져 보는 과정일 수 있습니다. 기사 제목만으로는 재판부가 어떤 결정을 내릴지 알 수 없습니다.",
+        "bilingual_en": "A court may have to answer “Can we hear this case?” before “What happened?”",
+        "bilingual_kr": "법원은 ‘무슨 일이 있었나?’를 판단하기 전에 ‘우리가 이 사건을 심리할 수 있나?’를 따져 볼 수 있습니다.",
+        "speaking_en": "Describe why jurisdiction may be considered before the allegations.",
+        "speaking_kr": "혐의 판단에 앞서 관할권을 검토할 수 있는 이유를 설명해 봅시다.",
+        "writing_en": "Write a two-sentence summary that does not treat the defense argument as a court ruling.",
+        "writing_kr": "변호인단의 주장을 법원의 결정처럼 쓰지 않고 두 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "legal authority",
+            "kr": "법적 권한"
+          },
+          {
+            "en": "defense",
+            "kr": "변호인단"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the defense’s jurisdiction challenge mean?",
+          "q_kr": "변호인단의 관할권 이의 제기는 무엇을 의미하나요?",
+          "opts": [
+            {
+              "en": "The court has already found the allegations true.",
+              "kr": "법원이 이미 혐의를 사실이라고 판단했다.",
+              "correct": false
+            },
+            {
+              "en": "The defense argues that the ICC should not hear the case.",
+              "kr": "변호인단은 ICC가 사건을 심리해서는 안 된다고 주장한다.",
+              "correct": true
+            },
+            {
+              "en": "The case has ended with a verdict.",
+              "kr": "판결이 내려져 사건이 끝났다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What Korean Residents in the Philippines Can Learn",
+        "title_kr": "필리핀 한인 사회가 살펴볼 점",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may encounter news about international courts and public figures from many countries. This case is a reminder to distinguish a lawyer’s argument from a court’s decision and from proven facts. Readers can check who made a claim, what the court has actually decided, and whether the report gives enough context. The article does not itself establish the outcome of the jurisdiction challenge.",
+        "text_kr": "필리핀에 사는 한인들은 여러 나라의 공인이나 국제재판소에 관한 뉴스를 접할 수 있습니다. 이 사건은 변호인의 주장, 법원의 결정, 입증된 사실을 구분해서 읽어야 한다는 점을 보여 줍니다. 누가 어떤 주장을 했는지, 법원이 실제로 무엇을 결정했는지, 보도에 충분한 맥락이 있는지 확인해 봅시다. 이 기사만으로 관할권 이의 제기의 결과를 알 수는 없습니다.",
+        "bilingual_en": "For careful news reading, identify who is speaking and whether the court has ruled.",
+        "bilingual_kr": "뉴스를 꼼꼼히 읽으려면 누가 말하는지, 법원이 판결했는지부터 확인해야 합니다.",
+        "speaking_en": "Tell a classmate two questions a reader should ask before sharing this story.",
+        "speaking_kr": "이 기사를 공유하기 전에 독자가 확인할 질문 두 가지를 말해 봅시다.",
+        "writing_en": "Write a brief checklist for a Korean resident in the Philippines reading legal news.",
+        "writing_kr": "필리핀에 사는 한인이 법률 뉴스를 읽을 때 활용할 확인 목록을 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "claim",
+            "kr": "주장"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Authority, Fairness, and Accountability",
+        "title_kr": "권한, 공정성, 책임",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A court’s authority matters because legal processes need agreed rules, but questions of jurisdiction can also affect whether serious allegations are examined. A fair assessment should consider the defense’s argument and the legal rules, rather than assuming either that the court must hear the case or that the challenge proves the allegations false. Separating procedure from the underlying claims helps people discuss accountability without jumping to conclusions.",
+        "text_kr": "법적 절차가 합의된 규칙에 따라 진행되려면 법원의 권한이 중요합니다. 한편 관할권 문제는 중대한 혐의가 법정에서 다뤄질 수 있는지에도 영향을 줄 수 있습니다. 공정하게 판단하려면 변호인단의 주장과 관련 법규를 살펴야 하며, 법원이 반드시 심리해야 한다고 단정하거나 이의 제기만으로 혐의가 거짓이라고 여겨서도 안 됩니다. 절차와 혐의 자체를 구분하면 성급한 결론 없이 책임 문제를 논의할 수 있습니다.",
+        "bilingual_en": "Respecting legal procedure means examining both a court’s authority and the claims before it.",
+        "bilingual_kr": "법적 절차를 존중한다는 것은 법원의 권한과 사건의 주장을 모두 살펴보는 것입니다.",
+        "speaking_en": "State whether jurisdiction should be settled before a court examines allegations, and give one reason.",
+        "speaking_kr": "법원이 혐의를 검토하기 전에 관할권을 먼저 판단해야 하는지, 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how courts can balance legal authority and accountability.",
+        "writing_kr": "법원이 법적 권한과 책임 규명을 어떻게 함께 고려할 수 있는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a court’s authority to hear a case be resolved before the court examines the allegations, even when the allegations are serious?",
+        "debate_kr": "혐의가 중대하더라도 법원은 혐의를 심리하기 전에 사건을 다룰 권한이 있는지 먼저 판단해야 할까요?",
+        "vocab": [
+          {
+            "en": "accountability",
+            "kr": "책임 규명"
+          },
+          {
+            "en": "procedure",
+            "kr": "절차"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "How is a legal challenge different from a verdict?",
+      "What information would help you understand the ICC’s jurisdiction argument?",
+      "Why should readers distinguish a claim from a court decision?"
+    ],
+    "suggestions_kr": [
+      "법적 이의 제기는 판결과 어떻게 다를까요?",
+      "ICC의 관할권 문제를 이해하려면 어떤 정보가 더 필요할까요?",
+      "독자는 왜 주장과 법원의 결정을 구분해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether an international court has authority over a case when the parties may interpret the legal rules differently?",
+      "question_kr": "당사자들이 법적 규칙을 다르게 해석할 때, 국제재판소가 사건을 다룰 권한이 있는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that a jurisdiction challenge means a case cannot be heard against the counter-example that a court might reject the challenge; explain what evidence would settle the question.",
+      "task_kr": "관할권 이의 제기가 있으면 사건을 심리할 수 없다는 주장을 법원이 그 이의 제기를 기각할 수도 있다는 반례와 비교해 봅시다. 어떤 증거가 쟁점을 판단하는 데 필요한지 설명해 봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is No-Balance-Billing?",
+        "title_kr": "노밸런스빌링이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>No-balance-billing</span> is a policy intended to prevent covered patients from paying an additional balance for certain services at participating hospitals. PhilHealth plans to extend the policy to more private hospitals, according to GMA News. The headline does not name the hospitals or say when the expansion will begin. Patients should check with their provider about coverage.",
+        "text_kr": "<span class=kw>노밸런스빌링</span>은 참여 병원에서 특정 서비스를 이용할 때 보장 대상 환자에게 추가 부담금이 생기지 않도록 하려는 정책입니다. GMA 뉴스에 따르면 PhilHealth는 이 정책을 더 많은 민간 병원으로 확대할 계획입니다. 제목에는 해당 병원이나 시행 시기가 나오지 않습니다. 환자는 이용 전 병원에 보장 여부를 확인해야 합니다.",
+        "bilingual_en": "A planned expansion does not automatically tell every patient which hospital or service is covered.",
+        "bilingual_kr": "정책 확대 계획만으로 모든 환자가 어느 병원에서 어떤 서비스를 보장받는지 알 수 있는 것은 아닙니다.",
+        "speaking_en": "Explain what a patient should check before relying on this policy.",
+        "speaking_kr": "이 정책에 기대기 전에 환자가 무엇을 확인해야 하는지 설명해 봅시다.",
+        "writing_en": "Write one question a patient could ask a hospital about the policy.",
+        "writing_kr": "환자가 병원에 이 정책과 관련해 물어볼 질문 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "coverage",
+            "kr": "보장"
+          },
+          {
+            "en": "provider",
+            "kr": "의료기관"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "A Policy Plan and Its Practical Details",
+        "title_kr": "정책 계획과 실제 적용",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A policy can be announced or planned before all the practical details are clear to the public. Here, the report says PhilHealth plans to extend no-balance-billing to more private hospitals, but the headline gives no list or start date. Coverage may depend on the participating provider and the services included. Checking directly with PhilHealth or a hospital is a sensible way to confirm current details.",
+        "text_kr": "정책이 발표되거나 계획된 뒤에도 시민들이 알아야 할 실제 적용 정보가 모두 공개되지 않았을 수 있습니다. 이 보도는 PhilHealth가 노밸런스빌링을 더 많은 민간 병원으로 확대할 계획이라고 전하지만, 제목에는 병원 목록이나 시행일이 없습니다. 보장 여부는 참여 의료기관과 해당 서비스에 따라 달라질 수 있습니다. 최신 내용을 확인하려면 PhilHealth나 병원에 직접 문의하는 것이 좋습니다.",
+        "bilingual_en": "A policy plan matters, but patients also need clear information about where and when it applies.",
+        "bilingual_kr": "정책 계획도 중요하지만 환자에게는 어디서 언제 적용되는지에 대한 정보가 필요합니다.",
+        "speaking_en": "Name two details a patient needs before deciding whether a hospital visit is covered.",
+        "speaking_kr": "병원 진료가 보장되는지 판단하려면 환자가 알아야 할 정보 두 가지를 말해 봅시다.",
+        "writing_en": "Draft a short message asking a hospital whether it participates and when the policy applies.",
+        "writing_kr": "병원에 참여 여부와 정책 적용 시기를 묻는 짧은 문의문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "participating hospital",
+            "kr": "참여 병원"
+          },
+          {
+            "en": "implementation",
+            "kr": "시행"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline specify about the expansion?",
+          "q_kr": "기사 제목은 정책 확대에 관해 무엇을 구체적으로 알려 주나요?",
+          "opts": [
+            {
+              "en": "The names of every newly included hospital.",
+              "kr": "새로 포함되는 모든 병원의 이름.",
+              "correct": false
+            },
+            {
+              "en": "The exact date the expansion takes effect.",
+              "kr": "확대 정책의 정확한 시행일.",
+              "correct": false
+            },
+            {
+              "en": "That PhilHealth plans to extend the policy to more private hospitals.",
+              "kr": "PhilHealth가 정책을 더 많은 민간 병원으로 확대할 계획이라는 점.",
+              "correct": true
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Planning for Korean Families in the Philippines",
+        "title_kr": "필리핀 한인 가정의 의료 준비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may need to understand which health services their own membership or insurance covers. The reported expansion does not confirm that a particular private hospital participates or that a particular patient qualifies. Families can keep a list of questions about eligibility, included services, possible charges, and start dates, then verify answers with the hospital or PhilHealth. This is especially useful before a planned visit, when there is time to check details.",
+        "text_kr": "필리핀에 사는 한인들은 본인의 가입 상태나 보험이 어떤 의료 서비스를 보장하는지 알아둘 필요가 있습니다. 정책 확대 보도만으로 특정 민간 병원이 참여하는지, 특정 환자가 혜택을 받을 수 있는지는 확인되지 않습니다. 가족은 자격 조건, 포함되는 서비스, 발생할 수 있는 비용, 시행 시기를 질문 목록으로 만들어 병원이나 PhilHealth에 확인할 수 있습니다. 예정된 진료라면 미리 알아볼 시간이 있어 특히 유용합니다.",
+        "bilingual_en": "For families, a policy headline is a starting point for checking—not proof of personal coverage.",
+        "bilingual_kr": "가정에서는 정책 관련 기사를 개인의 보장 여부를 확인하는 출발점으로 삼아야 합니다.",
+        "speaking_en": "Role-play a Korean parent asking a hospital what to verify about no-balance-billing.",
+        "speaking_kr": "한인 보호자와 병원 직원 역할을 나누어 노밸런스빌링 관련 확인 사항을 묻고 답해 봅시다.",
+        "writing_en": "Make a three-item checklist a Korean family could use before choosing a hospital.",
+        "writing_kr": "한인 가정이 병원을 선택하기 전에 확인할 항목 세 가지를 목록으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "eligibility",
+            "kr": "자격 요건"
+          },
+          {
+            "en": "out-of-pocket cost",
+            "kr": "본인 부담 비용"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Access to Care and Clear Information",
+        "title_kr": "의료 접근성과 명확한 정보",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A policy designed to limit additional patient bills may make care easier to plan for people who qualify. But the value of a policy also depends on whether people can find out which hospitals and services are included and what conditions apply. If information is unclear, patients may wrongly assume they are covered or avoid care because they fear unexpected costs. Effective communication is therefore part of making a health policy useful.",
+        "text_kr": "추가 환자 부담을 줄이려는 정책은 자격을 갖춘 사람들이 의료 이용 계획을 세우는 데 도움을 줄 수 있습니다. 하지만 정책의 효과는 어떤 병원과 서비스가 포함되는지, 어떤 조건이 적용되는지 사람들이 알 수 있는지에도 달려 있습니다. 안내가 불분명하면 보장된다고 잘못 생각하거나 예상치 못한 비용을 걱정해 진료를 피할 수 있습니다. 따라서 명확한 안내도 보건 정책을 실제로 유용하게 만드는 요소입니다.",
+        "bilingual_en": "A health benefit is most useful when people can understand whether and how they qualify.",
+        "bilingual_kr": "의료 혜택은 사람들이 자신이 대상인지, 어떻게 이용하는지 알 수 있을 때 가장 유용합니다.",
+        "speaking_en": "State which matters more for patients: expanding a policy or clearly explaining its rules, and why.",
+        "speaking_kr": "환자에게 정책 확대와 적용 기준의 명확한 안내 중 무엇이 더 중요하다고 생각하는지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how PhilHealth could make an expansion easier for patients to understand.",
+        "writing_kr": "PhilHealth가 정책 확대 내용을 환자에게 더 알기 쉽게 안내하는 방법에 대해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should a health policy be expanded quickly to reach more people, or only after participating hospitals and coverage details are clearly communicated?",
+        "debate_kr": "더 많은 사람에게 혜택을 주기 위해 보건 정책을 빠르게 확대해야 할까요, 아니면 참여 병원과 보장 내용을 명확히 안내한 뒤 확대해야 할까요?",
+        "vocab": [
+          {
+            "en": "access to care",
+            "kr": "의료 접근성"
+          },
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does no-balance-billing aim to prevent for covered patients?",
+      "Which details are missing from the headline?",
+      "How can a family confirm whether a hospital visit is covered?"
+    ],
+    "suggestions_kr": [
+      "노밸런스빌링은 보장 대상 환자의 어떤 부담을 줄이려는 정책인가요?",
+      "기사 제목에 나오지 않은 정보는 무엇인가요?",
+      "가족은 병원 진료의 보장 여부를 어떻게 확인할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When a health-policy headline says coverage will expand, what evidence do we need before knowing whether a particular patient will benefit?",
+      "question_kr": "보건 정책의 보장 범위가 확대된다는 제목을 보았을 때, 특정 환자가 혜택을 받는지 알기 위해 어떤 증거가 필요할까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that every patient at a private hospital will now pay no balance against the counter-example that the headline does not identify participating hospitals or covered services; list what must be verified.",
+      "task_kr": "모든 민간 병원 환자가 이제 추가 비용을 내지 않는다는 주장을, 제목에 참여 병원이나 보장 서비스가 나와 있지 않다는 반례와 비교해 봅시다. 무엇을 확인해야 하는지 목록으로 정리해 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Grocery Store Returns to a Location",
+        "title_kr": "마트가 익숙한 장소로 돌아오다",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Rappler reports that the Gokongweis’ grocery chain has returned to its former space in Libis after an AllDay-to-Shopwise transition. The story is about a store returning to a location it occupied before. The headline does not give the opening date or operating details. Shoppers should check current information before making a trip.",
+        "text_kr": "Rappler는 고콩웨이 가문의 식료품 체인이 AllDay에서 Shopwise로 바뀌는 과정을 거친 뒤 리비스의 이전 매장 자리로 돌아왔다고 보도했습니다. 이 소식은 한 매장이 예전에 있던 장소로 다시 돌아왔다는 내용입니다. 제목에는 개점일이나 운영 정보가 나오지 않습니다. 방문하려는 사람은 최신 정보를 확인하는 편이 좋습니다.",
+        "bilingual_en": "A store returning to a familiar location does not tell us its exact opening or operating details.",
+        "bilingual_kr": "익숙한 장소에 매장이 돌아왔다는 소식만으로 정확한 개점일이나 운영 정보를 알 수는 없습니다.",
+        "speaking_en": "Summarize what the headline tells shoppers and one thing it does not tell them.",
+        "speaking_kr": "기사 제목이 쇼핑객에게 알려 주는 점과 알려 주지 않는 점을 각각 하나씩 말해 봅시다.",
+        "writing_en": "Write one sentence about the store’s return and one question a shopper might ask.",
+        "writing_kr": "매장이 돌아왔다는 내용을 한 문장으로 쓰고, 쇼핑객이 물어볼 질문 하나를 적어 봅시다.",
+        "vocab": [
+          {
+            "en": "grocery chain",
+            "kr": "식료품 체인"
+          },
+          {
+            "en": "location",
+            "kr": "장소, 매장 위치"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "A Store, a Brand, and a Place",
+        "title_kr": "매장, 브랜드, 장소의 차이",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A grocery business can be connected to several things: the company that operates it, the brand shoppers recognize, and the physical location where they shop. This headline describes a return to the former Libis space after an AllDay-to-Shopwise transition. It does not explain all the business arrangements or say when the store opened. Keeping these details separate helps readers avoid assuming more than the report states.",
+        "text_kr": "식료품점은 운영 회사, 쇼핑객이 알아보는 브랜드, 실제 매장이 있는 장소와 연결됩니다. 이 기사는 AllDay에서 Shopwise로 바뀌는 과정을 거친 뒤 리비스의 이전 매장 자리로 돌아왔다는 내용을 전합니다. 사업 운영 방식의 세부 사항이나 매장이 언제 문을 열었는지는 설명하지 않습니다. 이런 요소를 구분하면 보도에 없는 내용을 사실처럼 추측하는 일을 줄일 수 있습니다.",
+        "bilingual_en": "A familiar location, a store brand, and the company behind it are related but not identical.",
+        "bilingual_kr": "익숙한 매장 위치, 브랜드, 운영 회사는 서로 관련이 있지만 같은 것은 아닙니다.",
+        "speaking_en": "Explain the difference between a store’s location and the brand on its sign.",
+        "speaking_kr": "매장의 위치와 간판에 표시된 브랜드가 어떻게 다른지 설명해 봅시다.",
+        "writing_en": "Write two facts from the headline and one detail that remains unknown.",
+        "writing_kr": "기사 제목에서 알 수 있는 사실 두 가지와 아직 모르는 정보 한 가지를 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "brand",
+            "kr": "브랜드"
+          },
+          {
+            "en": "operating details",
+            "kr": "운영 세부 사항"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say about the grocery chain?",
+          "q_kr": "보도는 식료품 체인에 대해 무엇이라고 전하나요?",
+          "opts": [
+            {
+              "en": "It returned to its former Libis space after the AllDay-to-Shopwise transition.",
+              "kr": "AllDay에서 Shopwise로 바뀌는 과정을 거친 뒤 리비스의 이전 매장 자리로 돌아왔다.",
+              "correct": true
+            },
+            {
+              "en": "It announced an exact opening date in the headline.",
+              "kr": "기사 제목에서 정확한 개점일을 발표했다.",
+              "correct": false
+            },
+            {
+              "en": "It confirmed that every branch has changed its operating hours.",
+              "kr": "모든 지점의 운영 시간이 바뀌었다고 확인했다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Everyday Planning for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 일상 속 활용",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may shop in Libis or follow local business news to plan errands and family routines. The return of a grocery chain to a former location could be useful to know, but the headline does not confirm its opening date, hours, or services. Before visiting, residents can check the store’s current announcements or contact the location. This is a practical way to use local news without treating missing details as confirmed.",
+        "text_kr": "필리핀에 사는 한인들은 리비스에서 장을 보거나 지역 상업 뉴스를 참고해 일정을 세울 수 있습니다. 식료품 체인이 이전 매장 자리로 돌아왔다는 소식은 도움이 될 수 있지만, 기사 제목은 개점일이나 영업시간, 서비스 내용을 확인해 주지 않습니다. 방문 전 매장의 최신 공지를 확인하거나 해당 지점에 문의할 수 있습니다. 빠진 정보를 사실로 여기는 대신 이렇게 확인하는 것이 실용적입니다.",
+        "bilingual_en": "Local news can help with planning, but checking current store details prevents wasted trips.",
+        "bilingual_kr": "지역 뉴스는 계획에 도움이 되지만, 매장 정보를 다시 확인해야 헛걸음을 피할 수 있습니다.",
+        "speaking_en": "Suggest two ways a Korean family in the Philippines could confirm the store is ready for a visit.",
+        "speaking_kr": "필리핀 한인 가족이 방문할 매장 정보를 확인할 방법 두 가지를 제안해 봅시다.",
+        "writing_en": "Write a short practical note to a family member explaining what to check before going to the Libis store.",
+        "writing_kr": "리비스 매장에 가기 전에 확인할 내용을 가족에게 전하는 짧은 메모를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local business news",
+            "kr": "지역 상업 뉴스"
+          },
+          {
+            "en": "current information",
+            "kr": "최신 정보"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Why Does a Familiar Store Location Matter?",
+        "title_kr": "익숙한 매장 위치는 왜 중요할까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A grocery store’s return to a former site may matter to shoppers who already know the area and to businesses trying to reach local customers. But the headline alone cannot show how shoppers will respond or whether the return will succeed. Those questions would require more evidence, such as customer feedback and later business information. Separating the reported event from predictions helps us discuss local economic news carefully.",
+        "text_kr": "식료품점이 이전 장소로 돌아오면 주변을 잘 아는 쇼핑객이나 지역 고객을 만나려는 사업자에게 의미가 있을 수 있습니다. 하지만 기사 제목만으로 쇼핑객이 어떻게 반응할지, 매장이 성공할지 알 수는 없습니다. 이를 판단하려면 고객 반응이나 이후의 사업 관련 자료 같은 추가 정보가 필요합니다. 보도된 사실과 앞으로의 예측을 나누면 지역 경제 뉴스를 더 신중하게 논의할 수 있습니다.",
+        "bilingual_en": "A store’s return is a reported event; its future success is a prediction that needs more evidence.",
+        "bilingual_kr": "매장이 돌아온 것은 보도된 사건이고, 앞으로의 성공 여부는 추가 근거가 필요한 예측입니다.",
+        "speaking_en": "State whether returning to a familiar location is enough to predict a store’s success, and give a reason.",
+        "speaking_kr": "익숙한 장소로 돌아왔다는 사실만으로 매장의 성공을 예측할 수 있는지, 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph identifying one possible benefit and one unanswered question about the store’s return.",
+        "writing_kr": "매장이 돌아온 데 따른 잠재적 이점 하나와 아직 답을 모르는 질문 하나를 담아 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When a grocery chain returns to a familiar location, is that more important for shoppers’ convenience or for the business’s chance to attract customers? Use only evidence the report supports.",
+        "debate_kr": "식료품 체인이 익숙한 장소로 돌아올 때, 쇼핑객의 편의와 사업체의 고객 유치 가능성 중 무엇이 더 중요할까요? 보도에서 뒷받침되는 근거만 사용해 토론해 봅시다.",
+        "vocab": [
+          {
+            "en": "customer response",
+            "kr": "고객 반응"
+          },
+          {
+            "en": "prediction",
+            "kr": "예측"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the headline say happened in Libis?",
+      "Which store details are not provided?",
+      "What evidence would help show whether shoppers welcome the return?"
+    ],
+    "suggestions_kr": [
+      "기사 제목은 리비스에서 무슨 일이 있었다고 전하나요?",
+      "기사에 나오지 않은 매장 정보는 무엇인가요?",
+      "쇼핑객이 매장의 복귀를 반기는지 알려면 어떤 근거가 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "How can we distinguish what a business-news headline establishes from what we merely predict about a store’s future?",
+      "question_kr": "상업 뉴스 제목이 실제로 알려 주는 사실과 매장의 미래에 대해 우리가 추측하는 내용을 어떻게 구분할 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Memory",
+      "wok_kr": "언어, 기억",
+      "task_en": "Test the claim that returning to a former location guarantees a store will succeed against the counter-example that shoppers’ future choices are unknown; name evidence that could help assess the claim.",
+      "task_kr": "이전 장소로 돌아오면 매장이 반드시 성공한다는 주장을 쇼핑객의 향후 선택을 알 수 없다는 반례와 비교해 봅시다. 주장을 판단하는 데 도움이 될 근거를 제시해 봅시다."
+    }
+  },
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Volleyball Title?",
+        "title_kr": "배구 우승이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Creamline won its 12th Premier Volleyball League title, according to the report. A <span class=kw>title</span> is a championship won in a competition. The headline says Creamline dominated Farm Fresh, but it does not give the score or describe the match. We should not guess those details.",
+        "text_kr": "보도에 따르면 크림라인은 프리미어 배구 리그에서 12번째 우승을 차지했습니다. <span class=kw>우승</span>은 대회에서 가장 뛰어난 성적을 거두어 챔피언이 되는 것입니다. 제목은 크림라인이 팜 프레시를 압도했다고 전하지만, 점수나 경기 내용은 알려주지 않습니다. 확인되지 않은 세부 내용을 짐작해서는 안 됩니다.",
+        "bilingual_en": "A championship tells us who won, but not exactly how the match unfolded.",
+        "bilingual_kr": "우승 소식은 누가 이겼는지 알려주지만, 경기에서 어떤 일이 있었는지까지 알려주지는 않습니다.",
+        "speaking_en": "In one sentence, say what the headline tells you and one detail it leaves unknown.",
+        "speaking_kr": "제목으로 알 수 있는 사실 한 가지와 알 수 없는 세부 내용 한 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences: one about Creamline's title and one about information missing from the headline.",
+        "writing_kr": "크림라인의 우승 사실과 제목에 나오지 않은 정보를 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "title",
+            "kr": "우승"
+          },
+          {
+            "en": "championship",
+            "kr": "선수권 대회"
+          },
+          {
+            "en": "headline",
+            "kr": "기사 제목"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "A Winning Streak in Context",
+        "title_kr": "12번째 우승의 맥락",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A 12th league title suggests repeated success over time, although this report does not explain how Creamline earned each title. Team sports depend on shared effort, practice, and decisions during play. The word <span class=kw>dominated</span> signals a one-sided performance in the report, but the missing score makes it hard to judge how large the difference was.",
+        "text_kr": "리그 12번째 우승은 오랜 기간 여러 차례 성공을 거두었다는 뜻이지만, 이 보도만으로는 각 우승을 어떻게 이뤘는지 알 수 없습니다. 단체 스포츠에서는 협력과 훈련, 경기 중의 판단이 중요합니다. 보도에 나온 <span class=kw>압도했다</span>는 표현은 한쪽이 우세했다는 뜻이지만, 점수가 없으므로 그 차이가 얼마나 컸는지는 판단하기 어렵습니다.",
+        "bilingual_en": "A record of many titles shows success, while match details are needed to explain it.",
+        "bilingual_kr": "많은 우승 기록은 성공을 보여 주지만, 그 이유를 설명하려면 경기 정보가 더 필요합니다.",
+        "speaking_en": "Explain why a 12th title is meaningful, while naming one thing the headline cannot prove.",
+        "speaking_kr": "12번째 우승이 왜 의미 있는지 말하고, 제목만으로 확인할 수 없는 점도 하나 짚어 봅시다.",
+        "writing_en": "Write a short explanation of why a team might win repeatedly, without claiming to know Creamline's specific methods.",
+        "writing_kr": "크림라인의 구체적인 훈련법을 안다고 단정하지 말고, 한 팀이 여러 번 우승할 수 있는 이유를 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "dominate",
+            "kr": "압도하다"
+          },
+          {
+            "en": "performance",
+            "kr": "경기력"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What can we safely conclude from the report?",
+          "q_kr": "이 보도를 바탕으로 확실히 알 수 있는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "Creamline won its 12th PVL title.",
+              "kr": "크림라인이 PVL 12번째 우승을 차지했다.",
+              "correct": true
+            },
+            {
+              "en": "Creamline won by a specific number of points.",
+              "kr": "크림라인이 특정 점수 차로 이겼다.",
+              "correct": false
+            },
+            {
+              "en": "Every set was close.",
+              "kr": "모든 세트가 접전이었다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Volleyball and Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와 배구",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may encounter local sports through news, school activities, or community conversations. This result can be a chance to learn about the country's professional volleyball scene and discuss sport across cultures. The headline alone does not tell us whether Korean residents watched the match or supported either team, so those reactions should not be assumed.",
+        "text_kr": "필리핀에 사는 한인들은 뉴스나 학교 활동, 지역 사회의 대화를 통해 현지 스포츠를 접할 수 있습니다. 이번 소식은 필리핀 프로 배구에 대해 알아보고, 문화에 따라 스포츠를 즐기는 방식이 어떻게 다른지 이야기해 볼 기회가 될 수 있습니다. 제목만으로는 한인들이 경기를 보았는지, 어느 팀을 응원했는지 알 수 없으므로 반응을 짐작해서는 안 됩니다.",
+        "bilingual_en": "Local sports can help newcomers connect with a community, but we should not assume everyone's interests are the same.",
+        "bilingual_kr": "현지 스포츠는 새로운 지역 사회와 가까워지는 계기가 될 수 있지만, 사람마다 관심사가 같다고 단정해서는 안 됩니다.",
+        "speaking_en": "Suggest one respectful way a Korean student in the Philippines could learn about local volleyball.",
+        "speaking_kr": "필리핀에 사는 한인 학생이 현지 배구를 알아볼 수 있는 방법을 하나 제안해 봅시다.",
+        "writing_en": "Write a short invitation encouraging classmates from different backgrounds to discuss a local sports result.",
+        "writing_kr": "서로 다른 배경을 가진 친구들이 현지 스포츠 소식을 함께 이야기하도록 초대하는 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "community",
+            "kr": "지역 사회"
+          },
+          {
+            "en": "local",
+            "kr": "현지의"
+          },
+          {
+            "en": "perspective",
+            "kr": "관점"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "What Does a Title Prove?",
+        "title_kr": "우승 기록은 무엇을 증명할까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A championship is strong evidence that a team succeeded in a particular competition, but it does not by itself explain every cause of that success. Readers can distinguish a reported fact—the 12th title—from interpretation, such as what made the team dominant. Match statistics and accounts from players or coaches could add evidence, while still offering different perspectives.",
+        "text_kr": "우승은 특정 대회에서 팀이 성공했다는 강한 근거이지만, 그것만으로 성공의 모든 원인을 설명할 수는 없습니다. 독자는 ‘12번째 우승’이라는 보도된 사실과 ‘무엇이 팀을 압도적으로 만들었는가’라는 해석을 구분할 수 있습니다. 경기 기록과 선수·감독의 설명은 근거를 보태지만, 서로 다른 관점을 담을 수도 있습니다.",
+        "bilingual_en": "Knowing the result is not the same as knowing why it happened.",
+        "bilingual_kr": "결과를 아는 것과 그 결과가 나온 이유를 아는 것은 다릅니다.",
+        "speaking_en": "State whether a title alone is enough to explain a team's success, and give one reason.",
+        "speaking_kr": "우승 기록만으로 팀의 성공 이유를 설명할 수 있는지 입장을 밝히고, 근거를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what additional evidence would help explain Creamline's win.",
+        "writing_kr": "크림라인의 승리를 더 잘 설명하려면 어떤 근거가 필요한지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should sports reports include match statistics whenever they describe a team as having dominated?",
+        "debate_kr": "스포츠 기사는 한 팀이 상대를 압도했다고 보도할 때 경기 통계를 반드시 함께 제시해야 할까요?",
+        "vocab": [
+          {
+            "en": "interpretation",
+            "kr": "해석"
+          },
+          {
+            "en": "statistics",
+            "kr": "통계"
+          },
+          {
+            "en": "perspective",
+            "kr": "관점"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What can we learn from the report, and what remains unknown?",
+      "Why might repeated titles matter to a team and its supporters?",
+      "What evidence would help explain how Creamline won?"
+    ],
+    "suggestions_kr": [
+      "이 보도에서 알 수 있는 것과 아직 모르는 것은 무엇인가요?",
+      "우승을 거듭하는 일은 팀과 응원하는 사람들에게 왜 중요할까요?",
+      "크림라인이 어떻게 이겼는지 설명하려면 어떤 근거가 더 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know that a team dominated a match if a report gives the description but not the score or statistics?",
+      "question_kr": "보도에 압도했다고만 쓰이고 점수나 통계가 없을 때, 우리는 한 팀이 경기를 압도했다는 사실을 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간 과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that Creamline dominated by comparing it with a counter-example: could a team win a close match? Name what evidence would help decide.",
+      "task_kr": "크림라인이 압도했다는 주장을 반례와 비교해 살펴봅시다. 접전 끝에 이긴 팀도 있을 수 있을까요? 판단에 필요한 근거를 말해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is Diplomacy?",
+        "title_kr": "외교란 무엇일까?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "President Ferdinand Marcos Jr. said disputes should be settled peacefully through <span class=kw>diplomatic channels</span>. Diplomacy means communication and negotiation between governments or their representatives. A dispute is a disagreement, but the headline does not say which dispute he meant. It also does not describe any agreement that followed.",
+        "text_kr": "페르디난드 마르코스 주니어 대통령은 분쟁을 <span class=kw>외교적 경로</span>를 통해 평화롭게 해결해야 한다고 말했습니다. 외교란 정부나 정부를 대표하는 사람들이 대화하고 협상하는 일입니다. 분쟁은 의견이나 이해관계가 맞지 않는 상황을 뜻하지만, 제목에는 어떤 분쟁을 가리키는지 나오지 않습니다. 그 뒤에 합의가 이루어졌는지도 알 수 없습니다.",
+        "bilingual_en": "Diplomacy is a way to address disagreements through communication rather than force.",
+        "bilingual_kr": "외교는 무력이 아니라 대화를 통해 의견 충돌을 다루는 방법입니다.",
+        "speaking_en": "Explain in one sentence what diplomacy means, using the idea of peaceful discussion.",
+        "speaking_kr": "평화로운 대화라는 뜻을 담아 외교가 무엇인지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write one sentence about what the headline says and one question it leaves unanswered.",
+        "writing_kr": "제목이 전하는 내용 한 가지와 아직 답을 알 수 없는 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "diplomacy",
+            "kr": "외교"
+          },
+          {
+            "en": "dispute",
+            "kr": "분쟁"
+          },
+          {
+            "en": "peacefully",
+            "kr": "평화롭게"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "How Diplomacy Can Help",
+        "title_kr": "외교가 도움이 되는 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Diplomatic talks can give opposing sides a chance to explain their concerns, exchange proposals, and look for an agreement. This process may take time, and a statement supporting diplomacy does not prove that a dispute has been resolved. Because the headline names no specific case, we cannot tell which parties or issues are involved. Careful readers separate a general principle from a confirmed outcome.",
+        "text_kr": "외교 협상은 서로 대립하는 쪽이 걱정을 설명하고, 제안을 주고받으며, 합의점을 찾을 기회를 줍니다. 이 과정에는 시간이 걸릴 수 있으며, 외교를 지지한다는 발언만으로 분쟁이 해결되었다고 볼 수는 없습니다. 제목은 구체적인 사례를 밝히지 않으므로 어떤 당사자와 쟁점이 관련됐는지도 알 수 없습니다. 신중한 독자는 일반 원칙과 확인된 결과를 구별합니다.",
+        "bilingual_en": "Supporting negotiation is a position; reaching an agreement is an outcome.",
+        "bilingual_kr": "협상을 지지하는 것은 입장이고, 합의에 이르는 것은 결과입니다.",
+        "speaking_en": "Describe one way diplomatic talks might help disagreeing sides, and one reason talks may not be enough.",
+        "speaking_kr": "외교 대화가 대립하는 쪽에 줄 수 있는 도움 한 가지와, 대화만으로 부족할 수 있는 이유 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short note distinguishing Marcos's stated principle from any result the headline confirms.",
+        "writing_kr": "마르코스 대통령이 밝힌 원칙과 제목에서 확인되는 결과를 구분해 짧게 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "negotiation",
+            "kr": "협상"
+          },
+          {
+            "en": "proposal",
+            "kr": "제안"
+          },
+          {
+            "en": "agreement",
+            "kr": "합의"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline report Marcos said?",
+          "q_kr": "제목에 따르면 마르코스 대통령은 무엇이라고 말했나요?",
+          "opts": [
+            {
+              "en": "Disputes should be settled peacefully through diplomacy.",
+              "kr": "분쟁은 외교를 통해 평화롭게 해결해야 한다.",
+              "correct": true
+            },
+            {
+              "en": "A named dispute has already been resolved.",
+              "kr": "구체적으로 언급된 분쟁이 이미 해결되었다.",
+              "correct": false
+            },
+            {
+              "en": "Diplomatic talks always succeed quickly.",
+              "kr": "외교 협상은 언제나 빠르게 성공한다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Diplomacy and Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와 외교",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may follow statements by Philippine leaders to understand the country's approach to international disagreements. This headline gives a general message about diplomacy, not details of a particular dispute or any direct effect on Korean residents. For practical decisions, people should look for reliable updates from relevant authorities rather than infer risks from a broad statement.",
+        "text_kr": "필리핀에 사는 한인들은 필리핀 지도자들의 발언을 살펴보며 국제 분쟁에 대한 필리핀의 접근 방식을 이해할 수 있습니다. 이 제목은 외교에 관한 일반적인 메시지를 전할 뿐, 특정 분쟁의 내용이나 한인들에게 미치는 직접적인 영향은 설명하지 않습니다. 실제 생활에 관한 판단을 내릴 때는 막연한 발언만으로 위험을 추측하기보다 관련 기관의 믿을 만한 안내를 확인해야 합니다.",
+        "bilingual_en": "A general political statement can provide context, but it is not a personal safety update.",
+        "bilingual_kr": "정치 지도자의 일반적인 발언은 맥락을 알려 줄 수 있지만, 개인의 안전에 관한 안내와는 다릅니다.",
+        "speaking_en": "Tell a classmate what Korean residents can and cannot conclude from this headline.",
+        "speaking_kr": "한인들이 이 제목을 통해 알 수 있는 점과 알 수 없는 점을 친구에게 설명해 봅시다.",
+        "writing_en": "Write a practical reminder for Korean residents about checking reliable sources before drawing conclusions about a dispute.",
+        "writing_kr": "분쟁에 관한 결론을 내리기 전에 믿을 만한 정보를 확인하라고 한인들에게 안내하는 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "resident",
+            "kr": "거주자"
+          },
+          {
+            "en": "reliable source",
+            "kr": "믿을 만한 정보원"
+          },
+          {
+            "en": "international",
+            "kr": "국제적인"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Is Diplomacy Always the Best First Step?",
+        "title_kr": "외교는 언제나 최선의 첫걸음일까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Diplomacy can reduce misunderstanding and create peaceful ways to manage disputes, but the headline does not show how effective it is in any particular case. Some people may argue that talks need clear rules, evidence, or other forms of support to produce a fair agreement. Others may emphasize that communication can prevent disagreements from becoming more dangerous. Evaluating either view requires details about the dispute, which this headline does not provide.",
+        "text_kr": "외교는 오해를 줄이고 분쟁을 평화롭게 다룰 방법을 마련할 수 있지만, 이 제목만으로는 특정 상황에서 얼마나 효과적인지 알 수 없습니다. 공정한 합의를 이루려면 협상에 분명한 규칙과 근거, 다른 형태의 뒷받침이 필요하다고 주장할 수 있습니다. 반면 대화가 의견 충돌의 악화를 막을 수 있다는 점을 강조할 수도 있습니다. 어느 쪽 주장을 평가하든 분쟁에 관한 세부 정보가 필요하지만, 제목에는 그 내용이 없습니다.",
+        "bilingual_en": "Diplomacy offers a peaceful process, but its success depends on the situation and the parties involved.",
+        "bilingual_kr": "외교는 평화적인 절차를 제시하지만, 성공 여부는 상황과 당사자들에 달려 있습니다.",
+        "speaking_en": "State whether diplomacy should be tried before other responses, and support your view with one reason.",
+        "speaking_kr": "다른 대응보다 외교를 먼저 시도해야 하는지 입장을 밝히고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph weighing one strength and one possible limitation of diplomatic talks.",
+        "writing_kr": "외교 협상의 장점 한 가지와 한계가 될 수 있는 점 한 가지를 비교하는 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should governments always try diplomacy before taking other steps to respond to a dispute?",
+        "debate_kr": "정부는 분쟁에 대응하기 위해 다른 조치를 취하기 전에 언제나 외교를 먼저 시도해야 할까요?",
+        "vocab": [
+          {
+            "en": "effectiveness",
+            "kr": "효과"
+          },
+          {
+            "en": "fairness",
+            "kr": "공정성"
+          },
+          {
+            "en": "response",
+            "kr": "대응"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "How is a diplomatic statement different from proof that a dispute is settled?",
+      "What can make negotiations fairer for the sides involved?",
+      "What details would you need before judging whether diplomacy worked?"
+    ],
+    "suggestions_kr": [
+      "외교를 강조하는 발언과 분쟁이 해결됐다는 증거는 어떻게 다른가요?",
+      "협상 당사자 모두에게 더 공정한 협상을 만들려면 무엇이 필요할까요?",
+      "외교가 효과가 있었는지 판단하려면 어떤 세부 정보가 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a leader's call for diplomacy reflects a real change in a dispute, rather than a general principle?",
+      "question_kr": "지도자의 외교 촉구가 일반 원칙을 밝힌 것인지, 실제 분쟁의 변화를 보여 주는 것인지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간 과학, 역사",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that diplomacy is being used in a particular dispute against a counter-example: a leader may praise diplomacy while talks have not begun. Identify evidence that could distinguish the cases.",
+      "task_kr": "특정 분쟁에서 외교가 실제로 진행 중이라는 주장을 반례와 비교해 봅시다. 협상이 시작되지 않았는데도 지도자가 외교를 강조할 수 있습니다. 두 경우를 구별할 근거를 찾아 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding a Landslide",
+        "title_kr": "산사태 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>landslide</span> happens when soil, rocks, or other material move down a slope. The report says a landslide in Catanduanes killed four people, including a baby. The headline does not explain what caused it or describe the conditions at the site. We should treat the reported deaths seriously without inventing missing details.",
+        "text_kr": "<span class=kw>산사태</span>는 흙이나 바위 같은 물질이 비탈을 따라 아래로 무너져 내리는 현상입니다. 보도에 따르면 카탄두아네스에서 발생한 산사태로 아기를 포함해 네 명이 목숨을 잃었습니다. 제목에는 원인이나 현장의 상황이 설명되어 있지 않습니다. 보도된 인명 피해를 무겁게 받아들이되, 빠진 세부 내용을 지어내서는 안 됩니다.",
+        "bilingual_en": "We know the reported loss of life, but the headline does not tell us why the landslide happened.",
+        "bilingual_kr": "인명 피해가 발생했다는 사실은 알지만, 산사태가 왜 일어났는지는 제목만으로 알 수 없습니다.",
+        "speaking_en": "State one fact reported in the headline and one question it does not answer.",
+        "speaking_kr": "제목에서 확인되는 사실 한 가지와 답을 알 수 없는 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write a respectful two-sentence summary that does not guess the cause of the landslide.",
+        "writing_kr": "산사태의 원인을 짐작하지 않고, 피해 소식을 조심스럽게 두 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "landslide",
+            "kr": "산사태"
+          },
+          {
+            "en": "slope",
+            "kr": "비탈"
+          },
+          {
+            "en": "casualty",
+            "kr": "인명 피해자"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Hazards, Risk, and Evidence",
+        "title_kr": "자연재해와 위험, 근거",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A landslide is a natural hazard, but the risk people face depends on where they are and what protective measures are in place. Understanding a specific event requires reliable information about the site, conditions, warnings, and response; this headline provides none of those details. It is important to distinguish the confirmed report of four deaths from possible explanations that need further evidence. The report does not say whether warnings were issued or what response followed.",
+        "text_kr": "산사태는 자연재해의 한 종류지만, 사람들이 실제로 겪는 위험은 어디에 있는지와 어떤 보호 조치가 마련되어 있는지에 따라 달라집니다. 특정 사건을 이해하려면 현장과 당시 상황, 경보, 대응에 관한 믿을 만한 정보가 필요하지만, 이 제목에는 그런 세부 내용이 없습니다. 확인된 네 명의 사망 사실과 추가 근거가 필요한 원인 추측을 구분해야 합니다. 경보가 발령됐는지, 어떤 대응이 이루어졌는지도 보도에 나오지 않습니다.",
+        "bilingual_en": "A tragedy is confirmed in the report; its causes and response still need evidence.",
+        "bilingual_kr": "보도에서 비극적인 피해는 확인되지만, 원인과 대응을 알려면 추가 근거가 필요합니다.",
+        "speaking_en": "Name two kinds of information that would help explain this event without assuming the answers.",
+        "speaking_kr": "답을 미리 짐작하지 않고 이 사건을 이해하려면 필요한 정보 두 가지를 말해 봅시다.",
+        "writing_en": "Write a short list of questions a careful reporter should ask about the event.",
+        "writing_kr": "신중한 기자라면 이 사건에 관해 무엇을 물어야 할지 질문을 짧게 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "hazard",
+            "kr": "재해 요인"
+          },
+          {
+            "en": "risk",
+            "kr": "위험"
+          },
+          {
+            "en": "warning",
+            "kr": "경보"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which detail is confirmed by the headline?",
+          "q_kr": "제목에서 확인할 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "Four people, including a baby, died in a landslide in Catanduanes.",
+              "kr": "카탄두아네스의 산사태로 아기를 포함해 네 명이 사망했다.",
+              "correct": true
+            },
+            {
+              "en": "Officials issued a warning before the landslide.",
+              "kr": "당국이 산사태 전에 경보를 발령했다.",
+              "correct": false
+            },
+            {
+              "en": "Heavy rain caused the landslide.",
+              "kr": "폭우가 산사태를 일으켰다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Preparedness for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 재해 대비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines can use reports about local hazards as a reminder to learn how official warnings work in their own area. They can identify reliable local information sources and discuss a family communication plan, without assuming that this event directly threatens them. The headline does not provide enough detail to judge local risk or the response in Catanduanes. Preparedness should be based on current guidance from relevant authorities.",
+        "text_kr": "필리핀에 사는 한인들은 현지 재해 보도를 계기로 자신이 사는 지역의 공식 경보 체계를 알아볼 수 있습니다. 믿을 만한 현지 정보원을 확인하고 가족과 연락 계획을 이야기해 볼 수도 있지만, 이번 사건이 자신들에게 직접적인 위험을 준다고 단정해서는 안 됩니다. 제목만으로는 카탄두아네스의 위험 수준이나 대응을 판단하기 어렵습니다. 재해 대비는 관련 당국의 최신 안내를 바탕으로 해야 합니다.",
+        "bilingual_en": "A local disaster report can encourage preparedness, but practical advice should come from current local guidance.",
+        "bilingual_kr": "현지 재해 보도는 대비의 계기가 될 수 있지만, 실제 행동은 지역의 최신 공식 안내에 따라야 합니다.",
+        "speaking_en": "Suggest one safe, practical preparedness step for a Korean family living in the Philippines.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 실천할 수 있는 안전한 대비 방법 한 가지를 제안해 봅시다.",
+        "writing_en": "Write a short checklist item reminding a family to find reliable local emergency information.",
+        "writing_kr": "가족이 믿을 만한 현지 재난 정보를 확인하도록 안내하는 체크리스트 항목을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "preparedness",
+            "kr": "대비"
+          },
+          {
+            "en": "official guidance",
+            "kr": "공식 안내"
+          },
+          {
+            "en": "emergency",
+            "kr": "비상 상황"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "What Can One Disaster Report Tell Us?",
+        "title_kr": "재해 보도 하나로 무엇을 알 수 있을까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A report of deaths shows the serious human cost of the landslide, but a single headline cannot establish why it happened or whether it could have been prevented. To examine causes, people need evidence such as reliable site information, weather records, and accounts from relevant authorities and residents. Different sources may add useful perspectives, but claims should be checked before assigning blame. Good reporting can respect victims while clearly separating known facts from unanswered questions.",
+        "text_kr": "사망자가 발생했다는 보도는 산사태가 남긴 큰 인명 피해를 보여 주지만, 제목 하나만으로 발생 원인이나 예방 가능성을 확정할 수는 없습니다. 원인을 살피려면 현장에 관한 믿을 만한 정보, 기상 기록, 관련 당국과 주민의 설명 같은 근거가 필요합니다. 여러 정보원은 도움이 되는 관점을 더할 수 있지만, 책임을 묻기 전에 주장을 확인해야 합니다. 좋은 보도는 피해자를 존중하면서 확인된 사실과 아직 답을 모르는 질문을 분명히 나눕니다.",
+        "bilingual_en": "Compassion for victims and careful investigation belong together.",
+        "bilingual_kr": "피해자를 향한 공감과 신중한 조사는 함께 이루어져야 합니다.",
+        "speaking_en": "Explain why it is too early to assign blame based only on this headline.",
+        "speaking_kr": "이 제목만으로 책임을 단정하기 어려운 이유를 설명해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what evidence should be gathered before judging how the disaster was handled.",
+        "writing_kr": "재난 대응을 평가하기 전에 어떤 근거를 모아야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should news reports wait for verified details before discussing the possible causes of a deadly landslide?",
+        "debate_kr": "인명 피해를 낸 산사태의 가능한 원인을 다루기 전에 뉴스 보도는 확인된 세부 정보가 나올 때까지 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "investigation",
+            "kr": "조사"
+          },
+          {
+            "en": "prevention",
+            "kr": "예방"
+          },
+          {
+            "en": "accountability",
+            "kr": "책임"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What facts about the Catanduanes landslide does the headline confirm?",
+      "What information would help investigators understand the causes?",
+      "How can families prepare for hazards using reliable local guidance?"
+    ],
+    "suggestions_kr": [
+      "카탄두아네스 산사태에 관해 제목에서 확인되는 사실은 무엇인가요?",
+      "원인을 파악하려면 어떤 정보가 조사자들에게 필요할까요?",
+      "가족은 믿을 만한 현지 안내를 활용해 재해에 어떻게 대비할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When a headline reports deaths in a landslide but gives no cause, how should we decide which explanations are justified?",
+      "question_kr": "산사태 사망 소식을 전하는 제목에 원인이 나오지 않을 때, 어떤 설명이 타당한지 우리는 어떻게 판단해야 할까요?",
+      "aok_en": "Natural Sciences, Human Sciences",
+      "aok_kr": "자연 과학, 인간 과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that a particular condition caused the landslide against a counter-example: similar conditions may occur without a landslide. Identify what additional evidence would support or weaken the claim.",
+      "task_kr": "특정 조건이 산사태를 일으켰다는 주장을 반례와 비교해 살펴봅시다. 비슷한 조건에서도 산사태가 나지 않을 수 있습니다. 그 주장을 뒷받침하거나 약하게 만들 추가 근거를 찾아 봅시다."
+    }
+  }
+}

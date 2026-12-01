@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-02",
+  "header_date_line": "WEDNESDAY, DECEMBER 2, 2026 | PHILIPPINES | VOL. 214",
+  "dashboard": {
+    "php_krw_rate": "20.80",
+    "weather_en": "25°C Light Drizzle",
+    "weather_kr": "25°C 약한 이슬비",
+    "date": "2026.12.02",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:51",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 31° / Low 24°",
+    "weather_range_kr": "최고 31° / 최저 24°",
+    "weather_pop": 80,
+    "date_iso": "2026-12-02",
+    "updated_at_pht": "2026-12-02 00:29 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Duterte defense challenges ICC trial jurisdiction",
+    "headline_kr": "두테르테 변호인단, ICC 재판 관할권에 이의 제기",
+    "subtitle_en": "The defense argued that the case should not be heard at the International Criminal Court. The argument is a legal challenge, not a verdict on the allegations.",
+    "subtitle_kr": "변호인단은 국제형사재판소(ICC)가 이 사건을 심리해서는 안 된다고 주장했습니다. 이는 법적 다툼이지 혐의에 대한 판결은 아닙니다.",
+    "body_en": [
+      "At the ICC trial, Rodrigo Duterte’s lawyers argued that the case should be dismissed and that killings in the drug war should not be tried as crimes against humanity. These are arguments made by the defense; the headlines do not report a court ruling on them.",
+      "The case also includes a prosecution witness: GMA News reported that journalist Maria Ressa took the witness stand for the prosecution. Her appearance and the defense’s challenge represent different parts of the proceedings, but the headlines do not provide the details of her testimony.",
+      "For readers in the Philippines, the distinction between an argument and a decision matters when following a complex trial. A useful word is “jurisdiction”: it concerns a court’s authority to hear a case. Understanding that question helps readers assess what the defense is challenging without mistaking a legal submission for the court’s conclusion."
+    ],
+    "body_kr": [
+      "ICC에서 열린 로드리고 두테르테 재판에서 변호인단은 사건을 기각해야 하며, 마약과의 전쟁에서 발생한 사망을 반인도적 범죄로 재판해서는 안 된다고 주장했습니다. 이는 변호인단의 주장입니다. 제공된 헤드라인에는 이에 대한 법원의 판단이 나오지 않았습니다.",
+      "검찰 측 증인도 법정에 섰습니다. GMA 뉴스는 언론인 마리아 레사가 검찰 측 증인으로 출석했다고 보도했습니다. 증인 출석과 변호인단의 이의 제기는 재판의 서로 다른 절차를 보여주지만, 헤드라인만으로는 증언의 구체적인 내용을 알 수 없습니다.",
+      "필리핀에 사는 독자라면 복잡한 재판을 볼 때 주장과 판결을 구별하는 일이 중요합니다. 오늘의 단어인 ‘관할권(jurisdiction)’은 법원이 사건을 심리할 권한을 뜻합니다. 이 개념을 알면 변호인단이 무엇에 이의를 제기하는지 파악하면서도, 법적 주장을 법원의 결론으로 오해하지 않을 수 있습니다."
+    ],
+    "source_name": "GMA News · Nation",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011337/duterte-s-lawyer-tells-icc-his-case-should-be-tossed-out/story/",
+    "image_seed": "cover-2026-12-02",
+    "image_query": "International courtroom legal proceedings",
+    "image_caption": "Photo: An illustrative view of an international courtroom (AI-generated, December 2, 2026).",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "PhilHealth plans to extend no-balance-billing policy to more private hospitals",
+    "headline_kr": "필헬스, 더 많은 민간 병원에 ‘추가 부담금 없는 진료’ 확대 추진",
+    "lead_en": "GMA News reports that PhilHealth’s no-balance-billing policy is to be implemented in more private hospitals. The headline does not specify which hospitals or when the expansion will take effect, so patients should check coverage with their provider.",
+    "lead_kr": "GMA 뉴스는 필헬스의 ‘추가 부담금 없는 진료’ 정책이 더 많은 민간 병원에서 시행될 예정이라고 보도했습니다. 어느 병원에서 언제 확대되는지는 헤드라인에 나오지 않았으므로, 환자는 이용 전 병원에 적용 여부를 확인해야 합니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011370/philhealth-s-no-balance-billing-to-be-implemented-in-more-private-hospitals/story/",
+    "image_seed": "feat-2026-12-02",
+    "image_query": "Hospital patient billing consultation",
+    "desk": "Safety Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Gokongweis’ grocery chain returns to its former Libis space",
+      "headline_kr": "고콩웨이 가문 식료품 체인, 리비스의 옛 매장 자리로 복귀",
+      "summary_en": "Rappler reports that the Gokongweis’ grocery chain is back in the same Libis space after the AllDay-to-Shopwise transition. The headline does not specify the store’s opening date or operating details.",
+      "summary_kr": "랩러는 고콩웨이 가문의 식료품 체인이 올데이에서 샵와이즈로 바뀐 뒤 리비스의 같은 공간으로 돌아왔다고 보도했습니다. 헤드라인에는 매장 개점일이나 운영 세부 사항은 나오지 않았습니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/business/allday-shopwise-gokongwei-grocery-chain-back-libis-quezon-city/",
+      "image_seed": "news1-2026-12-02",
+      "image_query": "Grocery store Libis entrance",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Creamline claims its 12th PVL title",
+      "headline_kr": "크림라인, PVL 통산 12번째 우승",
+      "summary_en": "Rappler reports that Creamline dominated young Farm Fresh to win its 12th Premier Volleyball League title. The headline gives no match score or further game details.",
+      "summary_kr": "랩러에 따르면 크림라인은 젊은 팀 팜 프레시를 압도하며 프리미어 배구 리그 통산 12번째 우승을 차지했습니다. 헤드라인에는 경기 점수나 추가 경기 내용은 나오지 않았습니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/sports/volleyball/creamline-dominates-farm-fresh-pvl-12-titles/",
+      "image_seed": "news2-2026-12-02",
+      "image_query": "Women volleyball championship celebration",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Marcos says disputes should be settled through diplomacy",
+      "headline_kr": "마르코스, 분쟁은 외교 경로로 평화롭게 해결해야",
+      "summary_en": "GMA News reports that President Ferdinand Marcos Jr. said disputes must be settled peacefully through diplomatic channels. The headline does not identify a specific dispute.",
+      "summary_kr": "GMA 뉴스는 페르디난드 마르코스 주니어 대통령이 분쟁은 외교 경로를 통해 평화롭게 해결해야 한다고 말했다고 보도했습니다. 헤드라인에는 특정 분쟁이 명시되지 않았습니다.",
+      "source_name": "GMA News · Nation",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011349/marcos-disputes-must-be-settled-peacefully-thru-diplomatic-channels/story/",
+      "image_seed": "news3-2026-12-02",
+      "image_query": "Diplomats meeting conference table",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Landslide in Catanduanes kills four, including a baby",
+      "headline_kr": "카탄두아네스 산사태로 영아 포함 4명 사망",
+      "summary_en": "GMA News reports that four people, including a baby, died in a landslide in Catanduanes. The headline provides no further details about the incident or response.",
+      "summary_kr": "GMA 뉴스는 카탄두아네스에서 발생한 산사태로 영아를 포함해 4명이 숨졌다고 보도했습니다. 헤드라인에는 사고와 대응에 관한 추가 정보는 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/regions/1011365/baby-among-4-killed-in-catanduanes-landslide/story/",
+      "image_seed": "news4-2026-12-02",
+      "image_query": "Landslide hillside aftermath",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "jurisdiction",
+    "pronunciation": "/ˌdʒʊrɪsˈdɪkʃən/",
+    "type": "noun",
+    "definition_en": "The official authority of a court or government to make legal decisions over a case or area.",
+    "definition_kr": "법원이나 정부가 특정 사건이나 지역에 대해 법적 결정을 내릴 수 있는 공식 권한.",
+    "example_en": "The defense argued that the ICC did not have jurisdiction to hear the case.",
+    "example_kr": "변호인단은 ICC가 해당 사건을 심리할 관할권이 없다고 주장했습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — People need a clear rule for who may decide a dispute. Jurisdiction marks which court or authority is allowed to hear it.",
+      "rule_kr": "01단계 — 분쟁을 누가 판단할 수 있는지 정하는 규칙이 필요합니다. 관할권은 어떤 법원이나 기관이 사건을 심리할 수 있는지 알려줍니다.",
+      "reality_en": "Step 02 — Clear authority can make decisions more orderly and accountable. In real life, it helps people know where a case can be heard.",
+      "reality_kr": "02단계 — 권한이 분명하면 판단 절차가 더 질서 있고 책임 있게 이루어질 수 있습니다. 실제로 관할권은 사건을 어디에서 다룰 수 있는지 알려줍니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty castle if people treat an argument about a court’s authority as though it were already a verdict. A challenge must still be considered by the court.",
+      "sandcastle_kr": "03단계 — 법원의 권한에 대한 주장을 이미 내려진 판결처럼 받아들이면 규칙은 모래성처럼 무너집니다. 이의 제기는 법원의 판단을 기다려야 합니다.",
+      "new_axis_en": "Step 04 — Today’s story asks readers to weigh both legal authority and careful reporting. Keep the question of jurisdiction separate from the final decision on the case.",
+      "new_axis_kr": "04단계 — 오늘 기사에서는 법적 권한과 신중한 보도를 함께 살펴봐야 합니다. 관할권 문제와 사건의 최종 판단을 구분해 보세요.",
+      "kid_prompt_en": "Today’s story shows a defense challenging a court’s authority; write your own sentence about how readers can tell a legal argument from a decision—what would you say?",
+      "kid_prompt_kr": "오늘 기사에서는 변호인단이 법원의 권한에 이의를 제기합니다. 독자가 법적 주장과 판결을 구별하는 방법을 담아, 여러분만의 문장을 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you think readers should learn basic legal terms when following an international trial? Use today’s story and the word “jurisdiction” to explain your opinion.",
+    "det_question_kr": "국제 재판을 지켜볼 때 독자들이 기본적인 법률 용어를 알아야 한다고 생각하나요? 오늘 기사와 ‘jurisdiction’이라는 단어를 활용해 의견을 설명해 보세요.",
+    "det_structure_en": "1. State your opinion. 2. Give one reason. 3. Use today’s story as an example. 4. End with a clear conclusion.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 오늘 기사로 예를 듭니다. 4. 분명한 결론으로 마무리합니다.",
+    "det_link_en": "Use the cover story’s distinction between the defense’s jurisdiction argument and a court ruling as your evidence.",
+    "det_link_kr": "커버 스토리에서 변호인단의 관할권 주장과 법원의 판결을 구분한 부분을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we know whether a legal argument is a reliable account of a case or only one party’s interpretation?",
+    "tok_question_kr": "법적 주장이 사건을 신뢰할 만하게 설명하는 것인지, 한쪽 당사자의 해석에 그치는 것인지 우리는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A headline reporting a defense argument supports the claim that the defense made that argument, but by itself it does not establish that the court accepted it.",
+    "claim_kr": "변호인단의 주장을 전하는 헤드라인은 변호인단이 그런 주장을 했다는 점을 뒷받침하지만, 그 자체로 법원이 이를 받아들였다는 사실까지 입증하지는 않습니다.",
+    "counterclaim_en": "A short headline may omit context that changes how a legal argument should be understood, so readers may need fuller reporting or court records.",
+    "counterclaim_kr": "짧은 헤드라인은 법적 주장을 이해하는 데 필요한 맥락을 생략할 수 있으므로, 독자는 더 자세한 보도나 법원 기록을 확인해야 할 수 있습니다.",
+    "teded_keyword": "International Criminal Court",
+    "teded_why_en": "Look for a lesson explaining how an international court’s authority and legal process differ from a national court’s.",
+    "teded_why_kr": "국제 법원의 권한과 절차가 국내 법원의 그것과 어떻게 다른지 설명하는 학습 자료를 찾아보세요.",
+    "think_task_en": "Separate the cover story into two columns: what the headline establishes and what it leaves unanswered. Explain why a defense argument should not be recorded as a court ruling.",
+    "think_task_kr": "커버 스토리의 내용을 ‘헤드라인으로 확인되는 사실’과 ‘아직 답이 나오지 않은 질문’ 두 칸으로 나눠 보세요. 변호인단의 주장을 법원의 판결로 기록하면 안 되는 이유를 설명하세요.",
+    "dig_deeper_en": "Find a primary source from the ICC, such as an official case document or hearing record, and compare its wording with the news headline. Note what each source confirms and what remains unresolved.",
+    "dig_deeper_kr": "ICC의 공식 사건 문서나 공판 기록 같은 1차 자료를 찾아 뉴스 헤드라인의 표현과 비교하세요. 각 자료가 확인해 주는 내용과 아직 결론 나지 않은 점을 적어 보세요.",
+    "essay_task_en": "Write about 150 words on how readers should judge claims about a trial. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Consider how legal vocabulary can clarify an argument while headlines may leave context out.",
+    "essay_task_kr": "재판에 관한 주장을 독자가 어떻게 판단해야 하는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 법률 용어가 주장을 명확하게 해 주는 한편 헤드라인이 맥락을 생략할 수 있다는 점도 살펴보세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "In the ICC proceedings covered today, Duterte’s defense argues that the case should be dismissed and that the drug-war killings should not be tried as crimes against humanity. The prosecution has called journalist Maria Ressa as a witness, according to GMA News. The defense needs its challenge to the court’s authority to be heard, while the prosecution needs its case and witnesses to receive consideration. Readers and the public need accurate reporting that distinguishes arguments from decisions. For this exercise, assume the hearing has limited time for legal arguments and witness evidence, so not every request can receive equal attention.",
+      "scenario_kr": "오늘 보도된 ICC 절차에서 두테르테 변호인단은 사건을 기각해야 하며 마약과의 전쟁에서 발생한 사망을 반인도적 범죄로 재판해서는 안 된다고 주장합니다. GMA 뉴스에 따르면 검찰은 언론인 마리아 레사를 증인으로 불렀습니다. 변호인단은 법원의 권한에 대한 이의가 심리되기를 원하고, 검찰은 사건과 증인의 진술이 검토되기를 바랍니다. 독자와 대중은 주장과 판결을 구분하는 정확한 보도를 필요로 합니다. 이 과제에서는 법적 주장과 증거를 다룰 공판 시간이 제한되어 있어 모든 요청에 똑같은 비중을 줄 수 없다고 가정하세요.",
+      "constraints": [
+        {
+          "en": "The defense needs its challenge to the ICC’s authority considered, while the prosecution needs its case and witness evidence considered.",
+          "kr": "변호인단은 ICC의 권한에 대한 이의가 검토되기를 바라지만, 검찰은 사건과 증인 증거가 검토되기를 바랍니다."
+        },
+        {
+          "en": "The exercise assumes limited hearing time, so giving more attention to one part leaves less time for another.",
+          "kr": "과제에서는 공판 시간이 제한되어 있다고 가정하므로 한 부분에 더 많은 시간을 주면 다른 부분에 쓸 시간이 줄어듭니다."
+        },
+        {
+          "en": "If reporting is compressed to fit the limited time, the public may receive less context and may confuse a legal argument with a decision.",
+          "kr": "제한된 시간에 맞추느라 보도를 지나치게 압축하면 대중이 맥락을 덜 알게 되고 법적 주장과 판결을 혼동할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a process for allocating the limited hearing time between the jurisdiction challenge and witness evidence, while keeping public reporting accurate. Explain the trade-offs, what you would sacrifice, and what you would protect first.",
+      "question_kr": "관할권 이의 제기와 증인 증거 사이에 제한된 공판 시간을 배분하면서 대중에게 정확한 보도를 제공할 절차를 설계하세요. 그에 따른 선택과 포기를 설명하고, 무엇을 가장 먼저 지킬지 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "jurisdiction",
+          "meaning_en": "A court’s official authority to hear a case.",
+          "meaning_kr": "법원이 사건을 심리할 수 있는 공식 권한.",
+          "role_in_dilemma_en": "Jurisdiction identifies the defense’s specific request: have the court’s authority to hear the case considered.",
+          "role_in_dilemma_kr": "관할권은 법원이 사건을 심리할 권한이 있는지 검토해 달라는 변호인단의 구체적인 요구를 가리킵니다."
+        },
+        {
+          "word": "evidence",
+          "meaning_en": "Information used to support or challenge a claim.",
+          "meaning_kr": "주장을 뒷받침하거나 반박하는 데 쓰이는 정보.",
+          "role_in_dilemma_en": "Evidence draws attention to the prosecution’s need for witness material to be considered alongside the defense argument.",
+          "role_in_dilemma_kr": "증거는 변호인단의 주장과 함께 검찰 측 증인 자료도 검토되어야 한다는 필요를 드러냅니다."
+        },
+        {
+          "word": "credibility",
+          "meaning_en": "The quality of being trusted or believed.",
+          "meaning_kr": "신뢰하거나 믿을 만한 성질.",
+          "role_in_dilemma_en": "Credibility highlights the public’s need for reporting that does not present an argument as a decision.",
+          "role_in_dilemma_kr": "신뢰성은 법적 주장을 판결처럼 전하지 않는 보도가 대중에게 필요하다는 점을 보여줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Jurisdiction names the defense’s challenge; evidence names the prosecution’s witness material; credibility names the public’s need for accurate reporting. These values compete for attention within the assumed time limit.",
+          "body_kr": "관할권은 변호인단의 이의를, 증거는 검찰 측 증인 자료를, 신뢰성은 정확한 보도에 대한 대중의 필요를 가리킵니다. 과제에서 가정한 시간 제한 안에서 이 가치들이 주목을 두고 경쟁합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The defense wants its jurisdiction challenge considered, while the prosecution wants its case and witness evidence considered; limited hearing time makes equal attention impossible in this exercise. The headlines do not settle the court’s ruling or give the details of the witness testimony, so readers must not fill those gaps with assumptions.",
+          "body_kr": "변호인단은 관할권 이의가 검토되기를 원하고 검찰은 사건과 증인 증거가 검토되기를 바라지만, 이 과제의 제한된 공판 시간으로는 모든 사안에 똑같이 주목할 수 없습니다. 헤드라인은 법원의 판단이나 증언 내용을 확정해 주지 않으므로 독자가 그 빈틈을 추측으로 채워서는 안 됩니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the process gives the jurisdiction challenge first priority, THEN it protects a clear review of authority but leaves less time for witness evidence. IF it gives witness evidence first priority, THEN it protects attention to evidence but delays the defense’s jurisdiction challenge and may weaken public credibility if that trade-off is not explained.",
+          "body_kr": "IF 관할권 이의를 먼저 다루면 THEN 권한 문제를 분명히 검토할 수 있지만 증인 증거를 다룰 시간은 줄어듭니다. IF 증인 증거를 먼저 다루면 THEN 증거에 주목할 수 있지만 변호인단의 관할권 이의는 미뤄지며, 그 선택을 설명하지 않으면 보도의 신뢰성이 약해질 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a process that makes each stage and its time limits visible, while clearly separating allegations, arguments, evidence, and rulings. The guiding value is transparent fairness: protect a fair hearing and public credibility, even if neither side receives every request immediately.",
+          "body_kr": "각 절차와 시간 배분을 분명히 알리고 혐의, 주장, 증거, 판결을 명확히 구분하는 방식을 선택하세요. 기준은 투명한 공정성입니다. 어느 한쪽의 요구를 모두 즉시 충족하지 못하더라도 공정한 심리와 대중의 신뢰를 지키는 것이 우선입니다."
+        }
+      ]
+    }
+  }
+}

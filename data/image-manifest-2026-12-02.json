@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "date": "2026-12-02",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-02/cover.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "International courtroom legal proceedings",
+   "prompt": "Subject: International courtroom legal proceedings. Story context: The defense argued that the case should not be heard at the International Criminal Court. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011337/duterte-s-lawyer-tells-icc-his-case-should-be-tossed-out/story/",
+   "image_url": "",
+   "bytes": 110840,
+   "width": 1440,
+   "height": 960,
+   "luma": 95.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [13.6s]"
+    }
+   ],
+   "created_at": "2026-12-01T16:32:30Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-02/feat.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Hospital patient billing consultation",
+   "prompt": "Subject: Hospital patient billing consultation. Story context: GMA News reports that PhilHealth’s no-balance-billing policy is to be implemented in more private hospitals. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011370/philhealth-s-no-balance-billing-to-be-implemented-in-more-private-hospitals/story/",
+   "image_url": "",
+   "bytes": 95858,
+   "width": 1200,
+   "height": 800,
+   "luma": 142.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.9s]"
+    }
+   ],
+   "created_at": "2026-12-01T16:32:31Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-02/news1.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Grocery store Libis entrance",
+   "prompt": "Subject: Grocery store Libis entrance. Story context: Rappler reports that the Gokongweis’ grocery chain is back in the same Libis space after the AllDay-to-Shopwise transition. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.rappler.com/business/allday-shopwise-gokongwei-grocery-chain-back-libis-quezon-city/",
+   "image_url": "",
+   "bytes": 82186,
+   "width": 960,
+   "height": 720,
+   "luma": 118.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.5s]"
+    }
+   ],
+   "created_at": "2026-12-01T16:32:44Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-02/news2.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Women volleyball championship celebration",
+   "prompt": "Subject: Women volleyball championship celebration. Story context: Rappler reports that Creamline dominated young Farm Fresh to win its 12th Premier Volleyball League title. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.rappler.com/sports/volleyball/creamline-dominates-farm-fresh-pvl-12-titles/",
+   "image_url": "",
+   "bytes": 107808,
+   "width": 960,
+   "height": 720,
+   "luma": 85.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [13.5s]"
+    }
+   ],
+   "created_at": "2026-12-01T16:32:45Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-02/news3.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Diplomats meeting conference table",
+   "prompt": "Subject: Diplomats meeting conference table. Story context: GMA News reports that a government official Ferdinand a government official Jr. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011349/marcos-disputes-must-be-settled-peacefully-thru-diplomatic-channels/story/",
+   "image_url": "",
+   "bytes": 65565,
+   "width": 960,
+   "height": 720,
+   "luma": 98.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.0s]"
+    }
+   ],
+   "created_at": "2026-12-01T16:32:59Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-02/news4.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Landslide hillside aftermath",
+   "prompt": "Subject: Landslide hillside aftermath. Story context: GMA News reports that four people, including a baby, died in a landslide in Catanduanes. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1011365/baby-among-4-killed-in-catanduanes-landslide/story/",
+   "image_url": "",
+   "bytes": 151267,
+   "width": 960,
+   "height": 720,
+   "luma": 80.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [15.9s]"
+    }
+   ],
+   "created_at": "2026-12-01T16:33:01Z"
+  }
+ },
+ "generated_at": "2026-12-01T16:33:01Z"
+}

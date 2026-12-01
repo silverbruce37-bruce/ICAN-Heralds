@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-02",
+    "vol": 214,
+    "cover_en": "Duterte defense challenges ICC trial jurisdiction",
+    "cover_kr": "두테르테 변호인단, ICC 재판 관할권에 이의 제기",
+    "headlines_en": [
+      "PhilHealth plans to extend no-balance-billing policy to more private hospitals",
+      "Gokongweis’ grocery chain returns to its former Libis space",
+      "Creamline claims its 12th PVL title",
+      "Marcos says disputes should be settled through diplomacy",
+      "Landslide in Catanduanes kills four, including a baby"
+    ],
+    "headlines_kr": [
+      "필헬스, 더 많은 민간 병원에 ‘추가 부담금 없는 진료’ 확대 추진",
+      "고콩웨이 가문 식료품 체인, 리비스의 옛 매장 자리로 복귀",
+      "크림라인, PVL 통산 12번째 우승",
+      "마르코스, 분쟁은 외교 경로로 평화롭게 해결해야",
+      "카탄두아네스 산사태로 영아 포함 4명 사망"
+    ],
+    "tags": [
+      "Economy",
+      "Cooperation",
+      "Safety",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "vol": 213,
     "cover_en": "Duterte ICC trial enters Day 2 as defense and prosecution present cases",
