@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:18:04.229078+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Sal Panelo: Opening statement at ICC an 'economy of lies'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011259/sal-panelo-opening-statement-at-icc-an-economy-of-lies/story/",
+      "summary": "Former presidential spokesperson Salvador Panelo on Monday dismissed the opening statements presented during the first day of former President Rodrigo Duterte\"s trial before the International Criminal Court (ICC), describing the prosecution",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T08:11:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-01T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fact Check wRap: False claims about Dela Rosa, ICC, and Duterte’s trial",
+      "link": "https://www.rappler.com/newsbreak/podcasts-videos/fact-check-wrap-false-claims-ronald-dela-rosa-icc-rodrigo-duterte-trial/",
+      "summary": "False news peddlers shift their claims to Senator Ronald 'Bato' dela Rosa, who remains in hiding to evade an arrest warrant from the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-01T07:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Sara Duterte Impeachment Trial (December 1, 2026)",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011256/live-updates-sara-duterte-impeachment-trial-december-1-2026/story/",
+      "summary": "The impeachment trial of Vice President Sara Duterte will continue on Monday, December 1, 2026.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T06:54:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "Smiling Duterte hears Davao killings remark replayed at start of ICC trial",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573866/smiling-duterte-hears-davao-killings-remark-replayed-start-icc-trial",
+      "summary": "Rodrigo Duterte, who as president made little effort to conceal his zeal in the killing of drug suspects, was confronted with his own words by prosecutors at the International Criminal Court on Monday, November 30, in the opening of his tri",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T06:53:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "What to expect: Rodrigo Duterte in ICC, Day 2",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011253/rodrigo-duterte-in-icc-day-2-defense-opener-prosecution-s-expert-witness/story/",
+      "summary": "THE HAGUE - The International Criminal Court (ICC) resumes today its trial of former President Rodrigo Duterte, who pleaded not guilty to three counts of crimes against humanity.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T06:01:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "Saudi-led coalition says Yemen's Houthis attacked gas facility",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011255/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility/story/",
+      "summary": "CAIRO, Egypt - The Saudi-led military coalition fighting Yemen's Houthis said on Monday that a gas facility at Khamis Mushait in Saudi Arabia was attacked by Houthi drones, causing a limited fire.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T05:54:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "Powerful earthquake hits southern Mexico, Pemex halts some refinery units",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011251/powerful-earthquake-hits-southern-mexico-pemex-halts-some-refinery-units/story/",
+      "summary": "MEXICO CITY - A magnitude 6.8 earthquake struck the southern Mexican state of Chiapas on Monday morning, prompting residents in Mexico City to evacuate buildings and state energy firm Pemex to preventively suspend some operations at an impo",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T03:29:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "In The Hague, Duterte faces a world-class trial",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-faces-world-class-trial-international-criminal-court/",
+      "summary": "Thousands of victims of Duterte's drug war killings never saw their day in court. Today, less than two years since his arrest, Duterte begins his own, with his rights as an accused upheld to international standards.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-01T03:17:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Duterte pressured police to kill for his drug war – ICC prosecution",
+      "link": "https://www.rappler.com/philippines/duterte-pressured-police-kill-drug-war-icc-prosecution/",
+      "summary": "'While Mr. Duterte's words created a culture of impunity, they also created a climate of pressure on the police to kill,' says prosecution trial lawyer Edward Jeremy",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-01T03:10:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Callamard commends Duterte ICC trial as victims raise concern over US sanctions threat",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011250/callamard-commends-duterte-icc-trial-as-victims-raise-concern-over-us-sanctions-threat/story/",
+      "summary": "THE HAGUE -- Former United Nations Special Rapporteur Agnes Callamard described the opening of former President Rodrigo Duterte\"s trial at the International Criminal Court (ICC) as a historic moment for victims of the anti-illegal drugs cam",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T01:43:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "P250K a month na sahod, inialok umano sa mga dating sundalo upang lumaban para sa Russia",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1011249/p250k-a-month-na-sahod-inialok-umano-sa-mga-dating-sundalo-upang-lumaban-para-sa-russia/story/",
+      "summary": "Inaalok umano ang mga dating sundalong Pilipino at mga taong na may karanasan sa pagsasanay sa militar ng hanggang P250,000 na buwanang sahod kapalit ng pagsanib sa puwersa ng Russia upang lumaban sa Ukraine. May ilan na umanong nakaalis at",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T01:25:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte built an 'economy of murder' through drug war --victims' lawyer",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011248/rodrigo-duterte-built-an-economy-of-murder-through-drug-war-victims-lawyer/story/",
+      "summary": "Former President Rodrigo Duterte\"s war on drugs established an “economy of murder” by commodifying cadavers and incentivizing police killings of suspected drug users, the Common Legal Representatives of Victims (CLRV) said on Monday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T01:02:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Survey shows increase in Filipinos favoring conviction of VP Sara Duterte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011247/survey-shows-increase-in-filipinos-favoring-conviction-of-vp-sara-duterte/story/",
+      "summary": "There is an increase in the number of adult Filipinos who say the Senate should convict Vice President Sara Duterte and remove her from office, according to the Tugon ng Masa Survey by OCTA Research.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-01T00:28:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bonifacio extolled as model for Pinoys",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573781/bonifacio-extolled-model-pinoys",
+      "summary": "The Office of the Vice President yesterday expressed hope that the sacrifices of revolutionary leader Andres Bonifacio would inspire Filipinos to fight for their rights and work toward a just and prosperous country.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "AFP urges vigilance vs disinformation from China",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573783/afp-urges-vigilance-vs-disinformation-china",
+      "summary": "The Armed Forces of the Philippines urged Filipinos and the media to exercise discernment and remain vigilant against unverified claims and disinformation from the People’s Liberation Army, the Chinese embassy and their affiliated channels.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Addressing corruption crucial to reviving economy’",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573786/addressing-corruption-crucial-reviving-economy",
+      "summary": "Internal factors, including corruption issues hounding the government, have contributed to the Philippine economy’s slowdown, which could spill over into 2027, according to incoming Management Association of the Philippines president Rafael",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Go hits lack of funding for virology institute",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573787/go-hits-lack-funding-virology-institute",
+      "summary": "Sen. Bong Go questioned the Department of Science and Technology over the continued lack of infrastructure funding for the Virology and Vaccine Institute of the Philippines, stressing that the government must learn from the devastating expe",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOE eases fuel pricing rules as rollbacks continue",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573789/doe-eases-fuel-pricing-rules-rollbacks-continue",
+      "summary": "December begins with another round of fuel price cuts, with the Department of Energy relaxing its pricing rules to give oil firms more flexibility in implementing the adjustments.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Government borrowings swell to P328 billion in October",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573790/government-borrowings-swell-p328-billion-october",
+      "summary": "The Marcos government saw its borrowings more than triple to P328 billion in October with the issuance of retail treasury bonds as it tapped the domestic debt for financing needs.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH to craft AI guidelines for medical tests",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573794/doh-craft-ai-guidelines-medical-tests",
+      "summary": "The Department of Health is set to develop guidelines on the use of artificial intelligence in medical tests to help prevent misdiagnoses.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "World AIDS Day: Practice safe sex, youth told",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573800/world-aids-day-practice-safe-sex-youth-told",
+      "summary": "A patient wanted the youth to know the perils of unprotected sex, as he underwent treatment for human immunodeficiency virus in San Lazaro Hospital, one of the country’s lead treatment facilities for infectious diseases.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Start of Duterte trial marks beginning of true justice’",
+      "link": "https://www.philstar.com/headlines/2026/12/01/2573806/start-duterte-trial-marks-beginning-true-justice",
+      "summary": "Due process and accountability should prevail in the trial of former president Rodrigo Duterte before the International Criminal Court in The Hague, which set the wheels of justice in motion for all parties involved in his drug war, Malacañ",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Buntis, patay sa taga ng ka-live in dahil umano sa selos sa Cebu",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1011246/buntis-patay-sa-taga-ng-ka-live-in-dahil-umano-sa-selos-sa-cebu/story/",
+      "summary": "Nasawi ang isang babae na sinasabing dalawang buwan na buntis matapos siyang pagtatagain ng kaniyang live-in partner na umano\"y nagselos matapos na mabasa ang chat messages ng lalaking hinihinalang karelasyon ng biktima sa Liloan, Cebu.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-11-30T23:56:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC prosecution: Duterte appointed Davao allies to key posts to expand drug war",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011245/icc-prosecution-duterte-appointed-davao-allies-to-key-posts-to-expand-drug-war/story/",
+      "summary": "Former President Rodrigo Duterte used his presidential powers to appoint co-perpetrators who were key to carrying out his deadly war on drugs that began when he was mayor of Davao City, said the prosecutors at the International Criminal Cou",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T23:48:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC trial of Duterte now streaming in Filipino",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011238/icc-trial-of-duterte-now-streaming-in-filipino/story/",
+      "summary": "THE HAGUE - Filipino audiences in the Philippines and abroad following the International Criminal Court (ICC) trial of former President Rodrigo Duterte can watch the court\"s official YouTube channel stream the proceedings in three languages",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T23:23:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "Group urges BIR to collect P203B Marcos estate tax 'debt'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011223/group-urges-bir-to-collect-p203b-marcos-estate-tax-debt/story/",
+      "summary": "The Bureau of Internal Revenue (BIR) should take action on the Marcos family's outstanding estate tax liability amounting to P203 billion, the August Twenty One Movement (ATOM) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T22:40:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte showed no remorse, no denial over killings --ICC prosecutor",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011241/rodrigo-duterte-showed-no-remorse-no-denial-over-killings-icc-prosecutor/story/",
+      "summary": "The prosecution at the International Criminal Court asserted that its evidence will prove former President Rodrigo Duterte was clear and unapologetic about his aim to murder suspected criminals during his campaign against illegal drugs as m",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T22:24:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte pleads not guilty in ICC trial | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/november-30-2026/",
+      "summary": "Today’s headlines: Rodrigo Duterte, Sara Duterte, Mark Tuan",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-30T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Monday, Nov. 30",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011237/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-monday-nov-30/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Monday, November 30, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T21:57:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ex-soldiers offered P250K monthly to fight for Russia, families say",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011233/ex-soldiers-offered-p250k-monthly-to-fight-for-russia-families-say/story/",
+      "summary": "Former Filipino soldiers and individuals with military training are allegedly being recruited to fight alongside Russian forces against Ukraine in exchange for a monthly salary of P250,000, with some reportedly leaving the Philippines throu",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T20:59:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte's ICC trial: What to know",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011232/rodrigo-duterte-s-icc-trial-what-to-know/story/",
+      "summary": "Here are a few facts about the hearings in the trial of former Philippine leader Rodrigo Duterte that has opened at the International Criminal Court on Monday at The Hague.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T20:59:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC trial lawyer: Duterte led ‘criminal campaign’ to murder Filipinos",
+      "link": "https://www.rappler.com/philippines/icc-trial-lawyer-duterte-led-criminal-campaign-murder-filipinos/",
+      "summary": "Senior trial lawyer Julian Nicholls points out that most victims come from the poorest sectors and had little means to seek accountability",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-30T20:52:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution requests UN witness to appear, testify in Duterte ICC trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011226/prosecution-requests-un-witness-to-appear-testify-in-duterte-icc-trial/story/",
+      "summary": "The Office of the Prosecutor has requested the International Criminal Court (ICC) Trial Chamber III to issue an order allowing witness P-1100 to testify in the ongoing trial of former Philippine President Rodrigo Duterte.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T19:32:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte's ICC trial is reminder no one is above the law -- prosecution",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011224/rodrigo-duterte-s-icc-trial-is-reminder-no-one-is-above-the-law-prosecution/story/",
+      "summary": "Former President Rodrigo Duterte\"s trial before the International Criminal Court (ICC) is a reminder that no one is above the law,a member of the prosecution in his crimes against humanity case said Monday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-11-30T19:18:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC deputy prosecutor: Duterte was central to drug war killings",
+      "link": "https://www.rappler.com/philippines/icc-deputy-prosecutor-rodrigo-duterte-central-drug-war-killings/",
+      "summary": "'Evidence will show that Mr. Duterte, former mayor, president, but also prosecutor and qualified lawyer, was clear and unapologetic about his objective to neutralize, including through murder, alleged criminals in the Philippines,' ICC Depu",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-30T18:31:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "Your A-Z guide to Rodrigo Duterte’s ICC trial",
+      "link": "https://www.rappler.com/philippines/definition-terms-rodrigo-duterte-international-criminal-court/",
+      "summary": "Here’s a searchable dictionary of terms and concepts surrounding Rodrigo Duterte’s trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-30T18:21:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "SPECIAL COVERAGE: ICC trial of Rodrigo Duterte",
+      "link": "https://www.rappler.com/philippines/video-special-coverage-panel-discussion-icc-trial-rodrigo-duterte/",
+      "summary": "Rappler brings live updates, analysis, and commentary from reporters and experts",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-30T17:43:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte pleads not guilty to crimes against humanity case before ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-pleads-not-guilty-crimes-against-humanity-case-icc/",
+      "summary": "The case now proceeds to trial proper, as Duterte has denied the charges brought against him by the prosecution",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-11-30T17:15:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines safe from tsunami threat after 7.5-magnitude quake off Alaska",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUdNblhpS1otTDRCejJUYTV1WE51aG1jeXpsdTRUa2dzTEgxY2hPSkR6VHo0d3lQa2JaWGR5TWR3NEpCVm0ybGJIRERJNFUya3pLbjZrQU5EQTdIOGZvXzNqdC1naF9HeHNFQ1JvLVZKNFZVZmV4WnhPNkhwcDJXNTFicktLQlVtZThnci1hekdDQkpYVTBWeVRRNHkwMWtWb0NteUMxeWo0UlBSODd4WlBqbE9zXzNRRTh1MjZxTlp6M2s?oc=5",
+      "summary": "Philippines safe from tsunami threat after 7.5-magnitude quake off Alaska ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-01T00:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Time running out on transpo reforms",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WUEZRcGhqdURZMC1yZE00OUMxVnE5ZmQ4RDBXdzhrLXpSTGVEOEtCRHBlZ21iRDVPd1I5Z3B4LU1WNUxCR3BVaWJIc0ZacnBETXcwblhGX0tOY1d4eTFwX0NrRHAyeGJ4cTJ4STdDQ2lPVUdmcmRiamdwd9IBgAFBVV95cUxNajY3b3A1aTZYaklnWVZwVTZpbDFGX0R5aU9MWnR5aHY4cmtZTmlUdzJiWGYwRXZyS3VyVGFwVnJ6cEduSkNPVDVYZ0o4aEVDRWwxclFZYUtkNWlsM19BVDM5cHAzVHAtLVQtSUJzQ3l1NmY1cjdKcmtlZEhKbG1KZA?oc=5",
+      "summary": "Time running out on transpo reforms Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-30T21:35:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTZHbllFLTJ0cmdtSmdGeXgya3dPekJIcV9ncncxT2RfV2VZdm80c3A1V0hsbE1COVR2UThDYWViSjN5TVl2dUIybERYdGotVzREZ3FLdUFtYkJ6bzZuV0czekhzUk1USXJtZHZQOVJOa1lBMGZXZ1lEV1l4NkFEUEVjWXpQU3R2OG5Pa2JpLWlTRllhN25RTkxLUl95ZmlLU2lxSk9ubndCVlBn?oc=5",
+      "summary": "Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces USNI News",
+      "source": "USNI News",
+      "feed": "Google News · Philippines",
+      "published": "2026-11-30T21:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Takeaways from the 2026 Manila Strategy Forum: Alliance Modernization and Diversification",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHF4Sk9YUHQ4Tk5DRFg2eWxEaGZOa1Yxc25YbUloZmVHSW93WVJJcEtZLUE4OUJ6RXotSHF1YTY0TFpCbF9ZMnk2b3hYWHBWWDE3Mjd1NHVIQktHX3NNN0J6VGJMdXprYnRsTzdWVGtuYkFxcTJlNGNtTWJ2eUNUaXVMNXh3RjZiVWdCMkFSZ19BUVBBbkR0dW5NalMyNWdUdnlwbU4xZFdDc29XX0E?oc=5",
+      "summary": "Takeaways from the 2026 Manila Strategy Forum: Alliance Modernization and Diversification CSIS | Center for Strategic and International Studies",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-11-30T19:29:30+00:00",
+      "cite": false
+    },
+    {
+      "title": "Manila Water preps P5.44-B water treatment plant",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZnA0UUVHS0pVTHY4WGZUUjNCcGdkY1lCc0tmU3JONlBWQ3R3MG02dlBzMnhzWld3VzNueG5vZE93dm52b1VqV3lMTHB1S05MbXJrMk5LeDlJcm9MckR6OHBoZWFlcFVibW93OFZ3MTlkQThuUEVtNExYVjZLUHNEeDNJYjAtdGRWTVVPYTdxc9IBlAFBVV95cUxNVkpEb0RjRVQtNzBHeU5lNWpxMFA0TVRkck9yV2hBalhidmFYR2lRNzFQNmRGNzd6V0ppcWhIQTdFN0ozMXN2T1ByR1N1aFBLNzhMMEtMcTRwMVFVdlE4Nk5CS3BHNW5INVBwYTJKeklnTmctNXBJT210YUx6dTl3anU1cHdFNGZIT004cGJCU0xrVk5U?oc=5",
+      "summary": "Manila Water preps P5.44-B water treatment plant Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-30T18:08:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Rainy weather conditions expected today",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUEJ4a2R0cmVWZEd5dFVjMnZVQ2pxdFJrSkNlTDNHZlp5d1RKaGVkMG5heEZVc1ZPaENCSUZWUmo5ODVLQlhZTWdkZlNPajVfTm15b21mUDVxTUxyeDNYaXM3ckptbUpNa2hXcGZIbks0YVA3M3dfM3dJRXY4T0RVNDlpNGxTcGg2eTlrOFFEZFNRZDY1N3NjQdIBnwFBVV95cUxOU1Z4NUJHNVpYTy1RQVozNDVaUXN2eE1HMkVyOTlkQ3RkbkR6anhFNE4yM1lueTBRdnVraG9lc0g2QlZpeUtsVjhFU3F1c08tamNCQy1YdklUa0dRcHhDTU5jSW9OaEUtQWVqUVJ5aENCLUN4MmJFNU1admpsOVhoM1YyREFENnFyV3BCTlBkSVc2WlI0UFZzbzVJc1c4TkU?oc=5",
+      "summary": "Rainy weather conditions expected today Philstar.com",
+      "source": "Philstar.com",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-11-30T16:00:00+00:00",
+      "cite": false
+    }
+  ]
+}

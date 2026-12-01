@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-01",
+    "vol": 213,
+    "cover_en": "Duterte ICC trial enters Day 2 as defense and prosecution present cases",
+    "cover_kr": "두테르테 ICC 재판 2일째…변호인단과 검찰 측 주장 이어져",
+    "headlines_en": [
+      "AFP urges vigilance against disinformation from China",
+      "Government borrowings reach P328 billion in October",
+      "Bonifacio praised as a model for Filipinos",
+      "DOH to draft guidelines for AI in medical tests",
+      "World AIDS Day message urges young people to practice safe sex"
+    ],
+    "headlines_kr": [
+      "필리핀군, 중국발 허위정보 경계 촉구",
+      "10월 정부 차입금 3,280억 페소",
+      "필리핀인의 본보기로 기려진 보니파시오",
+      "필리핀 보건부, 의료검사 AI 지침 마련",
+      "세계 에이즈의 날, 청소년에 안전한 성생활 당부"
+    ],
+    "tags": [
+      "Economy",
+      "Safety",
+      "Security",
+      "Cooperation",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "vol": 212,
     "cover_en": "Duterte’s ICC trial begins as victims’ kin seek justice",

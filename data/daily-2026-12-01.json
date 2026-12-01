@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-01",
+  "header_date_line": "TUESDAY, DECEMBER 1, 2026 | PHILIPPINES | VOL. 213",
+  "dashboard": {
+    "php_krw_rate": "20.80",
+    "weather_en": "27°C Light Drizzle",
+    "weather_kr": "27°C 약한 이슬비",
+    "date": "2026.12.01",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:51",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 30° / Low 25°",
+    "weather_range_kr": "최고 30° / 최저 25°",
+    "weather_pop": 98,
+    "date_iso": "2026-12-01",
+    "updated_at_pht": "2026-12-01 08:18 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Duterte ICC trial enters Day 2 as defense and prosecution present cases",
+    "headline_kr": "두테르테 ICC 재판 2일째…변호인단과 검찰 측 주장 이어져",
+    "subtitle_en": "GMA News says the defense is set to open while the prosecution is expected to present an expert witness. The competing claims make accountability—who must answer for alleged conduct and how—is central to the proceedings.",
+    "subtitle_kr": "GMA 뉴스는 2일째 재판에서 변호인단의 모두진술과 검찰 측 전문가 증인 출석이 예정돼 있다고 전했습니다. 서로 다른 주장이 맞서는 가운데, 책임을 묻고 설명을 듣는 과정이 재판의 핵심 쟁점입니다.",
+    "body_en": [
+      "The International Criminal Court proceedings against Rodrigo Duterte are entering their second day. GMA News reports that the defense is due to make its opening statement and that the prosecution is expected to call an expert witness. The headline describes what to expect, not the outcome of either presentation.",
+      "The opening arguments have already drawn sharply different descriptions of the drug war. GMA News reports that Sal Panelo called the prosecution's opening statement an “economy of lies,” while a lawyer for victims described Duterte's drug war as an “economy of murder.” These are opposing statements by the parties, not findings by the court.",
+      "For Filipinos, including Korean residents following events in the country, the distinction between accusation, defense and judicial finding matters. Accountability means that those involved must answer for their actions through a process that examines claims. The trial's next presentations will be part of that process; the headlines do not establish its eventual conclusion."
+    ],
+    "body_kr": [
+      "로드리고 두테르테 전 대통령을 둘러싼 국제형사재판소(ICC) 재판이 2일째에 접어듭니다. GMA 뉴스에 따르면 변호인단의 모두진술이 예정돼 있으며, 검찰 측은 전문가 증인을 부를 것으로 전해졌습니다. 이는 재판에서 다뤄질 내용에 관한 보도이지, 어느 쪽 주장이 받아들여졌다는 뜻은 아닙니다.",
+      "재판의 첫 주장부터 마약 전쟁을 두고 양측의 표현은 크게 엇갈렸습니다. GMA 뉴스는 살 파넬로 변호인이 검찰의 모두진술을 ‘거짓의 경제’라고 비판했고, 피해자 측 변호인은 두테르테의 마약 전쟁을 ‘살인의 경제’라고 표현했다고 전했습니다. 이는 각 측의 주장이지 법원의 판단이 아닙니다.",
+      "필리핀에 거주하는 한국인을 포함해 이 사안을 지켜보는 독자에게는 혐의와 변론, 사법적 판단을 구분하는 일이 중요합니다. 책임성은 관련자가 자신의 행위에 관해 설명하고, 주장이 절차에 따라 검토되도록 하는 원칙입니다. 이어질 진술과 증언도 그 과정의 일부이며, 현재 보도만으로 최종 결론을 단정할 수는 없습니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011253/rodrigo-duterte-in-icc-day-2-defense-opener-prosecution-s-expert-witness/story/",
+    "image_seed": "cover-2026-12-01",
+    "image_query": "ICC courtroom hearing judges",
+    "image_caption": "Illustration: An international courtroom during a hearing (AI-generated, December 1, 2026).",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "AFP urges vigilance against disinformation from China",
+    "headline_kr": "필리핀군, 중국발 허위정보 경계 촉구",
+    "lead_en": "Philstar reports that the Armed Forces of the Philippines has urged vigilance against disinformation from China. The headline offers no further details, but the reminder is relevant to readers assessing claims about Philippine security and regional affairs.",
+    "lead_kr": "필리핀스타는 필리핀군이 중국발 허위정보에 대한 경계를 촉구했다고 보도했습니다. 보도 제목에 구체적인 사례는 담기지 않았지만, 필리핀 안보와 역내 정세에 관한 정보를 확인할 때 출처와 근거를 살펴야 한다는 점을 환기합니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/01/2573783/afp-urges-vigilance-vs-disinformation-china",
+    "image_seed": "feat-2026-12-01",
+    "image_query": "phone checking news reports",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Government borrowings reach P328 billion in October",
+      "headline_kr": "10월 정부 차입금 3,280억 페소",
+      "summary_en": "Philstar reports that government borrowings reached P328 billion in October. The headline gives the amount and month but does not provide a breakdown or explain the reasons for the increase.",
+      "summary_kr": "필리핀스타는 10월 정부 차입금이 3,280억 페소에 달했다고 보도했습니다. 제목에는 금액과 시점이 제시됐지만, 세부 내역이나 증가 이유는 담기지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/01/2573790/government-borrowings-swell-p328-billion-october",
+      "image_seed": "news1-2026-12-01",
+      "image_query": "government finance documents",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Bonifacio praised as a model for Filipinos",
+      "headline_kr": "필리핀인의 본보기로 기려진 보니파시오",
+      "summary_en": "Philstar reports that Andrés Bonifacio was extolled as a model for Filipinos. The headline does not specify who made the remarks or describe the event.",
+      "summary_kr": "필리핀스타는 안드레스 보니파시오가 필리핀인의 본보기로 칭송받았다고 보도했습니다. 제목만으로는 발언 주체나 관련 행사를 확인할 수 없습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/01/2573781/bonifacio-extolled-model-pinoys",
+      "image_seed": "news2-2026-12-01",
+      "image_query": "Bonifacio monument Philippines",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "DOH to draft guidelines for AI in medical tests",
+      "headline_kr": "필리핀 보건부, 의료검사 AI 지침 마련",
+      "summary_en": "Philstar reports that the Department of Health plans to craft guidelines for using AI in medical tests. The headline does not specify the rules or a timetable.",
+      "summary_kr": "필리핀스타는 보건부가 의료검사에 인공지능을 활용하기 위한 지침을 마련할 계획이라고 보도했습니다. 구체적인 지침 내용이나 일정은 제목에 제시되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/01/2573794/doh-craft-ai-guidelines-medical-tests",
+      "image_seed": "news3-2026-12-01",
+      "image_query": "AI medical test screen",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "World AIDS Day message urges young people to practice safe sex",
+      "headline_kr": "세계 에이즈의 날, 청소년에 안전한 성생활 당부",
+      "summary_en": "Philstar reports that young people were urged to practice safe sex on World AIDS Day. The headline does not provide further details about the campaign or guidance.",
+      "summary_kr": "필리핀스타는 세계 에이즈의 날을 맞아 청소년에게 안전한 성생활을 실천하라는 당부가 나왔다고 전했습니다. 캠페인이나 구체적인 안내 내용은 제목에 포함되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/01/2573800/world-aids-day-practice-safe-sex-youth-told",
+      "image_seed": "news4-2026-12-01",
+      "image_query": "World AIDS Day awareness ribbon",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions and required to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "A fair trial can ask people to answer for their actions.",
+    "example_kr": "공정한 재판은 사람들에게 자신의 행동에 대해 답하도록 요구할 수 있다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A group needs a shared rule that people must explain their choices when those choices affect others. Accountability names that duty to answer.",
+      "rule_kr": "01단계 — 함께 살아가는 사람들은 자신의 선택이 다른 사람에게 영향을 줄 때 그 이유를 설명해야 한다는 규칙이 필요합니다. accountability는 그 설명 책임을 가리킵니다.",
+      "reality_en": "Step 02 — The value is trust: people can see that a decision is being examined instead of hidden. In a trial, claims and responses are presented for consideration.",
+      "reality_kr": "02단계 — 여기서 커지는 가치는 신뢰입니다. 결정이 숨겨지는 대신 검토되는 모습을 볼 수 있기 때문입니다. 재판에서는 주장과 답변이 심리 대상이 됩니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty promise if people are asked to answer but their claims are never examined fairly. A demand for an explanation alone does not prove what happened.",
+      "sandcastle_kr": "03단계 — 답변을 요구하면서도 주장을 공정하게 살피지 않는다면 규칙은 모래성처럼 무너집니다. 설명을 요구했다는 사실만으로 실제로 무슨 일이 있었는지 증명되지는 않습니다.",
+      "new_axis_en": "Step 04 — Today's ICC trial coverage points to a needed balance: require answers, but distinguish allegations, defense arguments and court findings. Which part of that balance will help readers judge the process?",
+      "new_axis_kr": "04단계 — 오늘 ICC 재판 보도는 답변을 요구하되 혐의와 변론, 법원의 판단을 구분해야 한다는 점을 보여 줍니다. 이 균형의 어떤 부분이 독자가 재판을 판단하는 데 도움이 될까요?",
+      "kid_prompt_en": "Connect accountability to today's trial coverage and write one sentence about what a fair answer should include—what would you say?",
+      "kid_prompt_kr": "오늘 재판 보도를 accountability와 연결해 공정한 답변에 무엇이 담겨야 하는지 한 문장으로 써 보세요. 여러분은 어떻게 말하겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that a fair trial should give both the prosecution and the defense a chance to present their arguments? Use today's report and the word accountability to explain your view.",
+    "det_question_kr": "공정한 재판은 검찰과 변호인단 모두에게 주장을 제시할 기회를 줘야 한다는 의견에 동의하나요, 반대하나요? 오늘 보도와 accountability라는 단어를 활용해 생각을 설명하세요.",
+    "det_structure_en": "1. State your position. 2. Explain what accountability means here. 3. Use one detail from the report. 4. Conclude by naming the value you would protect.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 여기서 accountability가 무엇을 뜻하는지 설명합니다. 3. 기사 속 세부 내용 하나를 근거로 듭니다. 4. 지키고 싶은 가치를 말하며 마무리합니다.",
+    "det_link_en": "Use the cover story's account of the defense opening and the prosecution's expected expert witness as evidence.",
+    "det_link_kr": "커버스토리에 나온 변호인단의 모두진술과 검찰 측 전문가 증인 출석 예정 내용을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How can we distinguish a persuasive claim from a well-supported claim when opposing sides describe the same events differently?",
+    "tok_question_kr": "서로 다른 당사자들이 같은 사건을 다르게 설명할 때, 설득력 있는 주장과 충분한 근거를 갖춘 주장을 어떻게 구분할 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A trial that hears opposing arguments can help readers separate allegations from defenses, although hearing both does not by itself establish what is true.",
+    "claim_kr": "서로 다른 주장을 듣는 재판은 독자가 혐의와 변론을 구분하는 데 도움이 될 수 있지만, 양쪽 말을 들었다는 사실만으로 진실이 확정되는 것은 아닙니다.",
+    "counterclaim_en": "Opening statements are arguments by the parties, so they may frame events selectively; readers still need to distinguish those arguments from evidence and findings.",
+    "counterclaim_kr": "모두진술은 각 당사자의 주장인 만큼 사건을 선택적으로 구성할 수 있습니다. 독자는 이를 증거 및 법원의 판단과 계속 구분해야 합니다.",
+    "teded_keyword": "burden of proof",
+    "teded_why_en": "Look for a lesson explaining who must support a claim with evidence and how that standard differs from simply making an accusation.",
+    "teded_why_kr": "주장을 누가 증거로 뒷받침해야 하는지, 그 기준이 단순히 혐의를 제기하는 것과 어떻게 다른지 설명하는 내용을 찾아보세요.",
+    "think_task_en": "List the prosecution and defense positions described in the cover story, then mark which statements are attributed claims and which are reported procedural expectations.",
+    "think_task_kr": "커버스토리에 나온 검찰 측과 변호인단의 입장을 각각 적은 뒤, 당사자의 주장과 재판 절차에 관한 보도를 구분해 표시하세요.",
+    "dig_deeper_en": "Find a primary source from the ICC describing the proceedings, then compare its procedural information with the attributed arguments reported in today's coverage.",
+    "dig_deeper_kr": "ICC가 재판 절차를 설명한 1차 자료를 찾아 오늘 보도에 인용된 당사자 주장과 절차 정보를 비교하세요.",
+    "essay_task_en": "Write about 150 words on how readers can judge competing claims in a trial. Use Human Sciences and Ethics as your Areas of Knowledge and Language and Reason as your Ways of Knowing. Explain what opening statements can show and what they cannot establish on their own.",
+    "essay_task_kr": "재판에서 서로 다른 주장을 독자가 어떻게 판단할 수 있는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 모두진술이 무엇을 보여 줄 수 있고, 그것만으로는 무엇을 확정할 수 없는지 설명하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The ICC trial of Rodrigo Duterte has entered its second day. GMA News reports that the defense is expected to make an opening statement and the prosecution is expected to present an expert witness. The prosecution's description of the drug war and Sal Panelo's criticism of the prosecution's opening are competing claims reported in the coverage. The prosecution needs to present its case, the defense needs an opportunity to answer, and victims' interests are represented in the reported arguments. A process that moves forward must make room for these competing needs without treating an allegation as a finding.",
+      "scenario_kr": "로드리고 두테르테 전 대통령의 ICC 재판이 2일째에 접어들었습니다. GMA 뉴스는 변호인단의 모두진술과 검찰 측 전문가 증인 출석이 예정돼 있다고 전했습니다. 보도에는 마약 전쟁에 관한 검찰 측 설명과 검찰의 모두진술에 대한 살 파넬로 변호인의 비판이 서로 다른 주장으로 담겼습니다. 검찰은 주장을 제시해야 하고 변호인단은 답변할 기회를 가져야 하며, 피해자 측의 이해관계도 보도된 주장에 나타납니다. 재판 절차는 혐의를 법원의 판단처럼 다루지 않으면서 이런 요구를 함께 고려해야 합니다.",
+      "constraints": [
+        {
+          "en": "The prosecution needs room to present its case, while the defense needs a meaningful chance to answer the claims.",
+          "kr": "검찰은 주장을 제시할 기회가 필요하고, 변호인단은 그 주장에 실질적으로 답변할 기회가 필요합니다."
+        },
+        {
+          "en": "The proceedings must make space for competing arguments while the headlines do not settle which claims are proven.",
+          "kr": "재판은 서로 다른 주장을 다뤄야 하지만, 현재 보도만으로 어느 주장이 입증됐는지는 확정되지 않습니다."
+        },
+        {
+          "en": "Giving attention to the prosecution and defense must not erase the victims' interests represented in the coverage.",
+          "kr": "검찰과 변호인단의 주장에 주의를 기울이더라도 보도에 나타난 피해자 측의 이해관계가 지워져서는 안 됩니다."
+        }
+      ],
+      "question_en": "Design a way to weigh the prosecution's presentation, the defense's response and victims' interests without treating allegations as findings. Explain what you would limit or sacrifice, what you would safeguard first, and why.",
+      "question_kr": "혐의를 법원의 판단처럼 다루지 않으면서 검찰의 주장, 변호인단의 답변, 피해자 측의 이해관계를 함께 고려할 방안을 설계하세요. 무엇을 제한하거나 포기하고 무엇을 먼저 지킬지, 그 이유와 함께 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility to explain actions",
+          "meaning_kr": "행동을 설명할 책임",
+          "role_in_dilemma_en": "It asks how the parties' claims and responses will be examined without presenting an allegation as a finding.",
+          "role_in_dilemma_kr": "혐의를 판결처럼 제시하지 않으면서 각 당사자의 주장과 답변을 어떻게 검토할지 보게 합니다."
+        },
+        {
+          "word": "impartiality",
+          "meaning_en": "Fairness without favoring one side",
+          "meaning_kr": "한쪽에 치우치지 않는 공정성",
+          "role_in_dilemma_en": "It focuses attention on how the prosecution's presentation and the defense's opportunity to answer are treated.",
+          "role_in_dilemma_kr": "검찰의 주장과 변호인단의 답변 기회를 어떻게 다루는지가 공정한지 살피게 합니다."
+        },
+        {
+          "word": "representation",
+          "meaning_en": "The act of speaking or acting for others",
+          "meaning_kr": "다른 사람을 대신해 말하거나 행동하는 것",
+          "role_in_dilemma_en": "It points to how victims' interests, mentioned through their lawyer in the coverage, remain visible in the process.",
+          "role_in_dilemma_kr": "보도에서 피해자 측 변호인을 통해 드러난 피해자들의 이해관계를 절차에서 어떻게 보이게 할지 짚어 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use accountability for the duty to explain claims, impartiality for fair treatment of prosecution and defense, and representation for keeping victims' interests visible. These values must be weighed together.",
+          "body_kr": "accountability는 주장을 설명할 책임, impartiality는 검찰과 변호인단을 공정하게 대하는 원칙, representation은 피해자 측의 이해관계를 드러내는 역할을 가리킵니다. 세 가치를 함께 따져야 합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The prosecution's case, the defense's response and victims' interests compete for attention; the current information does not establish which claims are proven. Accountability cracks if a claim is mistaken for a finding or a party cannot answer.",
+          "body_kr": "검찰의 주장, 변호인단의 답변, 피해자 측의 이해관계가 주목을 두고 맞섭니다. 현재 보도는 어떤 주장이 입증됐는지 밝히지 않으므로, 주장을 판단으로 오해하거나 한쪽에 답변 기회가 없으면 accountability가 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the process gives comparable room to prosecution and defense, THEN impartiality may be strengthened, but victims' interests could receive less attention unless they remain visible. IF it foregrounds victims' interests, THEN representation is protected, but the process must still preserve the defense's chance to answer.",
+          "body_kr": "IF 절차에서 검찰과 변호인단에 비슷한 발언 기회를 주면 THEN impartiality를 강화할 수 있지만, 피해자 측의 이해관계를 계속 드러내지 않으면 그 목소리가 약해질 수 있습니다. IF 피해자 측의 이해관계를 앞세우면 THEN representation을 지킬 수 있지만, 변호인단의 답변 기회도 보장해야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of visible, answerable fairness: keep each side's claims distinct from findings, allow a response, and make victims' interests part of the process. Judge the plan by whether accountability, impartiality and representation remain in view together.",
+          "body_kr": "주장과 판단을 구분하고 답변 기회를 보장하며 피해자 측의 이해관계도 절차에 담는, 설명 가능한 공정성을 기준으로 삼으세요. accountability, impartiality, representation을 함께 지킬 수 있는지를 계획의 평가 기준으로 삼으세요."
+        }
+      ]
+    }
+  }
+}

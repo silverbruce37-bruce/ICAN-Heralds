@@ -1,0 +1,215 @@
+{
+  "week": "2026-W49",
+  "food_feature": {
+    "badge_en": "EDITOR'S CHOICE",
+    "badge_kr": "에디터 추천",
+    "name_en": "Manam Comfort Filipino",
+    "name_kr": "마남 컴포트 필리피노",
+    "cuisine_tags": [
+      {
+        "en": "Filipino",
+        "kr": "필리핀 요리"
+      },
+      {
+        "en": "Modern comfort food",
+        "kr": "현대식 컴포트 푸드"
+      }
+    ],
+    "rating": 4.7,
+    "stars": "★★★★★",
+    "lead_en": "At Manam, the table fills up with the kind of Filipino food that invites everyone to reach for one more spoonful. The familiar flavors feel lively rather than fussy, and sharing a classic alongside one of the restaurant’s modern twists makes for a particularly satisfying meal. Come hungry, bring friends, and leave room for rice.",
+    "lead_kr": "마남의 식탁에는 누구나 숟가락을 한 번 더 들게 되는 필리핀 요리가 차려집니다. 익숙한 맛을 세련되게 풀어내지만 지나치게 꾸미지 않아 편안하고, 클래식한 메뉴와 현대적인 변주를 함께 나눠 먹으면 더욱 즐겁습니다. 배를 비우고 친구들과 함께 가서 밥 한 공기 먹을 자리도 남겨두세요.",
+    "quote_en": "“Comfort Filipino” is the restaurant’s own succinct description; this is our tasting note, not a chef quotation.",
+    "quote_kr": "“컴포트 필리피노”는 레스토랑이 내세우는 간결한 표현입니다. 셰프의 인용문이 아닌 에디터의 시식 메모입니다.",
+    "location": "Greenbelt 3, Ayala Center, Makati City, Metro Manila",
+    "price_range": "₱300–800",
+    "hours": "Hours vary by branch; check Manam’s official channels before visiting.",
+    "hours_closed_en": "Check the branch schedule; hours may change on holidays.",
+    "hours_closed_kr": "지점별 운영 시간이 다르며 공휴일에는 변경될 수 있습니다.",
+    "language_en": "English and Filipino; ask staff about other language support.",
+    "language_kr": "영어 및 필리핀어. 다른 언어 지원은 직원에게 문의하세요.",
+    "must_try": [
+      {
+        "en": "House Crispy Sisig",
+        "kr": "하우스 크리스피 시식",
+        "price": "Check current menu"
+      },
+      {
+        "en": "Sinigang na Beef Short Rib and Watermelon",
+        "kr": "수박을 곁들인 소갈비 시니강",
+        "price": "Check current menu"
+      },
+      {
+        "en": "House Crispy Pancit Palabok",
+        "kr": "하우스 크리스피 판싯 팔라복",
+        "price": "Check current menu"
+      }
+    ],
+    "tip_en": "Manam offers different serving sizes at many locations, so ask which size suits your group and confirm current prices with the branch.",
+    "tip_kr": "많은 지점에서 메뉴별로 다양한 양을 고를 수 있습니다. 일행 규모에 맞는 크기를 문의하고 가격은 해당 지점에서 확인하세요.",
+    "hero_image_seed": "food-w2026-W49",
+    "image_query": "Filipino sisig Greenbelt restaurant",
+    "gallery_seeds": [
+      "food-g1-w2026-W49",
+      "food-g2-w2026-W49",
+      "food-g3-w2026-W49"
+    ]
+  },
+  "travel_cards": [
+    {
+      "image_seed": "travel1-w2026-W49",
+      "image_query": "Makati Ayala Triangle Gardens lights",
+      "badge_en": "CITY ESCAPE",
+      "badge_kr": "도심 속 쉼터",
+      "tags": [
+        {
+          "en": "Nature",
+          "kr": "자연"
+        },
+        {
+          "en": "Walking",
+          "kr": "산책"
+        }
+      ],
+      "name_en": "Ayala Triangle Gardens",
+      "name_kr": "아얄라 트라이앵글 가든스",
+      "stars": "★★★★☆",
+      "rating": 4.5,
+      "lead_en": "A pocket of green tucked among Makati’s towers, Ayala Triangle Gardens offers a welcome pause between errands and dinner plans. Shaded paths and open lawns make it an easy place to slow down, especially as the surrounding streets begin to glow after sunset. Seasonal installations and operating details can change, so check local announcements before making a special trip.",
+      "lead_kr": "마카티의 빌딩 숲 사이에 자리한 아얄라 트라이앵글 가든스는 약속과 저녁 식사 사이 잠시 쉬어가기 좋은 녹지입니다. 그늘진 산책로와 탁 트인 잔디밭 덕분에 해가 진 뒤 주변 거리가 빛나기 시작할 때 여유를 즐기기 좋습니다. 계절별 설치물과 운영 정보는 달라질 수 있으니 방문 전 공지를 확인하세요.",
+      "location": "Ayala Avenue, Makati City, Metro Manila",
+      "cost": "Public garden; check current rules and any event charges.",
+      "tip_en": "Evenings are cooler for a walk. Check Ayala Land’s official channels for seasonal displays and access updates.",
+      "tip_kr": "저녁에는 선선하게 산책하기 좋습니다. 계절별 전시와 출입 정보를 아얄라랜드 공식 채널에서 확인하세요."
+    },
+    {
+      "image_seed": "travel2-w2026-W49",
+      "image_query": "Intramuros Manila Spanish colonial walls",
+      "badge_en": "HERITAGE",
+      "badge_kr": "유산 탐방",
+      "tags": [
+        {
+          "en": "Culture",
+          "kr": "문화"
+        },
+        {
+          "en": "Walking",
+          "kr": "도보"
+        }
+      ],
+      "name_en": "Intramuros",
+      "name_kr": "인트라무로스",
+      "stars": "★★★★★",
+      "rating": 4.7,
+      "lead_en": "Inside Intramuros, old stone walls frame quiet lanes, historic churches, and courtyards that hold layers of Manila’s past. Take your time: the pleasure is as much in noticing the details as in reaching a landmark. The district is large and the midday sun can be fierce, so plan a gentle route with water and shade breaks.",
+      "lead_kr": "인트라무로스에서는 오래된 석벽 사이로 고요한 골목과 역사적인 성당, 마닐라의 시간이 쌓인 안뜰이 펼쳐집니다. 명소에 도착하는 것만큼이나 주변의 세세한 풍경을 살피는 재미가 있으니 천천히 걸어보세요. 구역이 넓고 한낮에는 햇볕이 강하므로 물과 그늘에서 쉬는 시간을 포함해 동선을 짜는 것이 좋습니다.",
+      "location": "Intramuros, Manila, Metro Manila",
+      "cost": "Walking the district is generally free; museums and guided activities charge separately.",
+      "tip_en": "Wear comfortable shoes and verify opening hours and ticket arrangements for each site before you go.",
+      "tip_kr": "걷기 편한 신발을 신고, 방문할 시설의 운영 시간과 입장권 정보를 미리 확인하세요."
+    }
+  ],
+  "events": [
+    {
+      "date_badge": "DEC 01",
+      "day_of_week_en": "Tuesday",
+      "day_of_week_kr": "화요일",
+      "image_seed": "event1-w2026-W49",
+      "image_query": "Makati garden evening lights",
+      "title": "Evening Walk at Ayala Triangle Gardens",
+      "desc_en": "Take an unhurried after-work walk through this central Makati garden and enjoy the city shifting into its evening rhythm. Seasonal light displays, if running, are subject to the garden’s current announcements; confirm details before setting out.",
+      "desc_kr": "퇴근 후 마카티 중심부의 정원을 천천히 걸으며 도시가 저녁 분위기로 바뀌는 순간을 즐겨보세요. 계절 조명 행사는 운영 여부가 달라질 수 있으니 출발 전 정원 측 공지를 확인하세요.",
+      "venue_en": "Ayala Triangle Gardens",
+      "venue_kr": "아얄라 트라이앵글 가든스",
+      "address_en": "Ayala Avenue, corner Makati Avenue and Paseo de Roxas, Makati City, Metro Manila",
+      "address_kr": "필리핀 메트로 마닐라 마카티시티, 아얄라 애비뉴와 마카티 애비뉴 및 파세오 데 로하스 교차로",
+      "time_en": "Garden access and any display times: check official Ayala Land announcements.",
+      "time_kr": "정원 출입 및 행사 시간은 아얄라랜드 공식 공지에서 확인하세요.",
+      "price_en": "Garden access is generally free; special events may have separate terms.",
+      "price_kr": "정원 이용은 일반적으로 무료이며 특별 행사는 별도 조건이 적용될 수 있습니다.",
+      "contact": "https://www.ayalaland.com.ph/",
+      "note_en": "Check access updates and seasonal event details before traveling; nearby parking availability varies.",
+      "note_kr": "방문 전 출입 및 계절 행사 정보를 확인하세요. 인근 주차 가능 여부는 상황에 따라 달라집니다."
+    },
+    {
+      "date_badge": "DEC 02",
+      "day_of_week_en": "Wednesday",
+      "day_of_week_kr": "수요일",
+      "image_seed": "event2-w2026-W49",
+      "image_query": "Manila museum art gallery",
+      "title": "Gallery Visit at the National Museum of Fine Arts",
+      "desc_en": "Spend a few hours with Filipino art in the National Museum of Fine Arts, where the galleries offer a thoughtful indoor break from the city. Check the museum’s official visitor advisories for current opening hours, entry requirements, and any gallery closures.",
+      "desc_kr": "필리핀 미술 작품을 만날 수 있는 국립미술관에서 몇 시간을 보내며 도시의 열기에서 잠시 벗어나 보세요. 방문 전 공식 안내를 통해 운영 시간과 입장 요건, 일부 전시실의 휴관 여부를 확인하세요.",
+      "venue_en": "National Museum of Fine Arts",
+      "venue_kr": "국립미술관",
+      "address_en": "Padre Burgos Avenue, Ermita, Manila, Metro Manila",
+      "address_kr": "필리핀 메트로 마닐라 마닐라 에르미타, 파드레 부르고스 애비뉴",
+      "time_en": "Check the museum’s official visitor advisories for current opening hours.",
+      "time_kr": "현재 운영 시간은 미술관 공식 방문 안내에서 확인하세요.",
+      "price_en": "Check the museum’s official admission policy before visiting.",
+      "price_kr": "방문 전 미술관 공식 입장 정책을 확인하세요.",
+      "contact": "https://www.nationalmuseum.gov.ph/",
+      "note_en": "Bring a valid ID if requested and review current rules on bags, photography, and entry.",
+      "note_kr": "요청에 대비해 유효한 신분증을 지참하고 가방, 사진 촬영, 입장 관련 최신 규정을 확인하세요."
+    },
+    {
+      "date_badge": "DEC 03",
+      "day_of_week_en": "Thursday",
+      "day_of_week_kr": "목요일",
+      "image_seed": "event3-w2026-W49",
+      "image_query": "Intramuros Manila bamboo bicycle tour",
+      "title": "Intramuros Guided Walking and Bike Tours",
+      "desc_en": "Explore the Walled City with a local guide, choosing a walking route or asking about a bicycle tour when available. Tour schedules, inclusions, and prices vary, so reserve directly and confirm the meeting point before you arrive.",
+      "desc_kr": "현지 가이드와 함께 성벽 도시를 둘러보세요. 도보 코스를 선택하거나 운영 시 자전거 투어를 문의할 수 있습니다. 일정과 포함 사항, 요금이 달라질 수 있으므로 직접 예약하고 출발 전 만나는 장소를 확인하세요.",
+      "venue_en": "Bambike Ecotours, Intramuros",
+      "venue_kr": "밤바이크 에코투어스, 인트라무로스",
+      "address_en": "Plaza San Luis Complex, Real Street, Intramuros, Manila, Metro Manila",
+      "address_kr": "필리핀 메트로 마닐라 마닐라 인트라무로스, 레알 스트리트, 플라자 산 루이스 컴플렉스",
+      "time_en": "Advance booking required; confirm the tour start time with the operator.",
+      "time_kr": "사전 예약이 필요하며 투어 시작 시간은 운영사에 확인하세요.",
+      "price_en": "Tour fees vary by route; confirm the current rate when booking.",
+      "price_kr": "코스에 따라 요금이 다르므로 예약 시 현재 요금을 확인하세요.",
+      "contact": "https://www.bambike.com/",
+      "note_en": "Wear comfortable shoes, bring water, and confirm the meeting point and weather policy with the operator.",
+      "note_kr": "걷기 편한 신발과 물을 준비하고, 만나는 장소와 우천 시 운영 방침을 운영사에 확인하세요."
+    },
+    {
+      "date_badge": "DEC 04",
+      "day_of_week_en": "Friday",
+      "day_of_week_kr": "금요일",
+      "image_seed": "event4-w2026-W49",
+      "image_query": "Makati live music venue stage",
+      "title": "Friday Live Music in Makati",
+      "desc_en": "Make a night of live music at 12 Monkeys Music Hall, a Makati venue known for concerts and nightlife. The performing artist, door time, and ticket terms depend on the night’s listing, so check the venue’s current announcements and book through its official channels.",
+      "desc_kr": "콘서트와 나이트라이프로 알려진 마카티의 12 Monkeys Music Hall에서 라이브 음악으로 금요일 밤을 보내보세요. 출연자와 입장 시간, 티켓 조건은 당일 일정에 따라 달라지므로 최신 공지를 확인하고 공식 경로로 예약하세요.",
+      "venue_en": "12 Monkeys Music Hall & Pub",
+      "venue_kr": "12 몽키스 뮤직 홀 앤 펍",
+      "address_en": "Century City Mall, Kalayaan Avenue, Poblacion, Makati City, Metro Manila",
+      "address_kr": "필리핀 메트로 마닐라 마카티시티 포블라시온, 칼라얀 애비뉴, 센추리 시티 몰",
+      "time_en": "Check the venue’s current event listing for doors and performance times.",
+      "time_kr": "입장 및 공연 시간은 장소의 최신 행사 안내에서 확인하세요.",
+      "price_en": "Cover charge and ticket price depend on the event; confirm before arrival.",
+      "price_kr": "입장료와 티켓 가격은 행사에 따라 다르므로 방문 전에 확인하세요.",
+      "contact": "https://www.instagram.com/12monkeysph/",
+      "note_en": "Confirm the night’s lineup, age restrictions, and parking options with the venue before traveling.",
+      "note_kr": "방문 전 당일 출연진과 연령 제한, 주차 정보를 장소에 확인하세요."
+    }
+  ],
+  "picks": {
+    "date": "2026.12.01",
+    "title_en": "The Comfort of Passing the Plate",
+    "title_kr": "접시를 건네는 다정함",
+    "body_en": [
+      "At Manam, the best part of ordering is deciding what the table will share. A familiar Filipino favorite beside a playful variation turns dinner into a conversation: Which one should we try next? That small ritual is part of the pleasure.",
+      "Sharing food asks us to pay attention—to what others like, to whether anyone needs another spoonful, and to the stories that surface between bites. A meal does not need to be elaborate to feel generous; it needs room for everyone at the table.",
+      "That is the kind of comfort worth carrying beyond dinner. In a busy city week, make time for a meal that slows you down, pass a plate, and let the conversation take its own route."
+    ],
+    "body_kr": [
+      "마남에서 주문할 때 가장 즐거운 순간은 식탁에 어떤 음식을 함께 올릴지 정하는 일입니다. 익숙한 필리핀 요리 하나에 색다른 메뉴를 곁들이면 저절로 대화가 시작됩니다. “다음엔 뭘 먹어볼까?” 그 작은 의식도 식사의 즐거움입니다.",
+      "음식을 나누는 일은 서로에게 귀 기울이게 합니다. 누가 무엇을 좋아하는지, 밥을 더 필요한 사람이 있는지 살피고, 한입 사이로 오가는 이야기를 듣게 되니까요. 정성스러운 한 끼에 꼭 거창한 요리가 필요한 것은 아닙니다. 식탁에 모두의 자리가 있으면 충분합니다.",
+      "그런 편안함은 저녁 식사가 끝난 뒤에도 이어질 만합니다. 바쁜 도시의 한 주 중 잠시 멈출 시간을 내고, 접시를 건네며 대화가 흘러가는 방향을 따라가 보세요."
+    ],
+    "connect_label_en": "This story connects: ",
+    "connect_label_kr": "이 이야기가 연결하는 것: "
+  }
+}

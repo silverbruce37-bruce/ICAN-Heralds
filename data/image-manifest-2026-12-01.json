@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "date": "2026-12-01",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-01/cover.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "ICC courtroom hearing judges",
+   "prompt": "Subject: ICC courtroom hearing judges. Story context: GMA News says the defense is set to open while the prosecution is expected to present an expert witness. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011253/rodrigo-duterte-in-icc-day-2-defense-opener-prosecution-s-expert-witness/story/",
+   "image_url": "",
+   "bytes": 112695,
+   "width": 1440,
+   "height": 960,
+   "luma": 101.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [15.3s]"
+    }
+   ],
+   "created_at": "2026-12-01T00:21:15Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-01/feat.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "phone checking news reports",
+   "prompt": "Subject: phone checking news reports. Story context: Philstar reports that the Armed Forces of the Philippines has urged vigilance against disinformation from China. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/12/01/2573783/afp-urges-vigilance-vs-disinformation-china",
+   "image_url": "",
+   "bytes": 127045,
+   "width": 1200,
+   "height": 800,
+   "luma": 99.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [16.5s]"
+    }
+   ],
+   "created_at": "2026-12-01T00:21:16Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-01/news1.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "government finance documents",
+   "prompt": "Subject: government finance documents. Story context: Philstar reports that government borrowings reached P328 billion in October. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/12/01/2573790/government-borrowings-swell-p328-billion-october",
+   "image_url": "",
+   "bytes": 69153,
+   "width": 960,
+   "height": 720,
+   "luma": 160.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [13.4s]"
+    }
+   ],
+   "created_at": "2026-12-01T00:21:29Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-01/news2.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "Bonifacio monument Philippines",
+   "prompt": "Subject: Bonifacio monument Philippines. Story context: Philstar reports that Andrés Bonifacio was extolled as a model for Filipinos. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/12/01/2573781/bonifacio-extolled-model-pinoys",
+   "image_url": "",
+   "bytes": 82653,
+   "width": 960,
+   "height": 720,
+   "luma": 132.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [15.5s]"
+    }
+   ],
+   "created_at": "2026-12-01T00:21:32Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-01/news3.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "AI medical test screen",
+   "prompt": "Subject: AI medical test plain displays seen at a distance. Story context: Philstar reports that the Department of Health plans to craft guidelines for using AI in medical tests. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/12/01/2573794/doh-craft-ai-guidelines-medical-tests",
+   "image_url": "",
+   "bytes": 59453,
+   "width": 960,
+   "height": 720,
+   "luma": 122.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [14.4s]"
+    }
+   ],
+   "created_at": "2026-12-01T00:21:43Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-01/news4.jpg",
+   "provider": "openai",
+   "model": "gpt-image-1-mini",
+   "query": "World AIDS Day awareness ribbon",
+   "prompt": "Subject: World AIDS Day awareness ribbon. Story context: Philstar reports that young people were urged to practice safe sex on World AIDS Day. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "",
+   "source_url": "https://www.philstar.com/headlines/2026/12/01/2573800/world-aids-day-practice-safe-sex-youth-told",
+   "image_url": "",
+   "bytes": 75928,
+   "width": 960,
+   "height": 720,
+   "luma": 106.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "ok [13.1s]"
+    }
+   ],
+   "created_at": "2026-12-01T00:21:45Z"
+  }
+ },
+ "generated_at": "2026-12-01T00:21:45Z"
+}
