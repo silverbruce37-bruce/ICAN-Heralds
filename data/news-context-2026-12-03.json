@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T03:30:32.610712+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "2 bettors use birth dates, key life events to win P390M Grand Lotto 6/55 jackpot",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011503/2-bettors-use-birth-dates-key-life-events-to-win-p390m-grand-lotto-6-55-jackpot/story/",
+      "summary": "Two bettors -- from Pangasinan and Iloilo -- split a jackpot of more than P390 million when they predicted the combination of numbers that appeared in the Grand Lotto 6/55 draw on November 21, 2026.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-03T02:25:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T01:58:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "How did ‘online world’ enable Duterte’s drug war? Maria Ressa explains before ICC.",
+      "link": "https://www.rappler.com/philippines/how-online-world-enable-duterte-drug-war-maria-ressa-icc-testimony/",
+      "summary": "'But when he (Duterte) became president, that kind of manufactured consent then was used as a weapon against anyone who challenged the drug war or [former] president Duterte in any way,' says Maria Ressa",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T01:57:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Defense lawyer to Ressa: Mr. Duterte said you're a 'good journalist'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011501/defense-lawyer-to-ressa-mr-duterte-said-you-re-a-good-journalist/story/",
+      "summary": "Former President Rodrigo Duterte\"s defense counsel at the International Criminal Court (ICC) relayed to Nobel laureate and journalist Maria Ressa that the former president described her as “a good journalist” upon learning she would serve a",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-03T01:33:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ressa: Drug war victims dehumanized, portrayed as animals by public",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011500/ressa-drug-war-victims-dehumanized-portrayed-as-animals-by-public/story/",
+      "summary": "On the witness stand, journalist Maria Ressa told the International Criminal Court (ICC) that victims of former President Rodrigo Duterte\"s war on drugs have been, and continue to be, portrayed by the public “like animals,” mirroring how Du",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-03T01:24:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "Negosyong Vietnamese coffee ni Nikko Natividad, gising na gising sa ganda ng kita",
+      "link": "https://www.gmanetwork.com/news/balitambayan/talakayan/1011499/negosyong-vietnamese-coffee-ni-nikko-natividad-gising-na-gising-sa-ganda-ng-kita/story/",
+      "summary": "May touch of Vietnam ang Vietnamese coffee shop ng aktor at content creator na si Nikko Natividad. Ang kanilang negosyo, patok umano ang kita.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-03T01:04:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Babaeng P1,500 ang sahod kada buwan, 1 sa 2 winner ng P390M jackpot sa Grand Lotto 6/55",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1011498/babaeng-p1-500-ang-sahod-kada-buwan-1-sa-2-winner-ng-p390m-jackpot-sa-grand-lotto-6-55/story/",
+      "summary": "Dalawang mananaya--mula sa Pangasinan at Iloilo-- ang naghati sa mahigit P390 milyong jackpot nang mahulaan nila ang lumabas na kombinasyon ng mga numero sa Grand Lotto 6/55 draw noong November 21, 2026. Ang isa sa kanila, community volunte",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-03T00:47:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "RESULTS: November 2026 Speech-Language Pathologists Computer-Based Licensure Examination",
+      "link": "https://www.rappler.com/bulletin-board/examination-results/speech-language-pathologists-computer-based-licensure-november-2026/",
+      "summary": "PRESS RELEASE: 105 out of 120 passed the Speech-Language Pathologists Computer-Based Licensure Examination",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T00:38:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "College student na lalaki, patay matapos barilin ng ama ng kaniyang kaibigan na binisita niya sa bahay",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1011496/college-student-na-lalaki-patay-matapos-barilin-ng-ama-ng-kaniyang-kaibigan-na-binisita-niya-sa-/story/",
+      "summary": "Nauwi sa trahediya ang ginawang pagbisita ng isang 19-anyos na lalaking college student at kaniyang nobya sa bahay ng kanilang kaibigan sa Bauang, La Union. Ang estudyante, binaril sa ulo ng ama ng kanilang kaibigan matapos umanong mapagkam",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-03T00:10:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "Stronger student discipline sought amid rising school violence",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574271/stronger-student-discipline-sought-amid-rising-school-violence",
+      "summary": "The Coordinating Council of Private Educational Associations has called for stronger character formation and discipline among learners amid an alarming rise in school violence, hooliganism and student-on-student bullying in both public and ",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senators frustrated over flipflopping VP defense witness",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574274/senators-frustrated-over-flipflopping-vp-defense-witness",
+      "summary": "Senator judges in the impeachment trial of Vice President Sara Duterte yesterday expressed frustration over the flipflopping of defense witness and former co-owner of Cale88 Foods Corp., after she denied at first that the firm received fund",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Duterte popularity inflated, drug war support genuine’",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574276/duterte-popularity-inflated-drug-war-support-genuine",
+      "summary": "While former president Rodrigo Duterte’s personal popularity was largely inflated, support for the drug war itself was genuine, based on a University of the Philippines Diliman study.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pinoys serving other countries’ militaries to lose citizenship – Palace",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574279/pinoys-serving-other-countries-militaries-lose-citizenship-palace",
+      "summary": "Malacañang has warned Filipino migrant workers that serving foreign military forces could cost them their citizenship as the government continues to verify information about Filipinos allegedly recruited by the Russian military.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Education still the best investment – EDCOM2",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574281/education-still-best-investment-edcom2",
+      "summary": "Education remains the best investment, the Second Congressional Commission on Education said yesterday, amid calls from various groups to sustain the budget for the sector after it received the highest appropriation in 2026.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Slightly lower power bills expected in 2027",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574283/slightly-lower-power-bills-expected-2027",
+      "summary": "Consumers can expect to pay less for power next year as a reduction in the feed-in tariff allowance (FIT-All) approved by regulators is expected to reduce renewable energy charge in monthly electricity bills.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Stable food prices seen despite Yule demand surge",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574285/stable-food-prices-seen-despite-yule-demand-surge",
+      "summary": "Food prices are expected to remain stable through Christmas, with modest increazz ses in selected commodities likely during the days before the holiday, Agriculture Secretary Francisco Tiu Laurel Jr. said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Aqua Splash is Pantone color of 2027",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574286/aqua-splash-pantone-color-2027",
+      "summary": "A blue-green hue that represents the “intersection of technology, nature and emotional well-being” has been selected as the Color of the Year 2027.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace calls tax evader tag vs marcos Jr. ‘libelous’",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574287/palace-calls-tax-evader-tag-vs-marcos-jr-libelous",
+      "summary": "As the deadline for the collection of President Marcos’ family’s P203-billion estate tax lapsed yesterday, Malacañang lashed back at critics accusing him of tax evasion, saying their statement is “libelous” if it has no basis.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Duterte verdict may take years – ICC",
+      "link": "https://www.philstar.com/headlines/2026/12/03/2574291/duterte-verdict-may-take-years-icc",
+      "summary": "Filipinos may have to wait years before a verdict could be reached in the ongoing trial of former president Rodrigo Duterte for crimes against humanity before the International Criminal Court.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-03T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte impeachment trial Day 47: Cale88's financial controversies highlighted",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011495/sara-duterte-impeachment-trial-day-47-cale88-s-financial-controversies-highlighted/story/",
+      "summary": "Day 47 of the impeachment trial of Vice President Sara Duterte started with senator-judges Raffy and Erwin Tulfo questioning whether Cale88 Foods Corporation indeed exported unsweetened banana chips.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-02T23:54:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "OFW at masipag niyang misis, naipatayo ang kanilang dream house dahil sa kanilang kasipagan",
+      "link": "https://www.gmanetwork.com/news/balitambayan/talakayan/1011492/ofw-at-nasipag-niyang-misis-naipatayo-ang-kanilang-dream-house-dahil-sa-kanilang-kasipagan/story/",
+      "summary": "Ipinakita ng isang misis na online seller at mister niyang overseas Filipino worker sa New Zealand, na kayang matupad ang pangarap kapag nagsikap. Ang kanilang dream house, naipatayo na nila sa Balayan Batangas.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-02T23:29:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOE, ERC warn expanded electricity subsidy for poor could burden consumers",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011491/doe-erc-warn-expanded-electricity-subsidy-for-poor-could-burden-consumers/story/",
+      "summary": "A House of Representatives panel discussed three bills that aim to extend the lifeline rate discounts to households with at least one member earning the minimum wage.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-02T23:26:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "PH media targeted with 50K posts, 1.8M comments in Duterte drug war, says Ressa",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011490/ph-media-targeted-with-50k-posts-1-8m-comments-in-duterte-drug-war-says-ressa/story/",
+      "summary": "Nobel Peace Prize laureate and journalist Maria Ressa testified before the International Criminal Court (ICC) on how Philippine media workers faced coordinated online attacks during former President Rodrigo Duterte\"s war on drugs, citing da",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-02T23:02:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "UP-Manila grad tops November 2026 Speech-language pathologists computer-based licensure exam",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011488/up-manila-grad-tops-november-2026-speech-language-pathologists-computer-based-licensure-exam/story/",
+      "summary": "A graduate of the University of the Philippines (UP)-Manila has been named the topnotcher in the November Speech-Language Pathologists Computer-Based Licensure Examination, according to the Professional Regulation Commission (PRC)",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T22:55:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "La Salle ousts UST to forge Final Four clash with UP; FEU gets leg up on NU",
+      "link": "https://www.rappler.com/sports/uaap/results-la-salle-ust-feu-nu-final-four-playoffs-december-2-2026/",
+      "summary": "Defending UAAP men’s basketball champion La Salle lives to fight into the Final Four with a knockout blow to valiant UST for the fourth seed, while FEU staves off NU to clinch the No. 2 spot",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-02T22:26:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Wednesday, Dec 2, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011487/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-wednesday-dec-2-2026/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Wednesday, December 2, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T22:23:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lacson, Zubiri question Cale88's huge money amid bankruptcy issues",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011486/lacson-zubiri-question-cale88-s-huge-money-amid-bankruptcy-issues/story/",
+      "summary": "Senator-judges Panfilo Lacson and Miguel Zubiri questioned on Wednesday about the hundreds of millions of pesos received by banana chip maker Cale88 Foods Corporation while the firm is supposedly going bankrupt.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T22:07:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "Maria Ressa: ‘Nanlaban’ was a script for killing | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-2-2026/",
+      "summary": "Today’s headlines: Maria Ressa, Sara Duterte, Dong Abay",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-02T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senator-judges clash over inconsistent testimony in Sara impeachment trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011477/senator-judges-clash-over-inconsistent-testimony-in-sara-impeachment-trial/story/",
+      "summary": "Senator-judges Pia Cayetano and Erwin Tulfo traded barbs on Wednesday over the inconsistent testimony of a witness as the Senate impeachment court continues its discussion on the alleged unexplained wealth of Vice President Sara Duterte and",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T20:53:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cale88’s ex-owner flip-flops on firm’s foreign inflows, frustrating senator-judges",
+      "link": "https://www.rappler.com/philippines/lourdes-lebosada-flip-flops-cale88-foreign-inflows-frustrating-senator-judges/",
+      "summary": "Lourdes Tingson-Lebosada, dentist of Vice President Sara Duterte, acknowledges that remittances from a number of countries may have entered the company's bank accounts, minutes after saying the opposite",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-02T20:07:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-02T19:53:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "ASEAN eyes cleaner, integrated transport systems in 62nd officials' meeting discussions",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011475/asean-eyes-cleaner-integrated-transport-systems-in-62nd-officials-meeting-discussions/story/",
+      "summary": "The Association of Southeast Asian Nations (ASEAN) is planning to have a cleaner and more integrated transport system in the region, as it held the 62nd ASEAN Senior Transport Officials Meeting (STOM) on Wednesday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T19:48:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos bids farewell to Canadian envoy David Bruce Hartman",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011470/marcos-bids-farewell-to-canadian-envoy-david-bruce-hartman/story/",
+      "summary": "President Ferdinand Marcos Jr. received the farewell call from Canada's Ambassador David Bruce Hartman on Wednesday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T19:22:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Why Maria Ressa is — and should be — the first witness in Duterte’s ICC trial",
+      "link": "https://www.rappler.com/voices/thought-leaders/maria-ressa-first-witness-rodrigo-duterte-icc-trial-reason-relevance/",
+      "summary": "Maria Ressa's ICC testimony wasn't irrelevant fluff; it established the crucial legal foundation of systemic state violence necessary to prosecute crimes against humanity",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-02T19:18:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Transcript of Duterte telling ICC judge he was ‘kidnapped’ is fake",
+      "link": "https://www.rappler.com/newsbreak/fact-check/fake-conversation-rodrigo-duterte-icc-judge-december-2026/",
+      "summary": "No such conversation can be found in transcripts and livestreams of Duterte’s trial and pre-trial",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-02T19:17:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "LOOK: Marcos bids farewell to outgoing Thai ambassador",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011469/look-marcos-bids-farewell-to-outgoing-thai-ambassador/story/",
+      "summary": "President Ferdinand Marcos Jr. on Wednesday bid farewell to Thailand Ambassador Makawadee Sumitmor, who is concluding her tour of duty in the Philippines.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T19:06:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "Defense witness cites SEC filing error in Cale88 employee count",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011467/defense-witness-cites-sec-filing-error-in-cale88-employee-count/story/",
+      "summary": "A former co-owner of Cale88 Foods Corp. on Wednesday acknowledged an error in the company's online filing with the Securities and Exchange Commission (SEC), which resulted in an underreporting of its employee count.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T18:46:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte supporters, critics clash over Maria Ressa's ICC testimony",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011465/rodrigo-duterte-supporters-critics-clash-over-maria-ressa-s-icc-testimony/story/",
+      "summary": "Reactions remained sharply divided among Filipinos attending the International Criminal Court (ICC) proceedings in The Hague after journalist Maria Ressa testified as the prosecution\"s first expert witness.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-02T18:30:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "Why the Philippine economy is falling behind its Asian neighbors",
+      "link": "https://www.rappler.com/business/why-philippine-economic-growth-lags-asian-neighbors/",
+      "summary": "Weighed down by costly oil imports and corruption woes, the Philippines may not grow as fast as its regional peers again until 2028, according to the World Bank",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-02T18:16:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "WB slashes 2026 PH growth forecast to 2.5%",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTEtWkp5OXNqVlZibVh2NWllXzBqRnRMYzBWX19PS0QzcXRIWTROanluNFpib1Z1VWQydXhhdnU3d1VVU0M1TWp2SE9yMkNnOGpaZEhTcjhwSE01SE1oTjB4SzFnMHV6alJkdXpmMTZzV2hCM1FVV29yZ2VtMDdXLTZqSDNXTHlVd2fSAYoBQVVfeXFMTk0xLVpKeTlzalZWYm1YdjVpZV8wakZ0TGMwVl9fT0tEM3F0SFk0Tmp5bjRaYm9WdVVkMnV4YXZ1N3dVVVNDNU1qdkhPcjJDZzhqWmRIU3I4cEhNNUhNaE4weEsxZzB1empSZHV6ZjE2c1doQjNRVVdvcmdlbTA3Vy02akgzV0x5VXdn?oc=5",
+      "summary": "WB slashes 2026 PH growth forecast to 2.5% Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-02T18:36:19+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippine dairy imports up 4%",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wOG9KbEdRVTVjVm1QMjZYUlBJNGd2eHdCdVFMcW50Qm1qWnFwcWVYRFhsZEV6Njg2SzFuNnNvM3JHaWhpWUxIeWxsWlFqSl9KeU91Sl9iZVpwRkI3VXhsUWdTQUktOVZKenFNaXBtOU10bWVZ0gF6QVVfeXFMUGs4SndPUzFRVTdBN2VnRGlaUW1OWWhhenlGaUdwUGFvcjdtc1NVSkxuRnlmSTJpZmt1eGJTMjliZjB5MXY4SzNmaktXeHdHTlVPMkdNZ2hnQkVHRk4wVDlzOXI0c3o3RC0wZ21yUzhIdkhMa0pxZmVQcWc?oc=5",
+      "summary": "Philippine dairy imports up 4% Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-02T18:22:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "PPP project pipeline hits P6.8T",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04eDE4Y0JRanBqcHJiNDZDMGVJQktydTN6bUNEUmg0RS1CazlsbVA5WFJjVmMzT1hNS20zNTQ2ZThON092dk9tVlgzMnVhU0NIWEJkeUs0cTJLWWpzaDBqWThwUEZ2b2NrdlVXV081N3NaaWswbFlR0gF8QVVfeXFMUElHOGNYLTFwbWVrNGNWZ0R3ekJDRjY5ci1PZjZ6QmJiQ2ZVN20wRERKbUs3bmFVVFRLVzdwTDFQUzgwNUlXODhtblFETUF6dHhvcG5GdjQtV0hNVURJSTg5REZ2WGF6eXRJQmFwOV81ZTh5c0VaUlpicXZYTg?oc=5",
+      "summary": "PPP project pipeline hits P6.8T Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-02T18:20:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Raindrops on roses, other bed-weather recollections",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObkduRGxnVlV3M0RzeXIwOEk0X3A1NEhzNmVVaFNXNHAtSkhZVFI0UFVUcUxFanRUYlBPdVQ2N21naTQ4N3Zvb21KRUJISHl6VGtSQ25vYVE1eHZGX1c1S1FObDhidUtkT0xsMDgxZW9EN3NpZEhsVFJnUXlabVk5azJad3lxc3dicTdvbA?oc=5",
+      "summary": "Raindrops on roses, other bed-weather recollections Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-02T18:06:21+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippines, India hold defense talks",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZVZaeUtydjlYbWFnOF9VdHFoQnc1Y3l2Qk9sdmVWNmUycVNXRXREbURHVjYxSzlHV0pIRTFOLVdhV2JUNzZDck93VC1qSzZJLUJ3QkN6dGpHdk9uRnRBeXQ5aEd3OWdtajVnOVZ5QW9aQy1MSXNfd1dBM0JvMTFhRF9iOTZKeURSMHlsa1pmS1DSAZcBQVVfeXFMTmotc0RoVVEtQXVmcjVGaGNwRFk5ZWdNYWM3WXdsWkxOV2pqaHVHalNac1JSbHJKaTFCOTNGSWkzemItem8ta3ViVWUzb1VKT05JMVZxOGRja3BUbG9qdml0RURPTWtUOFhMdW1TVlRiMTRPUzRNS1dYZkdzUXcxSVpDVlZQMGlKSzJ3QjlpcVpjb0pOQWM1NA?oc=5",
+      "summary": "Philippines, India hold defense talks Philstar.com",
+      "source": "Philstar.com",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-02T16:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "More Christmas, Less Commute: Where to celebrate near the Metro",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZllXUk5aSkNkMEZFeTJxRHNQb1VVVEw5WDcxNTdLemZsdTFyMEtyZWIxYlhMNXU4TG91QWpmWXVjcXNFbzB6R18wWl8tMjdGTVRQTmZxRFNJSERvNUh3c3RlWWRHbmNGVENNSHZidXlGS2Y4Nzg1Nm5jUGxGd2lITy1hVUZzVEVvcERhUDJmaTh1bTdxS094MUlrUlpTUFBGOEdsTjRn?oc=5",
+      "summary": "More Christmas, Less Commute: Where to celebrate near the Metro BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-02T11:01:32+00:00",
+      "cite": false
+    }
+  ]
+}

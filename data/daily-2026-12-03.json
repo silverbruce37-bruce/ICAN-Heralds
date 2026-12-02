@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-03",
+  "header_date_line": "THURSDAY, DECEMBER 3, 2026 | PHILIPPINES | VOL. 215",
+  "dashboard": {
+    "php_krw_rate": "20.77",
+    "weather_en": "23°C Mainly Clear",
+    "weather_kr": "23°C 대체로 맑음",
+    "date": "2026.12.03",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:1",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 31° / Low 23°",
+    "weather_range_kr": "최고 31° / 최저 23°",
+    "weather_pop": 65,
+    "date_iso": "2026-12-03",
+    "updated_at_pht": "2026-12-03 03:31 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Ressa Testifies on the Online World and Duterte’s Drug War",
+    "headline_kr": "레사, 두테르테 마약 단속과 온라인 세계의 역할 증언",
+    "subtitle_en": "At Rodrigo Duterte’s ICC trial, Maria Ressa explained how the online world enabled the drug war. Her testimony also described how victims were dehumanized in public.",
+    "subtitle_kr": "로드리고 두테르테 전 대통령의 ICC 재판에서 마리아 레사는 온라인 세계가 마약 단속을 가능하게 한 방식에 대해 설명했습니다. 레사는 희생자들이 대중 앞에서 비인간적으로 묘사됐다고도 증언했습니다.",
+    "body_en": [
+      "Maria Ressa testified before the International Criminal Court about how the online world enabled Rodrigo Duterte’s drug war, according to Rappler. The testimony puts the role of online spaces in the context of the trial, without itself settling the court’s questions.",
+      "Ressa also said drug war victims were dehumanized and portrayed as animals by the public, GMA News reported. Her testimony raises the question of how public language and online activity can shape the way people see those affected by violence.",
+      "A defense lawyer told Ressa that Duterte had called her a “good journalist,” GMA News reported. For Korean residents following news from the Philippines, the proceedings are a reminder to distinguish testimony and arguments in court from a verdict: the ICC has said a verdict may take years. The word of the day is “testimony”—a statement given as evidence."
+    ],
+    "body_kr": [
+      "라플러에 따르면 마리아 레사는 국제형사재판소(ICC)에서 온라인 세계가 로드리고 두테르테 전 대통령의 마약 단속을 가능하게 한 방식에 관해 증언했습니다. 이번 증언은 재판에서 온라인 공간의 역할을 다루지만, 그 자체로 법원이 판단할 쟁점을 확정하는 것은 아닙니다.",
+      "GMA 뉴스는 레사가 마약 단속 희생자들이 대중 앞에서 비인간적으로 묘사되고 동물처럼 그려졌다고 말했다고 보도했습니다. 이 증언은 대중의 언어와 온라인 활동이 폭력 피해자를 바라보는 시각에 어떤 영향을 줄 수 있는지 생각하게 합니다.",
+      "GMA 뉴스에 따르면 변호인은 레사에게 두테르테가 자신을 ‘좋은 기자’라고 말했다고 전했습니다. 필리핀 뉴스를 지켜보는 한국인 주민들은 법정에서 나온 증언과 주장을 판결과 구분해 살펴볼 필요가 있습니다. ICC는 판결까지 수년이 걸릴 수 있다고 밝혔습니다. 오늘의 단어 ‘testimony’는 증거로 제시되는 진술을 뜻합니다."
+    ],
+    "source_name": "Rappler",
+    "source_url": "https://www.rappler.com/philippines/how-online-world-enable-duterte-drug-war-maria-ressa-icc-testimony/",
+    "image_seed": "cover-2026-12-03",
+    "image_query": "journalist testifying international court",
+    "image_caption": "Photo: An illustrative courtroom scene representing Maria Ressa’s ICC testimony (AI-generated, December 3, 2026).",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Ressa Says Drug War Victims Were Dehumanized in Public",
+    "headline_kr": "레사, 마약 단속 희생자들이 대중 앞에서 비인간적으로 묘사됐다고 증언",
+    "lead_en": "Maria Ressa told the ICC that drug war victims were dehumanized and portrayed as animals by the public, GMA News reported. Her testimony is part of the ongoing trial of Rodrigo Duterte.",
+    "lead_kr": "GMA 뉴스에 따르면 마리아 레사는 마약 단속 희생자들이 대중 앞에서 비인간적으로 묘사되고 동물처럼 그려졌다고 ICC에서 증언했습니다. 이 증언은 로드리고 두테르테 전 대통령의 진행 중인 재판에서 나왔습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011500/ressa-drug-war-victims-dehumanized-portrayed-as-animals-by-public/story/",
+    "image_seed": "feat-2026-12-03",
+    "image_query": "court testimony journalist notes",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Slightly Lower Power Bills Expected in 2027",
+      "headline_kr": "2027년 전기요금 소폭 인하 전망",
+      "summary_en": "Philstar reports that power bills are expected to be slightly lower in 2027. Korean households in the Philippines can watch for further details as the year approaches.",
+      "summary_kr": "필스타는 2027년 전기요금이 소폭 낮아질 것으로 전망된다고 보도했습니다. 필리핀에 거주하는 한국인 가정은 구체적인 내용이 나오는지 살펴볼 수 있습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/03/2574283/slightly-lower-power-bills-expected-2027",
+      "image_seed": "news1-2026-12-03",
+      "image_query": "electric meter household lights",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Aqua Splash Named Pantone Color of 2027",
+      "headline_kr": "아쿠아 스플래시, 2027년 팬톤 올해의 색으로 선정",
+      "summary_en": "Philstar reports that Aqua Splash is Pantone’s color of 2027. The announcement offers a small design and lifestyle note for readers following color trends.",
+      "summary_kr": "필스타는 아쿠아 스플래시가 팬톤의 2027년 올해의 색으로 선정됐다고 보도했습니다. 색상 트렌드에 관심 있는 독자들이 참고할 만한 디자인·라이프스타일 소식입니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/03/2574286/aqua-splash-pantone-color-2027",
+      "image_seed": "news2-2026-12-03",
+      "image_query": "aqua blue paint palette",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "ASEAN Officials Discuss Cleaner, Integrated Transport",
+      "headline_kr": "아세안 관계자들, 친환경·통합 교통 체계 논의",
+      "summary_en": "GMA News reports that ASEAN officials discussed cleaner and more integrated transport systems at their 62nd officials’ meeting. The headline signals a regional focus on transport coordination.",
+      "summary_kr": "GMA 뉴스에 따르면 아세안 관계자들은 제62차 관계자 회의에서 더 친환경적이고 통합된 교통 체계를 논의했습니다. 역내 교통 협력이 의제로 다뤄졌습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011475/asean-eyes-cleaner-integrated-transport-systems-in-62nd-officials-meeting-discussions/story/",
+      "image_seed": "news3-2026-12-03",
+      "image_query": "ASEAN transport officials meeting",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Philstar Calls for Stronger Student Discipline Amid School Violence",
+      "headline_kr": "학교 폭력 증가 속 학생 생활지도 강화 요구",
+      "summary_en": "Philstar reports calls for stronger student discipline amid rising school violence. The headline points to a safety concern for families and schools.",
+      "summary_kr": "필스타는 학교 폭력이 늘어나는 가운데 학생 생활지도를 강화해야 한다는 요구가 나왔다고 보도했습니다. 가정과 학교가 함께 살펴야 할 안전 문제입니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/03/2574271/stronger-student-discipline-sought-amid-rising-school-violence",
+      "image_seed": "news4-2026-12-03",
+      "image_query": "school hallway safety",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Testimony",
+    "pronunciation": "ˈtes-tə-mō-nē",
+    "type": "noun",
+    "definition_en": "A formal statement given as evidence, especially in a court.",
+    "definition_kr": "특히 법정에서 증거로 제시하는 공식 진술.",
+    "example_en": "Ressa’s testimony addressed the role of the online world.",
+    "example_kr": "레사의 증언은 온라인 세계의 역할을 다뤘다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A court needs people to give statements that can be heard and examined. Testimony is one way to put a person’s account before the court.",
+      "rule_kr": "01단계 — 법원은 사람들의 진술을 듣고 살펴볼 수 있어야 합니다. 증언은 한 사람의 이야기를 법정에 제시하는 방법입니다.",
+      "reality_en": "Step 02 — Examined testimony can help people judge what happened. In real life, that means listening carefully and checking a statement against other evidence.",
+      "reality_kr": "02단계 — 살펴본 증언은 사람들이 무슨 일이 있었는지 판단하는 데 도움을 줍니다. 실제로는 주의 깊게 듣고 다른 증거와 대조해야 합니다.",
+      "sandcastle_en": "Step 03 — If people treat a statement as proven just because it was spoken, the rule cracks. A confident voice is not the same as a checked fact.",
+      "sandcastle_kr": "03단계 — 말로 나왔다는 이유만으로 진술을 사실로 확정하면 이 원칙은 무너집니다. 자신감 있는 말투가 확인된 사실과 같은 것은 아닙니다.",
+      "new_axis_en": "Step 04 — Ressa’s testimony at the ICC makes careful checking especially important: separate what a witness says from what a court has decided.",
+      "new_axis_kr": "04단계 — ICC에서 나온 레사의 증언을 볼 때는 특히 꼼꼼한 확인이 중요합니다. 증인이 한 말과 법원이 내린 판단을 구분하세요.",
+      "kid_prompt_en": "After reading about Ressa’s testimony, write one sentence about what a careful listener should check first—what would you check?",
+      "kid_prompt_kr": "레사의 증언 기사를 읽고 신중한 청자가 먼저 확인할 점을 한 문장으로 써 보세요. 여러분은 무엇을 확인하겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that testimony should be checked against other evidence before people accept it? Use Ressa’s ICC testimony to explain your view.",
+    "det_question_kr": "사람들이 증언을 받아들이기 전에 다른 증거와 대조해 확인해야 한다는 주장에 동의하나요, 반대하나요? 레사의 ICC 증언을 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use the article as an example. 4. End with a clear conclusion.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 기사 내용을 예로 듭니다. 4. 분명한 결론으로 마무리합니다.",
+    "det_link_en": "Use the cover story’s distinction between Ressa’s testimony and the ICC’s eventual judgment as your evidence.",
+    "det_link_kr": "커버 스토리에서 레사의 증언과 ICC의 최종 판단을 구분한 부분을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we know when a witness’s account is reliable evidence rather than only one person’s perspective?",
+    "tok_question_kr": "증인의 진술이 한 사람의 관점에 그치지 않고 신뢰할 만한 증거인지 우리는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · History",
+    "aok_kr": "인간과학 · 역사",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A careful reader can distinguish a witness’s account from a court’s finding, and can seek corroboration before treating an account as established.",
+    "claim_kr": "신중한 독자는 증인의 진술과 법원의 판단을 구분하고, 진술을 확정된 사실로 받아들이기 전에 뒷받침하는 근거를 찾을 수 있습니다.",
+    "counterclaim_en": "In a trial, testimony may be important evidence even when it cannot be independently confirmed at once; demanding immediate corroboration could understate its value.",
+    "counterclaim_kr": "재판에서 증언은 즉시 독립적으로 확인되지 않더라도 중요한 증거일 수 있습니다. 즉각적인 교차 확인만을 요구하면 증언의 가치를 과소평가할 수 있습니다.",
+    "teded_keyword": "Witness testimony",
+    "teded_why_en": "Look for a lesson explaining how witnesses provide evidence and how listeners can assess the reliability of an account.",
+    "teded_why_kr": "증인이 어떻게 증거를 제시하는지, 진술의 신뢰성을 어떻게 평가할 수 있는지 설명하는 내용을 찾아보세요.",
+    "think_task_en": "Separate the cover story into what Ressa testified, what the defense lawyer said, and what the court has decided; identify which category each statement belongs to.",
+    "think_task_kr": "커버 스토리의 내용을 레사의 증언, 변호인의 발언, 법원의 판단으로 나누고 각 내용이 어디에 해당하는지 표시하세요.",
+    "dig_deeper_en": "Find a primary source from the ICC about the proceedings, then compare its account of the testimony with the news report; note what each source establishes and what it leaves open.",
+    "dig_deeper_kr": "ICC의 재판 관련 1차 자료를 찾아 보도 내용과 증언에 대한 설명을 비교하세요. 각 자료가 확인해 주는 내용과 아직 판단을 유보하는 내용을 적어 보세요.",
+    "essay_task_en": "Write about 150 words on when testimony becomes persuasive knowledge. Use Human Sciences and History as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Refer to Ressa’s testimony while distinguishing a witness’s account from a court’s conclusion.",
+    "essay_task_kr": "증언이 언제 설득력 있는 지식이 되는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 역사를, 인식 방법으로 언어와 이성을 다루세요. 레사의 증언을 언급하되 증인의 진술과 법원의 결론을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "At the ICC trial, Maria Ressa has testified about how the online world enabled Duterte’s drug war and how victims were dehumanized in public. The court needs to examine testimony as part of its proceedings, while Ressa needs to explain her account and the defense has an opportunity to question it. Readers and the public need clear information about what was said, but must not mistake testimony for a verdict. The court’s work, the parties’ chance to present and examine accounts, and the public’s desire for an immediate conclusion cannot all be satisfied in the same way or at the same time.",
+      "scenario_kr": "ICC 재판에서 마리아 레사는 온라인 세계가 두테르테 전 대통령의 마약 단속을 가능하게 한 방식과 희생자들이 대중 앞에서 비인간적으로 묘사된 일을 증언했습니다. 법원은 재판 과정에서 증언을 살펴야 하고, 레사는 자신의 설명을 제시해야 하며, 변호인 측은 그 진술을 질문할 기회를 가집니다. 독자와 대중은 무슨 말이 나왔는지 명확히 알고 싶지만, 증언을 판결로 오해해서는 안 됩니다. 법원의 심리, 당사자들이 진술을 제시하고 검토받을 기회, 대중의 빠른 결론에 대한 바람은 모두 같은 방식으로 동시에 충족될 수 없습니다.",
+      "constraints": [
+        {
+          "en": "The court needs to examine testimony, while the parties need a fair chance to present and question accounts.",
+          "kr": "법원은 증언을 심리해야 하지만, 당사자들에게는 각자의 진술을 제시하고 질문받을 공정한 기회가 필요합니다."
+        },
+        {
+          "en": "The ICC has said a verdict may take years, limiting how quickly the public can receive a final answer.",
+          "kr": "ICC는 판결까지 수년이 걸릴 수 있다고 밝혔으며, 대중이 최종 답을 빠르게 얻기는 어렵습니다."
+        },
+        {
+          "en": "If reporting presents testimony as a final finding, readers may lose the distinction between a witness’s account and the court’s decision.",
+          "kr": "보도가 증언을 최종 판단처럼 전하면 독자들은 증인의 진술과 법원의 결정을 구분하지 못할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a reporting and review plan that helps the public understand Ressa’s testimony while protecting the court’s ability to examine it fairly. Explain the trade-offs, what you would sacrifice for speed or simplicity, and what you would safeguard first.",
+      "question_kr": "대중이 레사의 증언을 이해하도록 돕되 법원이 이를 공정하게 심리할 수 있도록 보도·검토 계획을 설계하세요. 선택에 따른 손익을 설명하고, 속도나 단순성을 위해 무엇을 포기하며 무엇을 먼저 지킬지 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Testimony",
+          "meaning_en": "Statement given as evidence",
+          "meaning_kr": "증거로 제시하는 진술",
+          "role_in_dilemma_en": "Testimony names the account the court must examine without treating it as a verdict.",
+          "role_in_dilemma_kr": "‘Testimony’는 법원이 살펴야 하지만 판결로 간주해서는 안 되는 진술을 가리킵니다."
+        },
+        {
+          "word": "Impartiality",
+          "meaning_en": "Fairness without favoring either side",
+          "meaning_kr": "어느 한쪽에 치우치지 않는 공정성",
+          "role_in_dilemma_en": "Impartiality focuses attention on the court’s need to examine accounts while giving the parties a chance to present and question them.",
+          "role_in_dilemma_kr": "‘Impartiality’는 당사자에게 진술을 제시하고 질문할 기회를 주면서 이를 심리해야 하는 법원의 과제를 보여 줍니다."
+        },
+        {
+          "word": "Verification",
+          "meaning_en": "The act of checking that something is true",
+          "meaning_kr": "무엇이 사실인지 확인하는 일",
+          "role_in_dilemma_en": "Verification highlights the reporting task of separating what was testified from what the court has concluded.",
+          "role_in_dilemma_kr": "‘Verification’은 보도에서 실제 증언 내용과 법원의 결론을 구분해 확인하는 일을 짚어 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Testimony is the account to examine; impartiality is the fair process for examining it; verification is the check that stops reporting from turning testimony into a verdict.",
+          "body_kr": "Testimony는 살펴볼 진술이고, impartiality는 그 진술을 공정하게 심리하는 원칙이며, verification은 보도가 증언을 판결로 바꾸지 않도록 확인하는 과정입니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The court, Ressa, the defense, and the public have different needs: careful examination, a chance to explain, a chance to question, and clear information. The current understanding cracks if a report treats testimony as a final finding, while the ICC says a verdict may take years.",
+          "body_kr": "법원과 레사, 변호인 측, 대중은 각각 신중한 심리, 설명할 기회, 질문할 기회, 명확한 정보를 원합니다. 보도가 증언을 최종 판단처럼 다루면 이해의 기반이 무너질 수 있고, ICC는 판결까지 수년이 걸릴 수 있다고 밝혔습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF reports prioritize speed, THEN the public gets updates sooner, but verification may suffer and testimony may be mistaken for a finding. IF reports wait for fuller verification, THEN impartiality is easier to protect, but readers wait longer for clear summaries.",
+          "body_kr": "IF 보도가 속도를 우선한다면 THEN 대중은 더 빨리 소식을 접하지만 검증이 약해져 증언을 판단으로 오해할 수 있습니다. IF 보도가 충분한 확인을 기다린다면 THEN impartiality를 지키기 쉽지만 독자는 명확한 요약을 더 오래 기다립니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose the balance of timely reporting and visible verification, not speed alone. Protect the distinction between testimony and a court finding first, and explain what remains undecided.",
+          "body_kr": "속도만이 아니라 신속한 보도와 분명한 검증 사이의 균형을 선택하세요. 증언과 법원의 판단을 구분하는 일을 먼저 지키고, 아직 결정되지 않은 내용도 밝혀야 합니다."
+        }
+      ]
+    }
+  }
+}

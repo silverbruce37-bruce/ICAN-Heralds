@@ -1,0 +1,177 @@
+{
+ "version": 1,
+ "date": "2026-12-03",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-03/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "journalist testifying international court",
+   "prompt": "Subject: journalist testifying international court. Story context: At Rodrigo a government official’s ICC trial, Maria Ressa explained how the online world enabled the drug war. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/philippines/how-online-world-enable-duterte-drug-war-maria-ressa-icc-testimony/",
+   "image_url": "https://www.rappler.com/tachyon/2026/12/maria-ressa-duterte-icc-trial-december-2-2026-004-scaled.jpg",
+   "bytes": 108081,
+   "width": 1440,
+   "height": 960,
+   "luma": 129.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.4s]"
+    }
+   ],
+   "created_at": "2026-12-02T19:32:40Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-03/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "court testimony journalist notes",
+   "prompt": "Subject: court testimony journalist notes. Story context: Maria Ressa told the ICC that drug war victims were dehumanized and portrayed as animals by the public, GMA News reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011500/ressa-drug-war-victims-dehumanized-portrayed-as-animals-by-public/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/ressa_screesmshot_day_2_icc__2026_12_02_00_29_46.jpg",
+   "bytes": 41361,
+   "width": 1200,
+   "height": 800,
+   "luma": 89.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.9s]"
+    }
+   ],
+   "created_at": "2026-12-02T19:32:40Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-03/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "electric meter household lights",
+   "prompt": "Subject: electric meter household lights. Story context: Philstar reports that power bills are expected to be slightly lower in 2027. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Ramon FVelasquez",
+   "source_url": "https://www.philstar.com/headlines/2026/12/03/2574283/slightly-lower-power-bills-expected-2027",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/MMTCIjf8206_07.JPG",
+   "bytes": 79287,
+   "width": 960,
+   "height": 720,
+   "luma": 126.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.4s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.2s]"
+    }
+   ],
+   "created_at": "2026-12-02T19:32:44Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-03/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "aqua blue paint palette",
+   "prompt": "Subject: aqua blue paint palette. Story context: Philstar reports that Aqua Splash is Pantone’s color of 2027. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/03/2574286/aqua-splash-pantone-color-2027",
+   "image_url": "https://media.philstar.com/photos/2026/12/02/panotne_2026-12-02_23-12-51.jpg",
+   "bytes": 110017,
+   "width": 960,
+   "height": 720,
+   "luma": 178.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-02T19:32:41Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-03/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "ASEAN transport officials meeting",
+   "prompt": "Subject: ASEAN transport officials meeting. Story context: GMA News reports that ASEAN officials discussed cleaner and more integrated transport systems at their 62nd officials’ meeting. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011475/asean-eyes-cleaner-integrated-transport-systems-in-62nd-officials-meeting-discussions/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2024/12/AFP__20230922__33VP4EV__v7__HighRes__IndonesiaAseanMilitaryExercise_2024_12_01_00_04_20.jpg",
+   "bytes": 96952,
+   "width": 960,
+   "height": 720,
+   "luma": 157.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.5s]"
+    }
+   ],
+   "created_at": "2026-12-02T19:32:43Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-03/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "school hallway safety",
+   "prompt": "Subject: school hallway safety. Story context: Philstar reports calls for stronger student discipline amid rising school violence. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/03/2574271/stronger-student-discipline-sought-amid-rising-school-violence",
+   "image_url": "https://media.philstar.com/photos/2026/12/02/vi_2026-12-02_22-49-17.jpg",
+   "bytes": 72678,
+   "width": 960,
+   "height": 720,
+   "luma": 77.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-02T19:32:44Z"
+  }
+ },
+ "generated_at": "2026-12-02T19:32:44Z"
+}
