@@ -1,0 +1,503 @@
+{
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is Noche Buena?",
+        "title_kr": "노체 부에나란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Noche Buena</span> is a special meal shared by many Filipino families on Christmas Eve. Families may prepare different foods, depending on their traditions and budget. This year, the reported cost of Noche Buena items has increased. The article does not name the items or give their prices.",
+        "text_kr": "<span class=kw>노체 부에나</span>는 필리핀의 많은 가족이 크리스마스이브에 함께 나누는 특별한 식사입니다. 가족마다 전통과 예산에 따라 준비하는 음식이 다를 수 있습니다. 올해 노체 부에나용 식품의 가격이 올랐다는 보도가 나왔습니다. 기사에는 구체적인 품목이나 가격이 나오지 않습니다.",
+        "bilingual_en": "Noche Buena is both a meal and a family tradition, but its cost can change from year to year.",
+        "bilingual_kr": "노체 부에나는 가족의 전통이지만, 준비하는 데 드는 비용은 해마다 달라질 수 있습니다.",
+        "speaking_en": "Name one food your family might share on a special holiday and explain why.",
+        "speaking_kr": "특별한 날에 가족과 나눠 먹고 싶은 음식 하나를 말하고, 그 이유를 설명해 봅시다.",
+        "writing_en": "Write two sentences explaining what makes a holiday meal special to a family.",
+        "writing_kr": "가족에게 명절 음식이 특별한 이유를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "Christmas Eve",
+            "kr": "크리스마스이브"
+          },
+          {
+            "en": "tradition",
+            "kr": "전통"
+          },
+          {
+            "en": "cost",
+            "kr": "비용"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Prices Matter",
+        "title_kr": "가격이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "When food prices rise, a family may need to spend more to prepare the same meal or choose different items. The effect can depend on a household’s budget and on the prices at nearby shops. The report says costs are higher but gives no item-by-item figures, so it cannot show which foods changed most. Checking current local prices is a practical way to make a shopping plan.",
+        "text_kr": "식품 가격이 오르면 같은 식사를 준비하는 데 돈이 더 들거나 다른 품목을 골라야 할 수 있습니다. 가정마다 예산이 다르고 가게마다 가격도 달라서 영향을 받는 정도는 다를 수 있습니다. 보도에는 비용이 올랐다는 내용만 있고 품목별 수치는 없어 어떤 음식의 가격이 가장 많이 변했는지 알 수 없습니다. 현재 주변 가게의 가격을 확인하면 장보기 계획을 세우는 데 도움이 됩니다.",
+        "bilingual_en": "A report can alert shoppers to rising costs, while local price checks show what a particular family will actually pay.",
+        "bilingual_kr": "보도는 가격 상승을 알려 주고, 주변 가게의 가격 확인은 우리 가족이 실제로 얼마를 낼지 보여 줍니다.",
+        "speaking_en": "Explain how comparing prices at two shops could help a family plan its holiday meal.",
+        "speaking_kr": "두 가게의 가격을 비교하는 일이 가족의 명절 식사 계획에 어떻게 도움이 되는지 설명해 봅시다.",
+        "writing_en": "Write a short shopping tip for a family preparing a holiday meal when prices may be higher.",
+        "writing_kr": "가격이 올랐을 수 있는 상황에서 명절 음식을 준비하는 가족에게 장보기 요령을 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "budget",
+            "kr": "예산"
+          },
+          {
+            "en": "compare",
+            "kr": "비교하다"
+          },
+          {
+            "en": "local",
+            "kr": "지역의"
+          }
+        ],
+        "quiz": {
+          "q_en": "Why should shoppers check prices locally?",
+          "q_kr": "소비자가 주변 가게의 가격을 확인해야 하는 이유는 무엇인가요?",
+          "opts": [
+            {
+              "en": "The report lists exact prices for every item.",
+              "kr": "보도에 모든 품목의 정확한 가격이 나와 있기 때문입니다.",
+              "correct": false
+            },
+            {
+              "en": "Prices can vary, and the report does not give item-by-item prices.",
+              "kr": "가격은 달라질 수 있고 보도에 품목별 가격이 나오지 않기 때문입니다.",
+              "correct": true
+            },
+            {
+              "en": "Every family buys exactly the same foods.",
+              "kr": "모든 가족이 똑같은 음식을 사기 때문입니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Planning for Korean Families in the Philippines",
+        "title_kr": "필리핀 한인 가족의 장보기 계획",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may celebrate Christmas in different ways: some may share Filipino Noche Buena customs, Korean holiday foods, or both. If the cost of seasonal foods rises, families can check prices in nearby shops and decide which dishes fit their budget. They should not assume every traditional item costs more, because the report gives no product-by-product details. Asking local friends about suitable shops can also help newcomers plan.",
+        "text_kr": "필리핀에 사는 한인 가족은 필리핀식 노체 부에나를 즐기거나 한국 명절 음식을 준비하는 등 다양한 방식으로 크리스마스를 보낼 수 있습니다. 계절 음식의 가격이 올랐다면 주변 가게의 가격을 확인하고 예산에 맞는 메뉴를 고를 수 있습니다. 기사에는 품목별 정보가 없으므로 전통 음식이 모두 비싸졌다고 단정해서는 안 됩니다. 현지 친구에게 괜찮은 가게를 물어보는 것도 새로 온 가족의 장보기 계획에 도움이 됩니다.",
+        "bilingual_en": "Families can keep meaningful food traditions while adjusting their menu to local prices and their budget.",
+        "bilingual_kr": "가족은 의미 있는 음식 전통을 이어 가면서도 현지 가격과 예산에 맞게 메뉴를 조정할 수 있습니다.",
+        "speaking_en": "Suggest one way a Korean family in the Philippines could combine a food tradition with a careful budget.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 음식 전통을 지키면서 예산도 아낄 방법을 하나 제안해 봅시다.",
+        "writing_en": "Write a three-sentence plan for a Korean family in the Philippines preparing a holiday meal on a budget.",
+        "writing_kr": "필리핀에 사는 한인 가족이 예산에 맞춰 명절 음식을 준비하는 계획을 세 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "seasonal",
+            "kr": "계절의"
+          },
+          {
+            "en": "menu",
+            "kr": "메뉴"
+          },
+          {
+            "en": "adjust",
+            "kr": "조정하다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Tradition, Choice, and Rising Costs",
+        "title_kr": "전통, 선택, 그리고 물가 상승",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A higher price does not automatically make a tradition impossible, but it may change how a family celebrates. Families might prepare smaller portions, share costs, or choose a less expensive alternative while keeping the gathering meaningful. At the same time, shoppers need reliable price information before deciding what to change. Since the report gives no individual prices, its broad message should not be mistaken for proof that every Noche Buena food has become more expensive.",
+        "text_kr": "가격이 올랐다고 해서 전통을 이어 갈 수 없는 것은 아니지만, 가족의 기념 방식이 달라질 수는 있습니다. 음식을 조금 적게 준비하거나 비용을 나누고, 더 저렴한 대체 음식을 고르면서도 모임의 의미를 지킬 수 있습니다. 무엇을 바꿀지 결정하려면 믿을 만한 가격 정보가 필요합니다. 기사에는 품목별 가격이 없으므로 모든 노체 부에나 음식이 비싸졌다는 증거로 받아들여서는 안 됩니다.",
+        "bilingual_en": "A family can preserve the meaning of a tradition even when it changes the meal.",
+        "bilingual_kr": "음식 구성을 바꾸더라도 가족은 전통의 의미를 이어 갈 수 있습니다.",
+        "speaking_en": "State whether families should change a traditional menu when prices rise, and give one reason.",
+        "speaking_kr": "가격이 오를 때 가족이 전통 메뉴를 바꿔야 하는지 입장을 밝히고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph about balancing holiday traditions with a limited food budget.",
+        "writing_kr": "명절 전통과 빠듯한 식비 예산을 어떻게 조화시킬지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should families prioritize keeping traditional Noche Buena dishes or adapting the menu to current prices?",
+        "debate_kr": "가족은 전통적인 노체 부에나 음식을 지키는 것과 현재 가격에 맞춰 메뉴를 바꾸는 것 중 무엇을 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "alternative",
+            "kr": "대안"
+          },
+          {
+            "en": "reliable",
+            "kr": "믿을 만한"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What foods might families share during Noche Buena?",
+      "How can comparing local prices help shoppers?",
+      "How can a family adapt a holiday meal without losing its meaning?"
+    ],
+    "suggestions_kr": [
+      "가족들은 노체 부에나에 어떤 음식을 함께 먹을 수 있을까요?",
+      "주변 가격을 비교하면 장보기에 어떤 도움이 될까요?",
+      "가족은 명절 식사의 의미를 지키면서 어떻게 메뉴를 바꿀 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether the reported rise in Noche Buena costs affects a particular family if the article gives no item-by-item prices?",
+      "question_kr": "기사에 품목별 가격이 없을 때, 보도된 노체 부에나 비용 상승이 특정 가족에게 영향을 주는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Sense perception",
+      "wok_kr": "언어, 감각 지각",
+      "task_en": "Test the claim that every Noche Buena item costs more by comparing it with a local shop receipt or price list that shows at least one item whose price did not rise.",
+      "task_kr": "노체 부에나 품목이 모두 비싸졌다는 주장을 검토해 봅시다. 주변 가게 영수증이나 가격표에서 가격이 오르지 않은 품목이 하나라도 있는지 확인해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is an Economic Pact?",
+        "title_kr": "경제 협정이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The Philippines and the United States have signed a <span class=kw>five-year economic pact</span>. An economic pact is an agreement between parties about economic cooperation. The report says this pact is intended to encourage investment. Its headline does not explain the agreement’s detailed terms or promise specific results.",
+        "text_kr": "필리핀과 미국이 <span class=kw>5년 경제 협정</span>을 체결했습니다. 경제 협정은 당사자들이 경제 분야에서 협력하기로 맺는 약속입니다. 보도에 따르면 이번 협정은 투자를 장려하기 위한 것입니다. 기사 제목만으로는 세부 조항이나 구체적인 성과를 알 수 없습니다.",
+        "bilingual_en": "Signing an agreement shows an intention to cooperate, but it does not tell us every detail or guarantee an outcome.",
+        "bilingual_kr": "협정 체결은 협력 의지를 보여 주지만, 모든 세부 내용이나 성과를 보장하는 것은 아닙니다.",
+        "speaking_en": "Explain in one or two sentences what an economic agreement between countries might do.",
+        "speaking_kr": "국가 간 경제 협정이 어떤 역할을 할 수 있는지 한두 문장으로 설명해 봅시다.",
+        "writing_en": "Write one sentence about the pact’s stated purpose and one detail the report does not provide.",
+        "writing_kr": "협정의 보도된 목적 한 가지와 기사에 나오지 않은 정보 한 가지를 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "pact",
+            "kr": "협정"
+          },
+          {
+            "en": "cooperation",
+            "kr": "협력"
+          },
+          {
+            "en": "investment",
+            "kr": "투자"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "How an Agreement May Encourage Investment",
+        "title_kr": "협정은 어떻게 투자를 장려할까?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Investment means putting money or resources into an activity with the hope of future benefit. Governments may use agreements to support cooperation, but the effect depends on the agreement’s actual rules and how people and businesses respond. The report says the pact is intended to spur investment, but it does not state which sectors are involved or how success will be measured. Those details matter when judging whether the agreement achieves its goal.",
+        "text_kr": "투자는 미래의 이익을 기대하며 돈이나 자원을 어떤 활동에 투입하는 것입니다. 정부는 협력을 돕기 위해 협정을 맺을 수 있지만, 실제 효과는 협정의 규칙과 사람들, 기업의 반응에 달려 있습니다. 보도에는 투자 촉진이 목적이라고 나와 있지만 어떤 분야가 대상인지, 성공을 어떻게 측정할지는 설명되지 않았습니다. 협정이 목표를 이뤘는지 판단하려면 이런 세부 정보가 중요합니다.",
+        "bilingual_en": "A policy goal is not the same as a proven result; we need details and evidence to assess its impact.",
+        "bilingual_kr": "정책의 목표와 입증된 결과는 다르므로, 영향을 판단하려면 세부 정보와 근거가 필요합니다.",
+        "speaking_en": "Name one piece of information you would want before deciding whether the pact is successful.",
+        "speaking_kr": "이 협정의 성공 여부를 판단하기 전에 알고 싶은 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write a question a reporter could ask to learn how the pact’s investment goal will be measured.",
+        "writing_kr": "협정의 투자 목표를 어떻게 측정할지 알아보기 위해 기자가 던질 질문을 하나 써 봅시다.",
+        "vocab": [
+          {
+            "en": "sector",
+            "kr": "분야"
+          },
+          {
+            "en": "measure",
+            "kr": "측정하다"
+          },
+          {
+            "en": "impact",
+            "kr": "영향"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say is the pact’s intended purpose?",
+          "q_kr": "보도에 따르면 이번 협정의 목적은 무엇인가요?",
+          "opts": [
+            {
+              "en": "To encourage investment",
+              "kr": "투자를 장려하는 것",
+              "correct": true
+            },
+            {
+              "en": "To guarantee every business a profit",
+              "kr": "모든 기업의 이익을 보장하는 것",
+              "correct": false
+            },
+            {
+              "en": "To explain every agreement term in the headline",
+              "kr": "기사 제목에 모든 협정 조항을 설명하는 것",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What It Could Mean for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 미칠 수 있는 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may be interested in how the pact affects local investment, jobs, or business opportunities, but the report does not say which sectors are covered. It would be premature to assume that Korean residents or Korean-owned businesses will benefit directly. They can follow official announcements and look for clear information about eligibility, industries, and practical changes. Comparing the pact’s goals with later evidence can help the community assess what it means for them.",
+        "text_kr": "필리핀에 사는 한인들은 이번 협정이 현지 투자, 일자리, 사업 기회에 어떤 영향을 줄지 궁금할 수 있습니다. 하지만 보도에는 협정이 어떤 분야를 다루는지 나오지 않았습니다. 한인 주민이나 한인 기업이 직접 혜택을 받으리라고 미리 단정하기는 어렵습니다. 공식 발표를 살펴보고 대상, 산업 분야, 실제 변화에 관한 정보를 확인할 수 있습니다. 이후의 근거를 협정의 목표와 비교하면 한인 사회에 어떤 의미가 있는지 판단하는 데 도움이 됩니다.",
+        "bilingual_en": "For Korean residents in the Philippines, the pact’s relevance depends on its terms and on evidence of real changes.",
+        "bilingual_kr": "필리핀 한인 사회에 이 협정이 중요한지는 세부 조항과 실제 변화의 근거에 달려 있습니다.",
+        "speaking_en": "Suggest one question a Korean-owned business in the Philippines could ask to find out whether the pact affects it.",
+        "speaking_kr": "필리핀의 한인 기업이 이 협정의 영향을 받는지 알아보기 위해 물어볼 질문을 하나 제안해 봅시다.",
+        "writing_en": "Write a short note advising a Korean resident in the Philippines how to check whether the pact may affect their work or business.",
+        "writing_kr": "이 협정이 자신의 일이나 사업에 영향을 줄지 확인하도록 필리핀 한인 주민에게 짧은 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "eligibility",
+            "kr": "자격 요건"
+          },
+          {
+            "en": "announcement",
+            "kr": "발표"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Cooperation and Accountability",
+        "title_kr": "협력과 책임 있는 평가",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "International agreements can create a framework for cooperation, but signing one is only a starting point. To judge its value, people need to know what each side promised, who can participate, and what results follow over time. Investment growth alone may not show whether benefits are widely shared or whether other goals matter. A careful assessment compares stated aims with transparent evidence rather than assuming success from the announcement.",
+        "text_kr": "국제 협정은 협력의 틀을 만들 수 있지만, 서명은 시작일 뿐입니다. 협정의 가치를 판단하려면 각 당사자가 무엇을 약속했는지, 누가 참여할 수 있는지, 시간이 지나며 어떤 결과가 나타나는지 알아야 합니다. 투자 증가만으로 혜택이 널리 나뉘었는지, 다른 목표도 달성했는지 알 수는 없습니다. 신중한 평가는 발표만 보고 성공을 단정하는 대신 명시된 목표를 투명한 근거와 비교합니다.",
+        "bilingual_en": "A signed pact is a promise to cooperate; its real value must be judged by what happens afterward.",
+        "bilingual_kr": "협정 체결은 협력의 약속이며, 진정한 가치는 이후에 나타나는 결과로 판단해야 합니다.",
+        "speaking_en": "State whether a government should publish progress reports on an investment pact, and give one reason.",
+        "speaking_kr": "정부가 투자 협정의 진행 상황을 공개해야 하는지 입장을 밝히고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining what evidence would convince you that the pact is working fairly.",
+        "writing_kr": "이 협정이 공정하게 작동하고 있다고 판단할 수 있는 근거가 무엇인지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a five-year economic pact be judged mainly by how much investment it attracts, or by how fairly its benefits are shared?",
+        "debate_kr": "5년 경제 협정은 얼마나 많은 투자를 유치했는지로 평가해야 할까요, 아니면 혜택이 얼마나 공정하게 나뉘었는지로 평가해야 할까요?",
+        "vocab": [
+          {
+            "en": "framework",
+            "kr": "틀"
+          },
+          {
+            "en": "transparent",
+            "kr": "투명한"
+          },
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What is the stated purpose of the five-year pact?",
+      "What details would help people judge whether the pact succeeds?",
+      "How might Korean residents in the Philippines find out whether the agreement affects them?"
+    ],
+    "suggestions_kr": [
+      "5년 협정의 보도된 목적은 무엇인가요?",
+      "협정의 성공 여부를 판단하려면 어떤 세부 정보가 필요할까요?",
+      "필리핀 한인 주민은 협정이 자신에게 영향을 주는지 어떻게 알아볼 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would allow us to know whether a newly signed economic pact actually increases investment rather than merely stating that goal?",
+      "question_kr": "새로 체결된 경제 협정이 투자 촉진이라는 목표를 밝히는 데 그치지 않고 실제로 투자를 늘렸는지 알려면 어떤 근거가 필요할까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that the pact will spur investment against the counter-example of a signed agreement that attracts no new investment; identify one kind of evidence that could distinguish the cases.",
+      "task_kr": "협정이 투자를 촉진할 것이라는 주장을 신규 투자를 끌어내지 못한 다른 협정의 사례와 비교해 봅시다. 두 경우를 구별하는 데 필요한 근거를 하나 찾아봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding Weather Systems",
+        "title_kr": "기상 시스템 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>weather system</span> is a large pattern of atmospheric conditions that can affect the weather in an area. The report says five weather systems are bringing rain to the Philippines. Rain may affect different places in different ways. Residents should check local weather advisories for information about their own area.",
+        "text_kr": "<span class=kw>기상 시스템</span>은 넓은 지역의 날씨에 영향을 줄 수 있는 대기 상태의 큰 흐름입니다. 보도에 따르면 다섯 개의 기상 시스템이 필리핀에 비를 내리고 있습니다. 비의 영향은 지역마다 다를 수 있습니다. 주민들은 자신이 사는 곳의 상황을 알기 위해 지역 기상 안내를 확인해야 합니다.",
+        "bilingual_en": "A national weather report gives the big picture, but local advisories help people understand conditions where they are.",
+        "bilingual_kr": "전국 단위의 기상 보도는 큰 흐름을 보여 주고, 지역 안내는 내가 있는 곳의 상황을 알려 줍니다.",
+        "speaking_en": "Explain why someone should check a local advisory even after hearing that rain is affecting the Philippines.",
+        "speaking_kr": "필리핀에 비가 온다는 소식을 들은 뒤에도 지역 기상 안내를 확인해야 하는 이유를 설명해 봅시다.",
+        "writing_en": "Write one sentence describing the report and one sentence naming a safe next step for residents.",
+        "writing_kr": "보도 내용을 한 문장으로 정리하고, 주민이 취할 안전한 다음 행동을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "weather system",
+            "kr": "기상 시스템"
+          },
+          {
+            "en": "rainfall",
+            "kr": "강우"
+          },
+          {
+            "en": "advisory",
+            "kr": "안내·주의보"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "From Forecasts to Local Decisions",
+        "title_kr": "예보를 지역별 행동으로 연결하기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Several weather systems can contribute to rain, but the headline does not explain the amount, timing, or location of rainfall. A general report therefore cannot tell every resident exactly what conditions to expect nearby. Local advisories provide more relevant updates, and conditions can change as weather develops. Checking current official guidance helps people make sensible plans without assuming every area faces the same risk.",
+        "text_kr": "여러 기상 시스템이 비의 원인이 될 수 있지만, 기사 제목에는 강우량과 시간, 지역이 구체적으로 나오지 않습니다. 따라서 일반 보도만으로는 모든 주민이 자기 주변에서 어떤 상황을 겪을지 정확히 알 수 없습니다. 지역 기상 안내는 더 관련성 높은 최신 정보를 제공하며, 날씨가 변하면서 상황도 달라질 수 있습니다. 공식 안내를 확인하면 모든 지역이 같은 위험에 놓였다고 단정하지 않고 계획을 세울 수 있습니다.",
+        "bilingual_en": "A broad report signals a possible concern; current local information helps people decide what to do.",
+        "bilingual_kr": "광범위한 보도는 주의가 필요하다는 신호이고, 최신 지역 정보는 실제 행동을 정하는 데 도움을 줍니다.",
+        "speaking_en": "Describe how a student could use a local advisory to decide whether to change an outdoor plan.",
+        "speaking_kr": "학생이 야외 계획을 바꿀지 결정할 때 지역 기상 안내를 어떻게 활용할 수 있는지 설명해 봅시다.",
+        "writing_en": "Write a two-step checklist for checking the weather before traveling in rainy conditions.",
+        "writing_kr": "비가 오는 날 이동하기 전에 날씨를 확인하는 두 단계 점검표를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "forecast",
+            "kr": "예보"
+          },
+          {
+            "en": "condition",
+            "kr": "상황"
+          },
+          {
+            "en": "official",
+            "kr": "공식적인"
+          }
+        ],
+        "quiz": {
+          "q_en": "Why should residents check local weather advisories?",
+          "q_kr": "주민들이 지역 기상 안내를 확인해야 하는 이유는 무엇인가요?",
+          "opts": [
+            {
+              "en": "The headline gives exact rainfall details for every location.",
+              "kr": "기사 제목에 모든 지역의 정확한 강우 정보가 나오기 때문입니다.",
+              "correct": false
+            },
+            {
+              "en": "Weather conditions and risks can differ by area.",
+              "kr": "날씨 상황과 위험이 지역마다 다를 수 있기 때문입니다.",
+              "correct": true
+            },
+            {
+              "en": "Local advisories prevent weather from changing.",
+              "kr": "지역 안내가 날씨 변화를 막아 주기 때문입니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Staying Informed as Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 기상 정보 확인",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may need weather information for school journeys, work, errands, or travel between areas. Because the report does not identify specific locations or rainfall amounts, they should check official local advisories for where they live and plan to go. Families can share clear updates with children and agree on a safe way to contact one another if plans change. Newcomers may also ask trusted local contacts which official channels provide area-specific alerts.",
+        "text_kr": "필리핀에 사는 한인 가족은 등하교, 출근, 외출, 지역 간 이동을 위해 날씨 정보를 확인해야 할 수 있습니다. 보도에는 구체적인 지역이나 강우량이 나오지 않으므로, 거주지와 이동할 곳의 공식 지역 안내를 살펴봐야 합니다. 가족끼리 알기 쉬운 정보를 공유하고 계획이 바뀔 때 서로 연락할 방법을 정해 둘 수 있습니다. 필리핀 생활이 익숙하지 않은 가족은 믿을 만한 현지인에게 지역별 안내를 제공하는 공식 채널을 물어볼 수도 있습니다.",
+        "bilingual_en": "For Korean families in the Philippines, useful weather planning connects an official local update with the day’s actual travel plans.",
+        "bilingual_kr": "필리핀 한인 가족에게 유용한 날씨 계획은 공식 지역 정보를 실제 이동 일정과 연결하는 것입니다.",
+        "speaking_en": "Tell a Korean family in the Philippines what weather information to check before a child travels to school.",
+        "speaking_kr": "필리핀 한인 가족에게 자녀가 등교하기 전에 어떤 날씨 정보를 확인해야 하는지 알려 줍시다.",
+        "writing_en": "Write a brief family message reminding everyone how to check local advisories and share changed plans.",
+        "writing_kr": "가족 모두에게 지역 기상 안내를 확인하고 바뀐 일정을 공유하라고 알리는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "commute",
+            "kr": "통근·통학"
+          },
+          {
+            "en": "update",
+            "kr": "최신 정보"
+          },
+          {
+            "en": "contact",
+            "kr": "연락하다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Warnings, Uncertainty, and Preparedness",
+        "title_kr": "기상 정보의 불확실성과 대비",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Weather reports describe conditions that may develop, but their usefulness depends on location, timing, and how clearly uncertainty is communicated. A broad headline can draw attention to rain without showing that every community will receive the same amount. Ignoring a warning can leave people unprepared, while treating every general report as proof of immediate danger can lead to unnecessary alarm. A balanced response is to check current local guidance and adjust plans to the specific conditions reported.",
+        "text_kr": "기상 보도는 앞으로 나타날 수 있는 상황을 전하지만, 그 정보의 활용도는 지역과 시간, 불확실성을 얼마나 명확하게 전달하는지에 달려 있습니다. 광범위한 제목은 비가 온다는 사실을 알릴 수 있지만 모든 지역에 같은 양의 비가 내린다는 뜻은 아닙니다. 경보를 무시하면 대비하지 못할 수 있고, 일반적인 보도를 당장 위험하다는 증거로 여기면 불필요한 불안을 키울 수 있습니다. 최신 지역 안내를 확인하고 실제 상황에 맞춰 계획을 조정하는 것이 균형 잡힌 대응입니다.",
+        "bilingual_en": "Good preparedness takes weather warnings seriously without assuming every place faces the same conditions.",
+        "bilingual_kr": "현명한 대비는 기상 안내를 진지하게 받아들이되 모든 지역의 상황이 같다고 단정하지 않는 것입니다.",
+        "speaking_en": "State how people should balance caution with avoiding unnecessary alarm when a broad rain report is published.",
+        "speaking_kr": "광범위한 비 소식이 나왔을 때 사람들은 어떻게 주의를 기울이면서도 불필요한 불안을 피할 수 있는지 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining why local, up-to-date advisories matter when a national report mentions rain.",
+        "writing_kr": "전국 단위 보도에 비 소식이 나왔을 때 최신 지역 기상 안내가 중요한 이유를 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When a broad report says several weather systems are bringing rain, should people change their plans immediately or wait for local advisories?",
+        "debate_kr": "여러 기상 시스템이 비를 가져온다는 광범위한 보도가 나왔을 때, 사람들은 곧바로 계획을 바꿔야 할까요, 아니면 지역 안내를 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "uncertainty",
+            "kr": "불확실성"
+          },
+          {
+            "en": "preparedness",
+            "kr": "대비"
+          },
+          {
+            "en": "risk",
+            "kr": "위험"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does it mean when several weather systems bring rain?",
+      "Why might conditions differ from one Philippine area to another?",
+      "What should a family check before traveling during rainy weather?"
+    ],
+    "suggestions_kr": [
+      "여러 기상 시스템이 비를 가져온다는 것은 무슨 뜻인가요?",
+      "필리핀의 지역마다 날씨 상황이 다른 이유는 무엇일까요?",
+      "비가 오는 날 이동하기 전에 가족은 무엇을 확인해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do observations and local forecasts help us know whether a broad report about rain applies to a particular community?",
+      "question_kr": "관측 자료와 지역 예보는 비에 관한 광범위한 보도가 특정 지역 사회에도 해당하는지 아는 데 어떻게 도움이 될까요?",
+      "aok_en": "Natural Sciences",
+      "aok_kr": "자연과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that every Philippine area faces the same rain risk by comparing the broad report with a current local advisory for one specific area.",
+      "task_kr": "필리핀의 모든 지역이 같은 비 피해 위험에 놓였다는 주장을 검토해 봅시다. 광범위한 보도와 특정 지역의 최신 기상 안내를 비교해 봅시다."
+    }
+  }
+}

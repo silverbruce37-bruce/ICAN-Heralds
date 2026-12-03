@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-04",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-04/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine Senate hearing chamber",
+   "prompt": "Subject: Philippine Senate hearing chamber. Story context: The Senate trial is on Day 49, with live updates underway. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011606/sara-duterte-to-address-allegations-in-december-4-trial/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/10/Screenshot_2026-10-12_121528_2026_10_12_12_20_03.jpg",
+   "bytes": 62044,
+   "width": 1440,
+   "height": 960,
+   "luma": 142.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-03T23:07:04Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-04/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Senate security entrance",
+   "prompt": "Subject: Senate security entrance. Story context: GMA News reported that the Senate was on heightened security ahead of a government official’s expected testimony, while a government official Win Gatchalian said there was no lockdown. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011591/no-lockdown-but-senate-on-heightened-security-ahead-of-sara-duterte-testimony-win-gatchalian/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/11/impeachmentcourt_2026_11_10_06_19_01.jpeg",
+   "bytes": 191090,
+   "width": 1200,
+   "height": 800,
+   "luma": 112.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [2.3s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-03T23:07:04Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-04/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "LPG cylinder price",
+   "prompt": "Subject: LPG cylinder price. Story context: Philstar reported an increase in LPG prices of P1.02 per kilo. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "shankar s.",
+   "source_url": "https://www.philstar.com/headlines/2026/12/04/2574472/lpg-prices-p102-kilo",
+   "image_url": "https://live.staticflickr.com/5501/9237835506_3731bab732_b.jpg",
+   "bytes": 101591,
+   "width": 960,
+   "height": 720,
+   "luma": 97.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.1s]"
+    }
+   ],
+   "created_at": "2026-12-03T23:07:06Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-04/news2.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Christmas dinner shopping",
+   "prompt": "Subject: Christmas dinner shopping. Story context: Philstar reports that Noche Buena items cost more this year. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.philstar.com/headlines/2026/12/04/2574477/noche-buena-items-costlier-year",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Louie_Jabonillo_%282%29.jpg/1920px-Louie_Jabonillo_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 194028,
+   "width": 960,
+   "height": 720,
+   "luma": 159.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-03T23:07:06Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-04/news3.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Philippines US flags meeting",
+   "prompt": "Subject: Philippines US flags meeting. Story context: Inquirer.net reports that the Philippines and the United States signed a five-year economic pact intended to spur investment. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/CNO_Visits_the_Philippines_%288551795%29.jpg/1920px-CNO_Visits_the_Philippines_%288551795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 109335,
+   "width": 960,
+   "height": 720,
+   "luma": 149.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.9s]"
+    }
+   ],
+   "created_at": "2026-12-03T23:07:07Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-04/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "rain over Philippine city",
+   "prompt": "Subject: rain over Philippine city. Story context: Philstar reports that five weather systems are bringing rain to the Philippines. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/04/2574467/5-weather-systems-bring-rains-philippines",
+   "image_url": "https://media.philstar.com/photos/2026/12/03/pagasa_2026-12-03_22-35-02.jpg",
+   "bytes": 89078,
+   "width": 960,
+   "height": 720,
+   "luma": 66.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-03T23:07:07Z"
+  }
+ },
+ "generated_at": "2026-12-03T23:07:07Z"
+}

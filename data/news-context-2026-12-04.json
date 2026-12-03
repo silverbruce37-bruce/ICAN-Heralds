@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:04:44.127193+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "[In This Economy] Ayudanomics: What we’re still learning about poverty in PH",
+      "link": "https://www.rappler.com/voices/thought-leaders/in-this-economy-ayudanomics-what-learning-about-poverty-philippines/",
+      "summary": "There’s a long way to go before we can catch up with the almost negligible levels of extreme poverty seen in our neighbors",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T07:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Sara Duterte Impeachment Trial (Dec. 4, 2026)",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011631/live-updates-sara-duterte-impeachment-trial-dec-4-2026/story/",
+      "summary": "The impeachment trial of Vice President Sara Duterte will continue on Friday, December 4, 2026.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T06:18:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte impeachment trial Day 49: What to expect",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011615/sara-duterte-impeachment-trial-day-49-what-to-expect/story/",
+      "summary": "Vice President Sara Duterte on Friday will take the witness stand in her own impeachment trial to address allegations of unexplained wealth.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T06:14:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Crew rescued by rope from storm-hit ship off Istanbul",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011629/crew-rescued-by-rope-from-storm-hit-ship-off-istanbul/story/",
+      "summary": "ISTANBUL, Turkey - Turkish rescuers managed to evacuate 10 crew members from a storm-hit cargo ship stranded off Istanbul on Thursday by using a rope-and-pulley system, the regional governor said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T05:07:10+08:00",
+      "cite": true
+    },
+    {
+      "title": "200 teachers allegedly victimized by illegal recruiter who promised jobs, US citizenship",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1011627/200-teachers-allegedly-victimized-by-illegal-recruiter-who-promised-jobs-us-citizenship/story/",
+      "summary": "About 200 teachers were allegedly defrauded by a female illegal recruiter who promised them jobs and citizenship in the United States. Some of the victims went into debt to pay the suspect placement fees.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T03:46:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011626/us-senators-grill-nvidia-ceo-over-affair-with-alleged-chinese-spy-national-security-risks/story/",
+      "summary": "WASHINGTON - US senators led by Massachusetts Democrat Elizabeth Warren confronted Nvidia CEO Jensen Huang on Thursday over his affair with an alleged Chinese spy and whether the chip giant\"s coveted technology ended up in China, in his fir",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T01:56:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "200 guro, nabiktima umano ng illegal recruiter na nangako ng trabaho at citizenship sa US",
+      "link": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1011625/200-guro-nabiktima-umano-ng-illegal-recruiter-na-nangako-ng-trabaho-at-citizenship-sa-us/story/",
+      "summary": "Nasa 200 guro umano ang natangayan ng pera ng isang babaeng illegal recruiter na nangako ng trabaho at citizenship sa Amerika. Ilan sa mga biktima ang nabaon sa utang para ibigay sa suspek bilang placement fee.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T01:39:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte impeachment trial Day 48: Cale88 sale not notarized, zero capital doubtful",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011624/sara-duterte-impeachment-trial-day-48-cale88-sale-not-notarized-zero-capital-doubtful/story/",
+      "summary": "Lebosada said the contract sale of Cale88 Foods Corporation to Pikimong Pikimong in October 2025 was not notarized.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T01:35:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman set to file P35-B plunder case vs Legarda, Leviste, Cusi",
+      "link": "https://www.rappler.com/business/ombudsman-file-plunder-case-vs-loren-legarda-leandro-leviste-alfonso-cusi/",
+      "summary": "Lawyer Tony La Viña, spokesman for both Legarda and her son, says the ‘handling of this case raises serious concerns of political persecution’",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T01:32:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte ICC trial: Chamber adopts protocol on grouped expert testimony",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011622/rodrigo-duterte-icc-trial-chamber-adopts-protocol-on-grouped-expert-testimony/story/",
+      "summary": "THE HAGUE - Trial Chamber III of the International Criminal Court (ICC) has adopted a protocol on how expert witnesses presenting evidence on similar issues will be handled in the case against former President Rodrigo Duterte.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T00:38:34+08:00",
+      "cite": true
+    },
+    {
+      "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011620/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says/story/",
+      "summary": "MEXICO CITY - Mexican citizens are being recruited to fight in the Russia-Ukraine war, President Claudia Sheinbaum said on Thursday, adding that authorities are in contact with the Russian embassy to address the issue.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T00:07:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "A Expanded education program under 4Ps launched",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574463/expanded-education-program-under-4ps-launched",
+      "summary": "Describing education as one of the most effective ways to uplift the lives of families, President Marcos yesterday led the launch of a program that assists cash transfer beneficiaries pursuing higher education and technical-vocational train",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "5 weather systems bring rains to Philippines",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574467/5-weather-systems-bring-rains-philippines",
+      "summary": "Five weather systems will bring rains in the country today, according to the Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "LPG prices up by P1.02 per kilo",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574472/lpg-prices-p102-kilo",
+      "summary": "Despite projections of a rollback, the price of liquefied petroleum gas rose by P1.02 per kilogram for December, the Department of Energy announced yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos: ‘Good, responsive’ 2027 national budget will be enacted",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574473/marcos-good-responsive-2027-national-budget-will-be-enacted",
+      "summary": "Despite the differences between the spending bill versions of the two legislative chambers and a tight schedule caused by the impeachment trial of Vice President Sara Duterte, President Marcos is optimistic that a “good and responsive” nati",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC orders Senate: Answer VP’s impeach vote petition",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574474/sc-orders-senate-answer-vps-impeach-vote-petition",
+      "summary": "The Supreme Court has ordered the Senate impeachment court and the House prosecution panel to comment on Vice President Sara Duterte’s challenge to the ruling that would allow a lower number of votes to convict her.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman to file raps vs Loren, son, ex-DOE chief",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574475/ombudsman-file-raps-vs-loren-son-ex-doe-chief",
+      "summary": "Plunder and graft charges are set to be filed tomorrow before the Sandiganbayan against Sen. Loren Legarda, her son Batangas Rep. Leandro Leviste, and former energy chief Alfonso Cusi in connection with P35.8 billion worth of undelivered so",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "BIR may face raps over uncollected Marcos estate tax",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574476/bir-may-face-raps-over-uncollected-marcos-estate-tax",
+      "summary": "The 1Sambayan coalition is considering filing a complaint with the Office of the Ombudsman against Bureau of Internal Revenue (BIR) Commissioner Rolando Ligon Jr. for failing to act on the Marcos family’s P203-billion estate tax liability.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Noche Buena items costlier this year",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574477/noche-buena-items-costlier-year",
+      "summary": "Prices of over 150 Noche Buena items increased this year compared to last year, based on the price guide issued by the Department of Trade and Industry.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC trial: Former UN rapporteur to testify vs Duterte",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574483/icc-trial-former-un-rapporteur-testify-vs-duterte",
+      "summary": "A former United Nations special rapporteur will testify today in the crimes against humanity trial of former president Rodrigo Duterte at the International Criminal Court.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Defense witness grilled over remittances from drug smuggler",
+      "link": "https://www.philstar.com/headlines/2026/12/04/2574487/defense-witness-grilled-over-remittances-drug-smuggler",
+      "summary": "After being grilled for hours, a defense witness in the impeachment trial of Vice President Sara Duterte admitted knowledge of some P368 million in remittances to a banana chips company co-owned by Duterte’s husband, from individuals abroad",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-04T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "CHR chief ready to address graft charges over travel expenses",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011619/chief-ready-to-address-graft-charges-over-travel-expenses/story/",
+      "summary": "Commission on Human Rights (CHR) chairperson Richard Palpal-latoc on Thursday said he would respond to the graft charges that the Office of the Ombudsman said it plans to file.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-03T23:56:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T23:38:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte ICC trial: P-1100 is second to take prosecution witness stand",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011617/rodrigo-duterte-icc-trial-p-1100-is-second-to-take-prosecution-witness-stand/story/",
+      "summary": "Day 4 of the International Criminal Court (ICC) trial of former President Rodrigo Duterte adjourned early on Thursday, with the court announcing that the next prosecution witness has been identified as \"P-1100.\"",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T23:04:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Duterte words triggered propaganda network that enabled drug war – Ressa",
+      "link": "https://www.rappler.com/philippines/role-rodrigo-duterte-propaganda-network-enabled-drug-war-maria-ressa-testimony/",
+      "summary": "'Do I know whether or not President Duterte was involved? I don't know how involved the president was. But what I do know is that his words were the trigger and would oftentimes be the signal for the way the machine works,' Ressa says",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T22:42:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T22:40:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC judge commends Maria Ressa’s journalism | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-3-2026/",
+      "summary": "Today’s headlines: Maria Ressa, Sara Duterte, Senate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Thursday, December 3, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011612/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-thursday-december-3-2026/story/",
+      "summary": "There were no winners of either of the major lotto draws on December 3, 2026, the Philippine Charity Sweepstakes Office (PCSO) announced Thursday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T21:59:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC orders Senate, House to comment on Sara Duterte petition vs lower conviction threshold",
+      "link": "https://www.rappler.com/philippines/sc-orders-senate-house-comment-sara-duterte-petition-lower-conviction-threshold/",
+      "summary": "In her petition, the Vice President argues that the impeachment court committed 'grave abuse of discretion amounting to lack or excess of jurisdiction' when it altered the Constitution's plain text midway through her impeachment trial, effe",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T21:46:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk",
+      "link": "https://www.rappler.com/environment/wmo-supersized-el-nino-persist-2027/",
+      "summary": "The World Meteorological Organization says early action will be critical, warning that El Niño could push an additional 49 million people into acute food insecurity by the end of 2027",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T21:15:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte to address allegations in December 4 Trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011606/sara-duterte-to-address-allegations-in-december-4-trial/story/",
+      "summary": "With Vice President Sara Duterte\"s first appearance before the Senate impeachment court on Friday, December 4, one of her lawyers guaranteed that she would answer the questions on the allegations against her.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T20:44:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "DICT, in charge of PH cybersecurity, called out for lack of data breach reports",
+      "link": "https://www.rappler.com/technology/dict-called-out-lack-data-breach-reports-npc/",
+      "summary": "The National Privacy Commission issues show cause orders to the Department of Information and Communications Technology and 10 other agencies, requiring them to release reports on the data breaches and the circumstances around them",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T20:15:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Questioning facts, not integrity, ICC judge ends Ressa testimony warmly",
+      "link": "https://www.rappler.com/newsbreak/inside-track/questioning-facts-not-integrity-icc-judge-ends-maria-ressa-testimony/",
+      "summary": "As Maria Ressa wraps up her testimony as the first witness in Rodrigo Duterte’s crimes against humanity trial at the ICC, the judges echo a remark from Duterte who, at the end of the day, commended her journalism",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-03T20:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ressa: Rodrigo Duterte believed in leading with fear, violence",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011601/ressa-rodrigo-duterte-believed-in-leading-with-fear-violence/story/",
+      "summary": "Former President Rodrigo Duterte believed that governing the Philippines through fear and violence was the best way to lead, according to journalist Maria Ressa.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T19:51:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate defers amendments on P7.2 trillion 2027 budget bill",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011595/senate-defers-amendments-on-p7-2-trillion-2027-budget-bill/story/",
+      "summary": "The Senate on Thursday cancelled its scheduled session to give senators more time to consolidate the committee report on the proposed P7.2-trillion national budget for 2027 before tackling amendments.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T19:22:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "Legarda, Leviste camp assails 'political persecution' over possible plunder case",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011593/leviste-says-plunder-allegations-disproven-in-court-seeks-case-withdrawal/story/",
+      "summary": "Senator Loren Legarda and son, Batangas Representative Leandro Leviste, decried what they described as \"political persecution\" over the possible plunder case involving solar projects, their spokesperson said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T19:09:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "No lockdown but Senate on heightened security ahead of Sara Duterte testimony -- Win Gatchalian",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011591/no-lockdown-but-senate-on-heightened-security-ahead-of-sara-duterte-testimony-win-gatchalian/story/",
+      "summary": "Senate President Sherwin Gatchalian assured there would be no lockdown, but heightened security measures would be in place when Vice President Sara Duterte goes to the upper chamber on Friday to testify in her own impeachment trial.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T18:59:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOJ confirms circulating resolution on Gibo Teodoro as unofficial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011588/doj-confirms-circulating-resolution-on-gibo-teodoro-as-unofficial/story/",
+      "summary": "The Department of Justice (DOJ) held back from calling the circulating resolution on the passport law complaint filed against Defense Secretary Gilberto Teodoro Jr. “fake,” instead describing it as an “unofficial” copy.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T18:34:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "Day 4 of Rodrigo Duterte's ICC trial ends early as Maria Ressa wraps up testimony",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011587/day-4-of-rodrigo-duterte-s-icc-trial-ends-early-as-maria-ressa-wraps-up-testimony/story/",
+      "summary": "Day 4 of former President Rodrigo Duterte\"s trial at the International Criminal Court (ICC) ended early on Thursday, Philippines time, as prosecution witness journalist Maria Ressa wrapped up her testimony.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T18:31:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lebosada says she sold Cale88 due to stress, health concerns",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011584/lebosada-says-she-sold-cale88-due-to-stress-health-concerns/story/",
+      "summary": "Defense witness Dr. Lourdes Lebosada on Thursday said she decided to sell Cale88 Foods Corporation, her business venture with Atty. Manases Carpio, husband of Vice President Sara Duterte, due to stress and other health concerns.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-03T18:20:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "PH, US ink 5-yr economic pact to spur investments",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONF9UTHBjMlRuSVhOakpNRGNtVlNGaHFrSTBET29uY0I2bjhlY0hRckZXS2FRMFRyWno0NW83YTloUnJjTG9YYXpnOUZkRTkyVVVlaFpESXFaVWRFUkJOaFJLY3owdDJFbUVBaUt0dUFOM3VYMWRGWndMRkVEZGsxcXpQdlhTWVRNSVh0T3dn0gGTAUFVX3lxTE84YUkzbWZTXzZYMGJFclFZUjhuc2JMdWxjVlpOcTRFSFBpU0xwcThfTnQtYzY5OHBsbjJKVS1sUm5Mem1iUUw1SHdkcDQyaXVUdld6MUpndzVralE1NHVPdjF2RUc5X1VQSzJoaS1OWVYzbk9BVU40RU55M293WGdJTnRKb20zdDRKa2h3TGl6aFJYWQ?oc=5",
+      "summary": "PH, US ink 5-yr economic pact to spur investments Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-03T21:30:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Why now is a rare energy opportunity for the Philippines",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUml1ZFhzbUg0UWhGUXJiNGt5b2NLQ2Y4ZmhuQ0tCQzgzUUc3NWVwRy1tN2FXbTdPM1lpdjhXdG0xcFFDS1YxVDlndGxLd3ZnZkc1YkphZW8xY0hvY0tfZ24xVzZsbm4wSE5FUnVjWlV3SC1veU5uTEk5QjBtM1pMckxZUmZGbVhCQlVHcnVFQUFBNXVoTTdF0gGcAUFVX3lxTE5JbnVZeVpPc1FoMUtLREpKRGhadGNROTNmVkxVMFc2aWN2SVZiU3V4NE5DTTRsRWJ5a3Z5NWJoNWlUeGRjeTBuZkpEMVJCRGc4c2UwSGpvRHEzRTlCQWpicjF1WFZPT3NBUlRMc1BHUUR1TGhxdDhoZEpGQWVSTUo5Wnh1SFJVV0dmZWhnbmtyQ21QVkkxaUIyYzFsMw?oc=5",
+      "summary": "Why now is a rare energy opportunity for the Philippines Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-03T21:03:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "11 hospitals join govt zero-balance program",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFdKa3dwcnFXSDNVR3FVNzM0a1hpYjg1aTJDVjcta01NeE5ROHJnaUFhNTAzNkJLRXFUM1hMTk5fd0IwY2NQM1M1Rk5HX0pXbVo1eGtaeHAzUVFWMG1BUzVGMXhxLUZkRzlwclRlb3VEMEV2U280dVJDczFrWW5xUms4OXZyVDFDN1ltRmd5d3B6LWRvd1NQc2JqN19OM1pIc0dZd1UyNNIBrAFBVV95cUxPelhhSlJEQnZjblVBZkFJcVBiRmdjdXRrUHNZTDFsbTltamVXdXZ0anFhOWVjMlEzSGx2SmZyV1dWSGNyOUFlQUJVaTRpT0dVV1ZfOU1kWW0zdlVWdXIzSmFhYjJVMlVjOURieXVNZzhmZzh0LWFBeFE5SkgwTEpRQm94YXdPSzk2M3B2TGhueGFhYmpmRjRtZlVsQU1LY3dLUTVVeEhDUXloemQy?oc=5",
+      "summary": "11 hospitals join govt zero-balance program The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-03T16:17:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Urban poor rally for commercial fishing",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOallYbzg2eHkxZmZtXzl5U0tTMGVsZFl4S1N0YXIwd3F1V3o3dDVEOWRQQ1FXVV9ZZjY1azhvUURXOWRRV044ZWJ5eGdMQVU0ZEtQem1oM29POUpfeVFnQXNfcnBVWkdLTkktYlBNSlNIMHlBejVnaEVlNi1iT1hMUV9NWnA3YTNLdTVpUDdPTFN6ekoxRVJOLXVNU21lT3hYTmfSAacBQVVfeXFMTWZvOGRVX09DenJoblJhTDc4OWJFRkJNMmhWUUJtaFZ0LWloUjVOd18tMXEtZ1NoSWp0bkQtNF9OSnVIY0h6RmVNb1FhZ3g1MnBwYlB5VjJHbE9YV0EtSGVsRWREUU5nYWgySGRFa00yQ1ZOUGJySEpiUVZ3VS1ZVjJsUWlTdm56ZDg1YnpucFg5MnVWQ0dicFV2WGlNb2ZoZFNkY1U4Y0E?oc=5",
+      "summary": "Urban poor rally for commercial fishing The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-03T16:07:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "‘New’ hotels, and more reasons to explore the Philippines",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzY2Q3JUYm5QRWt1TnBnSDZLandGVnpLc0I3NmtxUGxSVnlDZXQ0dTlfZ0Q1WU8zYVhqX3J0OFZKNjcwLUNfNUtXaTByUWlYdjdybVpMNS1GWDlWWVVsSFdhTTg2dEhpbDFhZm80Z2RBR1R1ellFMTRUMlBDMzhxX1VXUEVVOEM5VUJLSVQ5cXR2cVI5ZEkzSjNCbUU?oc=5",
+      "summary": "‘New’ hotels, and more reasons to explore the Philippines BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-03T16:01:00+00:00",
+      "cite": false
+    }
+  ]
+}

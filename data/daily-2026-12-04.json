@@ -1,0 +1,250 @@
+{
+  "edition_date": "2026-12-04",
+  "header_date_line": "FRIDAY, DECEMBER 4, 2026 | PHILIPPINES | VOL. 216",
+  "dashboard": {
+    "php_krw_rate": "20.73",
+    "weather_en": "26°C Cloudy",
+    "weather_kr": "26°C 흐림",
+    "date": "2026.12.04",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:3",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 25°",
+    "weather_range_kr": "최고 32° / 최저 25°",
+    "weather_pop": 29,
+    "date_iso": "2026-12-04",
+    "updated_at_pht": "2026-12-04 07:05 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Sara Duterte expected to address allegations in impeachment trial",
+    "headline_kr": "사라 두테르테, 탄핵 심판에서 의혹에 답할 예정",
+    "subtitle_en": "The Senate trial is on Day 49, with live updates underway. The proceedings also come as the Supreme Court has ordered the Senate to answer the vice president’s petition concerning the impeachment vote.",
+    "subtitle_kr": "상원 탄핵 심판은 49일째 이어지고 있으며 실시간 보도가 진행 중이다. 대법원은 탄핵 표결과 관련한 부통령의 청원에 대해 상원에 답변을 명령했다.",
+    "body_en": [
+      "Sara Duterte was expected to address allegations during the December 4 impeachment trial, according to GMA News. Its live coverage identifies the proceedings as Day 49. The headline does not specify what she said today, so the central question for readers is what the trial record will show as the proceedings continue.",
+      "A separate Philstar report says the Supreme Court ordered the Senate to answer the vice president’s petition concerning the impeachment vote. That order is a procedural development; the headline does not say how the court will ultimately rule or what the Senate’s response will be. Reading the hearing alongside the petition helps distinguish the trial’s allegations from the legal questions about the vote.",
+      "For Korean residents in the Philippines, this is a reminder to follow developments through reliable reporting rather than unverified posts, especially when a public proceeding is moving quickly. Accountability means being answerable for decisions and actions; in this story, that calls for attention to what is presented in the trial and how the institutions involved respond."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 사라 두테르테 부통령은 12월 4일 탄핵 심판에서 의혹에 답할 예정이었다. 매체의 실시간 보도는 심판이 49일째 진행 중이라고 전했다. 오늘 부통령이 실제로 어떤 발언을 했는지는 제목만으로 확인할 수 없으므로, 심판 기록에 어떤 내용이 담기는지 지켜볼 필요가 있다.",
+      "필스타의 별도 보도에 따르면 대법원은 탄핵 표결과 관련한 부통령의 청원에 대해 상원에 답변을 명령했다. 이는 절차상의 진전이며, 대법원의 최종 판단이나 상원의 답변 내용까지 알려주는 것은 아니다. 심판의 의혹과 표결에 관한 법적 쟁점을 구분해 살펴보는 것이 중요하다.",
+      "필리핀에 거주하는 한국인에게 이번 사안은 공적 절차가 빠르게 진행될 때 확인되지 않은 게시물보다 신뢰할 수 있는 보도를 따라야 한다는 점을 일깨운다. ‘책임성’은 결정과 행동에 대해 설명하고 답하는 태도다. 이번 사건에서는 심판에서 무엇이 제시되는지, 관련 기관이 어떻게 대응하는지를 살펴보는 일이 그 의미와 맞닿아 있다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011606/sara-duterte-to-address-allegations-in-december-4-trial/story/",
+    "image_seed": "cover-2026-12-04",
+    "image_query": "Philippine Senate hearing chamber",
+    "image_caption": "Photo: Illustrative view of a Senate hearing chamber; AI-generated image, December 4, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Senate on heightened security ahead of Sara Duterte testimony",
+    "headline_kr": "사라 두테르테 증언 앞두고 상원 경계 강화",
+    "lead_en": "GMA News reported that the Senate was on heightened security ahead of the vice president’s expected testimony, while Senator Win Gatchalian said there was no lockdown. The report offers Korean residents a useful distinction between increased security measures and a lockdown.",
+    "lead_kr": "GMA 뉴스는 부통령의 증언을 앞두고 상원의 경계가 강화됐다고 보도했다. 윈 가찰리안 상원의원은 봉쇄 조치는 없다고 밝혔다. 한국인 거주자에게는 경계 강화와 봉쇄를 구분해 전하는 보도다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011591/no-lockdown-but-senate-on-heightened-security-ahead-of-sara-duterte-testimony-win-gatchalian/story/",
+    "image_seed": "feat-2026-12-04",
+    "image_query": "Senate security entrance",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "LPG prices rise by P1.02 per kilo",
+      "headline_kr": "LPG 가격, 킬로그램당 1.02페소 인상",
+      "summary_en": "Philstar reported an increase in LPG prices of P1.02 per kilo. Residents who use LPG can check the latest price with their supplier before buying.",
+      "summary_kr": "필스타는 LPG 가격이 킬로그램당 1.02페소 올랐다고 보도했다. LPG를 사용하는 주민은 구매 전에 공급업체의 최신 가격을 확인할 수 있다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/04/2574472/lpg-prices-p102-kilo",
+      "image_seed": "news1-2026-12-04",
+      "image_query": "LPG cylinder price",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Noche Buena items cost more this year",
+      "headline_kr": "올해 노체 부에나 식품 가격 상승",
+      "summary_en": "Philstar reports that Noche Buena items cost more this year. The headline does not list individual products or prices, so shoppers should check current prices locally.",
+      "summary_kr": "필스타는 올해 노체 부에나 준비 품목의 가격이 올랐다고 보도했다. 제목에는 품목별 가격이 나오지 않으므로 구매자는 현지에서 최신 가격을 확인해야 한다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/04/2574477/noche-buena-items-costlier-year",
+      "image_seed": "news2-2026-12-04",
+      "image_query": "Christmas dinner shopping",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines and US sign five-year economic pact",
+      "headline_kr": "필리핀과 미국, 5년 경제 협정 체결",
+      "summary_en": "Inquirer.net reports that the Philippines and the United States signed a five-year economic pact intended to spur investment. The headline does not provide further terms of the agreement.",
+      "summary_kr": "인콰이어러넷은 필리핀과 미국이 투자 촉진을 위한 5년 경제 협정을 체결했다고 보도했다. 제목에는 협정의 세부 조항이 담기지 않았다.",
+      "image_seed": "news3-2026-12-04",
+      "image_query": "Philippines US flags meeting",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Five weather systems bring rain to the Philippines",
+      "headline_kr": "기상 시스템 다섯 개가 필리핀에 비 몰고 와",
+      "summary_en": "Philstar reports that five weather systems are bringing rain to the Philippines. Residents should follow local weather advisories for conditions in their area.",
+      "summary_kr": "필스타는 기상 시스템 다섯 개가 필리핀에 비를 몰고 오고 있다고 보도했다. 주민은 거주 지역의 기상 상황을 현지 예보로 확인하는 것이 좋다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/04/2574467/5-weather-systems-bring-rains-philippines",
+      "image_seed": "news4-2026-12-04",
+      "image_query": "rain over Philippine city",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions or decisions and expected to explain them.",
+    "definition_kr": "행동이나 결정에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "Accountability requires public officials to answer questions about their decisions.",
+    "example_kr": "책임성은 공직자가 자신의 결정에 관한 질문에 답하도록 요구한다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — In a group, people need a way to ask who made a decision and who must explain it. Accountability names that expectation.",
+      "rule_kr": "01단계 — 공동체에서는 누가 결정을 내렸고 누가 그 이유를 설명해야 하는지 물을 수 있어야 해요. ‘책임성’은 그 기대를 나타내요.",
+      "reality_en": "Step 02 — That rule can build trust when people can see a decision and hear a clear explanation. In today’s trial, readers can watch for what is presented and how the institutions respond.",
+      "reality_kr": "02단계 — 결정 과정을 살펴보고 분명한 설명을 들을 수 있으면 신뢰가 생길 수 있어요. 오늘의 심판에서는 어떤 내용이 제시되고 기관들이 어떻게 대응하는지 지켜볼 수 있어요.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people are asked to trust claims without a clear record or a chance to answer. A headline alone cannot tell us everything that happened in court.",
+      "sandcastle_kr": "03단계 — 분명한 기록이나 답변 기회 없이 주장만 믿으라고 하면 이 원칙은 모래성처럼 무너져요. 기사 제목만으로 법정에서 있었던 일을 모두 알 수는 없어요.",
+      "new_axis_en": "Step 04 — Today’s story points to a useful next measure: accountability should include careful reporting of both the trial and the Senate’s response to the petition.",
+      "new_axis_kr": "04단계 — 오늘의 기사에서 생각해 볼 다음 기준은 심판 내용뿐 아니라 청원에 대한 상원의 대응도 정확히 전하는 책임성이에요.",
+      "kid_prompt_en": "Connect accountability to today’s trial and write one sentence about what a person or institution should explain—what is your sentence?",
+      "kid_prompt_kr": "책임성을 오늘의 심판과 연결해 누가 무엇을 설명해야 하는지 한 문장으로 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that public officials should answer allegations in a public proceeding? Use today’s report about Sara Duterte’s impeachment trial and the word accountability to support your opinion.",
+    "det_question_kr": "공직자는 공적 절차에서 의혹에 답해야 한다는 의견에 동의하나요, 반대하나요? 사라 두테르테 탄핵 심판에 관한 오늘의 보도와 ‘책임성’이라는 단어를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your view. 2. Explain what accountability means to you. 3. Use one detail from today’s report. 4. End with a clear conclusion.",
+    "det_structure_kr": "1. 의견을 밝히세요. 2. 자신이 생각하는 책임성의 의미를 설명하세요. 3. 오늘 보도의 내용을 하나 활용하세요. 4. 분명한 결론으로 마무리하세요.",
+    "det_link_en": "Use the cover story’s distinction between the ongoing trial and the separate petition about the impeachment vote as evidence.",
+    "det_link_kr": "커버스토리에서 다룬 진행 중인 심판과 탄핵 표결에 관한 별도 청원의 차이를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do the procedures used to present and challenge claims affect what we can know about a public trial?",
+    "tok_question_kr": "주장을 제시하고 반박하는 절차는 공적 심판에 관해 우리가 알 수 있는 것에 어떤 영향을 미치는가?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A careful reader can distinguish reported procedural developments from claims about what the trial has established.",
+    "claim_kr": "신중한 독자는 보도된 절차상의 진전과 심판에서 입증된 내용에 관한 주장을 구분할 수 있다.",
+    "counterclaim_en": "Headlines and brief reports may omit context, so even a careful reader may not have enough information to judge the full significance of a development.",
+    "counterclaim_kr": "제목과 짧은 보도에는 맥락이 빠질 수 있어, 신중한 독자라도 어떤 진전의 전체 의미를 판단하기에 정보가 부족할 수 있다.",
+    "teded_keyword": "Due process",
+    "teded_why_en": "Look for a TED-Ed lesson explaining how fair procedures allow claims to be heard and challenged.",
+    "teded_why_kr": "공정한 절차가 주장을 어떻게 제시하고 반박할 수 있게 하는지 설명하는 TED-Ed 수업을 찾아보세요.",
+    "think_task_en": "Separate the cover story into what the headlines report as a procedural event and what remains unknown about the trial’s outcome; explain why the distinction matters.",
+    "think_task_kr": "커버스토리에서 제목이 절차상의 사건으로 보도한 내용과 심판의 결론에 관해 아직 알 수 없는 내용을 나누고, 그 구분이 왜 중요한지 설명하세요.",
+    "dig_deeper_en": "Find the primary court document or official Senate record relating to the petition or trial, then compare its wording with the news headline.",
+    "dig_deeper_kr": "청원이나 심판과 관련된 법원 원문 또는 상원의 공식 기록을 찾아 기사 제목의 표현과 비교하세요.",
+    "essay_task_en": "Write about 150 words on how public procedures shape knowledge of a trial. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing. Include one claim, one counterclaim, and a conclusion about what readers can responsibly infer.",
+    "essay_task_kr": "공적 절차가 심판에 관한 지식에 어떤 영향을 미치는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 언어를 활용하세요. 주장 하나와 반론 하나를 제시하고 독자가 책임 있게 추론할 수 있는 범위를 결론으로 정리하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The Senate is conducting Sara Duterte’s impeachment trial, and she was expected to address allegations on December 4. The vice president has also petitioned over the impeachment vote, and the Supreme Court has ordered the Senate to answer. The Senate needs to conduct its proceedings and respond to the court, while the vice president’s petition raises a separate legal question. The public needs clear information about both. The headlines do not settle the petition or report the full outcome of the trial, so readers and institutions must deal with uncertainty without treating an allegation as a finding.",
+      "scenario_kr": "상원은 사라 두테르테 부통령의 탄핵 심판을 진행 중이며, 부통령은 12월 4일 의혹에 답할 예정이었다. 부통령은 탄핵 표결에 관한 청원도 냈고, 대법원은 상원에 답변을 명령했다. 상원은 심판을 진행하는 동시에 법원에 답해야 하며, 부통령의 청원은 별도의 법적 쟁점을 제기한다. 대중은 두 사안에 관한 명확한 정보를 원한다. 기사 제목만으로 청원의 결론이나 심판의 전체 결과를 알 수 없으므로, 의혹을 확정된 사실처럼 다루지 않은 채 불확실성에 대응해야 한다.",
+      "constraints": [
+        {
+          "en": "The Senate must continue the trial while also answering the Supreme Court, but those tasks concern different proceedings and both require attention.",
+          "kr": "상원은 심판을 계속하면서 대법원에도 답해야 하지만, 두 절차는 서로 다른 사안을 다루며 각각 주의가 필요하다."
+        },
+        {
+          "en": "The headlines give limited information about the petition and trial outcome, constraining how much can responsibly be concluded or explained.",
+          "kr": "기사 제목에 청원과 심판 결과에 관한 정보가 제한되어 있어 책임 있게 내릴 결론과 설명의 범위가 좁다."
+        },
+        {
+          "en": "If institutions focus only on procedural speed, the public may receive too little context; if they focus only on fuller explanation, attention to ongoing proceedings may be harder to sustain.",
+          "kr": "기관이 절차의 속도만 중시하면 대중이 충분한 맥락을 얻지 못할 수 있고, 충분한 설명에만 집중하면 진행 중인 절차에 대한 관심을 유지하기 어려울 수 있다."
+        }
+      ],
+      "question_en": "Design a concrete way for the Senate and public-facing reporting to handle the trial and the petition under limited information and attention. Weigh the trade-offs, and explain what you would sacrifice and what you would safeguard first.",
+      "question_kr": "제한된 정보와 관심 속에서 상원과 대중을 위한 보도가 심판과 청원을 다룰 구체적인 방안을 설계하세요. 선택에 따른 손익을 따지고, 무엇을 먼저 포기하고 무엇을 우선 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Accountability",
+          "meaning_en": "Answerability for actions or decisions",
+          "meaning_kr": "행동이나 결정에 대한 책임과 설명 의무",
+          "role_in_dilemma_en": "It asks the Senate to explain how it handles both the trial and the Supreme Court’s order.",
+          "role_in_dilemma_kr": "상원이 심판과 대법원의 명령을 어떻게 처리하는지 설명할 책임을 보게 한다."
+        },
+        {
+          "word": "Due process",
+          "meaning_en": "Fair treatment through established legal procedures",
+          "meaning_kr": "정해진 법적 절차에 따른 공정한 대우",
+          "role_in_dilemma_en": "It highlights the need to keep the impeachment trial and the petition over the vote within their respective procedures.",
+          "role_in_dilemma_kr": "탄핵 심판과 표결 관련 청원을 각각 정해진 절차에 따라 다뤄야 한다는 점을 보여 준다."
+        },
+        {
+          "word": "Uncertainty",
+          "meaning_en": "The state of not knowing something for sure",
+          "meaning_kr": "무언가를 확실히 알지 못하는 상태",
+          "role_in_dilemma_en": "It names what readers face because the headlines do not establish the trial’s outcome or the petition’s resolution.",
+          "role_in_dilemma_kr": "기사 제목만으로 심판 결과나 청원 처리를 확정할 수 없는 독자의 상황을 나타낸다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use due process for the Senate’s separate legal proceedings, accountability for its explanations, and uncertainty for what the headlines do not resolve. These words name the competing needs for fair procedure, clear answers, and caution.",
+          "body_kr": "서로 다른 법적 절차에는 due process, 상원의 설명 책임에는 accountability, 기사 제목만으로 해결되지 않은 부분에는 uncertainty를 적용하세요. 이 단어들은 공정한 절차, 분명한 답변, 신중함이라는 상충하는 필요를 드러냅니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The Senate must conduct the trial and answer the Supreme Court, while the vice president’s petition concerns the impeachment vote and the public needs context. The headlines do not establish either outcome, so accountability cracks if explanations imply more certainty than the record supports.",
+          "body_kr": "상원은 심판을 진행하고 대법원에 답해야 하며, 부통령의 청원은 탄핵 표결에 관한 것이고 대중은 맥락을 필요로 합니다. 기사 제목으로 어느 쪽의 결과도 확정할 수 없으므로, 설명이 기록보다 더 확실한 듯 말하면 accountability가 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the Senate prioritizes concise procedural updates, THEN it can make the process easier to follow but may leave uncertainty about context. IF it gives fuller explanations of each track, THEN it may improve accountability but require more attention from readers.",
+          "body_kr": "IF 상원이 간결한 절차 안내를 우선하면, THEN 진행 상황을 따라가기는 쉬워지지만 맥락에 관한 uncertainty가 남을 수 있습니다. IF 각 절차를 더 자세히 설명하면, THEN accountability는 높아질 수 있지만 독자의 관심과 시간이 더 필요합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of clarity without overstatement: explain each procedure separately, identify what remains unresolved, and make updates accountable to the public record. This protects due process while acknowledging uncertainty.",
+          "body_kr": "과장하지 않으면서 명확하게 알리는 기준을 세우세요. 각 절차를 따로 설명하고, 해결되지 않은 부분을 밝히며, 공개 기록에 근거해 내용을 갱신하는 방식입니다. 이는 due process를 지키면서 uncertainty도 인정합니다."
+        }
+      ]
+    }
+  }
+}

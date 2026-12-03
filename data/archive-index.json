@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-04",
+    "vol": 216,
+    "cover_en": "Sara Duterte expected to address allegations in impeachment trial",
+    "cover_kr": "사라 두테르테, 탄핵 심판에서 의혹에 답할 예정",
+    "headlines_en": [
+      "Senate on heightened security ahead of Sara Duterte testimony",
+      "LPG prices rise by P1.02 per kilo",
+      "Noche Buena items cost more this year",
+      "Philippines and US sign five-year economic pact",
+      "Five weather systems bring rain to the Philippines"
+    ],
+    "headlines_kr": [
+      "사라 두테르테 증언 앞두고 상원 경계 강화",
+      "LPG 가격, 킬로그램당 1.02페소 인상",
+      "올해 노체 부에나 식품 가격 상승",
+      "필리핀과 미국, 5년 경제 협정 체결",
+      "기상 시스템 다섯 개가 필리핀에 비 몰고 와"
+    ],
+    "tags": [
+      "Security",
+      "Safety",
+      "Cooperation",
+      "Economy",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-03",
     "vol": 215,
     "cover_en": "Ressa Testifies on the Online World and Duterte’s Drug War",
