@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-05",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-05/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "courtroom justice testimony families",
+   "prompt": "Subject: courtroom justice testimony families. Story context: Testimony at Rodrigo a government official’s ICC trial has renewed pain and hope among families of victims. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Thrivera",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/7166/6579169837_07aae2806e_b.jpg",
+   "bytes": 134714,
+   "width": 1440,
+   "height": 960,
+   "luma": 106.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2026-12-05T00:20:49Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-05/feat.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Filipino overseas conflict news",
+   "prompt": "Subject: Filipino overseas conflict news. Story context: GMA News reported that a Filipino who became a Russian soldier was captured by Ukraine and has a message for fellow Filipinos. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1011726/pinoy-na-naging-sundalo-ng-russia-nabihag-ng-ukraine-may-mensahe-sa-mga-kapuwa-pinoy/story/",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Photograph_of_American_Prisoners_Using_Improvised_Litters_to_Carry_Comrades%2C_05-1942_-_NARA_-_535564.jpg/1920px-Photograph_of_American_Prisoners_Using_Improvised_Litters_to_Carry_Comrades%2C_05-1942_-_NARA_-_535564.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 119829,
+   "width": 1200,
+   "height": 800,
+   "luma": 170.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [2.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [2.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-05T00:20:51Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-05/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "market groceries household budget",
+   "prompt": "Subject: market groceries household budget. Story context: Philstar reports that inflation slowed to 7.4 percent in November. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/05/2574682/inflation-slows-74-percent-november",
+   "image_url": "https://media.philstar.com/photos/2026/12/04/6_2026-12-04_21-57-41.jpg",
+   "bytes": 144432,
+   "width": 960,
+   "height": 720,
+   "luma": 98.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-05T00:20:50Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-05/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "elderly cats Japanese island",
+   "prompt": "Subject: elderly cats Japanese island. Story context: GMA News reports on aging cats on a Japanese island. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1011728/on-this-japanese-island-even-the-cats-are-getting-old/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/cat_island_japan_2026_12_05_03_50_16.jpg",
+   "bytes": 154548,
+   "width": 960,
+   "height": 720,
+   "luma": 72.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-05T00:20:51Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-05/news3.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "community development Philippines",
+   "prompt": "Subject: community development Philippines. Story context: Philstar reports a slight improvement in the Philippines’ human development. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.philstar.com/headlines/2026/12/05/2574673/philippines-slightly-improves-human-development",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pacific_Partnership_2026_conducts_community_livelihood_enhancement_program_training_in_Tacloban_City%2C_Philippines_%289960147%29.jpg/1920px-Pacific_Partnership_2026_conducts_community_livelihood_enhancement_program_training_in_Tacloban_City%2C_Philippines_%289960147%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 70484,
+   "width": 960,
+   "height": 720,
+   "luma": 140.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.9s]"
+    }
+   ],
+   "created_at": "2026-12-05T00:20:53Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-05/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "fuel pump commuter traffic",
+   "prompt": "Subject: fuel pump commuter traffic. Story context: Philstar says pump price hikes are expected next week but the headline gives no amounts. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/05/2574677/pump-price-hikes-loom-next-week",
+   "image_url": "https://media.philstar.com/photos/2026/12/04/9_2026-12-04_21-41-22.jpg",
+   "bytes": 82080,
+   "width": 960,
+   "height": 720,
+   "luma": 112.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-05T00:20:52Z"
+  }
+ },
+ "generated_at": "2026-12-05T00:20:53Z"
+}

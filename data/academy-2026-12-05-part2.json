@@ -1,0 +1,455 @@
+{
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Aging Cats",
+        "title_kr": "나이 들어가는 고양이",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Cats, like people, change as they grow older. An <span class=kw>aging</span> cat may need different care from a young cat, although the article summary does not say what changes are happening on this island. A community’s animals can be part of its everyday life and identity. The headline invites us to notice that animals also grow old.",
+        "text_kr": "고양이도 사람처럼 나이가 들면서 변합니다. <span class=kw>노령</span> 고양이는 어린 고양이와 다른 돌봄이 필요할 수 있지만, 기사 요약에는 이 섬에서 어떤 변화가 일어나는지 나오지 않습니다. 동물은 지역 주민의 일상과 정체성의 일부가 되기도 합니다. 이 기사는 동물도 나이가 든다는 점에 주목하게 합니다.",
+        "bilingual_en": "Growing older is part of life for animals as well as people.",
+        "bilingual_kr": "동물도 사람처럼 나이를 먹으며 살아갑니다.",
+        "speaking_en": "Name one kind of care an older cat might need, and explain why.",
+        "speaking_kr": "나이 든 고양이에게 필요할 수 있는 돌봄 한 가지를 이유와 함께 말해 봅시다.",
+        "writing_en": "Write two sentences comparing the needs of a young cat and an older cat.",
+        "writing_kr": "어린 고양이와 나이 든 고양이에게 필요한 점을 두 문장으로 비교해 봅시다.",
+        "vocab": [
+          {
+            "en": "aging",
+            "kr": "노령화, 나이가 들어감"
+          },
+          {
+            "en": "care",
+            "kr": "돌봄"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Island Life and Animal Care",
+        "title_kr": "섬의 삶과 동물 돌봄",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "An island community may have a close relationship with the animals living there, but the headline alone does not tell us how many cats there are or who cares for them. When animals grow older, residents may need to think about food, health care, and the future of the local cat population. These are possible questions raised by the story, not details confirmed by the summary. Reading the full report would help separate evidence from guesses.",
+        "text_kr": "섬 주민은 그곳에 사는 동물과 가까운 관계를 맺을 수 있지만, 제목만으로는 고양이가 몇 마리인지, 누가 돌보는지 알 수 없습니다. 고양이가 나이가 들면 먹이와 건강 관리, 지역 고양이들의 미래를 생각해야 할 수도 있습니다. 이는 기사에서 떠올릴 수 있는 질문이지, 요약에서 확인된 사실은 아닙니다. 전체 기사를 읽으면 근거와 추측을 구분하는 데 도움이 됩니다.",
+        "bilingual_en": "A headline can raise important questions without answering them.",
+        "bilingual_kr": "제목은 중요한 질문을 던질 수 있지만, 답까지 알려 주지는 않을 수 있습니다.",
+        "speaking_en": "Ask one question you would want the full report to answer about the island’s cats.",
+        "speaking_kr": "섬의 고양이에 관해 전체 기사에서 확인하고 싶은 질문 한 가지를 만들어 말해 봅시다.",
+        "writing_en": "Write one fact from the summary and one question it leaves unanswered.",
+        "writing_kr": "기사 요약에서 확인되는 사실 한 가지와 아직 답을 알 수 없는 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "community",
+            "kr": "지역 공동체"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What can we confidently learn from the headline and summary?",
+          "q_kr": "제목과 요약만으로 확실히 알 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The exact number of cats on the island",
+              "kr": "섬에 사는 고양이의 정확한 수",
+              "correct": false
+            },
+            {
+              "en": "The story concerns aging cats on a Japanese island",
+              "kr": "일본의 한 섬에서 나이 들어가는 고양이를 다룬다는 점",
+              "correct": true
+            },
+            {
+              "en": "The name of the person who cares for every cat",
+              "kr": "모든 고양이를 돌보는 사람의 이름",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Connections for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may also care for aging pets or notice older animals in their neighborhoods. The island story can prompt practical questions: who can help with veterinary care, and how can residents support animals responsibly? The article summary does not describe a similar situation in the Philippines, so local examples should be checked rather than assumed. Comparing experiences can help families discuss kindness and responsibility toward animals.",
+        "text_kr": "필리핀에 사는 한인 가정도 나이 든 반려동물을 돌보거나 동네의 노령 동물을 볼 수 있습니다. 이 섬 이야기를 계기로 동물병원의 도움을 어떻게 받을지, 주민이 동물을 책임 있게 도우려면 무엇이 필요한지 생각해 볼 수 있습니다. 기사 요약에는 필리핀의 비슷한 사례가 나오지 않으므로, 현지 사례를 지레짐작하지 말고 확인해야 합니다. 서로의 경험을 나누면 동물을 대하는 배려와 책임에 대해 이야기할 수 있습니다.",
+        "bilingual_en": "A story from another country can help us ask better questions about animal care in our own community.",
+        "bilingual_kr": "다른 나라의 이야기는 우리 지역의 동물 돌봄을 더 깊이 생각하게 해 줍니다.",
+        "speaking_en": "Describe one responsible way a Korean family in the Philippines could help an older pet.",
+        "speaking_kr": "필리핀에 사는 한인 가정이 나이 든 반려동물을 책임 있게 도울 방법 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short suggestion for helping older pets in your neighborhood, without assuming what the island community does.",
+        "writing_kr": "섬 주민의 상황을 지레짐작하지 말고, 우리 동네의 노령 반려동물을 도울 방법을 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "responsibility",
+            "kr": "책임"
+          },
+          {
+            "en": "veterinary care",
+            "kr": "수의 진료"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Care, Community, and Evidence",
+        "title_kr": "돌봄, 공동체, 그리고 근거",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A story about aging cats can lead to a wider question: what responsibilities do people have toward animals that live alongside them? Good decisions should balance compassion with reliable information about animals’ needs and the community’s resources. We should also avoid turning a headline into a claim about every island resident or every cat. Careful reporting and thoughtful discussion can show whose experiences are represented and whose are missing.",
+        "text_kr": "나이 들어가는 고양이 이야기는 사람과 함께 살아가는 동물에게 우리가 어떤 책임을 져야 하는지 생각하게 합니다. 좋은 결정을 내리려면 동정심뿐 아니라 동물의 필요와 공동체의 여건에 관한 믿을 만한 정보도 살펴야 합니다. 제목만 보고 섬 주민이나 모든 고양이에 대해 일반화해서도 안 됩니다. 신중한 보도와 토론은 누구의 경험이 담겼고 누구의 목소리가 빠졌는지 살펴보게 합니다.",
+        "bilingual_en": "Compassion matters, but responsible care also needs evidence.",
+        "bilingual_kr": "동물을 아끼는 마음과 책임 있는 돌봄에는 정확한 정보가 함께 필요합니다.",
+        "speaking_en": "State whether communities should share responsibility for aging animals, and give one reason.",
+        "speaking_kr": "나이 든 동물을 공동체가 함께 돌봐야 하는지 입장을 정하고, 이유를 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how a community should respond to aging animals.",
+        "writing_kr": "공동체가 나이 든 동물에 어떻게 대응해야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a community use shared resources to care for aging animals that do not have one clearly identified owner?",
+        "debate_kr": "주인이 분명하지 않은 노령 동물을 돌보는 데 공동체의 자원을 사용해야 할까요?",
+        "vocab": [
+          {
+            "en": "compassion",
+            "kr": "연민, 따뜻한 마음"
+          },
+          {
+            "en": "generalization",
+            "kr": "일반화"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What questions would you ask the people who care for the island’s cats?",
+      "How can we tell the difference between a headline’s suggestion and a confirmed fact?",
+      "What responsibilities do people have toward older animals?"
+    ],
+    "suggestions_kr": [
+      "섬의 고양이를 돌보는 사람들에게 어떤 질문을 하고 싶나요?",
+      "제목이 암시하는 내용과 확인된 사실을 어떻게 구분할 수 있을까요?",
+      "사람은 나이 든 동물에 대해 어떤 책임을 져야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a report about aging cats represents the experiences of the whole island community?",
+      "question_kr": "나이 들어가는 고양이에 관한 보도가 섬 공동체 전체의 경험을 보여 주는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Sense perception",
+      "wok_kr": "언어, 감각 지각",
+      "task_en": "Test the claim that the island’s cats are aging by asking what evidence would support it and what counter-example, such as a younger cat population in one area, might complicate it.",
+      "task_kr": "섬의 고양이들이 나이 들어간다는 주장을 뒷받침할 근거가 무엇인지 생각해 봅시다. 한 지역에 어린 고양이가 많다는 반례가 그 주장을 어떻게 복잡하게 만들지도 살펴봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Human Development",
+        "title_kr": "인간 개발",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Human development</span> describes how people’s lives and opportunities are changing, not just how much money a country earns. A report may use indicators such as health, education, and income to summarize development. The headline says the Philippines improved slightly, but the summary does not name the measures or explain the reasons. We need the full report to know exactly what changed.",
+        "text_kr": "<span class=kw>인간 개발</span>은 한 나라의 소득뿐 아니라 사람들의 삶과 기회가 어떻게 달라지는지를 살펴보는 개념입니다. 보고서는 건강, 교육, 소득 같은 지표를 사용해 발전 정도를 요약할 수 있습니다. 제목은 필리핀이 소폭 개선됐다고 전하지만, 요약에는 어떤 지표가 쓰였는지나 이유가 무엇인지 나오지 않습니다. 정확히 무엇이 달라졌는지는 전체 보도를 확인해야 합니다.",
+        "bilingual_en": "A country’s development is about people’s lives, not money alone.",
+        "bilingual_kr": "한 나라의 발전은 돈만이 아니라 사람들의 삶과 기회에 관한 것입니다.",
+        "speaking_en": "Name one measure, other than income, that could help describe human development.",
+        "speaking_kr": "소득 외에 인간 개발을 설명하는 데 도움이 될 지표 한 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences explaining why income alone may not describe people’s well-being.",
+        "writing_kr": "소득만으로 사람들의 삶의 질을 설명하기 어려운 이유를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "human development",
+            "kr": "인간 개발"
+          },
+          {
+            "en": "indicator",
+            "kr": "지표"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Reading a Small Improvement",
+        "title_kr": "소폭 개선을 해석하기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A slight improvement means a measure moved in a positive direction, but it does not tell us how large the change was or whether everyone benefited equally. Different indicators can change at different speeds, and a national average can hide differences between communities. The headline does not identify the measure or the causes, so it would be premature to credit any one policy or event. The full report can clarify the data, time period, and comparison being used.",
+        "text_kr": "소폭 개선은 어떤 지표가 긍정적인 방향으로 움직였다는 뜻이지만, 변화의 크기나 모든 사람이 똑같이 혜택을 받았는지는 알려 주지 않습니다. 지표마다 변하는 속도가 다를 수 있고, 국가 평균은 지역이나 집단 사이의 차이를 가릴 수 있습니다. 제목에는 지표나 원인이 밝혀져 있지 않으므로 특정 정책이나 사건 덕분이라고 단정하기는 이릅니다. 전체 보도에서 자료와 비교 기간을 확인하면 의미를 더 정확히 이해할 수 있습니다.",
+        "bilingual_en": "A positive national average does not automatically mean every person’s life improved.",
+        "bilingual_kr": "국가 평균이 좋아졌다고 해서 모든 사람의 삶이 나아졌다고 단정할 수는 없습니다.",
+        "speaking_en": "Explain one reason a national improvement might not benefit every community equally.",
+        "speaking_kr": "국가 전체의 개선이 모든 지역에 똑같이 나타나지 않을 수 있는 이유를 설명해 봅시다.",
+        "writing_en": "Write one question you would ask before deciding what caused the reported improvement.",
+        "writing_kr": "보도된 개선의 원인을 판단하기 전에 확인할 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "average",
+            "kr": "평균"
+          },
+          {
+            "en": "inequality",
+            "kr": "불평등"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does a slight improvement in a development measure establish by itself?",
+          "q_kr": "개발 지표가 소폭 개선됐다는 사실만으로 알 수 있는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "That every person in the country benefited equally",
+              "kr": "그 나라의 모든 사람이 똑같이 혜택을 받았다는 점",
+              "correct": false
+            },
+            {
+              "en": "That a measure moved in a positive direction, though details still matter",
+              "kr": "어떤 지표가 긍정적인 방향으로 움직였지만, 세부 내용을 더 살펴야 한다는 점",
+              "correct": true
+            },
+            {
+              "en": "That one specific policy definitely caused the change",
+              "kr": "특정 정책 하나가 분명히 변화를 일으켰다는 점",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Relevance for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Koreans living in the Philippines, national development indicators can provide context for conversations about education, health, and opportunities. But a national statistic cannot tell a family exactly what services are available in its own town or school. Residents should compare the headline with detailed, reliable local information before making decisions. The summary does not say which indicators changed, so it cannot support a specific claim about local services.",
+        "text_kr": "필리핀에 사는 한인에게 국가 개발 지표는 교육, 건강, 기회에 관해 이야기할 때 배경 정보를 제공할 수 있습니다. 하지만 국가 통계만으로는 우리 동네나 학교에서 어떤 서비스를 이용할 수 있는지 정확히 알 수 없습니다. 주민은 결정을 내리기 전에 제목을 믿을 만한 지역 정보와 비교해야 합니다. 요약에는 어떤 지표가 달라졌는지 나오지 않으므로, 지역 서비스에 관해 구체적인 결론을 내릴 수는 없습니다.",
+        "bilingual_en": "National data gives context, while local evidence helps answer local questions.",
+        "bilingual_kr": "국가 통계는 큰 흐름을 보여 주고, 지역 자료는 우리 주변의 질문에 답해 줍니다.",
+        "speaking_en": "Suggest one local source a Korean resident in the Philippines could check to learn about a nearby school or health service.",
+        "speaking_kr": "필리핀에 사는 한인이 가까운 학교나 보건 서비스를 알아볼 때 확인할 지역 정보원 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short note explaining why a national development figure cannot describe every neighborhood.",
+        "writing_kr": "국가 개발 수치만으로 모든 동네의 상황을 설명할 수 없는 이유를 짧게 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "local data",
+            "kr": "지역 자료"
+          },
+          {
+            "en": "public service",
+            "kr": "공공 서비스"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Progress and Its Limits",
+        "title_kr": "발전의 의미와 한계",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A small rise in a development measure may be encouraging, but judging progress requires asking what is measured, who is counted, and who may be left out. Numbers can make comparisons easier, yet choices about indicators shape the picture they present. A fair interpretation should consider both the overall trend and differences among groups, while avoiding claims about causes that the evidence does not establish. The article’s headline is a starting point for questions, not a complete explanation.",
+        "text_kr": "개발 지표의 소폭 상승은 반가운 소식일 수 있지만, 발전을 판단하려면 무엇을 측정했는지, 누가 집계됐는지, 빠진 사람은 없는지 물어야 합니다. 숫자는 비교를 쉽게 해 주지만, 어떤 지표를 고르느냐에 따라 보이는 모습도 달라집니다. 공정하게 해석하려면 전체 흐름과 집단 간 차이를 함께 살피고, 자료로 입증되지 않은 원인을 단정하지 않아야 합니다. 기사 제목은 완성된 설명이 아니라 질문의 출발점입니다.",
+        "bilingual_en": "To judge progress fairly, ask both what the numbers show and what they leave out.",
+        "bilingual_kr": "발전을 공정하게 판단하려면 숫자가 보여 주는 것과 보여 주지 않는 것을 함께 물어야 합니다.",
+        "speaking_en": "State whether one national development score is enough to judge progress, and support your view with a reason.",
+        "speaking_kr": "국가 개발 점수 하나만으로 발전을 판단하기 충분한지 입장을 정하고, 근거를 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what else should be checked alongside a national development measure.",
+        "writing_kr": "국가 개발 지표와 함께 무엇을 더 살펴야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should governments focus on improving a national development score, or on reducing gaps between different communities?",
+        "debate_kr": "정부는 국가 개발 점수를 높이는 데 집중해야 할까요, 아니면 지역과 집단 사이의 격차를 줄이는 데 집중해야 할까요?",
+        "vocab": [
+          {
+            "en": "measurement",
+            "kr": "측정"
+          },
+          {
+            "en": "representation",
+            "kr": "대표성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What indicators might show whether people’s lives are improving?",
+      "Why can a national average hide differences between communities?",
+      "What information would you need before explaining why a development measure changed?"
+    ],
+    "suggestions_kr": [
+      "사람들의 삶이 나아지고 있는지 보여 줄 지표에는 무엇이 있을까요?",
+      "국가 평균이 지역 간 차이를 가릴 수 있는 이유는 무엇인가요?",
+      "개발 지표가 변한 이유를 설명하려면 어떤 정보가 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "How do the indicators chosen by researchers shape what we can know about human development?",
+      "question_kr": "연구자가 선택한 지표는 인간 개발에 관해 우리가 알 수 있는 내용을 어떻게 좌우할까요?",
+      "aok_en": "Human Sciences, Mathematics",
+      "aok_kr": "인간과학, 수학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that the Philippines’ human development improved by asking which data support it, then consider a counter-example such as a community whose health or education outcomes did not improve.",
+      "task_kr": "필리핀의 인간 개발이 개선됐다는 주장을 뒷받침하는 자료가 무엇인지 확인해 봅시다. 이어 건강이나 교육 상황이 나아지지 않은 지역이 있을 수 있다는 반례도 고려해 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Fuel Prices and Travel",
+        "title_kr": "연료 가격과 이동",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>pump price</span> is the price drivers pay for fuel at a fuel station. When fuel prices rise, filling a vehicle may cost more. The headline says price increases are expected next week but gives no amounts. Drivers and commuters can check the full report for details before changing their plans.",
+        "text_kr": "<span class=kw>주유 가격</span>은 운전자가 주유소에서 연료를 살 때 내는 가격입니다. 연료 가격이 오르면 차량에 기름을 넣는 비용이 더 들 수 있습니다. 제목은 다음 주에 가격 인상이 예상된다고 전하지만, 인상 폭은 알려 주지 않습니다. 운전자와 통근자는 계획을 바꾸기 전에 전체 보도에서 자세한 내용을 확인할 수 있습니다.",
+        "bilingual_en": "A price increase can affect travel costs, but the amount matters.",
+        "bilingual_kr": "가격 인상은 이동 비용에 영향을 줄 수 있지만, 인상 폭을 확인해야 합니다.",
+        "speaking_en": "Explain one way a higher fuel price could affect a driver’s weekly travel.",
+        "speaking_kr": "연료 가격이 오르면 운전자의 일주일 이동에 어떤 영향이 생길 수 있는지 한 가지 말해 봅시다.",
+        "writing_en": "Write two sentences describing why commuters should check the reported price details.",
+        "writing_kr": "통근자가 보도된 가격 세부 정보를 확인해야 하는 이유를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "pump price",
+            "kr": "주유 가격"
+          },
+          {
+            "en": "commuter",
+            "kr": "통근자"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Planning Around a Price Change",
+        "title_kr": "가격 변동에 대비하기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Fuel is one cost of driving, so a price change may affect household budgets and the cost of transporting goods. The effect on each person depends on factors such as how far they travel and what transport they use. The headline does not state the size of the expected increase or give a detailed schedule. Checking a reliable update is more useful than guessing an amount or changing plans based only on a headline.",
+        "text_kr": "연료는 운전 비용의 한 부분이므로 가격이 바뀌면 가계 예산과 물품 운송 비용에도 영향을 줄 수 있습니다. 사람마다 이동 거리와 이용하는 교통수단이 달라 영향을 받는 정도도 다를 수 있습니다. 제목에는 예상 인상 폭이나 자세한 일정이 나오지 않습니다. 인상액을 추측하거나 제목만 보고 계획을 바꾸기보다 믿을 만한 최신 정보를 확인하는 편이 낫습니다.",
+        "bilingual_en": "The impact of a price change depends on how people travel and how much fuel they use.",
+        "bilingual_kr": "가격 변동의 영향은 이동 방식과 연료 사용량에 따라 달라집니다.",
+        "speaking_en": "Compare how an expected fuel-price increase might affect a frequent driver and a bus passenger.",
+        "speaking_kr": "예상되는 연료 가격 인상이 자주 운전하는 사람과 버스 승객에게 미칠 영향을 비교해 말해 봅시다.",
+        "writing_en": "Write one practical step a driver could take after confirming the new price and one reason not to guess the increase.",
+        "writing_kr": "새 가격을 확인한 뒤 운전자가 할 수 있는 실용적인 일 한 가지와 인상 폭을 추측하면 안 되는 이유 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "household budget",
+            "kr": "가계 예산"
+          },
+          {
+            "en": "transport cost",
+            "kr": "운송 비용"
+          }
+        ],
+        "quiz": {
+          "q_en": "What should a driver do before adjusting travel plans based on this headline?",
+          "q_kr": "이 제목을 보고 이동 계획을 바꾸기 전에 운전자가 해야 할 일은 무엇인가요?",
+          "opts": [
+            {
+              "en": "Assume the increase will be large",
+              "kr": "인상 폭이 클 것이라고 짐작한다",
+              "correct": false
+            },
+            {
+              "en": "Check the full report for details",
+              "kr": "자세한 내용을 확인하기 위해 전체 보도를 살펴본다",
+              "correct": true
+            },
+            {
+              "en": "Stop using all forms of transport",
+              "kr": "모든 교통수단 이용을 중단한다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Relevance for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines who drive or commute may want to know how a fuel-price change affects their own journeys. The practical impact depends on local prices, travel distance, and transport choices; the headline does not provide the amounts or all those details. Residents can check the full report and relevant local updates before adjusting a family budget or route. A reported change is not a reason to assume that every household will face the same impact.",
+        "text_kr": "필리핀에 사는 한인 중 운전하거나 통근하는 사람은 연료 가격 변동이 자신의 이동에 어떤 영향을 주는지 궁금할 수 있습니다. 실제 영향은 현지 가격과 이동 거리, 교통수단에 따라 달라지며, 제목에는 인상액이나 이런 세부 정보가 없습니다. 가계 예산이나 이동 경로를 조정하기 전에 전체 보도와 관련된 현지 정보를 확인할 수 있습니다. 가격 변동이 보도됐다고 해서 모든 가정이 똑같은 영향을 받는다고 단정해서는 안 됩니다.",
+        "bilingual_en": "For a household, the useful question is how a verified price change affects its own routine.",
+        "bilingual_kr": "가정에 중요한 것은 확인된 가격 변동이 우리 생활에 어떤 영향을 주는지입니다.",
+        "speaking_en": "Describe one detail a Korean household in the Philippines should check before changing its travel budget.",
+        "speaking_kr": "필리핀 한인 가정이 이동 예산을 바꾸기 전에 확인해야 할 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short plan for checking whether an expected fuel-price change affects your household’s usual journey.",
+        "writing_kr": "예상 연료 가격 변동이 우리 가정의 평소 이동에 영향을 주는지 확인할 계획을 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "travel budget",
+            "kr": "이동 예산"
+          },
+          {
+            "en": "route",
+            "kr": "이동 경로"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Prices, Choices, and Reliable Information",
+        "title_kr": "가격, 선택, 믿을 만한 정보",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "An expected price increase can shape decisions even before its amount is confirmed, because people may react to the warning itself. That makes clear reporting important: readers need to know what is expected, when it may happen, and how certain the information is. Families can consider flexible choices, but should avoid treating an unspecified forecast as a confirmed price or assuming everyone has the same alternatives. Good planning combines verified information with an understanding of people’s different travel needs.",
+        "text_kr": "예상 가격 인상은 실제 인상액이 확인되기 전에도 사람들의 선택에 영향을 줄 수 있습니다. 경고를 접한 것만으로도 행동을 바꿀 수 있기 때문입니다. 그래서 무엇이 예상되는지, 언제 일어날 수 있는지, 정보가 얼마나 확실한지 분명히 보도해야 합니다. 가정은 유연한 선택지를 생각해 볼 수 있지만, 금액이 밝혀지지 않은 전망을 확정된 가격처럼 여기거나 모두에게 같은 대안이 있다고 가정해서는 안 됩니다. 좋은 계획에는 확인된 정보와 사람마다 다른 이동 필요에 대한 이해가 함께 필요합니다.",
+        "bilingual_en": "A forecast can influence choices, so readers need to know how certain and specific it is.",
+        "bilingual_kr": "예상 보도도 사람들의 선택에 영향을 주므로, 정보가 얼마나 구체적이고 확실한지 확인해야 합니다.",
+        "speaking_en": "State whether commuters should change plans as soon as a price increase is forecast, and give a reason.",
+        "speaking_kr": "가격 인상이 예상되면 통근자가 곧바로 계획을 바꿔야 하는지 입장을 정하고, 이유를 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how news reports should communicate expected price changes.",
+        "writing_kr": "예상 가격 변동을 뉴스가 어떻게 전달해야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When a fuel-price increase is expected but the amount is not given, should commuters change their travel plans early or wait for confirmed details?",
+        "debate_kr": "연료 가격 인상이 예상되지만 인상 폭이 알려지지 않았다면, 통근자는 미리 이동 계획을 바꿔야 할까요, 아니면 확정된 정보를 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "forecast",
+            "kr": "예측, 전망"
+          },
+          {
+            "en": "certainty",
+            "kr": "확실성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Which details would help you estimate the effect of a fuel-price increase on your travel?",
+      "Why might two households experience the same price change differently?",
+      "How should news distinguish an expected price change from a confirmed one?"
+    ],
+    "suggestions_kr": [
+      "연료 가격 인상이 이동에 미칠 영향을 계산하려면 어떤 정보가 필요할까요?",
+      "같은 가격 변동도 두 가정에 다르게 영향을 줄 수 있는 이유는 무엇인가요?",
+      "뉴스는 예상된 가격 변동과 확정된 가격 변동을 어떻게 구분해 알려야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How does the wording of an expected fuel-price increase affect what we believe and how we decide to travel?",
+      "question_kr": "예상 연료 가격 인상을 표현하는 방식은 우리가 믿는 내용과 이동 결정을 어떻게 바꿀까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that commuters should change their plans because prices will rise by checking what the report actually confirms; consider as a counter-example a commuter whose usual transport does not use personal fuel.",
+      "task_kr": "가격이 오를 것이므로 통근자가 계획을 바꿔야 한다는 주장을 검토해 봅시다. 보도가 실제로 무엇을 확정했는지 확인하고, 개인 연료를 직접 사용하지 않는 교통수단을 이용하는 통근자를 반례로 살펴봅시다."
+    }
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:18:44.486229+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Rappler correspondent recognized for excellence in HIV reporting",
+      "link": "https://www.rappler.com/about/rappler-correspondent-baguio-award-excellence-reporting-hiv/",
+      "summary": "Mia Magdalena Fokno is recognized for her article, 'HIV diagnoses drop, but 128,000 Filipinos may be unaware they’re infected'",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Vantage Point] Del Monte buys time: Who controls the cash?",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-del-monte-buys-time-who-controls-cash/",
+      "summary": "With debt reprieve, Del Monte has bought more time, yet how much freedom it retains over the money keeping the entire group alive would be difficult to navigate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T07:57:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "On this Japanese island, even the cats are getting old",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011728/on-this-japanese-island-even-the-cats-are-getting-old/story/",
+      "summary": "AOSHIMA, Japan - Naoko Kamimoto carries a bucket of kibble every morning to the feral cats that far outnumber the human population on the tiny Japanese island of Aoshima, checking them for signs of illness.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T04:10:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pinoy na naging sundalo ng Russia, nabihag ng Ukraine; may mensahe sa mga kapuwa Pinoy",
+      "link": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1011726/pinoy-na-naging-sundalo-ng-russia-nabihag-ng-ukraine-may-mensahe-sa-mga-kapuwa-pinoy/story/",
+      "summary": "Eksklusibong nakausap ng GMA News ang isang Pilipino na nagtrabaho bilang sundalo ng Russia pero bihag siya ngayon ng Ukraine. Ang mensahe niya sa mga Pinoy na hinihikayat din na lumaban sa digmaan, “Huwag niyo nang subukan na pumunta rito.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T02:03:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "Former UN expert's testimony rekindles pain, hope for justice among Duterte drug war victims' families",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011725/former-un-expert-s-testimony-rekindles-pain-hope-for-justice-among-duterte-drug-war-victims-families/story/",
+      "summary": "THE HAGUE, Netherlands -- Families of victims of former Philippine president Rodrigo Duterte's war on drugs said they were hopeful that the testimony of former United Nations Special Rapporteur Philip Alston before the International Crimina",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T01:57:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "DDS killings share same patterns with drug war – ICC expert witness",
+      "link": "https://www.rappler.com/philippines/dds-killings-same-patterns-drug-war-icc-witness-philip-alston/",
+      "summary": "'It was clear that there were individuals who were prepared to use violent means to implement or to ensure that the mayor's will was implemented,' says former United Nations special rapporteur Philip Alston",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T01:24:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte ICC trial Day 5 ends after ex-UN Rapporteur's testimony",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011724/rodrigo-duterte-icc-trial-day-5-ends-after-ex-un-rapporteur-s-testimony/story/",
+      "summary": "The first week of former president Rodrigo Duterte\"s trial at the International Criminal Court (ICC) ended on Friday, Philippine time, with the next session set for Monday, December 7.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T00:47:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte: No idea why Mans Carpio's assets exceed joint SALN declaration",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011723/sara-duterte-no-idea-why-mans-carpio-s-assets-exceed-joint-saln-declaration/story/",
+      "summary": "Vice President Sara Duterte said Friday she had no idea why her husband, Manases Carpio's assets exceeded the P29.1 million in personal properties and other assets declared in their joint 2025 Statement of Assets, Liabilities, and Net Worth",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T00:26:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senator-judges deny receiving money during Corona trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011721/senator-judges-deny-receiving-money-during-corona-trial/story/",
+      "summary": "Several senator-judges took offense on Friday after Sen. Robin Padilla claimed that some of them received P50 million during the impeachment trial of former Chief Justice Renato Corona.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T00:05:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Conflict-of-interest concerns raised vs Sara Duterte over GenCorp's Davao City contracts",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011720/conflict-of-interest-concerns-raised-vs-sara-duterte-over-gencorp-s-davao-city-contracts/story/",
+      "summary": "Two senator-judges on Friday raised conflict-of-interest concerns after GenCorp Industries Inc., one of Vice President Sara Duterte's business interests, secured contracts from the Davao City government while her brother, Sebastian \"Baste\" ",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T00:05:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Legarda, Leviste charged with plunder, graft",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574671/legarda-leviste-charged-plunder-graft",
+      "summary": "The Office of the Ombudsman has formally filed before the Sandiganbayan plunder and graft charges against Sen. Loren Legarda, her son Batangas Rep. Leandro Leviste and former energy secretary Alfonso Cusi in connection with P35.8 billion wo",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines ‘slightly improves’ in human development",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574673/philippines-slightly-improves-human-development",
+      "summary": "The Philippines ranked 119th out of 193 countries in human development, after recording a slight improvement in its standing, according to a 2026 report by the United Nations Development Program.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Forex exec: Martin aide delivered P18 billion in 360 suitcases",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574674/forex-exec-martin-aide-delivered-p18-billion-360-suitcases",
+      "summary": "Around 360 suitcases, supposedly containing cash totaling P18 billion, were delivered by an alleged staff of former House speaker Martin Romualdez to a money exchange firm so it could be converted into checks issued to a company linked to t",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "CBCP urges white ribbons on Christmas trees vs corruption",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574675/cbcp-urges-white-ribbons-christmas-trees-vs-corruption",
+      "summary": "The Catholic Bishops’ Conference of the Philippines (CBCP) yesterday asked the public to include white ribbons in putting up their Christmas trees amid corruption in the country.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pump price hikes loom next week",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574677/pump-price-hikes-loom-next-week",
+      "summary": "After four straight rounds of rollbacks, domestic pump prices are expected to go up next week amid lingering oil supply risks in the Middle East.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "BIR mum on Marcos’ P203 billion estate tax",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574678/bir-mum-marcos-p203-billion-estate-tax",
+      "summary": "Days after the deadline for collecting the Marcos family’s P203-billion estate tax lapsed, the Bureau of Internal Revenue (BIR) remained mum on what it plans to do with the demandable amount.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "VP Sara’s Senate testimony spawns protests from opposing camps",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574681/vp-saras-senate-testimony-spawns-protests-opposing-camps",
+      "summary": "Supporters and detractors of Vice President Sara Duterte trooped to the Senate yesterday as she appeared for the first time in her impeachment trial.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Inflation slows to 7.4 percent in November",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574682/inflation-slows-74-percent-november",
+      "summary": "Inflation eased in November, driven by slower increases in fuel and food prices, according to the Philippine Statistics Authority (PSA).",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ex-UN rapporteur testifies on DDS killings",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574684/ex-un-rapporteur-testifies-dds-killings",
+      "summary": "A former United Nations special rapporteur testified on the alleged killings by the so-called Davao death squad or DDS, during the continuation of the crimes against humanity trial of former president Rodrigo Duterte at the International Cr",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "BSP assures public of sufficient cash supply for Christmas",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574686/bsp-assures-public-sufficient-cash-supply-christmas",
+      "summary": "The Bangko Sentral ng Pilipinas (BSP) has assured the public of an adequate supply of banknotes and coins to meet the anticipated surge in demand for cash during the Christmas season.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Impeachment court eyes verdict in Sara Duterte trial on Dec. 17",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011719/impeachment-court-eyes-verdict-in-sara-duterte-trial-on-dec-17/story/",
+      "summary": "The Senate impeachment court has set December 17 as the tentative schedule for senator-judges to vote on whether to convict or acquit Vice President Sara Duterte in her impeachment trial.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T23:51:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte says 16 votes needed to convict as defense rests",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011717/sara-duterte-says-16-votes-needed-to-convict-as-defense-rests/story/",
+      "summary": "Vice President Sara Duterte on Friday stood firm that there should be 16 votes to convict her in her impeachment trial.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T23:32:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "P18 billion delivered by Romualdez aide converted into checks -- witness",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011718/p18-billion-delivered-by-romualdez-aide-converted-into-checks-witness/story/",
+      "summary": "The president of Samchan Foreign Exchange Corp. said Friday that his firm converted P18 billion in cash, delivered in suitcases by the household aide of former House Speaker Martin Romualdez, into checks.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-04T23:32:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T23:20:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Automatic class suspensions, and other things to know about new rules",
+      "link": "https://www.rappler.com/philippines/class-suspension-guidelines-deped-ched-tesda-december-2026/",
+      "summary": "Automatic face-to-face class suspensions do not need separate declarations from local government units. Meanwhile, school heads should coordinate with LGUs in order to make granular decisions.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T23:05:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte defense rests after VP testimony in impeachment trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011713/sara-duterte-defense-rests-after-vp-testimony-in-impeachment-trial/story/",
+      "summary": "The defense team of Vice President Sara Duterte on Friday ended its presentation of evidence.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-04T22:08:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte distances finances from husband’s | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-4-2026/",
+      "summary": "Today’s headlines: Sara Duterte, Loren Legarda, Rodrigo Duterte",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Poor people were 'ideal' victims for EJKs, says witness at Rodrigo Duterte trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011708/poor-people-were-ideal-victims-for-ejks-says-witness-at-rodrigo-duterte-trial/story/",
+      "summary": "Poor people were often the ideal targets for extrajudicial killings, according to a witness at former president Rodrigo Duterte\"s trial at the International Criminal Court (ICC).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-04T21:34:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte claims Martin Romualdez got angry over 'tambaloslos' remark",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011705/sara-duterte-claims-martin-romualdez-got-angry-over-tambaloslos-remark/story/",
+      "summary": "Vice President Sara Duterte on Friday expressed the belief that former House Speaker and incumbent Leyte Rep. Martin Romualdez did not take it lightly when she likened him to a “tambaloslos.”",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-04T21:04:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte denies Gencorp declaration was an error, prosecution calls it admission",
+      "link": "https://www.rappler.com/philippines/sara-duterte-insists-gencorp-declaration-saln-not-error/",
+      "summary": "One prosecutor says her confirmation of her ties to Gencorp is proof she violated the Constitution",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T21:01:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte acknowledges receiving capital returns from GenCorp Industries",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011702/sara-duterte-acknowledges-receiving-capital-returns-from-gencorp-industries/story/",
+      "summary": "Vice President Sara Duterte on Friday said she received paid-up capital from GenCorp. Industries Inc., one of her declared business interests in her Statement of Assets, Liabilities and Net Worth.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-04T20:23:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte faces scrutiny over discrepancies in BIR docs and SALN records",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011699/sara-duterte-faces-scrutiny-over-discrepancies-in-bir-docs-and-saln-records/story/",
+      "summary": "Vice President Sara Duterte on Friday said she could not explain the discrepancy between her cash records with the Bureau of Internal Revenue (BIR) and the amounts declared in her Statement of Assets, Liabilities and Net Worth (SALN).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-04T19:57:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Witness says consequences, climate of fear stopped officials from probing EJKs",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011695/witness-says-consequences-climate-of-fear-stopped-officials-from-probing-ejks/story/",
+      "summary": "A former United Nations Special Rapporteur said that there was a climate of fear that stopped officials from investigating the extrajudicial killings (EJK) in Davao City under former president Rodrigo Duterte.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-04T19:07:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte discloses 2 dollar accounts",
+      "link": "https://www.rappler.com/philippines/sara-duterte-discloses-2-dollar-accounts-impeachment-trial/",
+      "summary": "Duterte says at her impeachment trial that the balances in her foreign remittances accounts were factored in her SALNs",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T19:04:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "UP Baguio’s first int’l faculty member resigns, cites months without pay",
+      "link": "https://www.rappler.com/philippines/luzon/university-philippines-baguio-first-international-faculty-resigns-salary-delays/",
+      "summary": "UP Baguio cites regulatory requirements, pledges just compensation, and creates a technical working group to address employment and compensation issues",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-04T18:39:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte decries 'pattern of persecution' vs. some senators to secure her conviction",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011692/sara-duterte-decries-pattern-of-persecution-vs-some-senators-to-secure-her-conviction/story/",
+      "summary": "Vice President Sara Duterte on Friday claimed that some senators were being subjected to a “pattern of persecution” to secure her conviction before the Senate impeachment court.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-04T18:35:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "LPA, easterlies to bring rains over parts of PH",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDVUamJ0aVU1M3VteWdOZzRwMnFGQXZWOUlNY1I0ZDBzNTE4YjJfaUdRRGNnNXBwb3hrOTlGbDhScl9WYXdqenNEQW1NVTVZXzBQN2xWU3hHQ3hQRVYzR2RzXzJ1dXlfNDVKTEpiU0tCWHNpU1FkX2RqelBuNGNBS1MtMA?oc=5",
+      "summary": "LPA, easterlies to bring rains over parts of PH Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-04T23:34:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Surviving Metro Manila’s crazy delivery season without losing your mind",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmNtcXFCZGh6bk9ZdnpJTnRtVG55em5IdTZ5RE5kRTgtaVJjei13bV9oOWxHMl9CTHhGenVfdHhxcXg2VFllLXdfX1lSaDhiSjY1VC05dFRNVHhHZ2ZYNTh0eVk1blhuMU5uUGVOeDB2elBzTGI5T1ZHbjctS0FHcmJrZEE0XzM2TG5jMVI0UzJBNFhROXhMWGxhclhCbXVLRElFZ3JOdm5jYzcwLXlvb21qZERfTDlI?oc=5",
+      "summary": "Surviving Metro Manila’s crazy delivery season without losing your mind Manila Standard",
+      "source": "Manila Standard",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-04T23:23:10+00:00",
+      "cite": false
+    },
+    {
+      "title": "Dec. 24 deadline: Who gets 13th month pay in the Philippines — how much, and what to do if your employer doesn't pay",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU3A5a0toaTNib3hvblkyRjZMQmljelIza1BSOXhsc2U2N3B3anNKTW9YanJibzhKbzhtVXl3NzhKcG02VlM1TDVDLTVjY3J5OTdKd0ViQUpLY28tWk4wa0Z1Tmd6aTRlNjRCOWduSUNDaHJCREg2aHBRUHlESE9tLVdMeUVROThsNGRya3BHc0lGQWR0dGNHTGFDekpuUHg5VzFZZkc2OVFxTndINVU0NFR6Q204NHJwemNkeTVmRXE3S1NLd3dsSDBSUi1EdDJ4U29iaDV5cnFMb0dkMVk2c25zUUczWnhMeUwzVmRQcGE4VEYxek1TYmRn0gGPAkFVX3lxTFBlRU9yTG5GclhJUmwyTWVFNnV1V3NDZm1Ub0ppVzVoMDVRS291bThObndFLWI3QVROVElkUFFiNWlqeFZxcS1RdlpfOGVkWE90dHhSLWxIYy1IaGhNWEJPdGZsa2ZNV2V2WnFYRXVYZ29xd3FfcHNzRV84SDZ2Z0RNa0lFQWZ4cGRlTmtaV3B2bUpqOTJOVjdWNzhlMU1jV3NnUktxaUFXV2lxT2t5Zk1PSm9BU001LUs2SV9JUkM4RGhlNk1hUDJRRnJObHNDRXhZV3J6WEpGN0hSSzlvTm9aZUtacTZCMmowa1Izb2sxZWF4SFM4NDdkWXQtNHN4MklnWDhBNVU0Y3VHb284VlE?oc=5",
+      "summary": "Dec. 24 deadline: Who gets 13th month pay in the Philippines — how much, and what to do if your employer doesn't pay Gulf News",
+      "source": "Gulf News",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-04T22:38:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Leonen frames Philippine transitional justice as a 'work of translation' in UP lecture",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3RYZkVBYVFiRjRJeDlCY1JxOHh1THhjLWxFVVRNUnNNLWhDMS1yR0dab0ZBeGZpYkQ3LXFjaUhlLTl3b0F6RVlINDB2dlg0WkV6cFlieC1Sdm5wY01uNExuQ3h3bmQzTE1sSEJ5azlpb2Y1dTVXWUpSQ0lZcEJtVUlhZHROY2Z3Yjl5Z0JHd1NhaUIza2hHMTk0ZHE2SEhjeG5QdU1MTzlUSlBHVDlFNFVwWXBnUHBxRlE?oc=5",
+      "summary": "Leonen frames Philippine transitional justice as a 'work of translation' in UP lecture Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-04T21:04:51+00:00",
+      "cite": false
+    },
+    {
+      "title": "US remains top market for Filipino VAs",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYVdhNDZLMHFWT3liay12MXk2R3RwNzlqdkRTWGVidWpKV1NoWkdfeVFZcG9pd3oxT3dUNjd0clM3bjRhTHBVR1VUTWpnQVdYUUJVT2M4bHd3cEtFSThjTnNqSms3bVlBRTNMYkdJMktRTEVBNUtPUTBrMNIBiAFBVV95cUxPWklhT1YwSzJqdmlzRFNrRkhBb212Sk42Sk5XU0ZkbTVQQ1dJSEEtUm14RTRFaFU2Z25XWTlUQXhMTTl0VGtSeDFMT2YxdGxvRzlWTjNqQnJfamlmYWJNeWEtWjU4U09ZMndPeUxTR2FhZjJNNV9obHlLaE43WE1xZDNRV1JMT2tT?oc=5",
+      "summary": "US remains top market for Filipino VAs SunStar Publishing Inc.",
+      "source": "SunStar Publishing Inc.",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-04T18:35:11+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippines' Duterte takes the stand in 'politicised' impeachment trial",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlM4SkFGQmdTVHFnaE9EUzVYQlRYMTdmSEtXVExJcEU5bk1wbjZkUHc1dzBhYXZnVXE3ZkNGZmtIMmh6LWZQNG82bjFuSWdVNlJsdUVJNU9WR2lYRHpoMDdsZVQwQkdBRHZXdkhSc3V2MFVUNTZlc2ZQRU04MTlsYjc1ZGRWY1NxNlV5SVVHcXg5VlJMX1FXOXFNOUhVMWJhY1F2ZmlBZ1JvV1NkTWJhU0lLMjFucjNVWGF1SWR3?oc=5",
+      "summary": "Philippines' Duterte takes the stand in 'politicised' impeachment trial Reuters",
+      "source": "Reuters",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-04T17:30:26+00:00",
+      "cite": false
+    },
+    {
+      "title": "How the Philippine peso performed under different presidents",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2QwdjRzSnNzNmxjdC1saDBZY1hyRElRU2xWeEc3NjZISlg5SE5aNnU2NnZVT2pLbzdwUFNZSUgtbjN1eDU5c1MzZTBaRndjUHc4aEVJY1RMcldYOEs4MzBGVlFucDg1NFlaTGRLQWVUajJLTlc2NjJRZWZuUHZEY05mMVBtNDFvSlNfeS1xZktybzNBaHR3Y0Y2QktJOHVISk45dTc5UFFBZTdESzU3dkpBWQ?oc=5",
+      "summary": "How the Philippine peso performed under different presidents ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-04T11:44:23+00:00",
+      "cite": false
+    },
+    {
+      "title": "VP Sara refuses to disclose address of Metro Manila residence",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVlLeGVZd0R2SE5vbFlOSldyUERvdF9ZTEhOVHlEVWRjVHlIaFdmZVJGV1pEaUVmYzZiUE1abnJQdEtJMUEtU2V0cDhsV1pMR2ZtZ1NQYUNqNE5FUjRQZ2N4RC00N2Y1ZlAxT3ZvZndiV21EbGhZbkVoUmV1UTB0NWRqOWVJQmk1T3YzZ0lRNGZyU1RsNjhNeXJrSHNSWUpE0gGmAUFVX3lxTE5IUHM2VGE0NWF3VHFzME1RRHNLQWV0LVFwZ2Nra2RyNWNkSUJZY2dTa3o0eG5xdXhFNkg2SWdSRzZSdkN1ZElQQW0zOXZjdDZGdk1ENXpuWjUyV2pDMWVHZzd1Z291NGM3Si1LRFJhRlVRTmZNMzExRzdfaHlYLTR5LWdHLUF3T09LVGVBV0ZqQk03TXNNb1FUaXV4cjJjYUZ6Q1l0VXc?oc=5",
+      "summary": "VP Sara refuses to disclose address of Metro Manila residence Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-04T11:33:00+00:00",
+      "cite": false
+    }
+  ]
+}

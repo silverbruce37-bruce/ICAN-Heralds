@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-05",
+    "vol": 217,
+    "cover_en": "Ex-UN Expert Testifies on Duterte Drug War Killings",
+    "cover_kr": "전 유엔 전문가, 두테르테 마약전쟁 살해 사건 증언",
+    "headlines_en": [
+      "Filipino Who Joined Russian Military Captured by Ukraine",
+      "Inflation Slows to 7.4 Percent in November",
+      "On a Japanese Island, Even the Cats Are Getting Old",
+      "Philippines Slightly Improves in Human Development",
+      "Pump Price Hikes Loom Next Week"
+    ],
+    "headlines_kr": [
+      "러시아군에 합류한 필리핀인, 우크라이나에 포로로 잡혀",
+      "11월 물가상승률 7.4%로 둔화",
+      "일본의 한 섬, 고양이들도 나이 들어",
+      "필리핀 인간개발 지표 소폭 개선",
+      "다음 주 유가 인상 전망"
+    ],
+    "tags": [
+      "Economy",
+      "Cooperation",
+      "Security",
+      "Safety",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "vol": 216,
     "cover_en": "Sara Duterte expected to address allegations in impeachment trial",

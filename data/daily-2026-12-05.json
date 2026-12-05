@@ -1,0 +1,250 @@
+{
+  "edition_date": "2026-12-05",
+  "header_date_line": "SATURDAY, DECEMBER 5, 2026 | PHILIPPINES | VOL. 217",
+  "dashboard": {
+    "php_krw_rate": "20.57",
+    "weather_en": "29°C Cloudy",
+    "weather_kr": "29°C 흐림",
+    "date": "2026.12.05",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:3",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 26°",
+    "weather_range_kr": "최고 32° / 최저 26°",
+    "weather_pop": 14,
+    "date_iso": "2026-12-05",
+    "updated_at_pht": "2026-12-05 08:19 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Ex-UN Expert Testifies on Duterte Drug War Killings",
+    "headline_kr": "전 유엔 전문가, 두테르테 마약전쟁 살해 사건 증언",
+    "subtitle_en": "Testimony at Rodrigo Duterte’s ICC trial has renewed pain and hope among families of victims. A witness said killings attributed to the DDS shared patterns with the drug war.",
+    "subtitle_kr": "로드리고 두테르테 ICC 재판에서 나온 증언이 희생자 가족들의 고통과 정의에 대한 희망을 다시 불러일으켰습니다. 증인은 DDS가 저지른 것으로 알려진 살해 사건들이 마약전쟁과 같은 양상을 보였다고 말했습니다.",
+    "body_en": [
+      "A former UN expert’s testimony at Rodrigo Duterte’s International Criminal Court trial has rekindled both pain and hope for justice among families of people killed in the drug war, GMA News reported. The testimony puts the experiences of those families back into public view as the trial continues.",
+      "Rappler reported that ICC expert witness Philip Alston said killings attributed to the DDS shared patterns with the drug war. That is a witness’s account presented in the proceedings; the headlines do not establish a court finding on the claim.",
+      "For Korean residents in the Philippines, the case is a reminder to follow legal proceedings through careful reporting and to distinguish testimony from a final judgment. Accountability means that claims are examined through a process, while families’ calls for justice remain part of the public discussion."
+    ],
+    "body_kr": [
+      "GMA 뉴스는 로드리고 두테르테 전 대통령의 국제형사재판소(ICC) 재판에서 전 유엔 전문가가 증언한 뒤, 마약전쟁으로 가족을 잃은 이들에게 고통과 정의에 대한 희망이 다시 커졌다고 보도했습니다. 재판이 이어지는 가운데 가족들의 경험이 다시 공론의 장에 놓였습니다.",
+      "라플러는 ICC 전문가 증인 필립 올스턴이 DDS가 저지른 것으로 알려진 살해 사건들이 마약전쟁과 같은 양상을 보였다고 말했다고 전했습니다. 이는 재판에서 나온 증인의 주장입니다. 헤드라인만으로는 법원이 그 주장을 최종 판단했다고 볼 수 없습니다.",
+      "필리핀에 거주하는 한국인에게 이 사건은 법적 절차를 신중한 보도로 따라가고, 증언과 최종 판결을 구분하는 일이 중요하다는 점을 보여줍니다. 책임성은 주장을 절차에 따라 살펴보는 것을 뜻하며, 정의를 바라는 가족들의 목소리 역시 공적 논의의 일부입니다."
+    ],
+    "image_seed": "cover-2026-12-05",
+    "image_query": "courtroom justice testimony families",
+    "image_caption": "Photo: Illustrative image of a courtroom hearing (AI-generated, December 5, 2026).",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Filipino Who Joined Russian Military Captured by Ukraine",
+    "headline_kr": "러시아군에 합류한 필리핀인, 우크라이나에 포로로 잡혀",
+    "lead_en": "GMA News reported that a Filipino who became a Russian soldier was captured by Ukraine and has a message for fellow Filipinos. The headline does not provide further details, so readers should consult the report before drawing conclusions about his circumstances.",
+    "lead_kr": "GMA 뉴스는 러시아군에 합류한 필리핀인이 우크라이나에 포로로 잡혔으며 동포들에게 전할 메시지가 있다고 보도했습니다. 헤드라인에는 구체적인 상황이 담겨 있지 않으므로, 자세한 내용은 원문 보도를 확인해야 합니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1011726/pinoy-na-naging-sundalo-ng-russia-nabihag-ng-ukraine-may-mensahe-sa-mga-kapuwa-pinoy/story/",
+    "image_seed": "feat-2026-12-05",
+    "image_query": "Filipino overseas conflict news",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Inflation Slows to 7.4 Percent in November",
+      "headline_kr": "11월 물가상승률 7.4%로 둔화",
+      "summary_en": "Philstar reports that inflation slowed to 7.4 percent in November. Korean residents can use the report as a prompt to review household budgets, while checking the article for the full context.",
+      "summary_kr": "필스타는 11월 물가상승률이 7.4%로 둔화했다고 보도했습니다. 필리핀 거주 한국인은 가계 예산을 점검하는 계기로 삼되, 자세한 배경은 원문에서 확인할 수 있습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/05/2574682/inflation-slows-74-percent-november",
+      "image_seed": "news1-2026-12-05",
+      "image_query": "market groceries household budget",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "On a Japanese Island, Even the Cats Are Getting Old",
+      "headline_kr": "일본의 한 섬, 고양이들도 나이 들어",
+      "summary_en": "GMA News reports on aging cats on a Japanese island. The headline points to a local story about animals and aging, without giving further details.",
+      "summary_kr": "GMA 뉴스는 일본의 한 섬에서 고양이들이 나이 들어가는 모습을 전했습니다. 헤드라인에는 동물과 노화에 관한 지역 이야기가 담겼지만, 자세한 내용은 원문을 확인해야 합니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/world/1011728/on-this-japanese-island-even-the-cats-are-getting-old/story/",
+      "image_seed": "news2-2026-12-05",
+      "image_query": "elderly cats Japanese island",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines Slightly Improves in Human Development",
+      "headline_kr": "필리핀 인간개발 지표 소폭 개선",
+      "summary_en": "Philstar reports a slight improvement in the Philippines’ human development. The headline does not specify the measures or explain the factors behind the change.",
+      "summary_kr": "필스타는 필리핀의 인간개발 수준이 소폭 개선됐다고 보도했습니다. 헤드라인만으로는 어떤 지표가 사용됐는지, 변화의 원인이 무엇인지 알 수 없습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/05/2574673/philippines-slightly-improves-human-development",
+      "image_seed": "news3-2026-12-05",
+      "image_query": "community development Philippines",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Pump Price Hikes Loom Next Week",
+      "headline_kr": "다음 주 유가 인상 전망",
+      "summary_en": "Philstar says pump price hikes are expected next week but the headline gives no amounts. Drivers and commuters can check the full report for details before adjusting travel plans.",
+      "summary_kr": "필스타는 다음 주 주유소 판매 가격이 오를 전망이라고 전했지만, 헤드라인에는 인상 폭이 나오지 않았습니다. 운전자와 통근자는 이동 계획을 바꾸기 전에 원문에서 자세한 내용을 확인할 수 있습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/05/2574677/pump-price-hikes-loom-next-week",
+      "image_seed": "news4-2026-12-05",
+      "image_query": "fuel pump commuter traffic",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The duty to explain your actions and accept responsibility for them.",
+    "definition_kr": "자신의 행동을 설명하고 그에 대한 책임을 지는 의무.",
+    "example_en": "Accountability means that claims in court are examined through a legal process.",
+    "example_kr": "책임성이란 법정에서 나온 주장이 법적 절차를 통해 검토되는 것을 뜻한다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A group needs a clear rule for who must explain a decision or action. Without that rule, people may not know who is responsible.",
+      "rule_kr": "01단계 — 공동체는 누가 결정이나 행동을 설명해야 하는지 분명한 규칙이 필요합니다. 그 규칙이 없으면 책임자가 누구인지 알기 어렵습니다.",
+      "reality_en": "Step 02 — The value is trust: people can see that actions are examined and explanations are expected. In real life, a hearing can make that process visible.",
+      "reality_kr": "02단계 — 여기서 중요한 가치는 신뢰입니다. 사람들은 행동을 살펴보고 설명을 요구하는 과정을 확인할 수 있습니다. 실제로 공판은 그 절차를 드러낼 수 있습니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people treat an accusation as a proven fact or never examine it. Then accountability is only a word, not a real process.",
+      "sandcastle_kr": "03단계 — 주장을 사실로 확정해 버리거나 아예 검토하지 않는다면 규칙은 모래성처럼 무너집니다. 그때 책임성은 실제 절차가 아니라 말뿐인 표현이 됩니다.",
+      "new_axis_en": "Step 04 — Today’s testimony shows why accountability needs both careful examination and respect for families seeking justice. Ask what is known, what is still a claim, and who must answer.",
+      "new_axis_kr": "04단계 — 오늘 증언은 책임성을 위해 주의 깊은 검토와 정의를 바라는 가족들에 대한 존중이 모두 필요함을 보여줍니다. 무엇이 확인됐고 무엇이 아직 주장인지, 누가 설명해야 하는지 물어보세요.",
+      "kid_prompt_en": "Use accountability to write one line about what a fair hearing should do with a witness’s claim—what would you write?",
+      "kid_prompt_kr": "책임성이라는 단어를 사용해 증인의 주장을 공정한 심리에서 어떻게 다뤄야 하는지 한 문장으로 써 보세요. 어떻게 쓰겠어요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that public testimony can help families seek justice? Use today’s story and the word accountability to explain your view.",
+    "det_question_kr": "공개 증언이 가족들이 정의를 구하는 데 도움이 될 수 있다는 데 동의하나요, 동의하지 않나요? 오늘 기사와 ‘accountability’라는 단어를 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use today’s testimony as evidence. 4. Explain how accountability matters.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 오늘의 증언을 근거로 듭니다. 4. 책임성이 왜 중요한지 설명합니다.",
+    "det_link_en": "Use the cover story’s distinction between a witness’s account and a final court finding as evidence.",
+    "det_link_kr": "커버 스토리에서 증인의 진술과 법원의 최종 판단을 구분한 대목을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How can we know when testimony is strong enough to support a conclusion, while still distinguishing evidence from a final judgment?",
+    "tok_question_kr": "증언이 결론을 뒷받침할 만큼 충분한지, 그리고 증거와 최종 판단을 어떻게 구분할 수 있을까요?",
+    "aok_en": "Human Sciences · History",
+    "aok_kr": "인간과학 · 역사",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A careful reader can know what a witness said, while recognizing that testimony alone is not the same as a final court finding.",
+    "claim_kr": "신중한 독자는 증인이 무엇을 말했는지 알 수 있지만, 증언만으로 법원의 최종 판단이 내려진 것은 아니라는 점도 구분할 수 있습니다.",
+    "counterclaim_en": "A witness’s account may be incomplete or contested, so readers may need more evidence and the court’s assessment before accepting a broader conclusion.",
+    "counterclaim_kr": "증인의 진술은 불완전하거나 다툼의 대상일 수 있으므로, 더 넓은 결론을 받아들이기 전에 추가 증거와 법원의 판단이 필요할 수 있습니다.",
+    "teded_keyword": "witness testimony",
+    "teded_why_en": "Look for a lesson explaining how testimony is evaluated and why a witness’s account is not automatically a proven fact.",
+    "teded_why_kr": "증언을 어떻게 평가하는지, 증인의 진술이 왜 자동으로 입증된 사실이 되는 것은 아닌지 설명하는 내용을 찾아보세요.",
+    "think_task_en": "Separate the cover story into what the headlines report, what the witness is said to have claimed, and what remains for the court to determine.",
+    "think_task_kr": "커버 스토리의 내용을 헤드라인이 보도한 사실, 증인이 주장한 것으로 전해진 내용, 법원이 판단해야 할 사항으로 나눠 보세요.",
+    "dig_deeper_en": "Find the primary source for the testimony in the ICC proceedings and compare its wording with the news reports, noting what each source does and does not establish.",
+    "dig_deeper_kr": "ICC 재판에서 나온 증언의 1차 자료를 찾아 보도 내용과 표현을 비교하고, 각 자료가 무엇을 밝히며 무엇은 확정하지 않는지 기록하세요.",
+    "essay_task_en": "Write about 150 words on how readers should assess testimony in a legal proceeding. Use Human Sciences and History as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Explain how wording can shape a claim, then consider why a court’s judgment may require more than one account.",
+    "essay_task_kr": "법적 절차에서 나온 증언을 독자가 어떻게 평가해야 하는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 역사를, 인식 방법으로 언어와 이성을 활용하세요. 표현이 주장의 의미를 어떻게 바꿀 수 있는지 설명하고, 법원의 판단에 왜 하나 이상의 진술이 필요할 수 있는지 생각해 보세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "Families of people killed in the drug war want their experiences and calls for justice to be heard. The court must examine testimony in Rodrigo Duterte’s ICC trial without treating a witness’s claim as a final finding before it has been assessed. News readers need enough information to understand the testimony, but they also need a clear distinction between a claim and a judgment. These needs conflict when limited space or attention forces an editor to choose what to explain first. A plan must protect both careful examination and the families’ ability to be heard.",
+      "scenario_kr": "마약전쟁으로 가족을 잃은 이들은 자신들의 경험과 정의를 바라는 목소리가 들리기를 원합니다. 로드리고 두테르테 ICC 재판에서 법원은 증언을 검토해야 하며, 평가가 끝나기 전에 증인의 주장을 최종 판단처럼 다뤄서는 안 됩니다. 독자에게는 증언을 이해할 정보가 필요하지만, 주장과 판결을 분명히 구분해야 합니다. 편집 공간이나 독자의 주의가 제한되면 무엇을 먼저 설명할지 선택해야 하므로 이러한 필요가 충돌합니다. 해결책은 신중한 검토와 가족들의 목소리를 모두 지켜야 합니다.",
+      "constraints": [
+        {
+          "en": "Families’ need to have their calls for justice heard can conflict with the need to present a witness’s claim without treating it as a court finding.",
+          "kr": "정의를 바라는 가족들의 목소리를 전하는 일은 증인의 주장을 법원의 판단처럼 다루지 않아야 한다는 요구와 충돌할 수 있습니다."
+        },
+        {
+          "en": "Limited editorial space and reader attention make it difficult to explain both the testimony and its legal status fully.",
+          "kr": "편집 공간과 독자의 주의가 제한되어 있어 증언의 내용과 법적 지위를 모두 충분히 설명하기 어렵습니다."
+        },
+        {
+          "en": "If the account is simplified to make room for one concern, readers may lose either context about the families’ experience or a clear account of what remains unproven.",
+          "kr": "한쪽 요구를 우선해 내용을 단순화하면 독자는 가족들의 경험에 관한 맥락이나 아직 입증되지 않은 부분에 대한 설명 중 하나를 놓칠 수 있습니다."
+        }
+      ],
+      "question_en": "Design a concrete way to report this testimony for readers with limited time. Explain how your plan would balance families’ need to be heard with careful distinction between a claim and a judgment, then state what detail you would sacrifice first and what you would protect above all.",
+      "question_kr": "시간이 부족한 독자를 위해 이 증언을 보도할 구체적인 방안을 설계하세요. 가족들의 목소리를 전하는 일과 주장과 판결을 신중하게 구분하는 일의 균형을 설명하고, 무엇을 먼저 덜어 내며 무엇을 반드시 지킬지 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Accountability",
+          "meaning_en": "Duty to explain actions and accept responsibility",
+          "meaning_kr": "행동을 설명하고 책임을 지는 의무",
+          "role_in_dilemma_en": "Accountability asks editors and decision-makers to explain how they distinguish the witness’s claim from a court finding.",
+          "role_in_dilemma_kr": "책임성은 편집자와 의사결정자가 증인의 주장과 법원의 판단을 어떻게 구분했는지 설명하도록 요구합니다."
+        },
+        {
+          "word": "Evidence",
+          "meaning_en": "Information that supports a conclusion",
+          "meaning_kr": "결론을 뒷받침하는 정보",
+          "role_in_dilemma_en": "Evidence helps readers see what supports the witness’s account and what the court still needs to assess.",
+          "role_in_dilemma_kr": "증거는 독자가 증인의 진술을 뒷받침하는 내용과 법원이 더 살펴야 할 부분을 구분하도록 돕습니다."
+        },
+        {
+          "word": "Context",
+          "meaning_en": "Information that helps explain an event",
+          "meaning_kr": "사건을 이해하는 데 필요한 배경 정보",
+          "role_in_dilemma_en": "Context is what an editor risks cutting when limited space forces a choice between explaining the families’ experience and the legal status of a claim.",
+          "role_in_dilemma_kr": "맥락은 지면이 부족해 가족들의 경험과 주장의 법적 지위 중 하나를 우선해야 할 때 편집자가 덜어 낼 위험이 있는 정보입니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use Evidence to identify what supports the testimony, Context to explain the families’ experience, and Accountability to require a clear distinction between a claim and a finding.",
+          "body_kr": "Evidence로 증언을 뒷받침하는 내용을 살피고, Context로 가족들의 경험을 설명하며, Accountability로 주장과 판단을 분명히 구분하도록 하세요."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Families need to be heard, while the court must assess testimony and readers need clear reporting. The rule cracks when limited space removes either the context or the distinction between a claim and a finding.",
+          "body_kr": "가족들은 목소리가 전달되기를 원하고, 법원은 증언을 평가해야 하며, 독자는 명확한 보도를 필요로 합니다. 지면이 부족해 맥락이나 주장과 판단의 구분 중 하나가 빠지면 기존 원칙이 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the report leads with the families’ experience, THEN it gives Context but costs space for legal explanation. IF it leads with the court process, THEN it clarifies Evidence and Accountability but risks giving less room to the families’ perspective.",
+          "body_kr": "IF 가족들의 경험을 먼저 전하면 THEN Context를 살릴 수 있지만 법적 설명을 담을 공간이 줄어듭니다. IF 재판 절차를 먼저 설명하면 THEN Evidence와 Accountability를 분명히 할 수 있지만 가족들의 관점에 할애할 지면이 줄어들 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a reporting standard that protects both understandable Context and clear Evidence, even if secondary detail is shortened. Accountability should be measured by whether readers can tell what was testified to and what remains for the court to decide.",
+          "body_kr": "부수적인 세부 사항을 줄이더라도 이해에 필요한 Context와 분명한 Evidence를 함께 지키는 보도 원칙을 세우세요. 독자가 무엇이 증언됐고 무엇이 법원의 판단을 기다리는지 구분할 수 있는지를 Accountability의 기준으로 삼으세요."
+        }
+      ]
+    }
+  }
+}
