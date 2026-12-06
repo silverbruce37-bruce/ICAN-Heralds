@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-06",
+    "vol": 218,
+    "cover_en": "Barrierless tollway test set for selected plazas on Dec. 11",
+    "cover_kr": "일부 요금소서 12월 11일 무정차 통행 시스템 시험",
+    "headlines_en": [
+      "China-linked hackers reportedly used AI in US agency breaches",
+      "LTFRB approves 95 special permits ahead of Christmas rush",
+      "Intramuros roads closed for Grand Marian Procession",
+      "NBI considers a global fugitive-tracking mechanism",
+      "Truck hits motorcycle, killing family of three in Pampanga"
+    ],
+    "headlines_kr": [
+      "중국 연계 해커, AI 활용해 미국 기관 침해했다는 보도",
+      "LTFRB, 성탄절 혼잡 앞두고 특별 허가 95건 승인",
+      "그랜드 마리안 행렬로 인트라무로스 도로 통제",
+      "NBI, 국제 도피 수배자 추적 체계 검토",
+      "팜팡가서 트럭이 오토바이 들이받아 일가족 3명 사망"
+    ],
+    "tags": [
+      "Economy",
+      "Security",
+      "Cooperation",
+      "Safety",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-05",
     "vol": 217,
     "cover_en": "Ex-UN Expert Testifies on Duterte Drug War Killings",

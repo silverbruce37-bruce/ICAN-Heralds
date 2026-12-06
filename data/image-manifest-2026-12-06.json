@@ -1,0 +1,197 @@
+{
+ "version": 1,
+ "date": "2026-12-06",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-06/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "cars approaching toll plaza",
+   "prompt": "Subject: cars approaching toll plaza. Story context: A trial of the Barrierless Tollway System is due to begin at selected toll plazas. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "MTAPhotos",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011785/barrierless-tollway-system-test-to-begin-dec-11-at-selected-toll-plazas/story/",
+   "image_url": "https://live.staticflickr.com/6085/6093186128_103c092c00_b.jpg",
+   "bytes": 135112,
+   "width": 1440,
+   "height": 960,
+   "luma": 143.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-06T00:23:54Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-06/feat.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "cybersecurity analyst computer screens",
+   "prompt": "Subject: cybersecurity analyst computer plain displays seen at a distance. Story context: GMA News, citing a New York Times report, says China-linked hackers were behind AI-powered breaches at US agencies. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Daniel Y. Go",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1011787/china-linked-hackers-behind-ai-powered-breaches-at-us-agencies-nyt-reports/story/",
+   "image_url": "https://live.staticflickr.com/1089/5103425259_28f092517d_b.jpg",
+   "bytes": 73453,
+   "width": 1200,
+   "height": 800,
+   "luma": 118.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.2s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.9s]"
+    }
+   ],
+   "created_at": "2026-12-06T00:23:55Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-06/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "holiday buses traffic",
+   "prompt": "Subject: holiday buses traffic. Story context: GMA News reports that the Land Transportation Franchising and Regulatory Board approved 95 special permits ahead of the Christmas rush. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011788/ltfrb-oks-95-special-permits-ahead-of-istmas-rush/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/09/buses_2026_09_23_00_40_58.jpg",
+   "bytes": 53040,
+   "width": 960,
+   "height": 720,
+   "luma": 116.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-06T00:23:56Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-06/news2.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Intramuros religious procession",
+   "prompt": "Subject: Intramuros religious procession. Story context: GMA News reports that roads in Intramuros are closed for the 45th Grand Marian Procession. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1011782/intramuros-roads-closed-for-45th-grand-marian-procession/story/",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_Intramuros_Grand_Marian_Procession_48.jpg/1920px-The_Intramuros_Grand_Marian_Procession_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 166197,
+   "width": 960,
+   "height": 720,
+   "luma": 121.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.2s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [1.2s]"
+    }
+   ],
+   "created_at": "2026-12-06T00:23:57Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-06/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "international law enforcement documents",
+   "prompt": "Subject: international law enforcement documents. Story context: Philstar reports that the National Bureau of Investigation is looking at a global mechanism to track fugitives. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "MyFWC Florida Fish and Wildlife",
+   "source_url": "https://www.philstar.com/headlines/2026/12/06/2574946/nbi-eyes-global-fugitive-tracking-mechanism",
+   "image_url": "https://live.staticflickr.com/4218/35471581330_3a34ab2ba7_b.jpg",
+   "bytes": 65721,
+   "width": 960,
+   "height": 720,
+   "luma": 104.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.6s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-06T00:23:59Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-06/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine road traffic safety",
+   "prompt": "Subject: Philippine road traffic safety. Story context: GMA News reports that a family of three died after a truck hit their motorcycle in Pampanga. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1011775/family-of-3-killed-as-truck-rams-motorcycle-in-pampanga/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-05_224714_2026_12_05_22_48_36.jpg",
+   "bytes": 65878,
+   "width": 960,
+   "height": 720,
+   "luma": 112.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-06T00:23:58Z"
+  }
+ },
+ "generated_at": "2026-12-06T00:23:59Z"
+}

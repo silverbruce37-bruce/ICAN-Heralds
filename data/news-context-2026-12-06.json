@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:21:52.534150+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "LTFRB OKs 95 special permits ahead of Christmas rush",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011788/ltfrb-oks-95-special-permits-ahead-of-istmas-rush/story/",
+      "summary": "The Land Transportation Franchising and Regulatory Board (LTFRB) approved 95 special permits covering 313 public utility vehicles (PUVs) units amid the expected influx of passengers traveling this Christmas season.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T08:13:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011787/china-linked-hackers-behind-ai-powered-breaches-at-us-agencies-nyt-reports/story/",
+      "summary": "Hackers tied to China are suspected of using advanced AI tools to carry out previously reported breaches at several US government agencies, including sensitive networks used by the CIA and FBI, the New York Times reported on Friday (Saturda",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T07:57:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senator-judges must vote based on what's right for people in VP Sara trial - law professor",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011786/senator-judges-must-vote-based-on-what-s-right-for-people-in-vp-sara-trial-law-professor/story/",
+      "summary": "The Senate impeachment court must take into consideration what would be the best for the public in deciding on whether to convict or acquit Vice President Sara Duterte, a constitutional law professor said on Sunday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T07:35:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Barrierless Tollway System test to begin Dec. 11 at selected toll plazas",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011785/barrierless-tollway-system-test-to-begin-dec-11-at-selected-toll-plazas/story/",
+      "summary": "The Barrierless Tollway System is set to undergo a pilot test at selected toll plazas along selected toll plazas beginning Friday, December 11, according to an announcement from the Department of Transportation on Saturday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T07:22:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Trump calls execution of Fort Hood shooter 'act of justice'",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011784/trump-calls-execution-of-fort-hood-shooter-act-of-justice/story/",
+      "summary": "US President Donald Trump called Saturday's (Sunday, Philippine time) firing squad execution of Nidal Hasan, who killed 13 people in a 2009 shooting rampage at a Texas military base, an \"Act of Justice.\"",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T06:17:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "Australian, South African citizens among 8 killed in Pakistan's Barrick's gold mine attack",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011783/australian-south-african-citizens-among-8-killed-in-pakistan-s-barrick-s-gold-mine-attack/story/",
+      "summary": "Three foreigners and five Pakistanis were killed after separatist militants attacked Barrick Mining's huge Reko Diq copper-gold mine project in southwestern Pakistan and took dozens of hostages, authorities said on Saturday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T06:03:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Intramuros roads closed for 45th Grand Marian Procession",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1011782/intramuros-roads-closed-for-45th-grand-marian-procession/story/",
+      "summary": "Several roads and access points in Intramuros will be closed to vehicular traffic on Sunday, December 6, to make way for the 45th Intramuros Grand Marian Procession.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T05:53:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "US executes Fort Hood shooter by firing squad",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011781/us-executes-fort-hood-shooter-by-firing-squad/story/",
+      "summary": "The US Army on Saturday executed former Army psychiatrist Nidal Hasan by firing squad for killing 13 people and wounding 31 others in a 2009 shooting rampage at Fort Hood, Texas.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T05:42:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "De Lima backs Alston's testimony in Rody Duterte ICC case",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011779/de-lima-backs-alston-s-testimony-in-rody-duterte-icc-case/story/",
+      "summary": "House Senior Deputy Minority Leader Leila de Lima on Saturday expressed support for former United Nations special rapporteur Philip Alston, commending his testimony in the International Criminal Court (ICC) case against former President Rod",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-06T00:33:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Vatican gets 24,000 abuse complaints a year",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574944/vatican-gets-24000-abuse-complaints-year",
+      "summary": "At least 24,000 reports of different kinds of abuse from around the world were received by the Vatican Dicastery for Institutes of Consecrated Life and Societies of Apostolic Life in 2025.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos Jr. leads annual Palace gift-giving",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574945/marcos-jr-leads-annual-palace-gift-giving",
+      "summary": "Taking time away from his normally packed schedule, President Marcos joined thousands of children and their guardians and teachers yesterday for the annual Christmas gift-giving at Malacañang.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "NBI eyes global fugitive tracking mechanism",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574946/nbi-eyes-global-fugitive-tracking-mechanism",
+      "summary": "The National Bureau of Investigation expects a strengthening of cross-border investigation as well as of recovery of crime-linked assets with the rollout of new international mechanisms for tracking fugitives and tracing illicit wealth.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "China blasts water cannon at PCG vessel off Ilocos Norte",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574947/china-blasts-water-cannon-pcg-vessel-ilocos-norte",
+      "summary": "A Chinese coast guard vessel blasted Philippine Coast Guard flagship BRP Teresa Magbanua with water cannons in the waters of Ilocos Norte yesterday as it was approaching to challenge a Chinese research vessel in the area.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara ‘strengthened’ impeach case, prosecutors claim",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574948/sara-strengthened-impeach-case-prosecutors-claim",
+      "summary": "Vice President Sara Duterte’s appearance before the Senate impeachment court only reinforced the prosecution’s allegations of unexplained wealth and inaccurate asset declarations, House lead prosecutor Rep. Gerville Luistro said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Next ICC witness to testify on patterns of violence",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574949/next-icc-witness-testify-patterns-violence",
+      "summary": "The third witness against former president Rodrigo Duterte in the International Criminal Court trial is set to testify on the “alleged patterns of violence” during his time as mayor of Davao City and as president.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Robin draws flak over P50 million bribery claim",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574950/robin-draws-flak-over-p50-million-bribery-claim",
+      "summary": "Sen. Robinhood Padilla drew the ire of his fellow senator-judges when he claimed there was bribery involved in the conviction of then chief justice Renato Corona by a Senate impeachment court in 2012.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ping welcomes Sara testimony: We learned a lot",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574951/ping-welcomes-sara-testimony-we-learned-lot",
+      "summary": "Senators have learned a lot from the testimony of Vice President Sara Duterte to help them render a sound verdict on Dec. 17 as impeachment court judges, Sen. Panfilo Lacson said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOTr eyes shift to cashless fare system in 2027",
+      "link": "https://www.philstar.com/headlines/2026/12/06/2574952/dotr-eyes-shift-cashless-fare-system-2027",
+      "summary": "The Department of Transportation is looking at cashless fare payments by the first quarter of 2027 as part of modernization of public transportation services, DOTr Secretary Vince Dizon announced on Friday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-06T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Family of 3 killed as truck rams motorcycle in Pampanga",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1011775/family-of-3-killed-as-truck-rams-motorcycle-in-pampanga/story/",
+      "summary": "A family of three, including a pregnant woman and their 2-year-old child, was killed after a truck rammed into the motorcycle they were riding in San Fernando City in Pampanga.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-05T22:52:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace to Sara Duterte: Disprove unexplained wealth allegations with evidence, not words",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011772/palace-to-sara-duterte-disprove-unexplained-wealth-allegations-with-evidence-not-words/story/",
+      "summary": "Malacañang on Saturday challenged Vice President Sara Duterte to disprove allegations of unexplained wealth in her impeachment trial with evidence rather than words.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T21:58:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman: Mayors imposing unreasonable permit requirements may face suspension",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011771/ombudsman-mayors-imposing-unreasonable-permit-requirements-may-face-suspension/story/",
+      "summary": "Ombudsman Jesus Crispin Remulla on Saturday warned that mayors could face suspension if their local government units (LGUs) impose unreasonable requirements in the issuance of permits.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T20:27:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rappler Talk: Paolina Massidda on representing drug war victims before ICC",
+      "link": "https://www.rappler.com/video/rappler-talk-video/rappler-talk-paolina-massidda-representing-drug-war-victims-icc-duterte-trial/",
+      "summary": "Paolina Massidda, principal counsel of the ICC's Office of Public Counsel for Victims, will discuss the importance of representing victims before a tribunal like the ICC",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T20:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte's defense team asked ICC to reject Maria Ressa as expert witness",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011768/rodrigo-duterte-s-defense-team-asks-icc-to-reject-maria-ressa-as-expert-witness/story/",
+      "summary": "Former president Rodrigo Duterte's defense team had asked International Criminal Court (ICC) Trial Chamber III to reject the Nobel Peace Prize laureate as an expert witness in his crimes against humanity case.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T17:56:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Chel Diokno lost brother a day before questioning Sara Duterte in impeachment trial",
+      "link": "https://www.philstar.com/headlines/2026/12/05/2574818/chel-diokno-lost-brother-day-questioning-sara-duterte-impeachment-trial",
+      "summary": "House prosecutor and human rights lawyer Chel Diokno lost his brother a day before questioning Vice President Sara Duterte during her impeachment trial at the Senate.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-05T17:22:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Santong paspasan: 20 makabuluhang piyesa bilang pagpupugay kay Dong Abay",
+      "link": "https://www.rappler.com/people/artists/dong-abay-music-songs-tribute/",
+      "summary": "Sa pagbabalik-tanaw sa kanyang musika, balikan ang 20 awiting nagsisilbing salamin ng paninindigan ni Dong Abay — at patunay na higit pa siya sa isang rock icon",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T17:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "4 reasons why Maria Ressa’s ICC testimony matters",
+      "link": "https://www.rappler.com/philippines/reasons-why-maria-ressa-icc-testimony-important/",
+      "summary": "Rappler justice reporter Jairo Bolledo explains from The Hague in the Netherlands",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T16:15:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "China blasts water cannon at BRP Teresa Magbanua off Ilocos Norte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011763/china-blasts-water-cannon-at-brp-teresa-magbanua-off-ilocos-norte/story/",
+      "summary": "The China Coast Guard on Saturday fired a water cannon at the BRP Teresa Magbanua, one of the largest multi-role response vessels of the Philippine Coast Guard (PCG), in the waters of Ilocos Norte.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T15:37:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "What Leon’s recovery teaches us about caring for animals in life and death",
+      "link": "https://www.rappler.com/people/human-interest/caring-dogs-animals-life-death/",
+      "summary": "Following a dog hit-and-run at UP and a disturbing pet crematorium controversy, advocates remind: animals deserve empathy in life and dignity in death",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T15:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Religious groups to hold indignation rally vs corruption on Dec. 9",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011756/religous-groups-to-hold-indignation-rally-vs-corruption-to-be-held-on-dec-9/story/",
+      "summary": "Nationwide indignation rally vs corruption to be held on Dec. 9",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T14:24:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T14:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Rear View] Sara’s strategy: I will not lie, but I will also forget",
+      "link": "https://www.rappler.com/voices/thought-leaders/rear-view-sara-duterte-testimony-impeachment-trial-denials-selective-memory/",
+      "summary": "Vice President Sara Duterte's long-awaited impeachment testimony reveals a pattern of denial and selective memory that only bolsters the argument for her conviction",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T14:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos leads annual nationwide gift-giving event",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011754/marcos-leads-annual-nationwide-gift-giving-event/story/",
+      "summary": "President Ferdinand R. Marcos Jr. on Saturday led the fifth annual 'Balik Sigla, Bigay Saya' nationwide gift-giving program at Malacañan Palace, distributing gift packages to thousands of children onsite and via livestream across the countr",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T13:59:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "DA: Over 600 kilos of improperly handled meat seized in holiday crackdown",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011751/da-over-600-kilos-of-improperly-handled-meat-seized-in-holiday-crackdown/story/",
+      "summary": "The Department of Agriculture (DA) said Saturday the National Meat Inspection Service (NMIS) has seized nearly 684 kilograms of chicken, frozen meat, and other meat products in separate enforcement operations in Cebu and Tarlac.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T13:31:07+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lacson mulls ethics complaint over Corona impeachment bribery claims; Padilla apologizes",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011748/lacson-to-padilla-put-up-or-shut-up-on-impeachment-bribery-claims/story/",
+      "summary": "Senator Panfilo Lacson on Saturday challenged fellow senator-judge Robin Padilla to prove or retract his allegation that some lawmakers received P50 million in Disbursement Acceleration Program (DAP) funds in exchange for voting to convict ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T13:20:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Are local guitars being left behind? This music store owner believes otherwise",
+      "link": "https://www.rappler.com/entertainment/bandilla-music-store-lumanog-guitars/",
+      "summary": "Taking his Kapampangan roots to Sta. Mesa, Manila, Eduard Espaldon carries a generational legacy of selling locally handcrafted guitars through Bandilla Music Store",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T13:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Luistro flags timing of Sara Duterte's SALN amendment",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011744/luistro-flags-timing-of-sara-duterte-s-saln-amendment/story/",
+      "summary": "House lead prosecutor Batangas 2nd District Representative Gerville \"Jinky Bitrics\" Luistro on Saturday questioned the timing of Vice President Sara Duterte's decision to amend her 2025 Statement of Assets, Liabilities and Net Worth (SALN) ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T12:58:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "The week in photos: November 28 to December 4, 2026",
+      "link": "https://www.rappler.com/world/the-week-in-photos-november-28-to-december-4-2026/",
+      "summary": "A recap of news, sports, lifestyle, entertainment, and human interest images from the Philippines and around the globe",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T12:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
+      "link": "https://www.rappler.com/technology/features/anthropic-ai-post-quantum-cyber-security-how-worried-should-we-be/",
+      "summary": "Anthropic research raises concerns AI could expose weaknesses in quantum-resistant encryption standards, just as governments and tech firms roll them out",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T11:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte impeachment trial Day 49: VP takes the witness stand",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011740/sara-duterte-impeachment-trial-day-49-vp-takes-the-witness-stand/story/",
+      "summary": "The longest day of the impeachment trial of Vice President Sara Duterte was the day she took the witness stand to defend herself from impeachment charges of unexplained wealth at least P817 million.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-05T11:27:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+      "link": "https://www.rappler.com/people/obituary/warren-buffett-profile/",
+      "summary": "Buffett was a folk philosopher of the market, a teacher, and a paradox — a man who became the world’s most successful investor by championing simplicity, patience, and ethical clarity in a complex world",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-05T11:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Villapando wants PH beach volley in Olympics",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2RGemRRVVFvY1k0MWs0M1BvaEJjSTJLcmhMNDU4MUprbmJBSVFMbThEc3lCc0EwbXdfSEJiYU1KQnpBQlk5d01aYk9qclhTT3RWUVR2TmxFd1dLOWxULWdfbkFjWjU4REtRZ2NtNm1UcHYxaHNMWGZmVGxMX29pT3VmcTY0Z9IBiwFBVV95cUxPRGFCa2NuVm5RYW4xRVNXSm9RZEZsdC00Uk5mbXA4REUwMk9GclR6RWhoR2plLTZXYk5iSWhjZm9wVTJ3MmJkb2kwYnYzNUJHWXEtUkNUSFVFM3Q5cmdqUjl0QS00SmNmLWYyYzBWM1RkUHZ6dUtIZnlEYnU1N0hYSUNEbWJ3SjdrTExn?oc=5",
+      "summary": "Villapando wants PH beach volley in Olympics Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-05T21:15:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "North Korea (W) vs Philippines (W) - live score, predicted lineups and H2H stats",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SQkVaU3RObHdhRm9LM3kzeWFJbzJNX0o4MDZLNjRKMDVhZGZHWkdyc2U4MTQyWDFDRzZpT0VYTE9PZnhsaER5STdDT1BheHdhcmtwT2tyNVRZOGhiaUp0MGxDeVJwQ2cxZE1JT3Fka1FzcmNT?oc=5",
+      "summary": "North Korea (W) vs Philippines (W) - live score, predicted lineups and H2H stats FotMob",
+      "source": "FotMob",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-05T18:51:25+00:00",
+      "cite": false
+    },
+    {
+      "title": "WTC Metro Manila marks 30 years of global trade links",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWhHTnM5cXhoaENjS1FkZHF3Tmw2ZGlhc1BqdW9FTk01NlQxOUctUWVtR284UGZRYXhhbWQ0QzNhMWlRdVVUYzBWeDJwcl82dzZVLThrVEc1RFZNWm5KZU03SXZNNnBnNERPMW5HRnhDU0x3ZTFyU2hHTkdJUVZpX2t5RFdELVpBSThIME5CSlppWkt2MzRDN3FBVzRsZTdiSnhSV1lZVQ?oc=5",
+      "summary": "WTC Metro Manila marks 30 years of global trade links Manila Standard",
+      "source": "Manila Standard",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-05T17:57:53+00:00",
+      "cite": false
+    },
+    {
+      "title": "China defends water cannon use, accuses Philippines of ‘threatening’ its research vessel",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0E4NGtWdEpfN201UG1YelVPMEp3QWQ4R2NGQks1LWpJS2dwOWhUbWE1M1pDM2tGYjNkTnpjbGpacC10alRMWkJLay1MRjNUZC1fRC1ibFU0TTF6cVFBaEo5UGU0cjlBOUVhUDZaaVNZQmF1YTFhbkptMzd3QU1PMWFWbHJpUGxqNXBqbk9fTGZEbTZXXzU1VVJGZVVSa19odDdFOGFZUUg0aUdtamU4dEFCTTQ?oc=5",
+      "summary": "China defends water cannon use, accuses Philippines of ‘threatening’ its research vessel Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-05T15:24:03+00:00",
+      "cite": false
+    },
+    {
+      "title": "PH bags silver, bronze at Asia Cup track cycling",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWJSWDhVdWZoNDdleXBpYzBvLTY3OGgxQnltVE4wcElYNkw4MkxMSkJBR29qaU15UExBZGNseENWSXFBVENhd2I4aXEydGVoZzJpUkswSTVTRkQ5RERWOXdPalQxOExGUHB6aHNSbmhlV1cyQkN4cjhXRDZuckZyT05CU3Q?oc=5",
+      "summary": "PH bags silver, bronze at Asia Cup track cycling Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-05T14:06:17+00:00",
+      "cite": false
+    }
+  ]
+}

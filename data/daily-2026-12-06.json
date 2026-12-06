@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-06",
+  "header_date_line": "SUNDAY, DECEMBER 6, 2026 | PHILIPPINES | VOL. 218",
+  "dashboard": {
+    "php_krw_rate": "20.56",
+    "weather_en": "28°C Cloudy",
+    "weather_kr": "28°C 흐림",
+    "date": "2026.12.06",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:3",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 25°",
+    "weather_range_kr": "최고 32° / 최저 25°",
+    "weather_pop": 0,
+    "date_iso": "2026-12-06",
+    "updated_at_pht": "2026-12-06 08:22 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Barrierless tollway test set for selected plazas on Dec. 11",
+    "headline_kr": "일부 요금소서 12월 11일 무정차 통행 시스템 시험",
+    "subtitle_en": "A trial of the Barrierless Tollway System is due to begin at selected toll plazas. The headline does not specify which plazas or how the test will work.",
+    "subtitle_kr": "일부 요금소에서 무정차 통행 시스템 시험이 시작될 예정입니다. 보도 제목에는 대상 요금소와 시험 방식이 구체적으로 나오지 않았습니다.",
+    "body_en": [
+      "The Department of Transportation’s Barrierless Tollway System test is set to begin on Dec. 11 at selected toll plazas, GMA News reports. The headline confirms a test and its start date, but does not identify the locations or explain what drivers will need to do.",
+      "For Korean residents who drive in the Philippines, the practical point is to wait for location-specific instructions before changing a route or assuming a particular payment method will be required. The available report does not say whether the test changes fees, eligibility, or traffic procedures.",
+      "A trial is a chance to check how a system works before drawing conclusions about its wider use. That makes transparency important: drivers need clear instructions, and those running the test need a way to explain what is being tried and what remains uncertain. In that sense, accountability means being answerable for the information people rely on."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 교통부의 무정차 통행 시스템 시험이 12월 11일부터 일부 요금소에서 시작될 예정입니다. 보도 제목으로 확인되는 내용은 시험 시작일과 일부 요금소라는 점이며, 구체적인 장소나 운전자가 따라야 할 절차는 밝혀지지 않았습니다.",
+      "필리핀에서 운전하는 한국인 주민은 요금소별 안내가 나올 때까지 경로를 바꾸거나 특정 결제 방식이 필요하다고 단정하지 않는 편이 좋겠습니다. 현재 보도에는 시험으로 통행료, 이용 자격 또는 교통 절차가 달라지는지도 나오지 않았습니다.",
+      "시험은 시스템의 작동 방식을 확인하는 과정이지, 더 넓은 도입의 결과를 미리 확정하는 것은 아닙니다. 운전자는 분명한 안내를 받아야 하고, 시험을 운영하는 쪽은 무엇을 시험하는지와 아직 불확실한 점을 설명할 수 있어야 합니다. 여기서 책임성이란 사람들이 의지하는 정보에 대해 설명할 의무를 뜻합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011785/barrierless-tollway-system-test-to-begin-dec-11-at-selected-toll-plazas/story/",
+    "image_seed": "cover-2026-12-06",
+    "image_query": "cars approaching toll plaza",
+    "image_caption": "Photo: Illustrative image of vehicles approaching a toll plaza; AI-generated, December 6, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "China-linked hackers reportedly used AI in US agency breaches",
+    "headline_kr": "중국 연계 해커, AI 활용해 미국 기관 침해했다는 보도",
+    "lead_en": "GMA News, citing a New York Times report, says China-linked hackers were behind AI-powered breaches at US agencies. The headline does not provide details about the affected agencies or the scope of the breaches.",
+    "lead_kr": "GMA 뉴스는 뉴욕타임스 보도를 인용해 중국 연계 해커들이 AI를 활용해 미국 정부 기관을 침해했다고 전했습니다. 제목에는 피해 기관이나 침해 범위가 구체적으로 나오지 않았습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1011787/china-linked-hackers-behind-ai-powered-breaches-at-us-agencies-nyt-reports/story/",
+    "image_seed": "feat-2026-12-06",
+    "image_query": "cybersecurity analyst computer screens",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "LTFRB approves 95 special permits ahead of Christmas rush",
+      "headline_kr": "LTFRB, 성탄절 혼잡 앞두고 특별 허가 95건 승인",
+      "summary_en": "GMA News reports that the Land Transportation Franchising and Regulatory Board approved 95 special permits ahead of the Christmas rush. The headline does not specify the permit holders or routes.",
+      "summary_kr": "GMA 뉴스에 따르면 육상교통가맹규제위원회(LTFRB)가 성탄절 혼잡을 앞두고 특별 허가 95건을 승인했습니다. 보도 제목에는 허가 대상이나 노선이 구체적으로 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011788/ltfrb-oks-95-special-permits-ahead-of-istmas-rush/story/",
+      "image_seed": "news1-2026-12-06",
+      "image_query": "holiday buses traffic",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Intramuros roads closed for Grand Marian Procession",
+      "headline_kr": "그랜드 마리안 행렬로 인트라무로스 도로 통제",
+      "summary_en": "GMA News reports that roads in Intramuros are closed for the 45th Grand Marian Procession. Residents and visitors should check current local traffic information before travelling through the area.",
+      "summary_kr": "GMA 뉴스에 따르면 제45회 그랜드 마리안 행렬을 위해 인트라무로스 일대 도로가 통제됩니다. 이 지역을 방문하려는 주민과 관광객은 이동 전에 최신 교통 안내를 확인하는 것이 좋습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1011782/intramuros-roads-closed-for-45th-grand-marian-procession/story/",
+      "image_seed": "news2-2026-12-06",
+      "image_query": "Intramuros religious procession",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "NBI considers a global fugitive-tracking mechanism",
+      "headline_kr": "NBI, 국제 도피 수배자 추적 체계 검토",
+      "summary_en": "Philstar reports that the National Bureau of Investigation is looking at a global mechanism to track fugitives. The headline does not say how such a system would operate or which partners might take part.",
+      "summary_kr": "필스타에 따르면 국가수사국(NBI)이 국제 도피 수배자를 추적하는 체계를 검토하고 있습니다. 제목에는 체계의 운영 방식이나 참여 기관이 구체적으로 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/06/2574946/nbi-eyes-global-fugitive-tracking-mechanism",
+      "image_seed": "news3-2026-12-06",
+      "image_query": "international law enforcement documents",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Truck hits motorcycle, killing family of three in Pampanga",
+      "headline_kr": "팜팡가서 트럭이 오토바이 들이받아 일가족 3명 사망",
+      "summary_en": "GMA News reports that a family of three died after a truck hit their motorcycle in Pampanga. The headline does not provide further details about the crash.",
+      "summary_kr": "GMA 뉴스에 따르면 팜팡가에서 트럭이 오토바이를 들이받아 일가족 세 명이 숨졌습니다. 보도 제목에는 사고 경위가 더 자세히 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/regions/1011775/family-of-3-killed-as-truck-rams-motorcycle-in-pampanga/story/",
+      "image_seed": "news4-2026-12-06",
+      "image_query": "Philippine road traffic safety",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The responsibility to explain one's actions and accept the consequences.",
+    "definition_kr": "자신의 행동을 설명하고 그 결과를 받아들여야 하는 책임.",
+    "example_en": "Drivers need clear instructions, and the people running the tollway test need accountability for the information they provide.",
+    "example_kr": "운전자는 명확한 안내를 받아야 하고, 통행 시스템 시험을 운영하는 쪽은 제공한 정보에 책임을 져야 합니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — People need a rule for who must explain a decision and answer for its effects. Accountability gives that responsibility a name.",
+      "rule_kr": "01단계 — 사람들은 누가 결정을 설명하고 그 결과에 답해야 하는지 정하는 규칙이 필요합니다. accountability는 그 책임을 가리키는 말입니다.",
+      "reality_en": "Step 02 — The value is trust: people can see it when someone gives clear reasons and responds to questions. In today's tollway test, drivers need usable instructions.",
+      "reality_kr": "02단계 — 여기서 중요한 가치는 신뢰입니다. 누군가 이유를 분명히 설명하고 질문에 답할 때 신뢰가 눈에 보입니다. 오늘의 통행 시스템 시험에서는 운전자가 실제로 따를 수 있는 안내가 필요합니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people are told to follow a system but cannot find out what is being tested or whom to ask.",
+      "sandcastle_kr": "03단계 — 무엇을 시험하는지 알 수 없고 누구에게 물어야 하는지도 모른 채 시스템을 따르라는 말만 들으면, 책임이라는 규칙은 모래성처럼 무너집니다.",
+      "new_axis_en": "Step 04 — This changing era needs accountable testing: make new systems useful while keeping instructions clear and questions answerable.",
+      "new_axis_kr": "04단계 — 변화가 빠른 시대에는 책임 있는 시험 운영이 필요합니다. 새 시스템의 유용성을 살리면서 안내를 명확히 하고 질문에 답할 수 있어야 합니다.",
+      "kid_prompt_en": "Think about the tollway test: what should its organizers explain so drivers can trust the trial, and what sentence would you write?",
+      "kid_prompt_kr": "요금소 시스템 시험을 떠올려 보세요. 운전자가 시험을 신뢰하려면 운영자가 무엇을 설명해야 할까요? 여러분이라면 어떤 문장을 쓰겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that a new public transport or road system should be tested before it is widely introduced? Use today's tollway story and the word accountability to support your view.",
+    "det_question_kr": "새로운 대중교통 또는 도로 시스템은 널리 도입되기 전에 시험해야 한다는 의견에 동의하나요, 동의하지 않나요? 오늘의 요금소 기사와 accountability라는 단어를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use the tollway test as evidence. 4. Explain how accountability matters.",
+    "det_structure_kr": "1. 의견을 밝히세요. 2. 이유를 하나 제시하세요. 3. 요금소 시험을 근거로 드세요. 4. accountability가 왜 중요한지 설명하세요.",
+    "det_link_en": "Use the cover story's confirmed test date and selected-plaza scope, and note what the headline leaves unspecified.",
+    "det_link_kr": "커버 기사의 시험 시작일과 일부 요금소라는 확인된 내용을 활용하고, 제목에 나오지 않은 정보도 짚어 보세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do the limits of a news report shape what we can responsibly claim about a new public system?",
+    "tok_question_kr": "뉴스 보도의 한계는 새로운 공공 시스템에 대해 우리가 책임 있게 주장할 수 있는 내용에 어떤 영향을 미치는가?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A careful reader can claim that a barrierless tollway test is scheduled to begin at selected plazas on Dec. 11, but not infer its locations or procedures from the headline.",
+    "claim_kr": "신중한 독자는 무정차 통행 시스템이 12월 11일 일부 요금소에서 시험될 예정이라고 말할 수 있지만, 제목만으로 장소나 절차를 추론할 수는 없습니다.",
+    "counterclaim_en": "A headline may omit details that are available in the full report or later official instructions, so its limits do not prove that the information is unavailable.",
+    "counterclaim_kr": "제목에는 빠져 있어도 본문이나 이후 공식 안내에 세부 내용이 있을 수 있으므로, 제목의 한계가 정보 자체의 부재를 뜻하지는 않습니다.",
+    "teded_keyword": "pilot testing public systems",
+    "teded_why_en": "Look for how a limited trial can reveal problems before a system is used more widely, and what evidence should be shared.",
+    "teded_why_kr": "제한된 시험이 시스템의 확대 적용 전에 문제를 어떻게 드러내는지, 어떤 근거를 공개해야 하는지 살펴보세요.",
+    "think_task_en": "Separate the cover story into what it states, what it does not state, and what a reader would need to know before changing travel plans.",
+    "think_task_kr": "커버 기사를 확인된 내용, 언급되지 않은 내용, 이동 계획을 바꾸기 전에 독자가 알아야 할 내용으로 나누어 보세요.",
+    "dig_deeper_en": "Find a primary source from the transport authorities about the test, then compare its stated locations and instructions with what the news headline reports.",
+    "dig_deeper_kr": "교통 당국의 시험 관련 1차 자료를 찾아, 안내된 장소와 절차를 뉴스 제목의 내용과 비교해 보세요.",
+    "essay_task_en": "Write about 150 words on how we should judge a public system before its effects are known. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Refer to the tollway test while distinguishing reported facts from assumptions.",
+    "essay_task_kr": "효과가 알려지기 전에 공공 시스템을 어떻게 판단해야 하는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 요금소 시험을 언급하되 보도된 사실과 추정을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The transport authorities plan to begin a Barrierless Tollway System test at selected toll plazas on Dec. 11. Drivers need clear instructions before using a plaza, while the authorities need to conduct the announced test. The headline does not name the selected plazas or explain the procedures. Tollway operators also need a workable way to communicate the test, but the story gives no details about their resources. These needs compete: a narrow test may limit disruption but leave more drivers uncertain, while broader instructions may require information the report does not provide.",
+      "scenario_kr": "교통 당국은 12월 11일부터 일부 요금소에서 무정차 통행 시스템 시험을 시작할 계획입니다. 운전자는 요금소를 이용하기 전에 명확한 안내를 원하고, 당국은 예고된 시험을 진행해야 합니다. 보도 제목에는 대상 요금소나 절차가 나오지 않았습니다. 요금소 운영자도 실행 가능한 안내 방법이 필요하지만, 기사에는 그들이 가진 자원에 관한 정보가 없습니다. 시험 범위를 좁히면 혼란을 줄일 수 있지만 더 많은 운전자가 불확실한 상태로 남을 수 있고, 넓은 안내를 하려면 기사에 없는 정보가 필요할 수 있습니다.",
+      "constraints": [
+        {
+          "en": "Drivers need clear, location-specific instructions, while authorities need to conduct a test at selected plazas.",
+          "kr": "운전자는 장소별로 명확한 안내를 원하지만, 당국은 일부 요금소에서 시험을 진행해야 합니다."
+        },
+        {
+          "en": "The test is scheduled to begin on Dec. 11, while the headline does not identify the plazas or procedures.",
+          "kr": "시험은 12월 11일 시작 예정이지만, 제목에는 대상 요금소나 절차가 나와 있지 않습니다."
+        },
+        {
+          "en": "If authorities and operators devote effort to detailed instructions for the selected plazas, drivers elsewhere may still lack information about whether the test affects their journeys.",
+          "kr": "당국과 운영자가 대상 요금소의 상세 안내에 힘을 쏟으면, 다른 운전자는 시험이 자신의 이동에 영향을 주는지 여전히 알기 어려울 수 있습니다."
+        }
+      ],
+      "question_en": "Design a plan for communicating and conducting the test using only what is known. Explain how you would balance drivers' need for clear instructions with the test's limited scope, what you would sacrifice, and what you would protect first.",
+      "question_kr": "확인된 정보만을 바탕으로 시험을 알리고 진행할 계획을 설계하세요. 운전자의 명확한 안내 요구와 시험의 제한된 범위를 어떻게 조정할지 설명하고, 무엇을 포기하며 무엇을 먼저 지킬지 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility to explain one's actions and accept the consequences.",
+          "meaning_kr": "자신의 행동을 설명하고 그 결과를 받아들여야 하는 책임.",
+          "role_in_dilemma_en": "Accountability asks the authorities and operators to explain which plazas are included and answer for the instructions drivers receive.",
+          "role_in_dilemma_kr": "accountability는 당국과 운영자가 어떤 요금소가 포함되는지 설명하고 운전자가 받는 안내에 책임지게 합니다."
+        },
+        {
+          "word": "clarity",
+          "meaning_en": "The quality of being easy to understand.",
+          "meaning_kr": "이해하기 쉬운 상태 또는 명확성.",
+          "role_in_dilemma_en": "Clarity points to the drivers' need to understand whether their toll plaza is part of the test and what they should do.",
+          "role_in_dilemma_kr": "clarity는 자신의 요금소가 시험 대상인지, 무엇을 해야 하는지 운전자가 이해해야 한다는 점을 보여 줍니다."
+        },
+        {
+          "word": "feasibility",
+          "meaning_en": "The possibility of being done successfully.",
+          "meaning_kr": "성공적으로 실행할 수 있는 가능성.",
+          "role_in_dilemma_en": "Feasibility tests whether operators can provide the proposed instructions before the scheduled test begins.",
+          "role_in_dilemma_kr": "feasibility는 예정된 시험 시작 전에 운영자가 제안된 안내를 실제로 제공할 수 있는지 따져 보게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Clarity names what drivers need; feasibility asks what operators can deliver before the test. Accountability names who must explain the selected plazas and the instructions.",
+          "body_kr": "clarity는 운전자가 필요로 하는 것을, feasibility는 운영자가 시험 전에 제공할 수 있는 것을 가리킵니다. accountability는 대상 요금소와 안내를 누가 설명해야 하는지 묻습니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Drivers need clear information, while authorities plan a test at selected plazas; the headline supplies neither the locations nor the procedures. The current information rule cracks if drivers are expected to act before those details are available.",
+          "body_kr": "운전자는 명확한 정보를 원하지만, 당국은 일부 요금소에서 시험을 계획하고 있습니다. 제목에는 장소와 절차가 없습니다. 세부 정보가 없는 상태에서 운전자에게 행동을 요구하면 현재의 안내 체계에 균열이 생깁니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF authorities focus on the selected plazas, THEN feasibility may improve, but drivers outside those locations may remain uncertain. IF they issue wider guidance, THEN clarity may improve, but accountability requires them to distinguish confirmed details from unknowns.",
+          "body_kr": "IF 당국이 대상 요금소에 집중하면 THEN feasibility는 높아질 수 있지만, 그 밖의 운전자는 여전히 불확실할 수 있습니다. IF 더 넓은 안내를 내면 THEN clarity가 나아질 수 있지만, accountability를 위해 확인된 내용과 미확인 내용을 구분해야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a plan that protects clear, verified instructions first, then expands them only as confirmed information allows. Judge success by whether drivers can understand the test and the responsible agencies can explain their decisions.",
+          "body_kr": "먼저 확인된 내용을 바탕으로 명확한 안내를 보장하고, 확인된 정보가 늘어나는 만큼 안내 범위를 넓히는 계획을 선택하세요. 운전자가 시험 내용을 이해하는지, 담당 기관이 결정을 설명할 수 있는지를 기준으로 성과를 판단하세요."
+        }
+      ]
+    }
+  }
+}
