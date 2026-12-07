@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-07",
+  "header_date_line": "MONDAY, DECEMBER 7, 2026 | PHILIPPINES | VOL. 219",
+  "dashboard": {
+    "php_krw_rate": "20.55",
+    "weather_en": "28°C Mainly Clear",
+    "weather_kr": "28°C 대체로 맑음",
+    "date": "2026.12.07",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:1",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 33° / Low 24°",
+    "weather_range_kr": "최고 33° / 최저 24°",
+    "weather_pop": 0,
+    "date_iso": "2026-12-07",
+    "updated_at_pht": "2026-12-07 08:19 PHT"
+  },
+  "cover_story": {
+    "headline_en": "PCG reports three Chinese research vessels within Philippine EEZ",
+    "headline_kr": "필리핀 해안경비대, EEZ 내 중국 연구·시험선 3척 확인",
+    "subtitle_en": "The Philippine Coast Guard says three Chinese research and test vessels are within the country’s exclusive economic zone. The report puts maritime monitoring and clear public information in focus.",
+    "subtitle_kr": "필리핀 해안경비대는 중국의 연구·시험선 3척이 필리핀 배타적경제수역 안에 있다고 밝혔습니다. 이번 보도는 해상 감시와 명확한 정보 공개의 중요성을 부각합니다.",
+    "body_en": [
+      "The Philippine Coast Guard reported that three Chinese research and test vessels were within the Philippine exclusive economic zone. The headline does not give their precise location, activities or the duration of their presence, so those details should not be assumed.",
+      "For residents, including Koreans living in the Philippines, the report is a reminder that maritime developments can matter to the wider community. Readers should distinguish what the Coast Guard has reported from details that have not been provided.",
+      "The word of the day is jurisdiction: the authority to make decisions and apply the law in a particular area. In a maritime report, careful use of this word matters; the available headline identifies the vessels’ presence within the Philippine EEZ but does not describe further legal or operational steps."
+    ],
+    "body_kr": [
+      "필리핀 해안경비대는 중국의 연구·시험선 3척이 필리핀 배타적경제수역 안에 있다고 밝혔습니다. 보도 제목에는 정확한 위치나 선박의 활동, 체류 기간이 나오지 않으므로 확인되지 않은 내용을 추측해서는 안 됩니다.",
+      "필리핀에 사는 한국인을 포함한 주민에게도 이번 보도는 해상 상황이 더 넓은 공동체와 관련될 수 있음을 일깨웁니다. 해안경비대가 밝힌 내용과 아직 공개되지 않은 세부 사항을 구분해 읽는 것이 중요합니다.",
+      "오늘의 단어는 jurisdiction, 즉 특정 구역에서 결정을 내리고 법을 적용할 권한을 뜻하는 ‘관할권’입니다. 해상 보도에서는 이 단어를 신중하게 써야 합니다. 현재 확인되는 제목은 필리핀 EEZ 안에 선박이 있다는 점이며, 그 밖의 법적·작전상 조치를 설명하지는 않습니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011857/3-chinese-research-test-vessels-within-philippine-eez-philippine-coast-guard/story/",
+    "image_seed": "cover-2026-12-07",
+    "image_query": "coast guard vessel ocean patrol",
+    "image_caption": "Photo: Illustrative image of a coast guard vessel at sea (AI-generated, December 7, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Philippines ratifies ASEAN extradition treaty",
+    "headline_kr": "필리핀, 아세안 범죄인 인도 조약 비준",
+    "lead_en": "The Philippines has ratified the ASEAN extradition treaty, Philstar reports. The headline announces the ratification but does not provide details on its implementation or individual cases.",
+    "lead_kr": "필리핀이 아세안 범죄인 인도 조약을 비준했다고 필스타가 보도했습니다. 제목은 비준 사실을 전하지만 시행 방식이나 개별 사건에 관한 세부 내용은 담고 있지 않습니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/07/2575073/philippines-ratifies-asean-extradition-treaty",
+    "image_seed": "feat-2026-12-07",
+    "image_query": "ASEAN flags legal cooperation",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "DBM says P30,000 CNA incentive is not guaranteed",
+      "headline_kr": "DBM, 공무원 P3만 CNA 인센티브 지급 보장 안 돼",
+      "summary_en": "The Department of Budget and Management says the P30,000 CNA incentive is not guaranteed for government workers. The headline does not specify which workers may receive it or the conditions involved.",
+      "summary_kr": "예산관리부(DBM)는 공무원에게 P3만 CNA 인센티브 지급이 보장되는 것은 아니라고 밝혔습니다. 제목에는 대상자나 지급 조건이 구체적으로 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/07/2575075/dbm-p30k-cna-incentive-not-guaranteed-government-workers",
+      "image_seed": "news1-2026-12-07",
+      "image_query": "government budget documents",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Bicol musical links Marian devotion with social action",
+      "headline_kr": "비콜 뮤지컬, 성모 신심과 사회 참여를 잇다",
+      "summary_en": "Rappler reports on a Bicol musical that turns Marian devotion into social action. The headline presents the production as a meeting point between religious devotion and community engagement.",
+      "summary_kr": "라플러는 성모 신심을 사회 참여로 연결하는 비콜 뮤지컬을 소개했습니다. 제목은 종교적 신심과 공동체 활동이 만나는 공연으로 이 작품을 다룹니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/people/human-interest/bicol-musical-inang-mapag-ampon-marian-devotion-social-action/",
+      "image_seed": "news2-2026-12-07",
+      "image_query": "Bicol musical stage performance",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines ratifies ASEAN extradition treaty",
+      "headline_kr": "필리핀, 아세안 범죄인 인도 조약 비준",
+      "summary_en": "The treaty ratification is a regional cooperation development. The headline does not spell out how the agreement will be implemented, so practical effects should not be inferred from the announcement alone.",
+      "summary_kr": "이번 조약 비준은 역내 협력과 관련된 소식입니다. 제목만으로는 협정의 구체적인 시행 방식을 알 수 없으므로 발표 이상의 효과를 단정할 수 없습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/07/2575073/philippines-ratifies-asean-extradition-treaty",
+      "image_seed": "news3-2026-12-07",
+      "image_query": "ASEAN flags meeting",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Mother and son killed in Tondo, Manila fire",
+      "headline_kr": "마닐라 톤도 화재로 어머니와 아들 사망",
+      "summary_en": "GMA News reports that a mother and her son died in a fire in Tondo, Manila. The headline does not provide further details about the cause or circumstances.",
+      "summary_kr": "GMA 뉴스는 마닐라 톤도에서 발생한 화재로 어머니와 아들이 숨졌다고 보도했습니다. 제목에는 화재 원인이나 구체적인 상황이 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1011858/mother-son-killed-in-tondo-manila-fire/story/",
+      "image_seed": "news4-2026-12-07",
+      "image_query": "firefighters urban fire response",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "jurisdiction",
+    "pronunciation": "ˌdʒʊr.ɪsˈdɪk.ʃən",
+    "type": "noun",
+    "definition_en": "The official authority to make legal decisions or apply the law in a particular area.",
+    "definition_kr": "특정 지역이나 사안에 대해 법을 적용하고 판단할 수 있는 공식 권한, 관할권.",
+    "example_en": "The report says the vessels were within the Philippine exclusive economic zone, but it does not describe further legal action.",
+    "example_kr": "보도는 선박들이 필리핀 배타적경제수역 안에 있었다고 전하지만, 추가적인 법적 조치는 설명하지 않습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A community needs a clear rule about who may make decisions in each place. Jurisdiction marks the area where an authority has that role.",
+      "rule_kr": "01단계 — 공동체는 각 장소에서 누가 결정을 내릴 수 있는지 정하는 규칙이 필요합니다. 관할권은 그 권한이 미치는 범위를 나타냅니다.",
+      "reality_en": "Step 02 — Clear jurisdiction can support order and safety. In real life, people can see it in which authority handles a matter and explains its decisions.",
+      "reality_kr": "02단계 — 관할권이 분명하면 질서와 안전을 뒷받침할 수 있습니다. 현실에서는 어떤 기관이 사안을 맡고 결정을 설명하는지로 확인할 수 있습니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people cannot tell which area it covers or who is responsible. Today's headline names the Philippine EEZ but does not give further details about the vessels' location or activity.",
+      "sandcastle_kr": "03단계 — 적용 범위가 어디까지인지, 누가 책임지는지 알 수 없다면 규칙은 모래성처럼 무너집니다. 오늘 보도는 필리핀 EEZ를 언급하지만 선박의 위치나 활동에 관한 추가 정보는 제시하지 않습니다.",
+      "new_axis_en": "Step 04 — This story calls for a new measure alongside authority: clear, careful information. Readers need to know what has been reported and what remains unknown.",
+      "new_axis_kr": "04단계 — 이번 보도에서는 권한과 함께 명확하고 신중한 정보가 중요합니다. 독자는 확인된 내용과 아직 모르는 내용을 구분할 수 있어야 합니다.",
+      "kid_prompt_en": "Use jurisdiction to describe what the headline tells us—and what it does not—and write your own sentence; what would you say?",
+      "kid_prompt_kr": "관할권이라는 단어를 써서 기사 제목이 알려 주는 사실과 알려 주지 않는 사실을 설명하는 문장을 직접 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that news reports about maritime issues should clearly separate confirmed facts from unknown details? Use today's cover story and the word jurisdiction to explain your view.",
+    "det_question_kr": "해상 문제에 관한 뉴스는 확인된 사실과 아직 모르는 내용을 분명히 구분해야 한다는 의견에 동의하나요, 아니면 동의하지 않나요? 오늘의 커버 스토리와 jurisdiction이라는 단어를 활용해 생각을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Explain why clear facts matter. 3. Use the cover story as an example. 4. Conclude with the information readers still need.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. 사실을 명확히 알리는 일이 왜 중요한지 설명합니다. 3. 커버 스토리를 예로 듭니다. 4. 독자에게 더 필요한 정보를 짚으며 마무리합니다.",
+    "det_link_en": "Use the PCG report about three Chinese research and test vessels within the Philippine EEZ, noting that the headline does not give their precise location or activities.",
+    "det_link_kr": "필리핀 EEZ 안의 중국 연구·시험선 3척에 관한 해안경비대 보도를 활용하고, 제목에는 정확한 위치나 활동이 나오지 않는다는 점을 짚어 보세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the boundary between confirmed information and missing details shape what readers can reasonably know about an event?",
+    "tok_question_kr": "확인된 정보와 빠진 세부 사항의 경계는 독자가 어떤 사건에 대해 합리적으로 알 수 있는 범위를 어떻게 정할까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A careful reader can say that the Coast Guard reported three Chinese research and test vessels within the Philippine EEZ, while withholding judgment about details the headline does not provide.",
+    "claim_kr": "신중한 독자는 해안경비대가 중국 연구·시험선 3척이 필리핀 EEZ 안에 있다고 보도했다는 점은 말할 수 있지만, 제목에 없는 세부 사항은 판단을 유보할 수 있습니다.",
+    "counterclaim_en": "A headline alone may omit context that changes how the report should be understood, so readers may need fuller reporting before reaching a considered view.",
+    "counterclaim_kr": "기사 제목만으로는 보도의 의미를 바꿀 수 있는 맥락이 빠져 있을 수 있으므로, 충분히 판단하려면 더 상세한 보도가 필요할 수 있습니다.",
+    "teded_keyword": "exclusive economic zone",
+    "teded_why_en": "Look for a lesson that explains how maritime zones are defined and how their legal status differs.",
+    "teded_why_kr": "해양 구역의 경계가 어떻게 정해지는지, 각 구역의 법적 지위가 어떻게 다른지 설명하는 자료를 찾아보세요.",
+    "think_task_en": "Separate the cover story into two columns: what the headline confirms and what it leaves unknown, then explain why confusing the two could mislead a reader.",
+    "think_task_kr": "커버 스토리의 내용을 ‘제목으로 확인되는 사실’과 ‘아직 알 수 없는 내용’ 두 칸으로 나누고, 둘을 혼동하면 왜 독자가 오해할 수 있는지 설명하세요.",
+    "dig_deeper_en": "Find the Philippine Coast Guard's original statement about the vessels and compare its wording with the GMA News headline; identify what each source does and does not establish.",
+    "dig_deeper_kr": "선박에 관한 필리핀 해안경비대의 원문 발표를 찾아 GMA 뉴스 제목과 표현을 비교하고, 각 자료가 확인해 주는 내용과 그렇지 않은 내용을 구분하세요.",
+    "essay_task_en": "Write about 150 words on how readers should judge a maritime report when the headline gives a claim but few details. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Include a claim, a counterclaim and the evidence still needed.",
+    "essay_task_kr": "기사 제목이 하나의 주장을 전하지만 세부 정보가 적을 때 독자는 해상 보도를 어떻게 판단해야 하는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 주장과 반론, 추가로 필요한 근거를 포함하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The Philippine Coast Guard reports three Chinese research and test vessels within the Philippine EEZ. Philippine authorities need to communicate clearly about what they know, while also handling a sensitive maritime report responsibly. The vessels' precise location, activities and duration are not given in the headline. Readers and residents need reliable information, but publishing details that have not been confirmed could undermine trust. A response must balance clear public communication with restraint when the available facts are limited.",
+      "scenario_kr": "필리핀 해안경비대는 중국의 연구·시험선 3척이 필리핀 EEZ 안에 있다고 보도했습니다. 필리핀 당국은 민감한 해상 보도를 신중하게 다루면서 확인된 내용을 분명히 알려야 합니다. 선박의 정확한 위치와 활동, 체류 기간은 기사 제목에 나오지 않습니다. 주민과 독자는 믿을 수 있는 정보를 원하지만, 확인되지 않은 세부 사항을 공개하면 신뢰를 해칠 수 있습니다. 제한된 사실 안에서 명확한 소통과 신중함의 균형을 찾아야 합니다.",
+      "constraints": [
+        {
+          "en": "Public readers need a clear account, while authorities must not present unconfirmed location or activity details as fact.",
+          "kr": "독자는 명확한 설명을 원하지만, 당국은 확인되지 않은 위치나 활동 내용을 사실처럼 말해서는 안 됩니다."
+        },
+        {
+          "en": "The available headline is limited: it identifies the vessels and the Philippine EEZ but gives no further location or activity details.",
+          "kr": "현재 확인할 수 있는 제목의 정보는 제한적입니다. 선박과 필리핀 EEZ는 언급하지만 추가적인 위치나 활동 정보는 없습니다."
+        },
+        {
+          "en": "If authorities prioritize immediate detail over verification, residents could bear the cost of confusion or lost trust; if they say too little, readers may lack useful context.",
+          "kr": "당국이 확인보다 신속한 세부 공개를 앞세우면 주민이 혼란이나 신뢰 저하의 부담을 질 수 있고, 너무 적게 알리면 독자는 유용한 맥락을 얻지 못할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a communication plan for this report that weighs the competing needs of authorities and readers. Explain what information you would release now, what you would hold until verified, and what you would sacrifice to protect accuracy and public trust first.",
+      "question_kr": "당국과 독자의 상충하는 필요를 고려해 이번 보도의 소통 계획을 설계하세요. 지금 공개할 정보와 확인될 때까지 보류할 정보를 정하고, 정확성과 대중의 신뢰를 먼저 지키기 위해 무엇을 포기할지 근거와 함께 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "jurisdiction",
+          "meaning_en": "Legal authority over a particular area",
+          "meaning_kr": "특정 구역에 대한 법적 권한",
+          "role_in_dilemma_en": "Jurisdiction helps readers ask which authority is responsible for explaining the report about vessels within the Philippine EEZ.",
+          "role_in_dilemma_kr": "관할권은 필리핀 EEZ 안의 선박 보도를 어느 당국이 설명할 책임이 있는지 살펴보게 합니다."
+        },
+        {
+          "word": "verification",
+          "meaning_en": "The process of checking that something is true",
+          "meaning_kr": "어떤 내용이 사실인지 확인하는 과정",
+          "role_in_dilemma_en": "Verification marks which location or activity details authorities should hold back until confirmed.",
+          "role_in_dilemma_kr": "검증은 당국이 확인될 때까지 보류해야 할 위치나 활동 정보가 무엇인지 구분하게 합니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "The quality of being open and easy to understand",
+          "meaning_kr": "내용을 공개하고 이해하기 쉽게 설명하는 태도",
+          "role_in_dilemma_en": "Transparency points to readers' need for a clear account of what the Coast Guard has reported and what remains unknown.",
+          "role_in_dilemma_kr": "투명성은 해안경비대가 밝힌 내용과 아직 확인되지 않은 내용을 독자에게 분명히 알려야 한다는 점을 보여 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Jurisdiction identifies which authority must explain the report; verification separates confirmed facts from unknown vessel details. Transparency names the readers' need for a clear account.",
+          "body_kr": "관할권은 어느 당국이 보도를 설명해야 하는지 짚어 줍니다. 검증은 확인된 사실과 선박에 관해 알 수 없는 내용을 나누고, 투명성은 독자가 명확한 설명을 필요로 한다는 점을 나타냅니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Authorities must explain what they know, while readers need useful context; verification cracks if missing details are treated as established facts. The headline does not settle the vessels' precise location, activities or duration.",
+          "body_kr": "당국은 확인된 내용을 설명해야 하고 독자는 유용한 맥락을 원합니다. 빠진 세부 사항을 확인된 사실처럼 다루면 검증의 원칙이 무너집니다. 제목만으로는 선박의 정확한 위치와 활동, 체류 기간을 알 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF authorities release only the confirmed report, THEN verification is protected but readers may receive little context. IF they add details before verification, THEN transparency may seem stronger at first but jurisdictional communication can lose trust if those details prove wrong.",
+          "body_kr": "IF 당국이 확인된 내용만 공개하면 THEN 검증은 지킬 수 있지만 독자가 얻는 맥락은 적을 수 있습니다. IF 검증 전에 세부 정보를 더하면 THEN 처음에는 투명성이 높아 보일 수 있지만 그 내용이 틀릴 경우 당국의 설명에 대한 신뢰를 잃을 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose verified clarity as the standard: explain the Coast Guard's report, mark what remains unknown, and update the account only when details are confirmed. This protects transparency without treating jurisdiction as a reason to claim more than the evidence supports.",
+          "body_kr": "검증된 명확성을 기준으로 삼으세요. 해안경비대의 발표를 설명하고, 아직 모르는 내용을 밝히며, 세부 사항이 확인된 뒤에만 내용을 보완합니다. 이는 관할권을 근거로 증거 이상의 주장을 하지 않으면서 투명성을 지키는 방법입니다."
+        }
+      ]
+    }
+  }
+}

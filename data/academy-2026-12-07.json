@@ -1,0 +1,956 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is an Exclusive Economic Zone?",
+        "title_kr": "배타적 경제수역이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A country’s <span class=kw>exclusive economic zone</span>, or EEZ, is a sea area where it has special rights to explore and use natural resources. An EEZ is not the same as a country’s land territory. The Philippine Coast Guard says three Chinese research and test vessels are inside the Philippines’ EEZ. The report puts attention on how authorities monitor activity at sea.",
+        "text_kr": "한 나라의 <span class=kw>배타적 경제수역</span>, 즉 EEZ는 그 나라가 해양 자원을 탐사하고 이용할 특별한 권리를 가진 바다 구역입니다. EEZ는 그 나라의 육지 영토와 같지는 않습니다. 필리핀 해안경비대는 중국의 연구·시험 선박 세 척이 필리핀 EEZ 안에 있다고 밝혔습니다. 이 소식은 당국이 바다의 움직임을 어떻게 감시하는지에 관심을 모읍니다.",
+        "bilingual_en": "An EEZ gives a country special resource rights at sea, but it is not simply an extension of its land territory.",
+        "bilingual_kr": "EEZ는 바다 자원에 대한 특별한 권리를 주지만, 육지 영토가 그대로 바다로 이어진 구역은 아닙니다.",
+        "speaking_en": "Explain in one sentence what an EEZ is.",
+        "speaking_kr": "배타적 경제수역이 무엇인지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write two sentences distinguishing an EEZ from land territory.",
+        "writing_kr": "EEZ와 육지 영토의 차이를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "exclusive economic zone",
+            "kr": "배타적 경제수역"
+          },
+          {
+            "en": "vessel",
+            "kr": "선박"
+          },
+          {
+            "en": "monitor",
+            "kr": "감시하다"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Monitoring and Public Information",
+        "title_kr": "감시와 공공 정보",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Research vessels can collect information about the sea, while test vessels may conduct technical trials. Their presence in an EEZ does not, by itself, tell us what the vessels are doing or whether a rule has been broken. Authorities may monitor locations and activities to understand what is happening. Clear public information helps people distinguish confirmed facts from guesses.",
+        "text_kr": "연구 선박은 바다에 관한 정보를 모을 수 있고, 시험 선박은 기술 시험을 할 수 있습니다. 선박이 EEZ 안에 있다는 사실만으로 그 선박의 활동이나 규칙 위반 여부를 알 수는 없습니다. 당국은 상황을 파악하기 위해 선박의 위치와 활동을 살펴볼 수 있습니다. 정확한 공공 정보는 확인된 사실과 추측을 구분하는 데 도움이 됩니다.",
+        "bilingual_en": "A vessel’s location is a reported fact; its purpose requires more evidence.",
+        "bilingual_kr": "선박의 위치는 보도된 사실이지만, 그 목적을 알려면 더 많은 근거가 필요합니다.",
+        "speaking_en": "Name one fact in the report and one question that still needs evidence.",
+        "speaking_kr": "기사에서 확인된 사실 한 가지와 추가 근거가 필요한 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence about why monitoring vessels can matter, without guessing their purpose.",
+        "writing_kr": "선박의 목적을 추측하지 말고, 선박 감시가 중요한 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "research vessel",
+            "kr": "연구 선박"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          }
+        ],
+        "quiz": {
+          "q_en": "What can we conclude from the report alone?",
+          "q_kr": "이 보도만으로 알 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The vessels’ exact purpose is proven.",
+              "kr": "선박의 정확한 목적이 입증되었다.",
+              "correct": false
+            },
+            {
+              "en": "The Coast Guard reports that three vessels are within the Philippine EEZ.",
+              "kr": "해안경비대는 선박 세 척이 필리핀 EEZ 안에 있다고 밝혔다.",
+              "correct": true
+            },
+            {
+              "en": "A specific law has definitely been broken.",
+              "kr": "특정 법률이 분명히 위반되었다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Relevance to Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may encounter news about maritime monitoring through local media and public discussions. Understanding terms such as EEZ can help them follow the report without confusing a sea zone with land territory. The article does not say that the reported vessels create a direct danger to Korean residents. It is useful to follow reliable updates and avoid spreading unverified claims.",
+        "text_kr": "필리핀에 사는 한인 가정은 현지 언론이나 공공 토론을 통해 해양 감시 소식을 접할 수 있습니다. EEZ 같은 용어를 알면 바다 구역을 육지 영토와 혼동하지 않고 보도를 이해하는 데 도움이 됩니다. 이 기사에는 보도된 선박이 한인 주민에게 직접적인 위험을 준다는 내용은 없습니다. 믿을 만한 후속 보도를 확인하고 검증되지 않은 주장을 퍼뜨리지 않는 태도가 중요합니다.",
+        "bilingual_en": "For residents, careful reading means staying informed without turning an unverified concern into a fact.",
+        "bilingual_kr": "주민에게 신중한 뉴스 읽기란 확인되지 않은 우려를 사실로 바꾸지 않으면서 상황을 살피는 것입니다.",
+        "speaking_en": "Tell a classmate how a Korean resident in the Philippines can check this story responsibly.",
+        "speaking_kr": "필리핀에 사는 한인이 이 소식을 책임감 있게 확인하는 방법을 친구에게 말해 봅시다.",
+        "writing_en": "Write a short message advising a Korean family to follow reliable updates and avoid rumors.",
+        "writing_kr": "한인 가정에 믿을 만한 후속 보도를 확인하고 소문을 피하라고 권하는 짧은 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reliable",
+            "kr": "신뢰할 수 있는"
+          },
+          {
+            "en": "resident",
+            "kr": "주민"
+          },
+          {
+            "en": "unverified",
+            "kr": "검증되지 않은"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Evidence, Transparency, and Trust",
+        "title_kr": "근거, 투명성, 신뢰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Maritime reports can affect public understanding of international relations, so readers should ask who made a claim and what evidence supports it. Authorities need to communicate clearly, while journalists and readers should distinguish observation from interpretation. Too little information can leave people uncertain, but unsupported conclusions can also increase confusion. A careful response values both accurate monitoring and responsible explanation.",
+        "text_kr": "해양 관련 보도는 국제 관계에 대한 대중의 이해에 영향을 줄 수 있으므로, 독자는 누가 주장을 했고 어떤 근거가 있는지 물어야 합니다. 당국은 상황을 분명하게 알리고, 언론과 독자는 관찰된 사실과 그에 대한 해석을 구분해야 합니다. 정보가 너무 적으면 불확실성이 커질 수 있지만, 근거 없는 결론도 혼란을 키울 수 있습니다. 신중한 대응은 정확한 감시와 책임 있는 설명을 모두 중요하게 여깁니다.",
+        "bilingual_en": "Public trust depends not only on what authorities observe, but also on how clearly they explain what is known and unknown.",
+        "bilingual_kr": "대중의 신뢰는 당국이 무엇을 관찰했는지뿐 아니라, 확인된 점과 아직 모르는 점을 얼마나 분명히 설명하는지에 달려 있습니다.",
+        "speaking_en": "State your position: should authorities release more details about monitored vessels? Give one reason.",
+        "speaking_kr": "감시 중인 선박에 관한 정보를 당국이 더 공개해야 하는지 입장을 말하고, 이유를 한 가지 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how authorities can inform the public without presenting guesses as facts.",
+        "writing_kr": "추측을 사실처럼 전하지 않으면서 당국이 대중에게 정보를 알릴 방법에 대해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When vessels are reported inside a country’s EEZ, should the government prioritize releasing detailed information quickly, or verifying every detail before making a public statement?",
+        "debate_kr": "한 나라의 EEZ 안에 선박이 있다고 보도될 때, 정부는 자세한 정보를 신속히 공개하는 일과 모든 내용을 확인한 뒤 발표하는 일 중 무엇을 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          },
+          {
+            "en": "interpretation",
+            "kr": "해석"
+          },
+          {
+            "en": "public trust",
+            "kr": "대중의 신뢰"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "How is an EEZ different from a country's land territory?",
+      "What does the report confirm, and what remains unknown?",
+      "How can readers avoid spreading unverified claims about the vessels?"
+    ],
+    "suggestions_kr": [
+      "EEZ는 한 나라의 육지 영토와 어떻게 다른가요?",
+      "이 보도에서 확인된 내용은 무엇이고, 아직 모르는 내용은 무엇인가요?",
+      "독자는 선박에 관한 검증되지 않은 주장을 퍼뜨리지 않으려면 어떻게 해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do reports from authorities and other evidence shape what we can reasonably know about vessels in an EEZ?",
+      "question_kr": "당국의 발표와 다른 근거는 EEZ 안의 선박에 대해 우리가 합리적으로 알 수 있는 범위를 어떻게 결정할까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Sense perception",
+      "wok_kr": "언어, 감각 지각",
+      "task_en": "Test the claim that the vessels’ presence proves a specific purpose by considering the counter-example of a vessel conducting a permitted activity; identify what further evidence would help.",
+      "task_kr": "선박의 존재가 특정한 목적을 입증한다는 주장을 허가된 활동을 하는 선박이라는 반례와 비교해 검토하고, 판단에 어떤 추가 근거가 필요한지 찾아봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is an Extradition Treaty?",
+        "title_kr": "범죄인 인도 조약이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "An <span class=kw>extradition</span> is a formal process in which one country transfers a person to another country for legal proceedings. Countries may set rules for this process in a treaty. The Philippines has ratified an ASEAN extradition treaty, according to Philstar. The headline does not explain how the treaty will be implemented or describe any individual case.",
+        "text_kr": "<span class=kw>범죄인 인도</span>는 한 나라가 법적 절차를 위해 사람을 다른 나라로 넘기는 공식 절차입니다. 나라들은 조약을 통해 이 절차의 규칙을 정할 수 있습니다. 필스타에 따르면 필리핀은 아세안 범죄인 인도 조약을 비준했습니다. 다만 제목에는 조약을 어떻게 시행할지나 구체적인 사건이 나와 있지 않습니다.",
+        "bilingual_en": "Ratifying a treaty is a formal step, but it does not tell us every detail of how the rules will work.",
+        "bilingual_kr": "조약 비준은 공식적인 절차이지만, 그 사실만으로 모든 시행 방법을 알 수 있는 것은 아닙니다.",
+        "speaking_en": "Explain in one sentence why countries might need extradition rules.",
+        "speaking_kr": "나라들이 범죄인 인도 규칙을 마련하는 이유를 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write two sentences defining extradition and naming the purpose of a treaty.",
+        "writing_kr": "범죄인 인도의 뜻과 조약의 목적을 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "extradition",
+            "kr": "범죄인 인도"
+          },
+          {
+            "en": "treaty",
+            "kr": "조약"
+          },
+          {
+            "en": "ratify",
+            "kr": "비준하다"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Ratification and Implementation",
+        "title_kr": "비준과 시행",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A treaty is an agreement between countries, and <span class=kw>ratification</span> is a formal act showing that a country accepts it through its required process. Ratification and day-to-day implementation are related but distinct steps. The article headline confirms the Philippines’ ratification but gives no details about procedures, timing, or cases. Readers should avoid assuming those details until reliable information is available.",
+        "text_kr": "조약은 나라들 사이의 합의이며, <span class=kw>비준</span>은 한 나라가 정해진 절차를 거쳐 그 합의를 공식적으로 받아들이는 행위입니다. 비준과 실제 시행은 서로 관련되어 있지만 같은 단계는 아닙니다. 기사 제목은 필리핀의 비준 사실을 알리지만 절차나 시기, 개별 사건에 대한 정보는 제공하지 않습니다. 믿을 만한 정보가 나오기 전에는 그런 세부 내용을 단정하지 않아야 합니다.",
+        "bilingual_en": "Knowing that a treaty was ratified is not the same as knowing exactly how it will be applied.",
+        "bilingual_kr": "조약이 비준되었다는 사실을 아는 것과 실제 적용 방법을 아는 것은 다릅니다.",
+        "speaking_en": "Explain the difference between ratifying a treaty and knowing how it will be implemented.",
+        "speaking_kr": "조약을 비준하는 것과 조약의 시행 방법을 아는 것의 차이를 설명해 봅시다.",
+        "writing_en": "Write one confirmed fact and one unanswered question about the treaty.",
+        "writing_kr": "조약에 대해 확인된 사실 한 가지와 아직 답을 모르는 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "ratification",
+            "kr": "비준"
+          },
+          {
+            "en": "implementation",
+            "kr": "시행"
+          },
+          {
+            "en": "procedure",
+            "kr": "절차"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline establish?",
+          "q_kr": "기사 제목으로 확인할 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The treaty has already been used in a named case.",
+              "kr": "조약이 특정 사건에 이미 적용되었다.",
+              "correct": false
+            },
+            {
+              "en": "The Philippines has ratified the ASEAN extradition treaty.",
+              "kr": "필리핀이 아세안 범죄인 인도 조약을 비준했다.",
+              "correct": true
+            },
+            {
+              "en": "The treaty's implementation details are fully explained.",
+              "kr": "조약의 시행 방법이 모두 설명되었다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Relevance to Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may see this news discussed as part of regional cooperation and legal policy. The headline alone does not say that any Korean person is involved or that a particular case will be affected. Residents should look for official explanations and reliable reporting before drawing conclusions about how the treaty applies. For personal legal questions, a qualified legal professional is a more appropriate source than guesses on social media.",
+        "text_kr": "필리핀에 사는 한인들은 이 소식을 지역 협력과 법 정책에 관한 뉴스로 접할 수 있습니다. 기사 제목만으로는 한국인이 관련되어 있다거나 특정 사건이 영향을 받는다고 알 수 없습니다. 주민들은 조약이 어떻게 적용되는지 판단하기 전에 공식 설명과 신뢰할 수 있는 보도를 찾아야 합니다. 개인적인 법률 문제는 소셜미디어의 추측보다 자격을 갖춘 법률 전문가에게 문의하는 편이 적절합니다.",
+        "bilingual_en": "A regional treaty may interest residents, but a headline alone cannot show how it affects an individual.",
+        "bilingual_kr": "지역 조약은 주민에게 중요한 소식일 수 있지만, 제목만으로 개인에게 미칠 영향을 알 수는 없습니다.",
+        "speaking_en": "Tell a Korean resident how to check whether a treaty update affects a specific legal question.",
+        "speaking_kr": "조약 소식이 특정 법률 문제와 관련 있는지 한인 주민이 확인할 방법을 말해 봅시다.",
+        "writing_en": "Write a short note reminding readers not to assume that a named person or case is involved.",
+        "writing_kr": "특정 인물이나 사건이 관련되었다고 섣불리 단정하지 말라고 독자에게 알리는 짧은 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "regional cooperation",
+            "kr": "지역 협력"
+          },
+          {
+            "en": "legal professional",
+            "kr": "법률 전문가"
+          },
+          {
+            "en": "individual case",
+            "kr": "개별 사건"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Cooperation and Legal Safeguards",
+        "title_kr": "협력과 법적 보호 장치",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Extradition arrangements can help countries cooperate on legal matters across borders. At the same time, transferring a person between countries raises important questions about fair procedures and the protection of rights. This headline announces ratification but does not explain the treaty’s safeguards or implementation. A thoughtful discussion should separate the value of cooperation from the need to examine the rules that govern each process.",
+        "text_kr": "범죄인 인도 제도는 나라들이 국경을 넘어 법적 사안에 협력하도록 도울 수 있습니다. 동시에 사람을 나라 사이에 넘기는 일은 공정한 절차와 권리 보호에 관한 중요한 질문을 낳습니다. 이 기사 제목은 비준 사실을 알리지만 조약의 보호 장치나 시행 방법은 설명하지 않습니다. 깊이 있는 토론을 하려면 국가 간 협력의 가치와 각 절차를 규율하는 법적 기준을 살펴볼 필요를 구분해야 합니다.",
+        "bilingual_en": "Cross-border legal cooperation matters, and so do the safeguards that make each process fair.",
+        "bilingual_kr": "국경을 넘는 법적 협력도 중요하지만, 각 절차를 공정하게 만드는 보호 장치도 중요합니다.",
+        "speaking_en": "State whether stronger regional cooperation or stronger procedural safeguards should receive more attention, and explain why.",
+        "speaking_kr": "지역 협력 강화와 절차적 보호 장치 중 무엇에 더 주목해야 하는지 입장을 말하고 이유를 설명해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining how cooperation and fair procedures can both matter.",
+        "writing_kr": "협력과 공정한 절차가 모두 중요한 이유를 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When countries create extradition rules, should they prioritize making cross-border cooperation faster, or ensuring that each transfer receives careful review and protection of rights?",
+        "debate_kr": "나라들이 범죄인 인도 규칙을 만들 때 국경을 넘는 협력을 신속하게 하는 일을 우선해야 할까요, 아니면 인도 절차를 신중히 심사하고 권리를 보호하는 일을 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "safeguard",
+            "kr": "보호 장치"
+          },
+          {
+            "en": "fair procedure",
+            "kr": "공정한 절차"
+          },
+          {
+            "en": "cross-border",
+            "kr": "국경을 넘는"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What is the difference between ratification and implementation?",
+      "What can the headline tell us, and what does it leave unanswered?",
+      "Why might extradition rules need both cooperation and safeguards?"
+    ],
+    "suggestions_kr": [
+      "비준과 시행은 어떻게 다른가요?",
+      "기사 제목으로 알 수 있는 것과 아직 답을 알 수 없는 것은 무엇인가요?",
+      "범죄인 인도 규칙에 협력과 보호 장치가 모두 필요한 이유는 무엇인가요?"
+    ],
+    "tok": {
+      "question_en": "When a news headline says a treaty has been ratified, how much can we know about its real effects without evidence about implementation?",
+      "question_kr": "뉴스 제목이 조약 비준을 알릴 때, 시행에 관한 근거가 없다면 실제 효과에 대해 우리는 어디까지 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that ratification means the treaty is already being applied in individual cases against the counter-example of a ratified agreement awaiting implementation details; list what evidence would resolve the question.",
+      "task_kr": "비준되었으므로 조약이 개별 사건에 이미 적용되고 있다는 주장을, 비준 후 시행 세부 사항을 기다리는 합의라는 반례와 비교해 검토하고 어떤 근거가 있어야 판단할 수 있는지 적어 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a CNA Incentive?",
+        "title_kr": "CNA 인센티브란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "An <span class=kw>incentive</span> is a payment or benefit intended to encourage or recognize certain work. The Department of Budget and Management, or DBM, says a P30,000 CNA incentive is not guaranteed for government workers. The headline does not say which workers may receive it or what conditions apply. So the amount should not be understood as an automatic payment for everyone.",
+        "text_kr": "<span class=kw>인센티브</span>는 특정한 업무를 장려하거나 인정하기 위해 제공하는 돈이나 혜택입니다. 필리핀 예산관리부(DBM)는 정부 근로자에게 3만 페소의 CNA 인센티브가 보장되는 것은 아니라고 밝혔습니다. 기사 제목에는 어떤 근로자가 받을 수 있는지, 어떤 조건이 적용되는지 나와 있지 않습니다. 따라서 모두에게 자동으로 지급되는 돈이라고 이해해서는 안 됩니다.",
+        "bilingual_en": "A payment mentioned in the news is not necessarily a payment every worker will receive.",
+        "bilingual_kr": "뉴스에 나온 지급액이 모든 근로자에게 지급된다는 뜻은 아닙니다.",
+        "speaking_en": "Explain what it means for an incentive to be not guaranteed.",
+        "speaking_kr": "인센티브가 보장되지 않는다는 말의 뜻을 설명해 봅시다.",
+        "writing_en": "Write two sentences explaining why a listed amount is not automatically promised to everyone.",
+        "writing_kr": "기사에 금액이 나와도 모두에게 자동으로 지급된다고 볼 수 없는 이유를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "incentive",
+            "kr": "인센티브"
+          },
+          {
+            "en": "guaranteed",
+            "kr": "보장된"
+          },
+          {
+            "en": "government worker",
+            "kr": "정부 근로자"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Conditions and Budget Decisions",
+        "title_kr": "조건과 예산 결정",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Government payments can depend on rules, available funds, and which workers qualify. The headline says the P30,000 CNA incentive is not guaranteed, but it does not explain the specific eligibility rules or conditions. It would be inaccurate to assume that every government worker will receive it—or that nobody can receive it. More details from official sources are needed to understand the policy.",
+        "text_kr": "정부의 지급금은 규정, 사용할 수 있는 예산, 자격을 갖춘 근로자가 누구인지에 따라 달라질 수 있습니다. 기사 제목은 3만 페소의 CNA 인센티브가 보장되지 않는다고 하지만, 구체적인 자격 기준이나 조건은 설명하지 않습니다. 모든 정부 근로자가 받는다고 단정하는 것도, 아무도 받을 수 없다고 단정하는 것도 정확하지 않습니다. 정책을 이해하려면 공식 자료의 자세한 내용이 필요합니다.",
+        "bilingual_en": "Not guaranteed does not mean everyone gets it, and it does not prove nobody can get it.",
+        "bilingual_kr": "보장되지 않는다는 말은 모두가 받는다는 뜻도, 아무도 받을 수 없다는 뜻도 아닙니다.",
+        "speaking_en": "Explain why the headline alone cannot tell us which workers qualify.",
+        "speaking_kr": "기사 제목만으로 자격이 있는 근로자를 알 수 없는 이유를 설명해 봅시다.",
+        "writing_en": "Write one careful question a government worker could ask to learn whether they qualify.",
+        "writing_kr": "정부 근로자가 자신에게 자격이 있는지 확인하기 위해 할 수 있는 신중한 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "eligibility",
+            "kr": "자격"
+          },
+          {
+            "en": "available funds",
+            "kr": "사용 가능한 예산"
+          },
+          {
+            "en": "policy",
+            "kr": "정책"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline say about the P30,000 incentive?",
+          "q_kr": "기사 제목은 3만 페소 인센티브에 대해 무엇이라고 하나요?",
+          "opts": [
+            {
+              "en": "Every government worker is certain to receive it.",
+              "kr": "모든 정부 근로자가 반드시 받는다.",
+              "correct": false
+            },
+            {
+              "en": "It is not guaranteed, and the headline does not give full eligibility details.",
+              "kr": "보장된 것은 아니며, 제목에는 자격 기준이 자세히 나오지 않는다.",
+              "correct": true
+            },
+            {
+              "en": "No government worker can receive it.",
+              "kr": "어떤 정부 근로자도 받을 수 없다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Relevance to Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may have friends, colleagues, or family members who work for the government and are curious about this announcement. The headline alone does not reveal whether any particular worker qualifies, and it does not refer to private-sector workers. Those affected should check notices from their employing office or official government sources. Others can help by sharing the information carefully rather than promising that someone will receive the payment.",
+        "text_kr": "필리핀에 사는 한인에게는 정부에서 일하는 친구나 동료, 가족이 있어 이 소식에 관심을 가질 수 있습니다. 기사 제목만으로는 특정 근로자의 자격 여부를 알 수 없으며, 민간 부문 근로자에 관한 내용도 아닙니다. 해당 근로자는 소속 기관의 공지나 정부의 공식 자료를 확인해야 합니다. 주변 사람도 누군가 돈을 받는다고 장담하기보다 내용을 신중하게 전하는 것이 좋습니다.",
+        "bilingual_en": "For Korean residents, the practical lesson is to check official eligibility information instead of relying on assumptions.",
+        "bilingual_kr": "필리핀 한인에게 실질적으로 중요한 점은 추측에 기대지 말고 공식 자격 정보를 확인하는 것입니다.",
+        "speaking_en": "Give a Korean friend one responsible step to take before assuming a government worker will receive the incentive.",
+        "speaking_kr": "정부 근로자가 인센티브를 받을 것이라고 단정하기 전에 한인 친구가 할 수 있는 책임 있는 행동 한 가지를 말해 봅시다.",
+        "writing_en": "Write a brief message advising an affected worker where to look for reliable eligibility information.",
+        "writing_kr": "해당 근로자에게 신뢰할 수 있는 자격 정보를 어디서 확인할지 안내하는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official source",
+            "kr": "공식 자료"
+          },
+          {
+            "en": "private sector",
+            "kr": "민간 부문"
+          },
+          {
+            "en": "assumption",
+            "kr": "추정"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Fairness, Expectations, and Public Money",
+        "title_kr": "공정성, 기대, 공공 재정",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A public incentive can raise questions about how limited funds are allocated and whether eligibility rules are fair and clear. Workers need accurate information to plan, while public agencies need to explain the conditions behind a payment. The headline warns that the amount is not guaranteed but leaves key details unanswered. A useful debate can consider both workers’ expectations and the responsible management of public funds without assuming facts the report does not provide.",
+        "text_kr": "공공 인센티브는 한정된 예산을 어떻게 배분하는지, 자격 기준이 공정하고 분명한지에 관한 질문을 낳을 수 있습니다. 근로자가 계획을 세우려면 정확한 정보가 필요하고, 공공기관은 지급 조건을 설명해야 합니다. 기사 제목은 지급액이 보장되지 않는다고 알리지만 중요한 세부 사항은 답하지 않습니다. 기사에 없는 사실을 단정하지 않으면서 근로자의 기대와 공공 재정의 책임 있는 관리를 함께 토론할 수 있습니다.",
+        "bilingual_en": "Clear eligibility rules help workers understand what to expect and help agencies explain how public money is used.",
+        "bilingual_kr": "분명한 자격 기준은 근로자가 기대할 수 있는 내용을 알고 기관이 공공 재정의 사용을 설명하는 데 도움이 됩니다.",
+        "speaking_en": "State your position on whether government agencies should publish clear eligibility rules before workers plan around an incentive.",
+        "speaking_kr": "근로자가 인센티브를 기준으로 계획을 세우기 전에 정부 기관이 명확한 자격 기준을 공개해야 하는지 입장을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining how a public agency can balance clear communication and responsible budgeting.",
+        "writing_kr": "공공기관이 명확한 안내와 책임 있는 예산 운영을 어떻게 조화시킬 수 있는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a government prioritize announcing a possible incentive early so workers can plan, or wait until eligibility and funding are confirmed before discussing a specific amount?",
+        "debate_kr": "정부는 근로자가 계획을 세우도록 가능성 있는 인센티브를 일찍 발표해야 할까요, 아니면 자격과 예산이 확정될 때까지 구체적인 금액을 언급하지 말아야 할까요?",
+        "vocab": [
+          {
+            "en": "allocation",
+            "kr": "배분"
+          },
+          {
+            "en": "public funds",
+            "kr": "공공 재정"
+          },
+          {
+            "en": "eligibility rules",
+            "kr": "자격 기준"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does it mean when an incentive is not guaranteed?",
+      "Which details about eligibility are missing from the headline?",
+      "Why should workers check official information before making plans?"
+    ],
+    "suggestions_kr": [
+      "인센티브가 보장되지 않는다는 말은 무슨 뜻인가요?",
+      "기사 제목에 나오지 않은 자격 관련 정보는 무엇인가요?",
+      "근로자가 계획을 세우기 전에 공식 정보를 확인해야 하는 이유는 무엇인가요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a public payment is available to a particular worker when a headline gives an amount but not the eligibility rules?",
+      "question_kr": "기사 제목에 지급액은 있지만 자격 기준이 없을 때, 특정 근로자가 공공 지급금을 받을 수 있는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that no worker can receive the incentive because it is not guaranteed against the counter-example of a conditional payment available to eligible workers; identify what official evidence would settle the issue.",
+      "task_kr": "보장되지 않으므로 아무도 인센티브를 받을 수 없다는 주장을, 자격을 갖춘 근로자에게 조건부로 지급되는 경우라는 반례와 비교해 검토하고 어떤 공식 자료가 판단에 도움이 될지 찾아봅시다."
+    }
+  },
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Faith and Community",
+        "title_kr": "신앙과 공동체",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>musical</span> tells a story through acting, music, and sometimes dance. The Bicol production connects <span class=kw>Marian devotion</span>, or religious devotion to Mary, with social action. Social action means working to respond to community needs. The headline describes these ideas coming together in a performance.",
+        "text_kr": "<span class=kw>뮤지컬</span>은 연기와 음악, 때로는 춤으로 이야기를 전합니다. 비콜의 이 작품은 마리아를 향한 신앙인 <span class=kw>성모 신심</span>을 사회적 실천과 연결합니다. 사회적 실천은 공동체의 필요에 대응하기 위해 행동하는 것을 말합니다. 기사 제목은 공연에서 이 두 생각이 만난다고 전합니다.",
+        "bilingual_en": "A performance can connect religious devotion with action for others.",
+        "bilingual_kr": "공연은 종교적 신심과 이웃을 위한 실천을 연결할 수 있습니다.",
+        "speaking_en": "Explain in one sentence how the musical connects devotion and social action.",
+        "speaking_kr": "이 뮤지컬이 신심과 사회적 실천을 어떻게 연결하는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence defining social action in your own words.",
+        "writing_kr": "사회적 실천이 무엇인지 자신만의 말로 한 문장 써 봅시다.",
+        "vocab": [
+          {
+            "en": "devotion",
+            "kr": "신심"
+          },
+          {
+            "en": "social action",
+            "kr": "사회적 실천"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Art as a Bridge",
+        "title_kr": "예술이 놓는 다리",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Stories, songs, and characters can help an audience think about values and community life. In this case, the headline presents the musical as a meeting point between Marian devotion and community engagement. A performance may invite people to reflect, but the headline alone does not tell us what actions audiences took. We should separate the production's theme from evidence about its real-world effects.",
+        "text_kr": "이야기와 노래, 등장인물은 관객이 가치관과 공동체 생활을 생각해 보게 할 수 있습니다. 이 기사 제목은 뮤지컬을 성모 신심과 공동체 참여가 만나는 지점으로 소개합니다. 공연은 사람들에게 성찰의 기회를 줄 수 있지만, 제목만으로 관객이 실제로 어떤 행동을 했는지는 알 수 없습니다. 작품의 주제와 현실에서 나타난 효과에 대한 증거를 구분해야 합니다.",
+        "bilingual_en": "A story can inspire action, but inspiration and measurable action are not the same thing.",
+        "bilingual_kr": "이야기가 행동에 영감을 줄 수는 있지만, 영감과 확인된 행동은 같은 것이 아닙니다.",
+        "speaking_en": "Describe one possible way a musical could encourage community engagement, and label it as a possibility.",
+        "speaking_kr": "뮤지컬이 공동체 참여를 북돋울 수 있는 방법을 하나 말하고, 그것이 가능성임을 밝혀 봅시다.",
+        "writing_en": "Write two sentences distinguishing the musical's theme from evidence of its impact.",
+        "writing_kr": "작품의 주제와 실제 영향에 대한 증거가 어떻게 다른지 두 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "audience",
+            "kr": "관객"
+          },
+          {
+            "en": "impact",
+            "kr": "영향"
+          }
+        ],
+        "quiz": {
+          "q_en": "What connection does the headline make?",
+          "q_kr": "기사 제목은 무엇과 무엇의 연결을 보여 주나요?",
+          "opts": [
+            {
+              "en": "Marian devotion and social action",
+              "kr": "성모 신심과 사회적 실천",
+              "correct": true
+            },
+            {
+              "en": "Sports training and music lessons",
+              "kr": "스포츠 훈련과 음악 수업",
+              "correct": false
+            },
+            {
+              "en": "Tourism and weather forecasting",
+              "kr": "관광과 일기 예보",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Connections for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may encounter local religious traditions and community events, including performances. Learning what a work means to local audiences can support respectful participation and cross-cultural understanding. The article does not say that Korean residents took part, so that should not be assumed. Families can use the story as a reason to ask local friends what community engagement means to them.",
+        "text_kr": "필리핀에 사는 한인 가족은 공연을 비롯한 지역 종교 전통과 공동체 행사를 접할 수 있습니다. 작품이 지역 관객에게 어떤 의미인지 알아보면 서로를 존중하며 참여하고 문화를 이해하는 데 도움이 됩니다. 기사에는 한인 주민이 참여했다는 내용이 없으므로 그렇게 단정해서는 안 됩니다. 이 소식을 계기로 현지 친구들에게 공동체 참여가 어떤 의미인지 물어볼 수 있습니다.",
+        "bilingual_en": "Curiosity about local traditions can help neighbors understand one another.",
+        "bilingual_kr": "지역 전통에 대한 호기심은 이웃끼리 서로를 이해하는 데 도움이 됩니다.",
+        "speaking_en": "Suggest a respectful question a Korean family in the Philippines could ask about the musical.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 이 뮤지컬에 관해 예의 있게 물어볼 질문을 하나 제안해 봅시다.",
+        "writing_en": "Write a short note explaining how learning about a local performance could help neighbors connect.",
+        "writing_kr": "지역 공연을 알아보는 일이 이웃 간의 교류에 어떻게 도움이 되는지 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "tradition",
+            "kr": "전통"
+          },
+          {
+            "en": "cross-cultural understanding",
+            "kr": "문화 간 이해"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "When Does Art Become Action?",
+        "title_kr": "예술은 언제 실천이 될까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A production can raise awareness, express shared values, or encourage people to help their community. Yet a powerful message does not automatically solve a social problem. To judge its contribution, we would need evidence such as audience responses or follow-up community activities. This distinction lets us appreciate art while asking carefully what changed beyond the stage.",
+        "text_kr": "공연은 사회 문제에 대한 관심을 높이고, 공동의 가치를 표현하거나, 사람들이 지역사회를 돕도록 북돋울 수 있습니다. 하지만 메시지가 강하다고 해서 사회 문제가 저절로 해결되는 것은 아닙니다. 작품의 기여를 판단하려면 관객의 반응이나 이후의 공동체 활동 같은 증거가 필요합니다. 무대 밖에서 무엇이 달라졌는지 신중히 따져 보면서도 예술의 가치를 인정할 수 있습니다.",
+        "bilingual_en": "Art can open a conversation; evidence helps us see whether it led to further change.",
+        "bilingual_kr": "예술은 대화를 시작할 수 있고, 증거는 그 대화가 변화로 이어졌는지 보여 줍니다.",
+        "speaking_en": "State whether you think a musical can meaningfully support social action, and give one reason.",
+        "speaking_kr": "뮤지컬이 사회적 실천에 의미 있게 기여할 수 있는지 입장을 정하고 이유를 하나 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how a performance's social impact could be evaluated.",
+        "writing_kr": "공연의 사회적 영향을 어떻게 평가할 수 있을지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a community judge a socially themed musical mainly by the message it presents or by the actions and outcomes that follow?",
+        "debate_kr": "사회적 주제를 다룬 뮤지컬은 작품의 메시지로 평가해야 할까요, 아니면 이후에 나타난 행동과 결과로 평가해야 할까요?",
+        "vocab": [
+          {
+            "en": "awareness",
+            "kr": "인식"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "How can music communicate religious or community values?",
+      "What evidence would show that a performance encouraged social action?",
+      "How can newcomers learn about local traditions respectfully?"
+    ],
+    "suggestions_kr": [
+      "음악은 종교적 가치나 공동체의 가치를 어떻게 전할 수 있을까요?",
+      "공연이 사회적 실천을 북돋웠다는 것을 보여 줄 증거는 무엇일까요?",
+      "새로 온 사람들은 지역 전통을 어떻게 존중하며 배울 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a musical's message reflects the beliefs of its community, rather than only the creators' intentions?",
+      "question_kr": "뮤지컬의 메시지가 창작자의 의도만이 아니라 공동체의 믿음을 반영한다고 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "The Arts, Human Sciences",
+      "aok_kr": "예술, 인간과학",
+      "wok_en": "Emotion, Language",
+      "wok_kr": "감정, 언어",
+      "task_en": "Test the claim that the musical encourages social action against a counter-example: an audience may appreciate a performance but take no further action. What evidence could help distinguish these cases?",
+      "task_kr": "뮤지컬이 사회적 실천을 북돋운다는 주장을 관객이 공연을 좋아해도 이후 행동은 하지 않을 수 있다는 반례와 비교해 봅시다. 두 경우를 구별하려면 어떤 증거가 필요할까요?"
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is an Extradition Treaty?",
+        "title_kr": "범죄인 인도 조약이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>treaty</span> is a formal agreement between countries. <span class=kw>Extradition</span> is the process by which one country transfers a person to another country for legal proceedings, under agreed rules. The Philippines has ratified an ASEAN extradition treaty, according to the headline. The announcement alone does not explain how the treaty will work in particular cases.",
+        "text_kr": "<span class=kw>조약</span>은 국가 간에 맺는 공식적인 약속입니다. <span class=kw>범죄인 인도</span>는 정해진 규칙에 따라 한 나라가 법적 절차를 위해 사람을 다른 나라로 보내는 과정입니다. 기사 제목에 따르면 필리핀은 아세안 범죄인 인도 조약을 비준했습니다. 발표 내용만으로 구체적인 사건에서 조약이 어떻게 적용될지는 알 수 없습니다.",
+        "bilingual_en": "A treaty creates agreed rules, but its practical operation depends on details beyond the headline.",
+        "bilingual_kr": "조약은 합의된 규칙을 세우지만, 실제 운영 방식은 제목만으로 알 수 없습니다.",
+        "speaking_en": "Define treaty and extradition in your own words.",
+        "speaking_kr": "조약과 범죄인 인도가 무엇인지 자신만의 말로 설명해 봅시다.",
+        "writing_en": "Write one sentence stating what the Philippines did, without guessing how the treaty will be implemented.",
+        "writing_kr": "조약이 어떻게 시행될지 추측하지 말고 필리핀이 한 일을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "treaty",
+            "kr": "조약"
+          },
+          {
+            "en": "extradition",
+            "kr": "범죄인 인도"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Regional Cooperation and Legal Rules",
+        "title_kr": "지역 협력과 법적 규칙",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "ASEAN is a regional organization whose members work together on shared issues. A treaty can set out commitments and provide a framework for cooperation among countries. Ratification is a formal step showing a country's acceptance of an agreement through its required process. The headline does not specify the treaty's procedures, safeguards, or practical effects, so those details require further reporting or the treaty text.",
+        "text_kr": "아세안은 회원국들이 공동의 문제를 놓고 협력하는 지역 기구입니다. 조약은 국가 간 협력의 틀과 약속을 정할 수 있습니다. 비준은 각 나라가 정해진 절차를 거쳐 협정을 받아들였음을 공식적으로 나타내는 단계입니다. 기사 제목에는 조약의 절차나 보호 장치, 실제 효과가 나오지 않으므로 자세한 내용은 추가 보도나 조약문을 확인해야 합니다.",
+        "bilingual_en": "Ratification is an important formal step, not proof of every practical outcome.",
+        "bilingual_kr": "비준은 중요한 공식 절차이지만, 모든 실제 효과를 증명하는 것은 아닙니다.",
+        "speaking_en": "Explain why readers should look for the treaty's text or further reporting before describing its procedures.",
+        "speaking_kr": "조약의 절차를 설명하기 전에 조약문이나 추가 보도를 확인해야 하는 이유를 말해 봅시다.",
+        "writing_en": "Write one known fact and one question that the headline leaves unanswered.",
+        "writing_kr": "기사 제목으로 알 수 있는 사실 하나와 아직 답을 알 수 없는 질문 하나를 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "ratification",
+            "kr": "비준"
+          },
+          {
+            "en": "framework",
+            "kr": "틀"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline confirm?",
+          "q_kr": "기사 제목이 확인해 주는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The Philippines ratified an ASEAN extradition treaty",
+              "kr": "필리핀이 아세안 범죄인 인도 조약을 비준했다",
+              "correct": true
+            },
+            {
+              "en": "The treaty has already changed every legal case",
+              "kr": "조약이 이미 모든 법적 사건을 바꾸었다",
+              "correct": false
+            },
+            {
+              "en": "The headline lists every procedure in the treaty",
+              "kr": "기사 제목에 조약의 모든 절차가 나와 있다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What Korean Residents in the Philippines Should Know",
+        "title_kr": "필리핀 거주 한인이 알아둘 점",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may be interested in how regional agreements relate to law and cooperation. This announcement does not, by itself, establish what would happen to any individual or how a case would be handled. People with legal concerns should seek reliable official information or qualified legal advice, rather than rely on a headline. Reading carefully also helps families avoid spreading unconfirmed claims.",
+        "text_kr": "필리핀에 사는 한인들은 지역 협정이 법과 국가 간 협력에 어떤 관련이 있는지 궁금할 수 있습니다. 하지만 이번 발표만으로 개인에게 어떤 일이 생길지, 사건이 어떻게 처리될지는 알 수 없습니다. 법률상 궁금한 점이 있다면 기사 제목에 의존하기보다 공식 자료를 확인하거나 자격을 갖춘 법률 전문가에게 상담해야 합니다. 내용을 신중히 읽으면 확인되지 않은 주장이 퍼지는 것도 막을 수 있습니다.",
+        "bilingual_en": "For personal legal questions, a headline is not a substitute for official guidance or legal advice.",
+        "bilingual_kr": "개인적인 법률 문제에는 기사 제목이 공식 안내나 법률 상담을 대신할 수 없습니다.",
+        "speaking_en": "Tell a classmate one careful step a Korean resident could take before drawing conclusions about the treaty.",
+        "speaking_kr": "한인 거주자가 조약에 대해 결론을 내리기 전에 취할 수 있는 신중한 행동을 친구에게 말해 봅시다.",
+        "writing_en": "Write a short message reminding a community group not to assume unreported effects of the treaty.",
+        "writing_kr": "보도되지 않은 조약의 효과를 단정하지 말자고 한인 단체에 전하는 짧은 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official information",
+            "kr": "공식 정보"
+          },
+          {
+            "en": "legal advice",
+            "kr": "법률 상담"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Cooperation, Rights, and Accountability",
+        "title_kr": "협력, 권리, 책임성",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Cross-border legal cooperation can raise questions about how countries coordinate while respecting legal protections. The headline reports ratification, but does not give enough detail to judge the treaty's safeguards or its likely results. A sound assessment would examine the text, relevant laws, and evidence of how the agreement is applied. Separating confirmed facts from predictions is essential when discussing international law.",
+        "text_kr": "국경을 넘는 법적 협력은 국가들이 어떻게 공조하면서 법적 보호도 존중할지에 관한 질문을 낳습니다. 기사 제목은 비준 사실을 전하지만, 조약의 보호 장치나 예상되는 결과를 평가하기에는 정보가 부족합니다. 제대로 판단하려면 조약문과 관련 법률, 협정이 실제로 적용되는 방식에 관한 증거를 살펴야 합니다. 국제법을 이야기할 때 확인된 사실과 예측을 구분하는 것이 중요합니다.",
+        "bilingual_en": "Good judgment about a treaty requires both its written rules and evidence about how they are applied.",
+        "bilingual_kr": "조약을 제대로 판단하려면 문서에 적힌 규칙과 실제 적용에 관한 증거를 함께 살펴야 합니다.",
+        "speaking_en": "State one benefit and one question to investigate before judging the treaty.",
+        "speaking_kr": "조약을 평가하기 전에 살펴볼 만한 이점 하나와 질문 하나를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining what evidence you would need to assess the treaty fairly.",
+        "writing_kr": "조약을 공정하게 평가하려면 어떤 증거가 필요한지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When judging an international treaty, should people focus first on the cooperation it promises or on the legal safeguards that need to be checked?",
+        "debate_kr": "국제 조약을 평가할 때 약속된 협력에 먼저 주목해야 할까요, 아니면 확인이 필요한 법적 보호 장치에 먼저 주목해야 할까요?",
+        "vocab": [
+          {
+            "en": "safeguard",
+            "kr": "보호 장치"
+          },
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What can a treaty do to support cooperation between countries?",
+      "Why is ratification different from knowing every practical effect?",
+      "Where should readers look for reliable details about an agreement?"
+    ],
+    "suggestions_kr": [
+      "조약은 국가 간 협력을 어떻게 뒷받침할 수 있을까요?",
+      "비준 사실을 아는 것과 모든 실제 효과를 아는 것은 왜 다를까요?",
+      "협정의 정확한 세부 내용을 알고 싶다면 어디를 확인해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would justify moving from the knowledge that a treaty was ratified to the claim that it has changed how cross-border cases are handled?",
+      "question_kr": "조약이 비준되었다는 사실에서 국경을 넘는 사건의 처리 방식이 달라졌다는 주장으로 나아가려면 어떤 증거가 필요할까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that ratification immediately changes case outcomes against a counter-example: the agreement may require further procedures before it is applied. Identify what documents or evidence would help decide.",
+      "task_kr": "비준 즉시 사건의 결과가 달라진다는 주장을, 실제 적용 전에 추가 절차가 필요할 수 있다는 반례와 비교해 봅시다. 판단에 도움이 될 문서나 증거를 찾아보세요."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding a Fire Report",
+        "title_kr": "화재 보도 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>fire</span> is an event involving uncontrolled burning that can threaten people and property. GMA News reports that a mother and her son died in a fire in Tondo, Manila. The headline does not explain what caused the fire or the circumstances. We should recognize the loss without guessing details that have not been reported.",
+        "text_kr": "<span class=kw>화재</span>는 통제되지 않은 불이 사람과 재산을 위협하는 사건입니다. GMA 뉴스는 마닐라 톤도의 화재로 어머니와 아들이 숨졌다고 보도했습니다. 기사 제목에는 화재의 원인이나 당시 상황이 나와 있지 않습니다. 보도되지 않은 내용을 추측하지 않으면서 안타까운 인명 피해를 받아들여야 합니다.",
+        "bilingual_en": "We know that two people died, but the headline does not tell us why the fire happened.",
+        "bilingual_kr": "두 사람이 숨졌다는 사실은 알지만, 화재 원인은 기사 제목만으로 알 수 없습니다.",
+        "speaking_en": "State the reported fact and one thing the headline does not tell us.",
+        "speaking_kr": "보도된 사실 하나와 기사 제목만으로는 알 수 없는 점 하나를 말해 봅시다.",
+        "writing_en": "Write a respectful one-sentence summary without adding an unreported cause.",
+        "writing_kr": "보도되지 않은 원인을 덧붙이지 말고 사건을 한 문장으로 조심스럽게 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "fire",
+            "kr": "화재"
+          },
+          {
+            "en": "circumstances",
+            "kr": "상황"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Facts, Causes, and Fire Safety",
+        "title_kr": "사실, 원인, 화재 안전",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A news report may provide confirmed details, while investigators may need time to determine what happened. The headline confirms the deaths and the location but gives no cause or account of the circumstances. It would be inaccurate to blame a person or identify a cause without evidence. General fire-safety learning can be useful, but it should not be presented as an explanation of this specific tragedy.",
+        "text_kr": "뉴스 보도에는 확인된 사실이 담기고, 사건의 경위를 밝히는 데는 시간이 걸릴 수 있습니다. 기사 제목으로 확인되는 것은 사망 소식과 장소이며, 원인이나 당시 상황은 알려져 있지 않습니다. 근거 없이 누군가를 탓하거나 원인을 단정하면 정확하지 않습니다. 일반적인 화재 안전 지식은 유용하지만, 이를 이번 사고의 원인인 것처럼 말해서는 안 됩니다.",
+        "bilingual_en": "General safety advice can help prevent harm, but it does not reveal the cause of this fire.",
+        "bilingual_kr": "일반적인 안전 정보는 피해 예방에 도움이 되지만, 이번 화재의 원인을 알려 주지는 않습니다.",
+        "speaking_en": "Explain why a fire-safety tip should not be treated as evidence about this incident's cause.",
+        "speaking_kr": "화재 안전 수칙을 이번 사고 원인의 증거로 여겨서는 안 되는 이유를 설명해 봅시다.",
+        "writing_en": "Write one confirmed fact and one unanswered question about the report.",
+        "writing_kr": "보도에서 확인된 사실 하나와 아직 답을 알 수 없는 질문 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "cause",
+            "kr": "원인"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report in the headline establish?",
+          "q_kr": "기사 제목의 보도로 확인되는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "A mother and her son died in a Tondo fire",
+              "kr": "톤도 화재로 어머니와 아들이 숨졌다",
+              "correct": true
+            },
+            {
+              "en": "The exact cause of the fire is known",
+              "kr": "화재의 정확한 원인이 밝혀졌다",
+              "correct": false
+            },
+            {
+              "en": "The circumstances have all been explained",
+              "kr": "당시 상황이 모두 설명되었다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Preparedness for Korean Families in the Philippines",
+        "title_kr": "필리핀 한인 가족의 안전 대비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean families living in the Philippines, this report can prompt a general conversation about household fire preparedness. Families can learn local emergency contact procedures, discuss how to leave a building safely, and follow guidance from relevant local authorities. These are general preparedness steps, not claims about what happened in Tondo. When sharing tragic news in a community, use confirmed information and treat those affected with care.",
+        "text_kr": "필리핀에 사는 한인 가족은 이 소식을 계기로 가정의 화재 대비를 이야기해 볼 수 있습니다. 현지 긴급 연락 방법을 알아보고, 건물에서 안전하게 대피하는 방법을 가족끼리 상의하며, 관련 지역 당국의 안내를 따를 수 있습니다. 이는 일반적인 대비 방법이지 톤도 화재에서 실제로 무슨 일이 있었는지에 관한 주장은 아닙니다. 비극적인 소식을 공동체에 전할 때는 확인된 정보만 사용하고 피해를 입은 사람들을 배려해야 합니다.",
+        "bilingual_en": "Preparedness is useful when based on reliable guidance, not on guesses about a tragedy.",
+        "bilingual_kr": "안전 대비는 비극에 대한 추측이 아니라 믿을 만한 안내를 바탕으로 해야 합니다.",
+        "speaking_en": "Name one practical fire-preparedness step a Korean family in the Philippines could discuss.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 함께 의논할 수 있는 화재 대비 방법을 하나 말해 봅시다.",
+        "writing_en": "Draft a short, respectful community reminder about checking reliable local emergency guidance.",
+        "writing_kr": "믿을 만한 현지 긴급 안내를 확인하자는 짧고 배려 있는 공동체 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "preparedness",
+            "kr": "대비"
+          },
+          {
+            "en": "emergency",
+            "kr": "긴급 상황"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Reporting Tragedy Responsibly",
+        "title_kr": "비극을 책임 있게 보도하기",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Reports about fatal incidents have to balance informing the public with respect for people affected by the event. Early details may be incomplete, so responsible readers avoid turning questions into accusations or treating rumors as facts. More information may later clarify the circumstances, but conclusions should follow evidence. Compassion and accuracy are both important when discussing a family tragedy.",
+        "text_kr": "사망 사고를 보도할 때는 대중에게 알리는 일과 피해를 입은 사람들을 존중하는 일 사이의 균형이 필요합니다. 초기 정보는 충분하지 않을 수 있으므로, 질문을 비난으로 바꾸거나 소문을 사실처럼 다루지 않아야 합니다. 이후 추가 정보가 상황을 밝혀 줄 수 있지만, 결론은 증거를 바탕으로 내려야 합니다. 가족의 비극을 이야기할 때는 정확성과 배려가 모두 중요합니다.",
+        "bilingual_en": "Responsible discussion combines compassion for those affected with care about what the evidence shows.",
+        "bilingual_kr": "책임 있는 대화는 피해자를 향한 배려와 증거를 신중히 살피는 태도를 함께 갖춥니다.",
+        "speaking_en": "State how a reader can discuss this report compassionately without making unsupported claims.",
+        "speaking_kr": "근거 없는 주장을 하지 않으면서 이 보도를 배려 있게 이야기하는 방법을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on why accuracy matters when sharing early reports of a fatal fire.",
+        "writing_kr": "사망 화재의 초기 보도를 공유할 때 정확성이 왜 중요한지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When details of a fatal fire are still unknown, should news outlets publish only confirmed facts, or also include clearly labeled possibilities that may help the public understand the event?",
+        "debate_kr": "사망 화재의 세부 내용이 아직 밝혀지지 않았을 때, 언론은 확인된 사실만 보도해야 할까요, 아니면 사건 이해에 도움이 될 수 있는 가능성도 추측임을 분명히 밝혀 함께 다뤄야 할까요?",
+        "vocab": [
+          {
+            "en": "rumor",
+            "kr": "소문"
+          },
+          {
+            "en": "accuracy",
+            "kr": "정확성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Which details are confirmed in the report, and which remain unknown?",
+      "How can families prepare for emergencies using reliable local guidance?",
+      "How can people share tragic news without spreading rumors?"
+    ],
+    "suggestions_kr": [
+      "보도에서 확인된 세부 내용과 아직 밝혀지지 않은 내용은 각각 무엇인가요?",
+      "가족은 믿을 만한 현지 안내를 바탕으로 긴급 상황에 어떻게 대비할 수 있을까요?",
+      "사람들은 소문을 퍼뜨리지 않으면서 비극적인 소식을 어떻게 전할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we distinguish a reliable account of what happened in a fatal fire from an early report that leaves its cause unknown?",
+      "question_kr": "사망 화재의 원인이 밝혀지지 않은 초기 보도와 신뢰할 만한 사건 설명을 우리는 어떻게 구분할 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that the fire had a particular cause against a counter-example: the headline gives no cause, and early reports may be incomplete. Identify what reliable evidence would be needed before accepting the claim.",
+      "task_kr": "화재에 특정 원인이 있었다는 주장을, 기사 제목에 원인이 없고 초기 보도가 불완전할 수 있다는 반례와 비교해 봅시다. 그 주장을 받아들이기 전에 필요한 믿을 만한 증거를 찾아보세요."
+    }
+  }
+}

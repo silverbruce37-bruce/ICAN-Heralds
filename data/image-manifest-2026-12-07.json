@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-07",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-07/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "coast guard vessel ocean patrol",
+   "prompt": "Subject: coast guard vessel ocean patrol. Story context: The Philippine Coast Guard says three Chinese research and test vessels are within the country’s exclusive economic zone. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011857/3-chinese-research-test-vessels-within-philippine-eez-philippine-coast-guard/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Three_Chinese_vessels_2026_12_07_05_50_05.jpg",
+   "bytes": 28733,
+   "width": 1440,
+   "height": 960,
+   "luma": 138.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.4s]"
+    }
+   ],
+   "created_at": "2026-12-07T00:21:03Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-07/feat.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "ASEAN flags legal cooperation",
+   "prompt": "Subject: ASEAN flags legal cooperation. Story context: The Philippines has ratified the ASEAN extradition treaty, Philstar reports. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.philstar.com/headlines/2026/12/07/2575073/philippines-ratifies-asean-extradition-treaty",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2023-01-11_Magno_at_ASEAN.jpg/1920px-2023-01-11_Magno_at_ASEAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 107797,
+   "width": 1200,
+   "height": 800,
+   "luma": 146.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.6s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [1.0s]"
+    }
+   ],
+   "created_at": "2026-12-07T00:21:04Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-07/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "government budget documents",
+   "prompt": "Subject: government budget documents. Story context: The Department of Budget and Management says the P30,000 CNA incentive is not guaranteed for government workers. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/07/2575075/dbm-p30k-cna-incentive-not-guaranteed-government-workers",
+   "image_url": "https://media.philstar.com/photos/2026/12/06/9_2026-12-06_22-17-32.jpg",
+   "bytes": 125396,
+   "width": 960,
+   "height": 720,
+   "luma": 133.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-07T00:21:04Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-07/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Bicol musical stage performance",
+   "prompt": "Subject: Bicol musical stage performance. Story context: Rappler reports on a Bicol musical that turns Marian devotion into social action. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Jun Acullador",
+   "source_url": "https://www.rappler.com/people/human-interest/bicol-musical-inang-mapag-ampon-marian-devotion-social-action/",
+   "image_url": "https://live.staticflickr.com/2216/3704152378_e0a1afffa0_b.jpg",
+   "bytes": 104175,
+   "width": 960,
+   "height": 720,
+   "luma": 125.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.9s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.2s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.5s]"
+    }
+   ],
+   "created_at": "2026-12-07T00:21:08Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-07/news3.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "ASEAN flags meeting",
+   "prompt": "Subject: ASEAN flags meeting. Story context: The treaty ratification is a regional cooperation development. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.philstar.com/headlines/2026/12/07/2575073/philippines-ratifies-asean-extradition-treaty",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/International_Atomic_Energy_Agency_-_Meeting_with_ASEAN_Heads_of_Mission_%2801914984%29_%2855111010462%29.jpg/1920px-International_Atomic_Energy_Agency_-_Meeting_with_ASEAN_Heads_of_Mission_%2801914984%29_%2855111010462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 97722,
+   "width": 960,
+   "height": 720,
+   "luma": 98.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [1.2s]"
+    }
+   ],
+   "created_at": "2026-12-07T00:21:06Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-07/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "firefighters urban fire response",
+   "prompt": "Subject: firefighters urban fire response. Story context: GMA News reports that a mother and her son died in a fire in Tondo, Manila. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1011858/mother-son-killed-in-tondo-manila-fire/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/fire_2026_12_07_07_25_59.jpg",
+   "bytes": 28805,
+   "width": 960,
+   "height": 720,
+   "luma": 85.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-07T00:21:07Z"
+  }
+ },
+ "generated_at": "2026-12-07T00:21:08Z"
+}
