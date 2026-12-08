@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-08",
+  "header_date_line": "TUESDAY, DECEMBER 8, 2026 | PHILIPPINES | VOL. 220",
+  "dashboard": {
+    "php_krw_rate": "20.44",
+    "weather_en": "28°C Clear",
+    "weather_kr": "28°C 맑음",
+    "date": "2026.12.08",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 25°",
+    "weather_range_kr": "최고 34° / 최저 25°",
+    "weather_pop": 46,
+    "date_iso": "2026-12-08",
+    "updated_at_pht": "2026-12-08 08:20 PHT"
+  },
+  "cover_story": {
+    "headline_en": "ICC witness links drug war violence to central control",
+    "headline_kr": "ICC 증인, 마약 전쟁 폭력과 중앙 통제의 연관성 증언",
+    "subtitle_en": "UP professor Sol Iglesias testified about violence during the drug war. Duterte’s defense challenged her research on patterns of violence in Davao.",
+    "subtitle_kr": "UP 교수 솔 이글레시아스가 마약 전쟁 당시의 폭력에 관해 증언했습니다. 두테르테 측은 다바오의 폭력 양상에 관한 그의 연구에 이의를 제기했습니다.",
+    "body_en": [
+      "A University of the Philippines professor, Sol Iglesias, testified as a prosecution witness at Rodrigo Duterte’s International Criminal Court trial. Philstar reported that Iglesias told the court the government controlled drug-war violence. GMA News reported that a witness said the violence was unlikely to have been coincidental.",
+      "The testimony is part of the prosecution’s effort to present evidence about patterns of violence. In a separate report, Rappler said Duterte’s defense challenged Iglesias’ research on patterns of violence in Davao. The court must assess the testimony and the questions raised about the research; the headlines do not report a ruling on those issues.",
+      "For Korean residents in the Philippines, this is a reminder to distinguish testimony, challenges to evidence, and a court’s eventual findings. Accountability means that claims about serious state actions must be examined and that those making them can be asked to explain their evidence. The trial remains ongoing, and these reports describe testimony and a challenge, not a final judgment."
+    ],
+    "body_kr": [
+      "필리핀대학교 교수 솔 이글레시아스가 로드리고 두테르테의 국제형사재판소(ICC) 재판에서 검사 측 증인으로 증언했습니다. 필스타는 이글레시아스가 마약 전쟁 당시의 폭력을 정부가 통제했다고 법정에서 말했다고 보도했습니다. GMA 뉴스는 한 증인이 해당 폭력이 우연히 일어났을 가능성은 낮다고 진술했다고 전했습니다.",
+      "이번 증언은 폭력의 양상에 관한 증거를 제시하려는 검사 측의 일부 절차입니다. 라플러는 별도 기사에서 두테르테 측이 다바오의 폭력 양상에 관한 이글레시아스의 연구에 이의를 제기했다고 보도했습니다. 법원은 증언과 연구를 둘러싼 문제를 검토해야 합니다. 보도된 헤드라인만으로는 법원의 판단이 내려졌는지 알 수 없습니다.",
+      "필리핀에 거주하는 한국인에게 이번 소식은 증언, 증거에 대한 이의 제기, 법원의 최종 판단을 구분해야 한다는 점을 일깨웁니다. 책임성이란 국가의 중대한 행위에 관한 주장을 면밀히 살피고, 주장을 제시한 이에게 근거를 설명할 기회를 주는 것입니다. 재판은 계속 중이며, 이번 보도는 증언과 이의 제기를 다룰 뿐 최종 판결을 전하지 않습니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/08/2575424/prof-tells-icc-government-controlled-drug-war-violence",
+    "image_seed": "cover-2026-12-08",
+    "image_query": "ICC courtroom witness testimony",
+    "image_caption": "Photo: Illustrative image of a courtroom hearing; not a photograph of the reported testimony.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Defense challenges ICC witness’ Davao research",
+    "headline_kr": "두테르테 측, ICC 증인의 다바오 연구에 이의 제기",
+    "lead_en": "Rappler reports that Rodrigo Duterte’s defense challenged witness Sol Iglesias’ research on patterns of violence in Davao. The challenge is part of the trial record; it is not itself a court finding about the research.",
+    "lead_kr": "라플러는 로드리고 두테르테 측이 증인 솔 이글레시아스의 다바오 폭력 양상 연구에 이의를 제기했다고 보도했습니다. 이의 제기는 재판 과정의 일부이며, 그 자체가 연구에 관한 법원의 판단은 아닙니다.",
+    "source_name": "Rappler",
+    "source_url": "https://www.rappler.com/philippines/duterte-defense-challenges-icc-witness-sol-iglesias-research-davao-patterns-violence/",
+    "image_seed": "feat-2026-12-08",
+    "image_query": "legal research courtroom documents",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Fuel prices are set to rise today",
+      "headline_kr": "오늘 연료 가격 인상 예정",
+      "summary_en": "Philstar reports that fuel prices are going up today. The headline gives no price or amount of the increase, so motorists and households should check current local advisories for details.",
+      "summary_kr": "필스타는 오늘 연료 가격이 오른다고 보도했습니다. 헤드라인에는 인상 폭이나 가격이 나오지 않으므로 운전자와 가정은 최신 지역 안내를 확인해야 합니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/08/2575385/fuel-prices-going-today",
+      "image_seed": "news1-2026-12-08",
+      "image_query": "fuel pump motorist",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "UST graduate tops occupational therapists exam",
+      "headline_kr": "UST 졸업생, 작업치료사 시험 수석",
+      "summary_en": "GMA News reports that a University of Santo Tomas graduate took the top spot in the occupational therapists licensure examination. The headline does not name the graduate.",
+      "summary_kr": "GMA 뉴스는 산토토마스대학교(UST) 졸업생이 작업치료사 면허시험에서 수석을 차지했다고 보도했습니다. 헤드라인에는 졸업생의 이름이 나오지 않습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/",
+      "image_seed": "news2-2026-12-08",
+      "image_query": "graduate healthcare exam",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines and Vietnam forge logistics support deal",
+      "headline_kr": "필리핀·베트남, 군수 지원 협정 추진",
+      "summary_en": "Philstar reports that the Philippines and Vietnam are forging a logistics support deal. The headline does not specify the deal’s terms or timetable.",
+      "summary_kr": "필스타는 필리핀과 베트남이 군수 지원 협정을 추진하고 있다고 보도했습니다. 헤드라인에는 협정의 세부 내용이나 일정이 담기지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/08/2575397/philippines-vietnam-forging-logistics-support-deal",
+      "image_seed": "news3-2026-12-08",
+      "image_query": "Philippines Vietnam flags meeting",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Cebu City call center worker shot by colleague",
+      "headline_kr": "세부시티 콜센터 직원, 동료가 쏜 총에 맞아",
+      "summary_en": "GMA News reports that a transgender woman working as a call center agent was shot by a colleague in Cebu City; the assailant also died after shooting himself. The headline does not give further details.",
+      "summary_kr": "GMA 뉴스는 세부시티에서 콜센터 상담원으로 일하던 트랜스젠더 여성이 동료의 총격을 받았으며, 가해자도 스스로 총을 쏜 뒤 숨졌다고 보도했습니다. 헤드라인에는 추가 세부 내용이 나오지 않습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/balitambayan/promdi/1011961/call-center-agent-na-transwoman-binaril-ng-katrabaho-sa-cebu-city-salarin-patay-din-matapos-nagb/story/",
+      "image_seed": "news4-2026-12-08",
+      "image_query": "Cebu City street police",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions and required to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "A fair trial requires accountability for claims and evidence.",
+    "example_kr": "공정한 재판에서는 주장과 증거에 대한 책임성이 필요하다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — People need a shared rule that says who must explain a decision or action. Without that rule, others may not know whom to ask.",
+      "rule_kr": "01단계 — 사람들은 누가 어떤 결정이나 행동을 설명해야 하는지 정하는 공통 규칙이 필요해요. 그 규칙이 없으면 누구에게 물어야 할지 알기 어렵습니다.",
+      "reality_en": "Step 02 — That rule can build trust when people can ask questions and hear reasons. In real life, it means that claims and evidence can be examined.",
+      "reality_kr": "02단계 — 사람들이 질문하고 이유를 들을 수 있으면 그 규칙은 신뢰를 쌓을 수 있어요. 현실에서는 주장과 증거를 살펴볼 수 있다는 뜻입니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people are named as responsible but cannot explain their evidence, or if questions are not fairly heard.",
+      "sandcastle_kr": "03단계 — 책임자를 정해 놓고도 증거를 설명하지 못하거나 질문을 공정하게 듣지 않으면, 그 규칙은 모래성처럼 무너져요.",
+      "new_axis_en": "Step 04 — In today’s ICC story, accountability needs both scrutiny of the witness’s claims and a fair chance for the defense to challenge the research.",
+      "new_axis_kr": "04단계 — 오늘 ICC 기사에서 책임성을 지키려면 증인의 주장을 살피는 일과 두테르테 측이 연구에 이의를 제기할 공정한 기회를 함께 보장해야 해요.",
+      "kid_prompt_en": "Write one line about how a court can check a claim fairly while holding people responsible for their actions; what would you say?",
+      "kid_prompt_kr": "법원이 주장을 공정하게 살피면서도 사람들에게 행동의 책임을 묻는 방법을 한 문장으로 써 보세요. 여러분은 어떻게 말하겠어요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that a court should give equal attention to a witness’s evidence and a defense challenge to that evidence? Use today’s ICC story and the word accountability to explain your view.",
+    "det_question_kr": "법원이 증인의 증거와 그 증거에 대한 변호인 측의 이의 제기를 똑같이 주의 깊게 살펴야 한다는 의견에 동의하나요, 반대하나요? 오늘의 ICC 기사와 ‘책임성’이라는 단어를 활용해 생각을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use one detail from the story. 4. Explain how accountability supports your conclusion.",
+    "det_structure_kr": "1. 입장을 밝히세요. 2. 이유를 하나 제시하세요. 3. 기사에서 세부 내용 하나를 활용하세요. 4. 책임성이 결론을 어떻게 뒷받침하는지 설명하세요.",
+    "det_link_en": "Use the cover story’s account of Iglesias’ testimony and the defense challenge to her Davao research as evidence.",
+    "det_link_kr": "커버 스토리에 나온 이글레시아스의 증언과 다바오 연구에 대한 변호인 측의 이의 제기를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How can knowers judge the reliability of research when its methods and conclusions are challenged in a court?",
+    "tok_question_kr": "법정에서 연구의 방법과 결론에 이의가 제기될 때, 우리는 그 연구의 신뢰성을 어떻게 판단할 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A challenge to research methods can help a court examine how a witness reached a conclusion.",
+    "claim_kr": "연구 방법에 대한 이의 제기는 증인이 어떤 과정을 거쳐 결론에 이르렀는지 법원이 살피는 데 도움이 될 수 있다.",
+    "counterclaim_en": "A challenge alone does not establish that the research is unreliable; the court must assess the evidence and the challenge.",
+    "counterclaim_kr": "이의가 제기됐다는 사실만으로 연구가 신뢰할 수 없다고 단정할 수는 없으며, 법원은 증거와 이의 내용을 함께 살펴야 한다.",
+    "teded_keyword": "Research methods",
+    "teded_why_en": "Look for a TED-Ed lesson explaining how researchers collect and interpret evidence, and how the limits of a method affect a conclusion.",
+    "teded_why_kr": "연구자가 증거를 수집하고 해석하는 방법, 그리고 연구 방법의 한계가 결론에 어떤 영향을 주는지 설명하는 TED-Ed 수업을 찾아보세요.",
+    "think_task_en": "Separate what the headline reports as testimony from what it reports as a defense challenge, then identify what further information would help you assess the research.",
+    "think_task_kr": "헤드라인에 나온 증언과 변호인 측의 이의 제기를 구분한 뒤, 연구를 판단하려면 어떤 추가 정보가 필요한지 생각해 보세요.",
+    "dig_deeper_en": "Find a primary source from the ICC trial, such as an official court document or transcript, and compare its wording with a news report about the testimony.",
+    "dig_deeper_kr": "공식 법원 문서나 녹취록 등 ICC 재판의 1차 자료를 찾아 증언에 관한 보도와 표현 및 내용을 비교해 보세요.",
+    "essay_task_en": "Write about 150 words on how evidence can support knowledge claims in the Human Sciences when a research method is disputed. Use Reason and Language as Ways of Knowing, and consider both the witness’s testimony and the defense challenge reported today.",
+    "essay_task_kr": "연구 방법에 이의가 제기될 때 인간과학에서 증거가 지식 주장을 어떻게 뒷받침할 수 있는지 약 150단어로 쓰세요. 인식 방법인 이성과 언어를 활용하고, 오늘 보도된 증인의 증언과 변호인 측의 이의 제기를 모두 고려하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "At Duterte’s ICC trial, prosecution witness Sol Iglesias testified about drug-war violence, and Philstar reported that she said the government controlled it. The defense challenged her research on patterns of violence in Davao, according to Rappler. The prosecution needs its witness’s evidence to be examined, while the defense needs a fair chance to test the research. The court must consider both the testimony and the challenge without treating either as a final finding before it has assessed them.",
+      "scenario_kr": "두테르테의 ICC 재판에서 검사 측 증인 솔 이글레시아스는 마약 전쟁 당시의 폭력에 대해 증언했고, 필스타는 그가 정부가 폭력을 통제했다고 말했다고 보도했습니다. 라플러에 따르면 두테르테 측은 다바오의 폭력 양상에 관한 그의 연구에 이의를 제기했습니다. 검사 측은 증인의 증거가 심리되기를 원하고, 변호인 측은 연구를 검증할 공정한 기회를 원합니다. 법원은 어느 쪽도 최종 판단으로 간주하지 않은 채 증언과 이의 제기를 모두 검토해야 합니다.",
+      "constraints": [
+        {
+          "en": "The prosecution needs the witness’s testimony considered, while the defense needs an opportunity to challenge the research behind it.",
+          "kr": "검사 측은 증인의 증언이 심리되기를 원하지만, 변호인 측은 그 근거가 된 연구에 이의를 제기할 기회를 필요로 합니다."
+        },
+        {
+          "en": "The court has only the evidence and questions presented in the trial record; the headlines do not settle the research’s reliability or the case.",
+          "kr": "법원은 재판 기록에 제시된 증거와 쟁점을 검토해야 합니다. 헤드라인만으로는 연구의 신뢰성이나 사건의 결론이 정해지지 않습니다."
+        },
+        {
+          "en": "If the court gives priority to one side’s account without scrutiny, the other side’s need for a fair hearing may bear the cost.",
+          "kr": "법원이 한쪽 주장을 충분히 살피지 않고 우선하면, 다른 쪽은 공정하게 심리받을 기회를 잃을 수 있습니다."
+        }
+      ],
+      "question_en": "Design a concrete way for the court to examine Iglesias’ testimony and the defense challenge. Explain what you would sacrifice and what you would safeguard first, and justify how your plan balances careful scrutiny with a fair hearing.",
+      "question_kr": "법원이 이글레시아스의 증언과 변호인 측의 이의 제기를 구체적으로 검토할 방법을 설계하세요. 무엇을 포기하고 무엇을 먼저 지킬지 밝히고, 면밀한 검토와 공정한 심리 사이의 균형을 어떻게 잡을지 근거를 들어 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the court carry out the proposed review using the evidence and arguments presented?",
+          "kr": "실현 가능성 — 제안한 검토 방법을 제출된 증거와 주장만으로 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost if one side’s claims receive less scrutiny or less chance to be heard?",
+          "kr": "의도하지 않은 결과 — 한쪽 주장이 덜 검토되거나 발언 기회를 덜 받으면 누가 그 비용을 부담하는가"
+        },
+        {
+          "en": "Evidence and accountability — how would the court show that it assessed both the testimony and the challenge?",
+          "kr": "근거와 책임 — 법원이 증언과 이의 제기를 모두 검토했다는 점을 어떻게 보여줄 수 있는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Accountability",
+          "meaning_en": "Responsibility for actions and an obligation to explain them.",
+          "meaning_kr": "행동에 대한 책임을 지고 그 이유를 설명해야 하는 의무.",
+          "role_in_dilemma_en": "Accountability asks the court to explain how it assessed Iglesias’ testimony and the defense challenge to her research.",
+          "role_in_dilemma_kr": "책임성은 법원이 이글레시아스의 증언과 연구에 대한 변호인 측의 이의를 어떻게 검토했는지 설명하도록 합니다."
+        },
+        {
+          "word": "Evidence",
+          "meaning_en": "Information that supports or opposes a claim.",
+          "meaning_kr": "주장을 뒷받침하거나 반박하는 정보.",
+          "role_in_dilemma_en": "Evidence identifies what the court must examine in the witness’s testimony and the challenged research.",
+          "role_in_dilemma_kr": "증거는 법원이 증인의 증언과 이의가 제기된 연구에서 무엇을 살펴야 하는지 보여 줍니다."
+        },
+        {
+          "word": "Fairness",
+          "meaning_en": "Impartial and just treatment.",
+          "meaning_kr": "한쪽에 치우치지 않고 공정하게 대하는 것.",
+          "role_in_dilemma_en": "Fairness highlights the need to hear the prosecution’s testimony and the defense’s challenge without deciding the issue in advance.",
+          "role_in_dilemma_kr": "공정성은 쟁점을 미리 결론 내리지 않고 검사 측 증언과 변호인 측 이의 제기를 모두 듣는 일이 왜 필요한지 드러냅니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use Evidence for what the court examines, Fairness for the chance each side gets to be heard, and Accountability for explaining the assessment. These words name the conflict between scrutinizing the testimony and allowing a genuine challenge.",
+          "body_kr": "증거는 법원이 살펴볼 내용을, 공정성은 양측의 발언 기회를, 책임성은 검토 결과를 설명할 의무를 나타냅니다. 이 단어들은 증언을 면밀히 살피는 일과 실질적인 이의 제기 기회를 보장하는 일의 충돌을 보여 줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The prosecution wants Iglesias’ testimony considered; the defense challenges her Davao research, and the court must assess both. The rule cracks if either the testimony is accepted without scrutiny or the challenge is treated as proof that the research is unreliable.",
+          "body_kr": "검사 측은 이글레시아스의 증언이 심리되기를 원하고, 변호인 측은 그의 다바오 연구에 이의를 제기하므로 법원은 양쪽을 모두 검토해야 합니다. 증언을 검토 없이 받아들이거나 이의 제기만으로 연구가 신뢰할 수 없다고 단정하면 공정성의 원칙이 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the court closely tests the research, THEN it strengthens Evidence review but may leave less room for a prompt assessment of the testimony. IF it focuses on the testimony first, THEN it preserves attention to the witness’s account but risks giving the challenge too little weight; either path needs Fairness and Accountability.",
+          "body_kr": "IF 법원이 연구를 집중적으로 검증한다면 THEN 증거 검토는 강화되지만 증언을 신속히 평가할 여지는 줄어들 수 있습니다. IF 증언을 먼저 살핀다면 THEN 증인의 진술에 집중할 수 있지만 이의 제기의 비중이 부족해질 위험이 있으므로, 어느 경로에서든 공정성과 책임성이 필요합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of transparent, even-handed scrutiny: make room to examine the testimony and the research challenge, then explain how each was assessed. Protect Fairness and Accountability rather than treating either side’s position as a substitute for Evidence.",
+          "body_kr": "투명하고 균형 잡힌 검토를 기준으로 삼으세요. 증언과 연구에 대한 이의를 모두 살피고 각각을 어떻게 평가했는지 설명해야 합니다. 어느 한쪽의 주장을 증거 대신 취급하지 말고 공정성과 책임성을 지키세요."
+        }
+      ]
+    }
+  }
+}

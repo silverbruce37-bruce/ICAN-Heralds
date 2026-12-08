@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "date": "2026-12-08",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-08/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "ICC courtroom witness testimony",
+   "prompt": "Subject: ICC courtroom witness testimony. Story context: UP professor Sol Iglesias testified about violence during the drug war. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/08/2575424/prof-tells-icc-government-controlled-drug-war-violence",
+   "image_url": "https://media.philstar.com/photos/2026/12/08/2_2026-12-08_00-04-45.jpg",
+   "bytes": 116685,
+   "width": 1440,
+   "height": 960,
+   "luma": 93.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [2.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-08T00:22:36Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-08/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "legal research courtroom documents",
+   "prompt": "Subject: legal research courtroom documents. Story context: Rappler reports that Rodrigo a government official’s defense challenged witness Sol Iglesias’ research on patterns of violence in Davao. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/philippines/duterte-defense-challenges-icc-witness-sol-iglesias-research-davao-patterns-violence/",
+   "image_url": "https://www.rappler.com/tachyon/2026/12/sol-iglesias-duterte-icc-trial-december-7-2026-018-scaled.jpg",
+   "bytes": 75096,
+   "width": 1200,
+   "height": 800,
+   "luma": 134.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [2.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.1s]"
+    }
+   ],
+   "created_at": "2026-12-08T00:22:38Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-08/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "fuel pump motorist",
+   "prompt": "Subject: fuel pump motorist. Story context: Philstar reports that fuel prices are going up today. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/08/2575385/fuel-prices-going-today",
+   "image_url": "https://media.philstar.com/photos/2026/12/07/10_2026-12-07_22-28-44.jpg",
+   "bytes": 85279,
+   "width": 960,
+   "height": 720,
+   "luma": 84.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-08T00:22:37Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-08/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "graduate healthcare exam",
+   "prompt": "Subject: graduate healthcare exam. Story context: GMA News reports that a University of Santo Tomas graduate took the top spot in the occupational therapists licensure examination. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "World Bank Photo Collection",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/",
+   "image_url": "https://live.staticflickr.com/6043/6359004219_ccc1586717_b.jpg",
+   "bytes": 119444,
+   "width": 960,
+   "height": 720,
+   "luma": 101.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.1s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [17.4s]"
+    }
+   ],
+   "created_at": "2026-12-08T00:22:56Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-08/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippines Vietnam flags meeting",
+   "prompt": "Subject: Philippines Vietnam flags meeting. Story context: Philstar reports that the Philippines and Vietnam are forging a logistics support deal. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/08/2575397/philippines-vietnam-forging-logistics-support-deal",
+   "image_url": "https://media.philstar.com/photos/2026/12/07/8_2026-12-07_22-38-57.jpg",
+   "bytes": 104191,
+   "width": 960,
+   "height": 720,
+   "luma": 102.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-08T00:22:39Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-08/news4.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Cebu City street police",
+   "prompt": "Subject: Cebu City street police. Story context: GMA News reports that a transgender woman working as a call center agent was shot by a colleague in Cebu City; the assailant also died after shooting himself. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/promdi/1011961/call-center-agent-na-transwoman-binaril-ng-katrabaho-sa-cebu-city-salarin-patay-din-matapos-nagb/story/",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mitsubishi_Triton_LC_2.4_GLX_2WD_Cebu_CPO_TPU_Patrol_Vehicle.jpg/1920px-Mitsubishi_Triton_LC_2.4_GLX_2WD_Cebu_CPO_TPU_Patrol_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 135377,
+   "width": 960,
+   "height": 720,
+   "luma": 114.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.1s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2026-12-08T00:22:41Z"
+  }
+ },
+ "generated_at": "2026-12-08T00:22:56Z"
+}

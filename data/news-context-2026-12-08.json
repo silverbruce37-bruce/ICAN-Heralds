@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:20:01.981396+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Duterte defense challenges ICC witness’ research on Davao ‘patterns of violence’",
+      "link": "https://www.rappler.com/philippines/duterte-defense-challenges-icc-witness-sol-iglesias-research-davao-patterns-violence/",
+      "summary": "Duterte lead counsel Peter Haynes says professor Sol Iglesias’ statistical model makes only probable implications that the ex-president had ‘centralized control’ over violence that occurred in the drug war",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T08:12:20+08:00",
+      "cite": true
+    },
+    {
+      "title": "What to expect: Rodrigo Duterte in ICC, Day 7 (Dec. 8, 2026)",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011969/what-to-expect-rodrigo-duterte-in-icc-day-7-dec-8-2026/story/",
+      "summary": "On Day 7 of the International Criminal Court (ICC) trial of former President Rodrigo Duterte, the prosecution\"s third witness, Prof. Sol Iglesias, will continue facing the defense for its cross-examination.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T07:36:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Pastilan] Sara Duterte’s testimony and the tale of the cheating husband",
+      "link": "https://www.rappler.com/voices/thought-leaders/pastilan-sara-duterte-testimony-tale-cheating-husband/",
+      "summary": "Sara is advancing the extraordinary proposition that she is a stranger to her own fortune. The money, apparently, knows her, but she just doesn't know the money.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T07:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC rejected Rodrigo Duterte camp's bid to block Ressa a week before her testimony",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011967/icc-rejected-rodrigo-duterte-camp-s-bid-to-block-ressa-a-week-before-her-testimony/story/",
+      "summary": "Trial Chamber III of the International Criminal Court (ICC) had rejected a bid by former President Rodrigo Duterte\"s defense team to disqualify Maria Ressa, nearly a week before she testified as a prosecution expert witness.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T04:52:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pope Leo to visit Croatia and Slovenia in first confirmed 2027 trip",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011966/pope-leo-to-visit-croatia-and-slovenia-in-first-confirmed-2027-trip/story/",
+      "summary": "Pope Leo will visit Croatia and Slovenia from May 15 to 17, the Vatican announced on Monday, the Catholic leader's first confirmed foreign trip for 2027.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T03:50:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte ICC Trial Dec. 7, 2026: Third prosecution witness testifies on pattern of violence",
+      "link": "https://www.gmanetwork.com/news/topstories/content/1011964/rodrigo-duterte-icc-trial-dec-7-2026-third-prosecution-witness-testifies-on-pattern-of-violence/story/",
+      "summary": "The International Criminal Court (ICC) prosecution called its third witness before Trial Chamber III on Day 6 of former President Rodrigo Duterte\"s trial, presenting testimony on a pattern of violence spanning his time as Davao City mayor a",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T02:17:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC Witness: Duterte's drug war violence unlikely coincidental",
+      "link": "https://www.gmanetwork.com/news/topstories/content/1011963/icc-witness-duterte-s-drug-war-violence-unlikely-coincidental/story/",
+      "summary": "The violence during former President Rodrigo Duterte\"s 2016-2021 drug war had less than a 5-in-100 chance of occurring by coincidence, prosecution witness Professor Sol Dorothea Rosales Iglesias testified before the International Criminal C",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T01:50:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "UST grad takes top spot in occupational therapists licensure exam",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011960/ust-grad-takes-top-spot-in-occupational-therapists-licensure-exam/story/",
+      "summary": "A graduate of the University of Santo Tomas achieved the highest score in the licensure examination for occupational therapists held earlier this month.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T00:50:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T00:49:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "Mexico hikes minimum wage for 2027 despite inflation concerns",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011962/mexico-hikes-minimum-wage-for-2027-despite-inflation-concerns/story/",
+      "summary": "Mexico's government announced a 10.5% increase in the minimum wage for 2027 on Monday that will bring salaries to 10,588 pesos ($534.76) per month, despite concerns the move could fuel inflation and weigh on job creation.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T00:33:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Call center agent na transwoman, binaril ng katrabaho sa Cebu City; salarin, patay din matapos magbaril sa sarili",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1011961/call-center-agent-na-transwoman-binaril-ng-katrabaho-sa-cebu-city-salarin-patay-din-matapos-nagb/story/",
+      "summary": "Nasawi ang isang call center agent na transwoman matapos siyang barilin ng kaniyang katrabaho sa I.T Park sa Cebu City. Ang salarin, sandali namang umupo sa tabi ng biktima bago nagbaril din sa sarili.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T00:25:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Like a faucet’: ICC witness says DDS, drug war violence under ‘central control’",
+      "link": "https://www.rappler.com/philippines/sol-iglesias-icc-testimony-rodrigo-duterte-case/",
+      "summary": "'To me, this suggests that the violence could be turned off or on, like a faucet. And if that is the case, then the violence is likely to be centrally controlled,' says University of the Philippines associate professor Sol Iglesias",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T00:24:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rain turns 1,000 Gaza displacement camps into disaster areas",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1011959/rain-turns-1-000-gaza-displacement-camps-into-disaster-areas/story/",
+      "summary": "Torrential rain and strong winds have flooded or damaged more than 100,000 tents sheltering displaced Palestinians in Gaza in the past week.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T00:15:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fuel prices going up today",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575385/fuel-prices-going-today",
+      "summary": "Oil companies are set to raise pump prices today after four straight weeks of cuts, with the Department of Energy reinstating stricter pricing rules amid mounting public criticism.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "House panel OKs general tax amnesty",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575389/house-panel-oksgeneral-tax-amnesty",
+      "summary": "A key committee of the House of Representatives approved yesterday a general tax amnesty bill providing Filipinos who failed to pay their taxes on time the opportunity to still settle, rather belatedly, their tax obligations.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines, Vietnam forging logistics support deal",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575397/philippines-vietnam-forging-logistics-support-deal",
+      "summary": "The defense chiefs of the Philippine and Vietnam will pursue measures to further strengthen defense partnership, including the signing of a Philippines-Vietnam Memorandum of Understanding on Mutual Logistics Support Agreement, the Philippin",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman eyes extradition of Loren, son",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575399/ombudsman-eyes-extradition-loren-son",
+      "summary": "The Office of the Ombudsman is considering extradition to bring Sen. Loren Legarda and her son, Batangas Rep. Leandro Leviste, back to the Philippines to face plunder and graft charges.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "World civic freedoms: Philippines retains repressed rating",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575401/world-civic-freedoms-philippines-retains-repressed-rating",
+      "summary": "The Philippines remains among countries with the most restricted civic freedoms, retaining its “repressed” rating in the latest global assessment by the CIVICUS Monitor.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "China research vessels retreat from Philippines waters",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575420/china-research-vessels-retreat-philippines-waters",
+      "summary": "The Philippine Coast Guard confirmed that Chinese deep-sea research vessel Tan Suo Er Hao has exited the country’s exclusive economic zone after spending 11 days in the waters off Ilocos Norte.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara to team: Don’t worry, we’ll tell the truth",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575421/sara-team-dont-worry-well-tell-truth",
+      "summary": "Prior to her testimony before the Senate impeachment court on Friday, Vice President Sara Duterte told her defense team not to worry as she would only speak the truth.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman to pursue VP probe regardless of impeach verdict",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575423/ombudsman-pursue-vp-probe-regardless-impeach-verdict",
+      "summary": "Whatever is the outcome of the impeachment trial of Vice President Sara Duterte will not stop the Office of the Ombudsman from pursuing criminal charges against her.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "UP prof tells ICC: Government controlled drug war violence",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575424/prof-tells-icc-government-controlled-drug-war-violence",
+      "summary": "There were indications that violence linked to the anti-crime campaign of former president Rodrigo Duterte was controlled by the government, according to the prosecution’s third witness in Duterte’s crimes against humanity trial before the ",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Budget nears Senate OK; P70 billion in ‘pork’ cuts seen",
+      "link": "https://www.philstar.com/headlines/2026/12/08/2575425/budget-nears-senate-ok-p70-billion-pork-cuts-seen",
+      "summary": "More than P70 billion in “pork barrel-like” items and P8 billion in infrastructure projects are being proposed to be sliced off the P7.2-trillion national budget for 2027, which the Senate approved on second reading last night.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-08T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Monday, Dec 7, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011958/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-monday-dec-7-2026/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Monday, December 7, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-07T23:57:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman calls for ASEAN to become zone of peace",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011955/ombudsman-calls-for-asean-to-become-zone-of-peace/story/",
+      "summary": "Ombudsman Jesus Crispin Remulla called for an intensified cooperation among Ombudsman offices in Southeast Asia to maintain a region that is a zone of peace and free from criminal elements.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T23:56:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "Brazil scientists map world’s largest tropical marine forest off its coast",
+      "link": "https://www.rappler.com/environment/brazil-scientists-map-world-largest-tropical-marine-forest/",
+      "summary": "It took researchers nearly a decade to map the ecosystem, which could be even larger, potentially reaching 20,000 square kilometers, because its northern limits have yet to be fully mapped",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-07T22:19:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos leads opening of 15th East Asia Baseball Cup 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011949/president-marcos-leads-opening-of-15th-east-asia-baseball-cup-2026/story/",
+      "summary": "President Ferdinand R. Marcos Jr. led the opening ceremony of the 15th East Asia Baseball Cup 2026 at the newly rehabilitated stadium in Malate, Manila, the Presidential Communications Office (PCO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T22:13:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Family says UP student Basti Roque died from hazing | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-7-2026/",
+      "summary": "Today’s headlines: Basti Roque, Super El Niño, Fuel prices",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-07T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace dares Robin Padilla to show evidence of Corona-era payoff",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011943/palace-dares-robin-padilla-to-show-evidence-of-corona-era-payoff/story/",
+      "summary": "Palace spokesperson Claire Castro on Monday dared Senator Robin Padilla to show evidence that Senator judges were paid to convict former Chief Justice Renato Corona over undeclared wealth in 2012.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T21:43:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC witness ties Davao violence surge to Arroyo's backing of Duterte's 'method'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011944/icc-witness-ties-davao-violence-surge-to-arroyo-s-backing-of-duterte-s-method/story/",
+      "summary": "Prosecution witness Professor Sol Dorothea Iglesias linked the escalation of violence in Davao City to former President Gloria Macapagal-Arroyo\"s endorsement of then-Davao City Mayor Rodrigo Duterte\"s “methods.”",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T21:37:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "RESULTS: December 2026 Occupational Therapists Computer-Based Licensure Examination",
+      "link": "https://www.rappler.com/bulletin-board/examination-results/occupational-therapists-computer-based-licensure-examination-december-2026/",
+      "summary": "PRESS RELEASE: The Professional Regulation Commission (PRC) announces that 356 out of 473 passed the Occupational Therapists Computer-Based Licensure Examination",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-07T20:56:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate approves P7.2-trillion 2027 budget bill on 2nd reading",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011930/senate-approves-p7-2-trillion-2027-budget-bill-on-2nd-reading/story/",
+      "summary": "The Senate on Monday evening passed on second reading the measure detailing the proposed P7.2-trillion national budget for fiscal year 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T19:56:34+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan issues hold departure order vs Legarda, Leviste, Cusi",
+      "link": "https://www.rappler.com/philippines/sandiganbayan-hold-departure-order-loren-legarda-leandro-leviste-alfonso-cusi/",
+      "summary": "The hold departure order against Senator Loren Legarda and Batangas 1st District Representative Leandro Leviste, who are currently abroad, will take effect upon their return to the Philippines",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-07T19:32:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos calls out people 'inventing' issues vs. administration",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011934/marcos-calls-out-people-inventing-issues-vs-administration/story/",
+      "summary": "President Ferdinand \"Bongbong\" Marcos Jr. on Monday called out critics who are raising issues to diminish the efforts of his administration.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T19:23:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "Legarda extends medical leave anew",
+      "link": "https://www.rappler.com/philippines/loren-legarda-extends-medical-leave-anew/",
+      "summary": "Senator Loren Legarda is reportedly in France with her son, Batangas 1st District Representative Leandro Leviste",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-07T19:19:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan issues HDO vs. Legarda, Leviste, Cusi over alleged plunder",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011931/sandiganbayan-issues-hdo-vs-legarda-leviste-cusi-over-alleged-plunder/story/",
+      "summary": "The Sandiganbayan Fourth Division has issued a Hold Departure Order (HDO) against Senator Loren Legarda, her son, Batangas Rep. Leandro Leviste, and former Energy Secretary Alfonso Cusi in connection with the P35 billion plunder case.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T19:08:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Posts twist ICC witness quote to claim Duterte was ‘found not guilty’",
+      "link": "https://www.rappler.com/newsbreak/fact-check/philip-alston-quote-rodrigo-duterte-icc-trial-lacks-context/",
+      "summary": "Alston was not describing his own findings, but Duterte's interpretation of the reports he made about alleged killings in Davao City",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-07T19:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "EU: China's water cannon attack on PH vessel undermines South China Sea stability",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011928/eu-china-s-water-cannon-attack-on-ph-vessel-undermines-south-china-sea-stability/story/",
+      "summary": "The European Union (EU) has condemned China's use of water cannons against a Philippine Coast Guard (PCG) vessel in the South China Sea, saying the incident undermined peace, stability and security in the disputed waters.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T18:52:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "UP Prof. Sol Iglesia is third witness in Rodrigo Duterte ICC trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011925/up-prof-sol-iglesia-is-third-witness-in-rodrigo-duterte-icc-trial/story/",
+      "summary": "University of the Philippines (UP) Professor Sol Dorothea Rosales Iglesias is the third witness in the ongoing crimes against humanity trial of former President Rodrigo Duterte at the International Criminal Court (ICC).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T18:27:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "House prosecutors: Sara Duterte testimony 'left many questions unanswered'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1011924/house-prosecutors-sara-duterte-testimony-left-many-questions-unanswered/story/",
+      "summary": "House prosecutors on Monday said Vice President Sara Duterte failed to explain the source of her alleged P817 million in unexplained wealth, citing inconsistencies in her and her husband Manases Carpio\"s financial declarations.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-07T18:19:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOE, MMDA, Meralco ink pact on RE facility for riders’ academy",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS1F4MDN4cHRPLV9xR3pNbmg1dWstRlhiNXJkN2x6dm54M3ZZVE5nUWVPMjFWSFN4MDZINVlOU2NYYTB1UzVkRUdZbjgyclVjdjB1VktFaFZmSnNveVNJZ1lRekFnV1pBUHpXZHRwQzdlYWN3OERraEwxU3A2Z3M3U1RYcnJySWZEMGZNVE5BeGZxN3Na?oc=5",
+      "summary": "DOE, MMDA, Meralco ink pact on RE facility for riders’ academy Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-08T00:11:56+00:00",
+      "cite": false
+    },
+    {
+      "title": "Fair weather, isolated rains over PH Tuesday due to easterlies",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclVJR0dDODEwclkzNXRVSld1dWFOSTVWX0dKSDFoY3JMbGcya3JYLVZWZ2pFTExodFJkR2hwZXVvSjZ3QUFHbU9VVFRqaUpDb3pFd0ttV2lvZnpzSUxwUk9rYTltVmloQ0M2WkdRaGRLTzh2Y0dlUEZxbzA1bVkxcTJnYkNfVEJBSkx6MjBvcU9EVXFka1hn?oc=5",
+      "summary": "Fair weather, isolated rains over PH Tuesday due to easterlies Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-07T23:26:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Pagasa: Fair weather to prevail over Metro Manila, Luzon on Tuesday",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDVyV0U1S1dtRzBrMmxaNzZEaElSZ1pSZlA1WWlmOXR2MGN3ci1ZVFJlWGtPZHhCVlpxeERHWFN4ejhVUUVvUWVUZmFnRk9RZ2lheElaVUtfdDk2UEhoS01ZRTVnMU1ZUkRSTmc0MUVMRU95UVhaMG5ZSTlBQjhiS2JMX2dSUzVURUxMbHBlaFlDeTdKRk92N3ptSExndFlLQkHSAacBQVVfeXFMUEl0bS02dnpGelppb09CN3l2OWlLOHlJWDlMZzFDaE9nVWdneC0xV1IzSDQ3TWE5dkdseVdiZFNrb2Fsb1Uzdm5LMmx1R1ZSWE9XaWxXaDZraVJUQmM1M2xOTWh4YmpYQlF1YzZWRWZYenRhdm54bkZmM2laR21KVENRTnV4NHJmdVBQdXRqYno3SVBsdWVMTk92UkJDUUFocXhsLTBuTGM?oc=5",
+      "summary": "Pagasa: Fair weather to prevail over Metro Manila, Luzon on Tuesday Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-07T23:23:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "South Korea to implement visa-free entry for Filipino group tourists in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVBlNnZpQ1dKc3ZBNkdwal9UNkNjcFBCcVFwYkZSR25mMXZfcVE2RklCV29LLVF6b2p0czlBVHhlQ0oyaldJSjB6anZlaGFmN0llZndHSVRadXl6U2pnV1V0dFhWdk5fa3RMSlJVVDRjUDQ1WHZKb2VIMGtrUXh5QmtpZ3ZzR0l4WEU0NU50TDlXVVdLdmxWSU8zdVZXOWhlWDAwSVBlQTE?oc=5",
+      "summary": "South Korea to implement visa-free entry for Filipino group tourists in 2027 DZRH News",
+      "source": "DZRH News",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-07T22:20:45+00:00",
+      "cite": false
+    },
+    {
+      "title": "PhilHealth expands NBB policy with 11 NCR private hospitals",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2Qwc0hvbHNaQnYwUmR1V3RHRkFQd0xFWXJVeDVadENIOS1WZmYyZ2oyYTZwbzM2TXBCMjJaOTdRSnN4Qjhmd0E1c3I1bE1GZUtkZFhxQVJaQV83NWZGU2hnd29vYXFta0pSRmVNeTB0UUl4NklVc1RlZ1M0dWRaaWduajhrdFZPYU5rYzRCRTk4QWt2Vjh5OWx5aEFIdDNveDJtbV91QVNEZE1jUkgzY0tLNVVSUEhTLXhv?oc=5",
+      "summary": "PhilHealth expands NBB policy with 11 NCR private hospitals The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-07T16:09:00+00:00",
+      "cite": false
+    }
+  ]
+}

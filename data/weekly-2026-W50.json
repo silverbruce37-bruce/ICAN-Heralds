@@ -1,0 +1,215 @@
+{
+  "week": "2026-W50",
+  "food_feature": {
+    "badge_en": "EDITOR'S CHOICE",
+    "badge_kr": "에디터 추천",
+    "name_en": "Manam",
+    "name_kr": "마남",
+    "cuisine_tags": [
+      {
+        "en": "Filipino",
+        "kr": "필리핀 요리"
+      },
+      {
+        "en": "Modern comfort food",
+        "kr": "모던 컴포트 푸드"
+      }
+    ],
+    "rating": 4.7,
+    "stars": "★★★★★",
+    "lead_en": "Manam is the kind of place where the table fills up quickly: sizzling sisig, bowls of rice, and familiar Filipino dishes made for sharing. Its signature twist is offering some classics in both traditional and smaller, modern servings, so it’s easy to turn dinner into a generous tasting spread. The room feels lively rather than formal, with the happy clatter of groups settling in for one more dish. Come hungry, and bring people who don’t mind sharing.",
+    "lead_kr": "마남은 테이블이 금세 음식으로 가득 차는 곳입니다. 지글거리는 시식과 밥, 함께 나눠 먹기 좋은 필리핀 요리가 줄지어 올라오죠. 전통적인 양과 조금 더 현대적인 작은 양 중 선택할 수 있는 메뉴가 있어 여러 가지를 맛보기 좋습니다. 격식보다는 여럿이 둘러앉아 한 접시를 더 시키는 활기가 느껴집니다. 배를 비우고, 음식을 기꺼이 나눌 사람들과 방문해 보세요.",
+    "quote_en": "“Filipino food, but a little different.” — Manam’s dining-room promise",
+    "quote_kr": "“필리핀 음식, 조금은 색다르게.” — 마남의 다이닝 콘셉트",
+    "location": "Manam Comfort Filipino, Greenbelt 2, Greenbelt, Makati City, Metro Manila",
+    "price_range": "₱500–1,200",
+    "hours": "Hours vary by branch; check the Greenbelt listing before visiting.",
+    "hours_closed_en": "Check the branch for current hours and holiday closures.",
+    "hours_closed_kr": "영업시간과 공휴일 휴무 여부는 지점에 확인하세요.",
+    "language_en": "Filipino and English",
+    "language_kr": "필리핀어 및 영어",
+    "must_try": [
+      {
+        "en": "Sizzling Pork Sisig",
+        "kr": "지글지글 돼지고기 시식",
+        "price": "₱350–500"
+      },
+      {
+        "en": "Sinigang na Beef Short Rib",
+        "kr": "소갈비 시니강",
+        "price": "₱450–650"
+      },
+      {
+        "en": "House Crispy Pata",
+        "kr": "하우스 크리스피 파타",
+        "price": "₱900–1,300"
+      }
+    ],
+    "tip_en": "Portions and prices can vary by branch. Order a mix of smaller servings and rice, and confirm current prices with the restaurant before you go.",
+    "tip_kr": "지점에 따라 양과 가격이 다를 수 있습니다. 작은 양 메뉴와 밥을 섞어 주문하고, 방문 전 최신 가격을 확인하세요.",
+    "hero_image_seed": "food-w2026-W50",
+    "image_query": "Filipino sisig sizzling plate restaurant",
+    "gallery_seeds": [
+      "food-g1-w2026-W50",
+      "food-g2-w2026-W50",
+      "food-g3-w2026-W50"
+    ]
+  },
+  "travel_cards": [
+    {
+      "image_seed": "travel1-w2026-W50",
+      "image_query": "Makati Ayala Triangle Gardens evening lights",
+      "badge_en": "CITY PAUSE",
+      "badge_kr": "도심 속 쉼표",
+      "tags": [
+        {
+          "en": "Garden",
+          "kr": "정원"
+        },
+        {
+          "en": "Walking",
+          "kr": "산책"
+        }
+      ],
+      "name_en": "Ayala Triangle Gardens",
+      "name_kr": "아얄라 트라이앵글 가든",
+      "stars": "★★★★☆",
+      "rating": 4.5,
+      "lead_en": "Between Makati’s glass towers, this green pocket offers a welcome change of pace. Shaded paths and open lawns make it an easy place to pause after a museum visit or office-hour stroll. At dusk, the surrounding buildings catch the last light and the garden takes on a calmer, softer mood. Check local advisories for seasonal displays and operating updates.",
+      "lead_kr": "마카티의 유리 빌딩 사이에 자리한 이 녹지는 잠시 속도를 늦추기 좋은 곳입니다. 그늘진 산책로와 탁 트인 잔디밭이 있어 박물관 관람이나 도심 산책 뒤에 쉬어가기 좋습니다. 해 질 무렵이면 주변 건물에 마지막 햇빛이 번져 정원이 한층 차분하고 부드러운 분위기로 바뀝니다. 계절별 전시와 운영 공지는 방문 전 확인하세요.",
+      "location": "Ayala Triangle Gardens, Ayala Avenue, Makati City, Metro Manila",
+      "cost": "Generally free entry; special events may have separate fees.",
+      "tip_en": "Visit in the late afternoon for cooler walking weather; check official advisories for access or event closures.",
+      "tip_kr": "더위를 피하려면 늦은 오후에 방문하세요. 행사나 통제에 따른 출입 변경은 공식 안내를 확인하세요."
+    },
+    {
+      "image_seed": "travel2-w2026-W50",
+      "image_query": "Intramuros Manila cobblestone street Spanish colonial",
+      "badge_en": "HERITAGE",
+      "badge_kr": "유산 탐방",
+      "tags": [
+        {
+          "en": "Culture",
+          "kr": "문화"
+        },
+        {
+          "en": "Walking",
+          "kr": "도보"
+        }
+      ],
+      "name_en": "Intramuros",
+      "name_kr": "인트라무로스",
+      "stars": "★★★★★",
+      "rating": 4.7,
+      "lead_en": "Inside the old walled city, stone gateways and quiet lanes reveal a different rhythm from modern Manila. Walk slowly: the details are in the shaded courtyards, weathered walls, and sudden glimpses of church towers. Allow time for stops at the historic sites, since admission and opening hours differ from place to place. Comfortable shoes and a little patience with the midday heat go a long way.",
+      "lead_kr": "오래된 성벽 도시 안으로 들어서면 현대 마닐라와는 다른 리듬이 펼쳐집니다. 돌문과 조용한 골목을 천천히 걸어보세요. 그늘진 안뜰과 세월이 묻은 벽, 문득 시야에 들어오는 교회 첨탑에 이곳의 매력이 담겨 있습니다. 유적마다 입장료와 운영시간이 다르므로 여유 있게 일정을 잡으세요. 편한 신발과 한낮의 더위를 견딜 준비도 필요합니다.",
+      "location": "Intramuros, Manila, Metro Manila",
+      "cost": "Walking the district is free; individual attractions may charge admission.",
+      "tip_en": "Check each attraction’s current hours, and consider a guided walk to understand the district’s layered history.",
+      "tip_kr": "명소별 운영시간을 확인하세요. 지역의 여러 겹의 역사를 이해하려면 가이드 도보 투어도 좋습니다."
+    }
+  ],
+  "events": [
+    {
+      "date_badge": "DEC 08",
+      "day_of_week_en": "Tuesday",
+      "day_of_week_kr": "화요일",
+      "image_seed": "event1-w2026-W50",
+      "image_query": "Manila museum gallery visitors artwork",
+      "title": "Ayala Museum Visit",
+      "desc_en": "Spend an unhurried afternoon with Philippine art, history, and changing exhibitions at Ayala Museum. Exhibition schedules, admission, and opening hours can change, so confirm the current visitor information before setting out.",
+      "desc_kr": "아얄라 박물관에서 필리핀의 미술과 역사, 기획 전시를 여유롭게 둘러보세요. 전시 일정과 입장료, 운영시간은 바뀔 수 있으니 방문 전 최신 관람 안내를 확인하세요.",
+      "venue_en": "Ayala Museum",
+      "venue_kr": "아얄라 박물관",
+      "address_en": "Makati Avenue corner De La Rosa Street, Greenbelt Park, Makati City, Metro Manila",
+      "address_kr": "메트로 마닐라 마카티시 그린벨트 파크, 마카티 애비뉴와 데 라 로사 스트리트 교차로",
+      "time_en": "Check the museum’s current opening hours and exhibition schedule before visiting.",
+      "time_kr": "방문 전 박물관의 최신 운영시간과 전시 일정을 확인하세요.",
+      "price_en": "Admission varies by exhibition; check the official visitor information.",
+      "price_kr": "전시에 따라 입장료가 다르므로 공식 관람 안내를 확인하세요.",
+      "contact": "@ayalamuseum",
+      "note_en": "Confirm Tuesday opening status and advance-ticket requirements directly with the museum.",
+      "note_kr": "화요일 운영 여부와 사전 예매 필요 여부를 박물관에 직접 확인하세요."
+    },
+    {
+      "date_badge": "DEC 09",
+      "day_of_week_en": "Wednesday",
+      "day_of_week_kr": "수요일",
+      "image_seed": "event2-w2026-W50",
+      "image_query": "Manila contemporary art museum gallery",
+      "title": "National Museum of Fine Arts",
+      "desc_en": "Explore Filipino art in a landmark neoclassical building near Rizal Park. Galleries and visitor policies may change, so check the National Museum’s official channels for current hours and any entry requirements.",
+      "desc_kr": "리살 공원 인근의 신고전주의 건물에서 필리핀 미술을 만나보세요. 전시실 운영과 관람 규정은 바뀔 수 있으니 국립박물관 공식 채널에서 최신 시간과 입장 요건을 확인하세요.",
+      "venue_en": "National Museum of Fine Arts",
+      "venue_kr": "국립미술관",
+      "address_en": "Padre Burgos Avenue, Ermita, Manila, Metro Manila",
+      "address_kr": "메트로 마닐라 마닐라 에르미타, 파드레 부르고스 애비뉴",
+      "time_en": "Check official visitor information for current Wednesday hours.",
+      "time_kr": "수요일 운영시간은 공식 관람 안내에서 확인하세요.",
+      "price_en": "Check the National Museum’s official visitor information for current admission policy.",
+      "price_kr": "최신 입장 정책은 국립박물관 공식 관람 안내에서 확인하세요.",
+      "contact": "@natmuseumph",
+      "note_en": "Allow time for security screening; verify current access rules before traveling.",
+      "note_kr": "보안 검색 시간을 고려하세요. 이동 전 최신 입장 규정을 확인하세요."
+    },
+    {
+      "date_badge": "DEC 12",
+      "day_of_week_en": "Saturday",
+      "day_of_week_kr": "토요일",
+      "image_seed": "event3-w2026-W50",
+      "image_query": "Salcedo weekend market food stalls",
+      "title": "Salcedo Saturday Market",
+      "desc_en": "Browse a neighborhood market known for food stalls, produce, and locally made finds. It is a relaxed way to sample Manila flavors outdoors, but stallholders and operating details can vary from week to week.",
+      "desc_kr": "먹거리와 농산물, 현지 제작품을 둘러볼 수 있는 동네 장터입니다. 야외에서 마닐라의 맛을 가볍게 경험하기 좋지만, 판매 품목과 운영 상황은 주마다 달라질 수 있습니다.",
+      "venue_en": "Salcedo Community Market",
+      "venue_kr": "살세도 커뮤니티 마켓",
+      "address_en": "Salcedo Park, Leviste Street corner Tordesillas Street, Salcedo Village, Makati City, Metro Manila",
+      "address_kr": "메트로 마닐라 마카티시 살세도 빌리지, 레비스테 스트리트와 토르데시야스 스트리트 교차로 살세도 파크",
+      "time_en": "The market traditionally runs on Saturday mornings; confirm the December schedule and hours with the organizers.",
+      "time_kr": "일반적으로 토요일 오전에 열립니다. 12월 일정과 운영시간은 주최 측에 확인하세요.",
+      "price_en": "Free entry; food and goods are priced by individual vendors.",
+      "price_kr": "입장 무료, 음식과 상품 가격은 판매자별로 다릅니다.",
+      "contact": "@salcedomarket",
+      "note_en": "Bring cash and a reusable bag; check the organizer’s latest post for weather or holiday changes.",
+      "note_kr": "현금과 장바구니를 준비하세요. 날씨나 연휴로 인한 변경은 주최 측의 최신 공지를 확인하세요."
+    },
+    {
+      "date_badge": "DEC 13",
+      "day_of_week_en": "Sunday",
+      "day_of_week_kr": "일요일",
+      "image_seed": "event4-w2026-W50",
+      "image_query": "Legazpi Sunday market fresh produce stalls",
+      "title": "Legazpi Sunday Market",
+      "desc_en": "Make a morning of browsing local produce, prepared food, and small-batch goods at this Makati neighborhood market. Go early for a more comfortable stroll and a wider choice, and check the market’s current announcements before you travel.",
+      "desc_kr": "마카티의 동네 장터에서 농산물과 조리 음식, 소규모 제작 상품을 둘러보며 일요일 아침을 보내보세요. 좀 더 쾌적하게 둘러보고 선택지를 넉넉히 보려면 일찍 가는 편이 좋습니다. 출발 전 최신 공지를 확인하세요.",
+      "venue_en": "Legazpi Sunday Market",
+      "venue_kr": "레가스피 선데이 마켓",
+      "address_en": "Legazpi Active Park, Rufino Street corner Legazpi Street, Legazpi Village, Makati City, Metro Manila",
+      "address_kr": "메트로 마닐라 마카티시 레가스피 빌리지, 루피노 스트리트와 레가스피 스트리트 교차로 레가스피 액티브 파크",
+      "time_en": "The market traditionally runs on Sunday mornings; confirm the December schedule and hours with the organizers.",
+      "time_kr": "일반적으로 일요일 오전에 열립니다. 12월 일정과 운영시간은 주최 측에 확인하세요.",
+      "price_en": "Free entry; food and goods are priced by individual vendors.",
+      "price_kr": "입장 무료, 음식과 상품 가격은 판매자별로 다릅니다.",
+      "contact": "@legazpisundaymarket",
+      "note_en": "Bring cash and sun protection; check the organizer’s latest post for schedule changes.",
+      "note_kr": "현금과 햇빛 가리개를 준비하세요. 일정 변경은 주최 측의 최신 공지를 확인하세요."
+    }
+  ],
+  "picks": {
+    "date": "2026.12.08",
+    "title_en": "A Table Made for Sharing",
+    "title_kr": "함께 나누기 위해 차린 식탁",
+    "body_en": [
+      "At Manam, the pleasure begins before the first bite: plates arrive in a lively procession, and everyone starts negotiating which dish to try next. Filipino food has always made room for generosity, and a table full of shared favorites makes that instinct feel wonderfully immediate.",
+      "That is why I like the option of ordering smaller servings alongside the classics. You can taste more than one thing without turning dinner into a test of endurance, and the conversation keeps moving as each new plate lands. The best meal is often the one where nobody remembers who ordered what.",
+      "A good restaurant can make a city feel more legible. In Makati, a shared meal is a small reminder that hospitality is not a grand gesture but a habit: make space, pass the rice, and leave room for one more taste."
+    ],
+    "body_kr": [
+      "마남에서는 첫입을 먹기 전부터 즐거움이 시작됩니다. 접시가 차례로 도착하면 다음에는 무엇을 맛볼지 모두가 이야기하기 시작하죠. 필리핀 음식에는 넉넉히 나누는 마음이 담겨 있고, 좋아하는 메뉴로 가득 찬 식탁은 그 마음을 생생하게 보여줍니다.",
+      "그래서 저는 작은 양으로 여러 메뉴를 주문할 수 있는 점이 좋습니다. 지나치게 배부르지 않으면서도 다양한 맛을 경험할 수 있고, 새 접시가 올 때마다 대화도 이어집니다. 누가 무엇을 주문했는지 아무도 기억하지 못하는 식사가 오히려 가장 즐거울 때가 있습니다.",
+      "좋은 식당은 도시를 조금 더 이해하기 쉽게 만들어 줍니다. 마카티에서 함께 나누는 한 끼는 환대가 거창한 행동이 아니라 습관이라는 사실을 일깨웁니다. 자리를 내어주고, 밥을 건네고, 한입 더 맛볼 여유를 남기는 것 말이죠."
+    ],
+    "connect_label_en": "This story connects: ",
+    "connect_label_kr": "이 이야기가 연결하는 것: "
+  }
+}
