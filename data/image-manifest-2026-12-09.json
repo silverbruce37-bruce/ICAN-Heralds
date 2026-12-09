@@ -1,0 +1,197 @@
+{
+ "version": 1,
+ "date": "2026-12-09",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-09/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "courtroom witness testimony",
+   "prompt": "Subject: courtroom witness testimony. Story context: A witness told the court that Rodrigo a government official’s promise of peace was compelling at the start of his presidency. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "felipe_gabaldon",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012060/icc-witness-says-duterte-s-promise-of-peace-was-compelling-at-start-of-presidency/story/",
+   "image_url": "https://live.staticflickr.com/3424/3206127818_f924652bf7_b.jpg",
+   "bytes": 163858,
+   "width": 1440,
+   "height": 960,
+   "luma": 73.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.9s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-09T00:20:55Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-09/feat.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Metro Manila road traffic rally",
+   "prompt": "Subject: Metro Manila road traffic rally. Story context: QCPD says the westbound lane in White Plains may be closed amid a rally on December 9. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Jun Acullador",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012068/qcpd-white-plains-westbound-lane-may-be-closed-amid-december-9-rally/story/",
+   "image_url": "https://live.staticflickr.com/2556/3703347499_9aa414f989_b.jpg",
+   "bytes": 135264,
+   "width": 1200,
+   "height": 800,
+   "luma": 124.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.1s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-09T00:20:53Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-09/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "holiday market food stalls",
+   "prompt": "Subject: holiday market food stalls. Story context: The Department of Agriculture says food prices are stable ahead of the Christmas rush. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/09/2575637/da-food-prices-stable-ahead-christmas-rush",
+   "image_url": "https://media.philstar.com/photos/2026/12/08/8_2026-12-08_23-06-11.jpg",
+   "bytes": 177881,
+   "width": 960,
+   "height": 720,
+   "luma": 132.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-09T00:20:54Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-09/news2.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Metro Manila city street",
+   "prompt": "Subject: Metro Manila city street. Story context: GMA’s explainer explores where the names of three Metro Manila cities came from. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/talakayan/1012057/pangalan-ng-para-aque-pasay-at-taguig-saan-nga-ba-nanggaling/story/",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Manila_City_Council_in_%28Metro_Manila%3B_2023-08-18%29_E911a_06.jpg/1920px-Manila_City_Council_in_%28Metro_Manila%3B_2023-08-18%29_E911a_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 79675,
+   "width": 960,
+   "height": 720,
+   "luma": 105.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.9s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-09T00:20:56Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-09/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine Korean travelers airport",
+   "prompt": "Subject: Philippine Korean travelers airport. Story context: Philstar reports visa-free entry to South Korea for Philippine group tourists. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/09/2575633/philippines-group-tourists-get-visa-free-entry-south-korea",
+   "image_url": "https://media.philstar.com/photos/2026/12/08/10_2026-12-08_23-02-09.jpg",
+   "bytes": 162722,
+   "width": 960,
+   "height": 720,
+   "luma": 104.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-09T00:20:56Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-09/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "road lane closure traffic",
+   "prompt": "Subject: road lane closure traffic. Story context: A westbound lane may close amid a December 9 rally, according to QCPD. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GlacierNPS",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012068/qcpd-white-plains-westbound-lane-may-be-closed-amid-december-9-rally/story/",
+   "image_url": "https://live.staticflickr.com/65535/52144263558_4c1569e86b_b.jpg",
+   "bytes": 128942,
+   "width": 960,
+   "height": 720,
+   "luma": 80.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-09T00:20:58Z"
+  }
+ },
+ "generated_at": "2026-12-09T00:20:58Z"
+}

@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T08:18:52.399232+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "QCPD: White Plains westbound lane may be closed amid December 9 rally",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1012068/qcpd-white-plains-westbound-lane-may-be-closed-amid-december-9-rally/story/",
+      "summary": "The Quezon City Police District (QCPD) may close the westbound lane of White Plains around 2 p.m. on Wednesday, depending on the number of participants in the White Ribbon Movement's protest against corruption.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T08:10:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Vantage Point] Ayala Land: Is the market wrong, or is Ayala buying the wrong stock?",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-ayala-land-stock-market-or-buying-wrong-stock/",
+      "summary": "Taking Ayala Land Inc. private might stop the daily ticker from flashing red, but it will never erase the fundamental need to earn a solid return on capital",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-09T08:01:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "[OPINION] Human rights institutions (should) exist in your barangay, municipality, and city",
+      "link": "https://www.rappler.com/voices/thought-leaders/human-rights-institutions-your-barangay-municipality-city/",
+      "summary": "Human rights also concern our access to education, healthcare, adequate housing, decent employment, a healthy environment, and meaningful participation in governance, among others",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-09T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "What to expect: Rodrigo Duterte in ICC, Day 8 (Dec. 9, 2026)",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012066/what-to-expect-rodrigo-duterte-in-icc-day-8-dec-9-2026/story/",
+      "summary": "THE HAGUE - The entire Day 8 of the International Criminal Court (ICC) trial of former President Rodrigo Duterte is expected to focus on the account of Raffy Lerma, the photojournalist known for taking the “Pieta” image of the drug war.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T07:46:34+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte ICC Trial (Dec. 8, 2026): Third prosecution witness concludes testimony, fourth takes stand",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012061/rodrigo-duterte-icc-trial-dec-8-2026-third-prosecution-witness-concludes-testimony-fourth-takes-stand/story/",
+      "summary": "On Day 7 of former President Rodrigo Duterte\"s crimes against humanity trial before the International Criminal Court (ICC), the prosecution\"s third witness, professor and political scientist Sol Iglesias, concluded her testimony before phot",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T02:33:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC witness says Rodrigo Duterte's 'promise of peace' was compelling at start of presidency",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012060/icc-witness-says-duterte-s-promise-of-peace-was-compelling-at-start-of-presidency/story/",
+      "summary": "Professor and political scientist Sol Iglesias cited former President Rodrigo Duterte's initial promise to pursue peace talks with communist rebels when asked by his defense lawyer if she had anything positive to say about the former leader",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T01:45:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "UK police identify hundreds of online groups for sharing Pelicot-style abuse",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012058/uk-police-identify-hundreds-of-online-groups-for-sharing-pelicot-style-abuse/story/",
+      "summary": "UK police said they identified hundreds of online networks dedicated to drugging and sexually assaulting women, with thousands of men sharing images of the abuse and advice on how to do it.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T01:02:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Nanay na bilanggo, umeskapo matapos silang magpalit ng damit ng 15-anyos niyang anak na dumalaw sa kaniya",
+      "link": "https://www.gmanetwork.com/news/balitambayan/umg/1012059/nanay-na-bilanggo-umeskapo-matapos-silang-magpalit-ng-damit-ng-15-anyos-niyang-anak-na-dumalaw-s/story/",
+      "summary": "Nagawa ng isang inang bilanggo na makatakas mula sa kulungan sa Brussels, Belgium sa pamamagitan ng pagsuot ng damit ng kaniyang anak na 15-anyos na dumalaw sa kaniya. Ang dalagita, naiwan naman sa bilangguan na suot ang damit ng kaniyang i",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T00:52:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-09T00:18:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pangalan ng Parañaque, Pasay at Taguig, saan nga ba nanggaling?",
+      "link": "https://www.gmanetwork.com/news/balitambayan/talakayan/1012057/pangalan-ng-para-aque-pasay-at-taguig-saan-nga-ba-nanggaling/story/",
+      "summary": "Sa likod ng bawat pangalan ng mga lungsod, may natatanging kuwento ng kasaysayan, kultura at pamumuhay ng mga taong unang naninirahan dito. Alamin kung saan kaya kinuha ang pangalan ng Parañaque, Pasay at Taguig.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T00:17:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lalaking pinaalis, hinihinalang nanunog ng bahay; 7, patay kabilang ang 4 menor de edad",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1012056/lalaking-pinaalis-hinihinalang-nanunog-ng-bahay-7-patay-kabilang-ang-4-menor-de-edad/story/",
+      "summary": "Pito katao, kabilang ang apat na menor de edad, ang nasawi sa hinihinalang panununog na umano'y ginawa ng isang lalaki na pinaalis sa bahay ng mga biktima sa Mabalacat City, Pampanga.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-09T00:02:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Drilon hits calls for Lazaro’s ouster as ‘malicious’",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575623/drilon-hits-calls-lazaros-ouster-malicious",
+      "summary": "Former Senate president Franklin Drilon has defended Foreign Affairs Secretary Ma. Theresa Lazaro amid calls for her ouster, describing criticisms against her as “malicious” and reflecting a lack of understanding of basic foreign policy.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Drug war killings ‘no coincidence’ – ICC witness",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575629/drug-war-killings-no-coincidence-icc-witness",
+      "summary": "Contrary to the defense’s assertions, the killings during the administration of former president Rodrigo Duterte were directly linked to his anti-crime policies and not mere coincidence, a prosecution witness in his trial for crimes against",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines group tourists get visa-free entry to South Korea",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575633/philippines-group-tourists-get-visa-free-entry-south-korea",
+      "summary": "South Korea will allow visa-free entry for Filipino tourists traveling in groups starting September next year.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate urged to strengthen PWD accessibility laws",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575635/senate-urged-strengthen-pwd-accessibility-laws",
+      "summary": "A disabled person who once wheeled himself to work for three hours through Metro Manila traffic is urging the Senate to strengthen laws protecting persons with disabilities, as the country commemorated the International Day of Persons with ",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DA: Food prices stable ahead of Christmas rush",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575637/da-food-prices-stable-ahead-christmas-rush",
+      "summary": "Food prices remain generally stable ahead of the Christmas rush, with pork selling significantly cheaper than a year ago and supplies of major holiday staples holding up, the Department of Agriculture said following a joint market inspectio",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DepEd tightens rules on handling disciplinary cases, complaints",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575641/deped-tightens-rules-handling-disciplinary-cases-complaints",
+      "summary": "Education Secretary Sonny Angara has issued new rules to make disciplinary proceedings against teachers more balanced and efficient, setting strict timelines for investigations, strengthening safeguards for sexual harassment complainants an",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lacson’s amendments adopted in 2027 budget",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575654/lacsons-amendments-adopted-2027-budget",
+      "summary": "The Senate finance committee has adopted most of Sen. Panfilo Lacson’s proposed cuts in discretionary funds in the proposed 2027 national budget to augment funding for universal health care and education.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "No water crisis in Metro Manila next year– MWSS",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575655/no-water-crisis-metro-manila-next-year-mwss",
+      "summary": "Amid the looming “very strong” El Niño persisting until next year, Metropolitan Waterworks and Sewerage System chief regulator Patrick Ty said he is confident there will be no water crisis in Metro Manila in 2027.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Impeach court asks SC to junk VP petition on votes",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575656/impeach-court-asks-sc-junk-vp-petition-votes",
+      "summary": "Government lawyers have asked the Supreme Court to reject the petition of Vice President Sara Duterte for the junking of an earlier ruling by the Senate impeachment court on the number of votes required for her conviction.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "VP lawyers: We always prepare for worst scenario",
+      "link": "https://www.philstar.com/headlines/2026/12/09/2575657/vp-lawyers-we-always-prepare-worst-scenario",
+      "summary": "The camp of Vice President Sara Duterte is bracing for the “worst scenario” as the Senate impeachment court is set to issue a verdict on Dec. 17.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-09T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "WALANG PASOK: Mga suspendidong klase sa Miyerkoles, December 9, 2026",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1012054/walang-pasok-mga-suspendidong-klase-sa-miyerkoles-december-9-2026/story/",
+      "summary": "Suspendido ang face-to-face classes sa ilang lugar sa bansa sa Miyerkoles, December 9, 2026, dahil sa mga lokal na aktibidad at iba pang kadahilanan.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T23:21:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "SWS: Filipinos reporting worsened quality of life rise to 41% in September",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012053/sws-filipinos-reporting-worsened-quality-of-life-rise-to-41-in-september/story/",
+      "summary": "The percentage of adult Filipinos who said their quality of life had worsened over the past year increased in September 2026, while the percentage of those who reported an improvement declined, according to the latest Social Weather Station",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-08T23:12:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Not the Filipinos I knew: ICC witness Lerma recalls 1st crime scene coverage under Duterte admin",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012052/not-the-filipinos-i-knew-icc-witness-lerma-recalls-1st-crime-scene-coverage-under-duterte-admin/story/",
+      "summary": "Photojournalist Raffy Lerma recalled before the International Criminal Court (ICC) on Tuesday his first crime scene coverage during former President Rodrigo Duterte\"s war on drugs.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T22:58:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hold departure order issued vs Legarda, Leviste, Cusi | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-8-2026/",
+      "summary": "Today’s headlines: Loren Legarda, Rodrigo Duterte, Nico Roque",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC Prosecution's 4th witness is photojournalist Raffy Lerma",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012048/icc-prosecution-s-4th-witness-is-photojournalist-raffy-lerma/story/",
+      "summary": "Photojournalist Raffy Lerma is the fourth witness the prosecution has called to the stand in the crimes against humanity trial of former President Rodrigo Duterte at the International Criminal Court (ICC).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T21:53:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Pieta’ photojournalist Raffy Lerma testifies in Duterte’s ICC case",
+      "link": "https://www.rappler.com/philippines/photojournalist-raffy-lerma-witness-rodrigo-duterte-icc-case/",
+      "summary": "Lerma is the fourth witness, and the third Filipino to take the witness stand in Duterte's case",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T21:37:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in US Senate",
+      "link": "https://www.rappler.com/world/us-canada/alexandria-ocasio-cortez-senate-run-2028/",
+      "summary": "(1st UPDATE) Alexandria Ocasio-Cortez says she will formally launch a campaign in the new year",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T21:34:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte's lawyer quizzes ICC witness over drug war report's reliability, alleges 'duplicates' in data",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012047/rodrigo-duterte-s-lawyer-quizzes-icc-witness-over-drug-war-report-s-reliability-alleges-duplicates-in/story/",
+      "summary": "Former President Rodrigo Duterte\"s defense lawyer questioned expert witness, University of the Philippines (UP) professor Sol Iglesias, over the reliability of the datasets she used in her report on the pattern of violence during Duterte\"s ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T21:13:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: ICC judge clip linking Ressa to Bonoan, Espinosa killing is AI-generated",
+      "link": "https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-clip-maria-ressa-manuel-bonoan-kerwin-espinosa-killing/",
+      "summary": "The ICC Public Information clarified that the viral online video is a deepfake and does not depict an actual exchange in Duterte’s trial",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T19:31:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "House denies P1-trillion insertions in proposed 2027 budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012029/suansing-house-ready-to-defend-p1-trillion-insertions-in-proposed-2027-budget/story/",
+      "summary": "House appropriations panel chairperson Mikaela Suansing on Tuesday denied allegations that lawmakers introduced P1 trillion worth of insertions to the proposed P7.2-trillion national budget for 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T19:26:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "No backroom deals on impeachment voting, says prosecution",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012025/no-backroom-deals-on-impeachment-voting-says-prosecution/story/",
+      "summary": "Members of the House prosecution team on Tuesday denied that there were backroom negotiations over the voting in the impeachment trial of Vice President Sara Duterte at the Senate.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T18:12:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "Canada, Australia, Korea, NZ raise concern over China actions off Ilocos Norte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012027/canada-australia-korea-nz-raise-concern-over-china-actions-off-ilocos-norte/story/",
+      "summary": "More nations have expressed concern over China's recent actions against the Philippine Coast Guard (PCG) in the waters of Ilocos Norte, aggressive moves which include the firing of water cannons and dangerous maneuvers.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T18:09:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Budget watchdog flags P264.7B in Senate budget, down from P1T in House version",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012026/budget-watchdog-flags-p264-7b-in-senate-budget-down-from-p1t-in-house-version/story/",
+      "summary": "The People's Budget Coalition (PBC) has flagged P264.7 billion worth of provisions in the Senate version of the proposed P7.2-trillion national budget for 2027, down from the P1 trillion it identified in the House-approved version.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T18:04:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Kasalikasan] Preparing for the worst, hoping for the best",
+      "link": "https://www.rappler.com/voices/newsletters/kasalikasan-super-el-nino-preparations-coping-effects-2026-2027/",
+      "summary": "'This El Niño — the strongest since modern records began in 1950 — is expected to persist through March 2027, nearing its peak this December and January'",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Google Chrome races towards next-gen security amid Anthropic’s findings",
+      "link": "https://www.rappler.com/technology/google-chrome-post-quantum-computing-security-standards/",
+      "summary": "Google accelerates the shift to post-quantum security standards for Chrome, urging website owners to adopt newer encryption methods by March 2027",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T17:58:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "PAL faces P2-M fine over 6-hour delay in deplaning",
+      "link": "https://www.rappler.com/business/philippine-airlines-fine-deplane-delay/",
+      "summary": "(1st UPDATE) Based on CAB's findings, plane passengers were confined for six hours and two minutes, more than the three-hour limit",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-08T17:29:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Romualdez won't present counter evidence in bail petition",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012022/romualdez-won-t-present-counter-evidence-in-bail-petition/story/",
+      "summary": "Leyte Representative and former House speaker Martin Romualdez will not present counter evidence to what the prosecution presented during the hearings on his petition for bail.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T17:13:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace: Marcos wants Cebu flood control probe free of cover-up",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012021/palace-marcos-wants-cebu-flood-control-probe-free-of-cover-up/story/",
+      "summary": "President Ferdinand \"Bongbong\" Marcos Jr. wants to ensure that there would be no cover-up in the investigation into anomalous flood control projects in Cebu, with 343 projects in the province already undergoing probe, Malacañang said Tuesda",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T17:00:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate, thru OSG, seeks dismissal of VP Sara's petition on conviction vote requirement",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012016/osg-seeks-dismissal-of-sara-duterte-s-petition-on-conviction-vote-requirement/story/",
+      "summary": "The Office of the Solicitor General, representing the Senate impeachment court, has asked the Supreme Court for the dismissal of Vice President Sara Duterte's petition questioning the lowering of the number of votes needed to convict an imp",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-08T16:18:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "Easterlies to bring rains to parts of PH Wednesday",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2VRVGdCU2t2MTExOFVzRE4wV2xUN2RUMUVKZWVTRDJrWHFwMXp2OFpTcmU0OXJjNzNIQ19aUjVMYnBIdGR5R0ZGeThQNWN4U0szLWlaZzR1X0NGOTJiYTRVUXF3UWtUekpINVFPT1BPVGdBMnBoN2lSUXdfeEpvMl9GSkZGNXUt?oc=5",
+      "summary": "Easterlies to bring rains to parts of PH Wednesday Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-08T23:31:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "The Philippine film market can’t just be ‘Batanes to Jolo’",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWN6VGJ4b0V3V0NzZUVVNjkxaU1YeGxZMEg5ajU0cHJrZmZZTGxkaVpmWDJIa1VWcjNHQXdZVENYeFVDNUVIYnFyZFNTZlBvQXRGV01Pbm1hRGtjVTZOejU2R2VJWEVLeWIzNjNSN1BFSWFfN3hmMU1ibVdyZWdTVlNYaU1OMU1tQ0ZrR0l5SExZTjRFMzNlTVh30gGfAUFVX3lxTE0yTUV3eWNyLVZrZHlRSHAwT282TVNndF9SRWduOGtqVjdsRkFpSHNEM29xZE0wWE5oalBSZ0p1NHcybHA3U0RraVBmaEpWcTJyaWZXNFFBZFNJTUVZNzlCclZ4ZUFwdGdLWnkzZFN1VjdtTllPbHFTSmdLOEJNNExxUjR5MFg2dDhsZkR5MTRrbTByRFNXeHhOcFNNSm1Pcw?oc=5",
+      "summary": "The Philippine film market can’t just be ‘Batanes to Jolo’ Lifestyle.INQ",
+      "source": "Lifestyle.INQ",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-08T22:30:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippines to Repatriate Crew That Refuses to Sail Through Danger Zone",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFFBVGg5S2dkbl9DOGgxVG9lNTZsS2RuYWdlT2NQN1ZaOXZrOC1ndk5DaVFiOVJhcmVrMmdsXzJkSy1pT1lacTRsS2pQdlIzYjhFZHZDZHQ3MlBkRTVaOU8zd1dfNDdQVUlsYnpWZjFtWUtxT2FFVV9VREU4b0NJMTBqcFJ4ZmRHVURFNy1GaGRETUhaVGpCMWlVeXJ1c1cyZ3lPWVQ5Y19qM0Z6MVJn?oc=5",
+      "summary": "Philippines to Repatriate Crew That Refuses to Sail Through Danger Zone The Maritime Executive",
+      "source": "The Maritime Executive",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-08T21:29:31+00:00",
+      "cite": false
+    },
+    {
+      "title": "Explainer: Is South Korea really going visa-free for Filipinos in 2027?",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVTI0bVQxck5MSjJSajBUVXJQbU9tdnd3X1hOWjQwRVRaTUkzaWhyelVwbDkwZVFIeURQR2pNRmZSNFVOd1ZfaC1rbWRGU1o1VENyY0E4dk51cHdrZWs2dGJyNUZROHQxNjl4YVpQemJPOUlma2o3aC1rOEFieTZ1bUVCMDk2OW8zZVhnY2E0b0RXWm9zZ2pfS0laWW93S255QVc0UTJjcmVYZFlpUjFZ?oc=5",
+      "summary": "Explainer: Is South Korea really going visa-free for Filipinos in 2027? Philippine Canadian Inquirer",
+      "source": "Philippine Canadian Inquirer",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-08T19:11:15+00:00",
+      "cite": false
+    },
+    {
+      "title": "How debt pressures built up at Vista Land, the Philippines’ largest homebuilder",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNblFXN0NiUVhHbllpcGR1WWx5akNadlBMb2dJeFJRUjhUWmRnUHg2T2k1bkgtZFRiemJDOEVWQkg5enJYaDE3UGw0TWlBRnVienNneDY0dzRNV3BNNUJTUFVDRUVEbExsWnBUbzhTay1pZnhQNVpYOXNDTmlBdzdmbW5NLXpCa2JzaHZUSlNxNUdQbl9PNWJ2NGx3clA4akdk?oc=5",
+      "summary": "How debt pressures built up at Vista Land, the Philippines’ largest homebuilder InsiderPH",
+      "source": "InsiderPH",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-08T18:33:55+00:00",
+      "cite": false
+    }
+  ]
+}

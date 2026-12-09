@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-09",
+  "header_date_line": "WEDNESDAY, DECEMBER 9, 2026 | PHILIPPINES | VOL. 221",
+  "dashboard": {
+    "php_krw_rate": "20.52",
+    "weather_en": "29°C Clear",
+    "weather_kr": "29°C 맑음",
+    "date": "2026.12.09",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 26°",
+    "weather_range_kr": "최고 34° / 최저 26°",
+    "weather_pop": 30,
+    "date_iso": "2026-12-09",
+    "updated_at_pht": "2026-12-09 08:19 PHT"
+  },
+  "cover_story": {
+    "headline_en": "ICC witness recalls Duterte’s early promise of peace",
+    "headline_kr": "ICC 증인, 두테르테의 취임 초기 ‘평화 약속’ 증언",
+    "subtitle_en": "A witness told the court that Rodrigo Duterte’s promise of peace was compelling at the start of his presidency. The testimony is one part of a trial in which evidence and its reliability are being examined.",
+    "subtitle_kr": "한 증인은 로드리고 두테르테의 취임 초 ‘평화 약속’이 설득력 있게 다가왔다고 법정에서 증언했습니다. 이번 증언은 증거와 그 신뢰성을 따지는 재판의 한 부분입니다.",
+    "body_en": [
+      "A witness in the International Criminal Court case said Rodrigo Duterte’s “promise of peace” was compelling at the start of his presidency, GMA News reported. The headline gives the witness’s account of how the promise was received; it does not, by itself, establish what happened later.",
+      "The testimony comes as the court hears prosecution witnesses. GMA reported that a third prosecution witness had concluded testimony and a fourth had taken the stand. Another report said Duterte’s lawyer questioned a witness about the reliability of a drug-war report and alleged that its data contained duplicates. Those are competing parts of the record, not a verdict.",
+      "For readers, including Korean residents following developments in the Philippines, the distinction between testimony, challenge and finding matters. A witness’s account is evidence to be considered, while questions about reliability are part of testing it. Careful accountability depends on examining both what is said and how it is supported."
+    ],
+    "body_kr": [
+      "GMA News에 따르면 국제형사재판소 사건의 한 증인은 로드리고 두테르테의 취임 초 ‘평화 약속’이 설득력 있게 다가왔다고 말했습니다. 이 보도는 당시 약속이 어떻게 받아들여졌는지에 관한 증인의 진술을 전합니다. 이것만으로 이후에 무슨 일이 있었는지 확정할 수는 없습니다.",
+      "이번 증언은 법원이 검찰 측 증인들의 이야기를 듣는 가운데 나왔습니다. GMA는 검찰 측 세 번째 증인이 증언을 마치고 네 번째 증인이 증언대에 섰다고 보도했습니다. 별도의 보도에 따르면 두테르테 변호인은 마약 전쟁 관련 보고서의 신뢰성을 문제 삼으며 자료에 중복이 있다고 주장했습니다. 이는 기록을 구성하는 서로 다른 내용이지, 판결을 뜻하지는 않습니다.",
+      "필리핀 상황을 지켜보는 한국 교민에게도 증언, 반박, 판단을 구분하는 일은 중요합니다. 증인의 진술은 검토할 증거이며, 그 신뢰성에 관한 질문은 증거를 살피는 과정의 일부입니다. 책임성을 갖춘 판단을 위해서는 무엇이 진술됐는지뿐 아니라 어떤 근거로 뒷받침되는지도 살펴야 합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012060/icc-witness-says-duterte-s-promise-of-peace-was-compelling-at-start-of-presidency/story/",
+    "image_seed": "cover-2026-12-09",
+    "image_query": "courtroom witness testimony",
+    "image_caption": "Photo: Illustrative courtroom scene; AI-generated image, December 9, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "White Plains westbound lane may close during December 9 rally",
+    "headline_kr": "12월 9일 집회로 화이트플레인스 서쪽 방향 차로 통제 가능성",
+    "lead_en": "QCPD says the westbound lane in White Plains may be closed amid a rally on December 9. Motorists and residents in the area should check current traffic updates and allow for possible disruption.",
+    "lead_kr": "QCPD는 12월 9일 집회와 관련해 화이트플레인스 서쪽 방향 차로가 폐쇄될 수 있다고 밝혔습니다. 인근 운전자와 주민은 최신 교통 안내를 확인하고 이동에 차질이 생길 가능성에 대비하는 것이 좋습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012068/qcpd-white-plains-westbound-lane-may-be-closed-amid-december-9-rally/story/",
+    "image_seed": "feat-2026-12-09",
+    "image_query": "Metro Manila road traffic rally",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Food prices stable ahead of Christmas rush, DA says",
+      "headline_kr": "크리스마스 성수기 앞두고 식품 가격 안정세, 농업부 밝혀",
+      "summary_en": "The Department of Agriculture says food prices are stable ahead of the Christmas rush. The headline offers a broad update, not item-by-item prices.",
+      "summary_kr": "농업부는 크리스마스 성수기를 앞두고 식품 가격이 안정세라고 밝혔습니다. 다만 헤드라인에는 품목별 가격 정보가 담겨 있지 않습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/09/2575637/da-food-prices-stable-ahead-christmas-rush",
+      "image_seed": "news1-2026-12-09",
+      "image_query": "holiday market food stalls",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "A look at the origins of Parañaque, Pasay and Taguig",
+      "headline_kr": "파라냐케·파사이·타기그라는 지명의 유래는",
+      "summary_en": "GMA’s explainer explores where the names of three Metro Manila cities came from. It offers local context for residents navigating the region.",
+      "summary_kr": "GMA의 해설 기사는 메트로 마닐라 세 도시 이름의 유래를 살펴봅니다. 이 지역에 사는 주민이 주변 지명을 이해하는 데 도움이 되는 내용입니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/balitambayan/talakayan/1012057/pangalan-ng-para-aque-pasay-at-taguig-saan-nga-ba-nanggaling/story/",
+      "image_seed": "news2-2026-12-09",
+      "image_query": "Metro Manila city street",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippine group tourists get visa-free entry to South Korea",
+      "headline_kr": "필리핀 단체 관광객, 한국 무비자 입국 가능",
+      "summary_en": "Philstar reports visa-free entry to South Korea for Philippine group tourists. The headline does not specify the conditions, so travelers should check official guidance before making plans.",
+      "summary_kr": "필리핀 단체 관광객의 한국 무비자 입국 소식을 Philstar가 보도했습니다. 헤드라인에는 적용 조건이 나오지 않으므로, 여행 계획을 세우기 전 공식 안내를 확인해야 합니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/09/2575633/philippines-group-tourists-get-visa-free-entry-south-korea",
+      "image_seed": "news3-2026-12-09",
+      "image_query": "Philippine Korean travelers airport",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "QCPD warns of possible White Plains lane closure",
+      "headline_kr": "QCPD, 화이트플레인스 차로 폐쇄 가능성 안내",
+      "summary_en": "A westbound lane may close amid a December 9 rally, according to QCPD. Residents and commuters should look for updated local traffic information.",
+      "summary_kr": "QCPD에 따르면 12월 9일 집회로 서쪽 방향 차로가 폐쇄될 수 있습니다. 주민과 통근자는 최신 지역 교통 정보를 확인하는 것이 좋습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012068/qcpd-white-plains-westbound-lane-may-be-closed-amid-december-9-rally/story/",
+      "image_seed": "news4-2026-12-09",
+      "image_query": "road lane closure traffic",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "testimony",
+    "pronunciation": "/ˈtes.tɪ.moʊ.ni/",
+    "type": "noun",
+    "definition_en": "A formal statement given by a witness, especially in court.",
+    "definition_kr": "특히 법정에서 증인이 공식적으로 하는 진술.",
+    "example_en": "The witness gave testimony about the promise of peace.",
+    "example_kr": "증인은 평화 약속에 관해 진술했다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A group needs a shared way to hear what a witness says. In court, testimony gives that statement a formal place in the record.",
+      "rule_kr": "01단계 — 공동체는 증인의 말을 함께 살펴볼 방법이 필요합니다. 법정에서 증언은 그 진술을 공식 기록에 담습니다.",
+      "reality_en": "Step 02 — The rule supports fairness: people can listen to an account and examine it. In real life, this means a statement can be considered rather than simply repeated as fact.",
+      "reality_kr": "02단계 — 이 규칙은 공정한 판단을 돕습니다. 사람들은 진술을 듣고 살펴볼 수 있습니다. 현실에서는 말을 그대로 사실로 받아들이는 대신 검토할 수 있다는 뜻입니다.",
+      "sandcastle_en": "Step 03 — The rule cracks if listeners treat one statement as a final answer without checking its support. Then testimony may sound official but cannot carry trust by itself.",
+      "sandcastle_kr": "03단계 — 진술을 뒷받침하는 근거를 살피지 않고 하나의 말만 최종 답으로 여기면 규칙이 무너집니다. 그러면 증언은 공식적으로 들릴 뿐, 그 자체로 신뢰를 보장하지 못합니다.",
+      "new_axis_en": "Step 04 — Today’s ICC story points to a stronger standard: hear testimony, test its reliability, and keep a witness’s account distinct from a court’s finding.",
+      "new_axis_kr": "04단계 — 오늘 ICC 기사에서 필요한 기준은 더 분명합니다. 증언을 듣고 신뢰성을 살피며, 증인의 진술과 법원의 판단을 구분해야 합니다.",
+      "kid_prompt_en": "Write one sentence about what a listener should check before trusting testimony in today’s story; what would you check?",
+      "kid_prompt_kr": "오늘 기사 속 증언을 믿기 전에 무엇을 살펴야 하는지 한 문장으로 써 보세요. 여러분은 무엇을 확인하겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree that a court should examine both a witness’s testimony and questions about its reliability before reaching a conclusion? Give reasons and an example from today’s cover story.",
+    "det_question_kr": "법원은 결론을 내리기 전에 증인의 진술과 그 신뢰성에 관한 의문을 모두 살펴야 한다는 데 동의하나요? 이유를 들고 오늘 커버 기사에서 예를 들어 보세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use the witness’s account or the reported challenge to reliability as evidence. 4. Explain why your point matters.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 증인의 진술이나 보도된 신뢰성 문제를 근거로 듭니다. 4. 그 주장이 왜 중요한지 설명합니다.",
+    "det_link_en": "Use the cover story’s account of the witness’s view of the promise of peace and the reported questioning of a drug-war report’s reliability.",
+    "det_link_kr": "커버 기사의 ‘평화 약속’에 관한 증언과 마약 전쟁 보고서의 신뢰성을 문제 삼았다는 보도를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we distinguish a witness’s testimony from knowledge that has been adequately tested?",
+    "tok_question_kr": "증인의 진술과 충분한 검증을 거친 지식을 어떻게 구분할 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A witness’s testimony can contribute to knowledge when its meaning and reliability are examined rather than assumed.",
+    "claim_kr": "증언의 의미와 신뢰성을 당연한 것으로 여기지 않고 살펴볼 때, 증언은 지식 형성에 기여할 수 있다.",
+    "counterclaim_en": "Some experiences may be difficult to verify fully, so demanding the same kind of supporting evidence for every account could leave important knowledge unheard.",
+    "counterclaim_kr": "어떤 경험은 완전히 검증하기 어려울 수 있으므로, 모든 진술에 똑같은 종류의 근거를 요구하면 중요한 지식이 외면받을 수도 있다.",
+    "teded_keyword": "eyewitness testimony",
+    "teded_why_en": "Look for a lesson explaining how memory, perception and questioning affect the reliability of eyewitness accounts.",
+    "teded_why_kr": "기억과 지각, 질문 방식이 목격자의 진술을 얼마나 신뢰할 수 있는지에 어떤 영향을 주는지 설명하는 수업을 찾아보세요.",
+    "think_task_en": "Separate the cover story into what the witness said, what the lawyer reportedly questioned, and what remains for the court to assess.",
+    "think_task_kr": "커버 기사에서 증인이 말한 내용, 변호인이 문제 삼았다고 보도된 내용, 법원이 판단해야 할 부분을 구분해 보세요.",
+    "dig_deeper_en": "Find a primary source for the ICC proceedings, such as an official court document or hearing record, and compare its wording with the news report.",
+    "dig_deeper_kr": "ICC의 공식 법원 문서나 심리 기록 등 1차 자료를 찾아 뉴스 보도와 표현을 비교해 보세요.",
+    "essay_task_en": "Write about 150 words on when testimony can count as knowledge. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Refer to the cover story and consider a counterclaim.",
+    "essay_task_kr": "증언이 언제 지식으로 인정될 수 있는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 커버 기사를 언급하고 반대 주장도 검토하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "An ICC court is hearing testimony in the Duterte case, and a witness has described the early promise of peace as compelling. The prosecution needs witnesses’ accounts to be heard, while the defense has questioned the reliability of a drug-war report and alleged data duplicates. The court must consider the competing material without treating a witness’s statement as a verdict. These needs cannot all be met by simply accepting every statement or dismissing every challenge.",
+      "scenario_kr": "ICC 법원은 두테르테 사건에서 증언을 듣고 있으며, 한 증인은 취임 초기의 평화 약속이 설득력 있었다고 말했습니다. 검찰은 증인들의 진술이 충분히 다뤄지기를 바라며, 변호인은 마약 전쟁 관련 보고서의 신뢰성을 문제 삼고 자료에 중복이 있다고 주장했습니다. 법원은 증인의 말을 판결처럼 취급하지 않으면서 서로 다른 자료를 검토해야 합니다. 모든 진술을 그대로 받아들이거나 모든 이의를 배척하는 것만으로는 이 요구를 함께 충족할 수 없습니다.",
+      "constraints": [
+        {
+          "en": "The prosecution’s need to present witness accounts conflicts with the defense’s need to challenge their reliability.",
+          "kr": "검찰이 증인 진술을 제시하려는 필요는 변호인이 그 신뢰성에 이의를 제기하려는 필요와 충돌합니다."
+        },
+        {
+          "en": "The court has to assess testimony and reliability challenges within the time and capacity available to the proceedings; the headlines do not specify those limits.",
+          "kr": "법원은 심리에 주어진 시간과 역량 안에서 증언과 신뢰성 문제를 검토해야 하지만, 헤드라인에는 그 한계가 구체적으로 나오지 않습니다."
+        },
+        {
+          "en": "If the court protects the opportunity to challenge evidence by narrowing what it considers, witnesses’ accounts may receive less attention; if it gives every account full attention, careful testing takes more of the court’s capacity.",
+          "kr": "증거에 이의를 제기할 기회를 보장하려고 검토 범위를 줄이면 증인 진술이 덜 다뤄질 수 있고, 모든 진술을 충분히 살피면 꼼꼼한 검증에 더 많은 법원의 역량이 쓰입니다."
+        }
+      ],
+      "question_en": "Design a process for the court to hear testimony and test reliability under limited capacity. Weigh what each approach protects and costs, then explain what you would sacrifice first and what you would safeguard above all.",
+      "question_kr": "제한된 역량 안에서 법원이 증언을 듣고 신뢰성을 검증할 절차를 설계하세요. 각 방안이 무엇을 지키고 무엇을 희생시키는지 비교한 뒤, 무엇을 먼저 포기하고 무엇을 가장 우선해 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "testimony",
+          "meaning_en": "A formal statement given by a witness.",
+          "meaning_kr": "증인이 하는 공식 진술.",
+          "role_in_dilemma_en": "Testimony names the witness accounts the prosecution wants the court to hear and assess.",
+          "role_in_dilemma_kr": "testimony는 검찰이 법원에 듣고 판단해 달라고 하는 증인의 진술을 가리킵니다."
+        },
+        {
+          "word": "reliability",
+          "meaning_en": "The quality of being trustworthy or dependable.",
+          "meaning_kr": "믿을 수 있거나 신뢰할 만한 정도.",
+          "role_in_dilemma_en": "Reliability names the issue the defense raises about the drug-war report and its alleged duplicate data.",
+          "role_in_dilemma_kr": "reliability는 변호인이 마약 전쟁 보고서와 자료 중복 주장에 관해 제기한 쟁점을 나타냅니다."
+        },
+        {
+          "word": "capacity",
+          "meaning_en": "The ability or amount that can be handled.",
+          "meaning_kr": "감당하거나 처리할 수 있는 능력 또는 양.",
+          "role_in_dilemma_en": "Capacity makes visible the court’s limited ability to give time and attention to both testimony and challenges.",
+          "role_in_dilemma_kr": "capacity는 법원이 증언과 이의 제기에 시간과 주의를 얼마나 배분할 수 있는지 보여 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Testimony names what the prosecution wants heard; reliability names what the defense wants tested; capacity names the court’s limit. Together, these words show the conflict between hearing accounts and examining them carefully.",
+          "body_kr": "testimony는 검찰이 들려주려는 진술을, reliability는 변호인이 검증하려는 신뢰성 문제를, capacity는 법원의 한계를 가리킵니다. 이 세 단어는 진술을 듣는 일과 꼼꼼히 검토하는 일의 충돌을 보여 줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The prosecution wants witness accounts heard, the defense wants reliability challenged, and the court must assess both. The headlines do not settle how the court should weigh the testimony or resolve the reported allegation of duplicate data.",
+          "body_kr": "검찰은 증인 진술이 다뤄지기를 원하고, 변호인은 신뢰성에 이의를 제기하려 하며, 법원은 양쪽을 판단해야 합니다. 헤드라인만으로는 법원이 증언에 어떤 비중을 둘지, 자료 중복 주장을 어떻게 판단할지 알 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the court gives testimony more hearing time, THEN it protects the opportunity to be heard but uses capacity that could go to reliability checks. IF it prioritizes reliability challenges, THEN it supports scrutiny but risks giving testimony less attention.",
+          "body_kr": "IF 법원이 testimony를 들을 시간을 더 배정하면 THEN 진술할 기회를 지키지만 reliability 검토에 쓸 capacity가 줄어듭니다. IF 법원이 reliability 이의 제기를 우선하면 THEN 검증을 강화하지만 testimony에 주의를 덜 기울일 위험이 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of equal scrutiny, not automatic acceptance or dismissal: give each testimony a fair hearing and make reliability challenges answerable with reasons. Protect transparency about what the court can and cannot establish.",
+          "body_kr": "무조건 받아들이거나 배척하는 대신 동등한 검토라는 기준을 세우세요. 각 testimony에 공정한 심리 기회를 주고 reliability 문제에는 근거를 들어 답하며, 법원이 확인할 수 있는 것과 없는 것을 투명하게 밝혀야 합니다."
+        }
+      ]
+    }
+  }
+}
