@@ -1,0 +1,932 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Does a Photojournalist Do?",
+        "title_kr": "사진기자는 어떤 일을 할까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>photojournalist</span> uses photographs to report on events. In this article, a photojournalist described images of deaths connected to the drug war during an International Criminal Court case. The images may help explain what happened, but they must be examined carefully. A photograph is evidence to consider, not the whole story by itself.",
+        "text_kr": "<span class=kw>사진기자</span>는 사진으로 사건을 보도하는 사람입니다. 이 기사에서는 마약과의 전쟁 중 발생한 사망 사건의 사진을 찍은 사진기자가 국제형사재판소 사건에서 증언했습니다. 사진은 당시 상황을 이해하는 데 도움이 될 수 있지만, 신중하게 살펴봐야 합니다. 사진 한 장만으로 사건의 모든 사실을 알 수 있는 것은 아닙니다.",
+        "bilingual_en": "A photograph can show part of an event, but we need context to understand it.",
+        "bilingual_kr": "사진은 사건의 일부를 보여 주며, 이를 이해하려면 맥락도 살펴봐야 합니다.",
+        "speaking_en": "Say one thing a photograph can show and one thing it cannot prove by itself.",
+        "speaking_kr": "사진으로 알 수 있는 점 한 가지와 사진만으로 증명할 수 없는 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences explaining why a photograph may be useful evidence but not the whole story.",
+        "writing_kr": "사진이 유용한 증거가 될 수 있지만 사건의 전부는 아닌 이유를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "photojournalist",
+            "kr": "사진기자"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Evidence in an International Court",
+        "title_kr": "국제 법정에서 증거 살펴보기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The International Criminal Court, or ICC, considers cases involving serious crimes under international law. In court, testimony is a person's account given as evidence, while photographs and other records may also be examined. Judges need to consider where evidence came from, whether it is reliable, and how different pieces fit together. The article reports testimony at proceedings; it does not, by itself, establish the outcome of the case.",
+        "text_kr": "국제형사재판소(ICC)는 국제법상 중대한 범죄와 관련된 사건을 다룹니다. 법정에서 <span class=kw>증언</span>은 증거로 제시되는 사람의 설명이며, 사진이나 기록도 함께 검토할 수 있습니다. 재판부는 증거가 어디에서 왔는지, 믿을 만한지, 다른 자료와 어떻게 연결되는지 살펴봐야 합니다. 이 기사는 재판 절차에서 나온 증언을 전하지만, 그 자체로 사건의 결론을 확정하지는 않습니다.",
+        "bilingual_en": "A court tests evidence by checking its reliability and comparing it with other information.",
+        "bilingual_kr": "법원은 증거의 신뢰성을 살피고 다른 정보와 대조해 판단합니다.",
+        "speaking_en": "Explain why a judge might compare a witness's account with photographs or records.",
+        "speaking_kr": "판사가 증인의 설명을 사진이나 기록과 대조할 수 있는 이유를 말해 봅시다.",
+        "writing_en": "Write one question a court should ask when checking the reliability of a photograph.",
+        "writing_kr": "사진의 신뢰성을 확인하기 위해 법원이 물어야 할 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "testimony",
+            "kr": "증언"
+          },
+          {
+            "en": "reliability",
+            "kr": "신뢰성"
+          }
+        ],
+        "quiz": {
+          "q_en": "Why might a court compare a photograph with other evidence?",
+          "q_kr": "법원은 왜 사진을 다른 증거와 대조할 수 있을까요?",
+          "opts": [
+            {
+              "en": "To check how well different sources support the account",
+              "kr": "여러 자료가 설명을 얼마나 뒷받침하는지 확인하기 위해",
+              "correct": true
+            },
+            {
+              "en": "Because photographs always tell the complete story",
+              "kr": "사진은 언제나 사건의 전부를 말해 주기 때문에",
+              "correct": false
+            },
+            {
+              "en": "To avoid hearing any witnesses",
+              "kr": "증인의 말을 전혀 듣지 않기 위해",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Thinking About Evidence in the Korean Community in the Philippines",
+        "title_kr": "필리핀 한인 사회에서 증거를 생각하기",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Koreans living in the Philippines, this case is a chance to think about how images and testimony shape public understanding of serious events. When a photo or claim circulates online, readers can ask who recorded it, when and where it was made, and whether trustworthy sources provide context. These habits are useful for following news about the Philippines and other countries. They also help protect the dignity of people shown in distressing images.",
+        "text_kr": "필리핀에 사는 한인들에게 이 사건은 사진과 증언이 중대한 사건에 대한 여론을 어떻게 형성하는지 생각해 볼 기회입니다. 온라인에서 사진이나 주장을 접하면 누가 언제 어디서 기록했는지, 믿을 만한 자료가 맥락을 제공하는지 확인할 수 있습니다. 이런 습관은 필리핀과 다른 나라의 뉴스를 살펴볼 때도 도움이 됩니다. 또한 고통스러운 장면에 등장하는 사람들의 존엄성을 존중하는 태도도 중요합니다.",
+        "bilingual_en": "Check a report's source and context before sharing a powerful image.",
+        "bilingual_kr": "강렬한 사진을 공유하기 전에 보도 출처와 맥락을 확인합시다.",
+        "speaking_en": "Describe two checks a Korean resident in the Philippines could make before sharing a news image.",
+        "speaking_kr": "필리핀에 사는 한인이 뉴스 사진을 공유하기 전에 할 수 있는 확인 두 가지를 말해 봅시다.",
+        "writing_en": "Write a short checklist for sharing a sensitive news photograph responsibly.",
+        "writing_kr": "민감한 뉴스 사진을 책임 있게 공유하기 위한 짧은 점검표를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "source",
+            "kr": "출처"
+          },
+          {
+            "en": "dignity",
+            "kr": "존엄성"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Can Images Deliver Justice?",
+        "title_kr": "사진은 정의를 실현할 수 있을까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Images can preserve details that witnesses or officials might otherwise overlook, and they can make distant events visible to the public. Yet images can be incomplete, difficult to interpret, or shared without the people shown agreeing to it. A fair process must weigh visual records alongside testimony and other evidence, while respecting privacy and dignity. The challenge is to use images to investigate harm without treating them as automatic proof of every claim.",
+        "text_kr": "사진은 증인이나 관계자가 놓칠 수 있는 장면을 기록하고, 멀리 있는 사건을 대중에게 알릴 수 있습니다. 그러나 사진은 일부만 보여 줄 수 있고 해석이 어려울 수 있으며, 등장한 사람의 동의 없이 퍼질 수도 있습니다. 공정한 절차는 사생활과 존엄성을 존중하면서 사진을 증언과 다른 증거에 비추어 판단해야 합니다. 핵심은 사진을 모든 주장의 자동적인 증명으로 여기지 않으면서 피해를 조사하는 데 활용하는 것입니다.",
+        "bilingual_en": "Images can support justice, but only careful examination can show what they actually establish.",
+        "bilingual_kr": "사진은 정의를 뒷받침할 수 있지만, 무엇을 증명하는지는 신중히 살펴야 합니다.",
+        "speaking_en": "State whether courts should use disturbing images as evidence, and give one reason for your position.",
+        "speaking_kr": "법원이 충격적인 사진을 증거로 사용해야 하는지 입장을 정하고, 이유 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about balancing the value of images with privacy and dignity.",
+        "writing_kr": "사진의 증거 가치와 사생활·존엄성 보호 사이의 균형에 관한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should a court give more weight to photographs than to a witness's memory when the two appear to conflict?",
+        "debate_kr": "사진과 증인의 기억이 서로 달라 보일 때 법원은 사진에 더 큰 비중을 두어야 할까요?",
+        "vocab": [
+          {
+            "en": "interpret",
+            "kr": "해석하다"
+          },
+          {
+            "en": "privacy",
+            "kr": "사생활"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What details can a photograph show clearly?",
+      "How can a court check whether evidence is reliable?",
+      "When should a disturbing image be shared with the public?"
+    ],
+    "suggestions_kr": [
+      "사진은 어떤 세부 정보를 분명히 보여 줄 수 있을까요?",
+      "법원은 증거의 신뢰성을 어떻게 확인할 수 있을까요?",
+      "충격적인 사진을 대중과 공유해야 하는 때는 언제일까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether a photograph of a death provides reliable knowledge about what happened?",
+      "question_kr": "사망 장면을 담은 사진이 무슨 일이 있었는지에 관한 믿을 만한 지식을 제공하는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "History; Ethics",
+      "aok_kr": "역사; 윤리",
+      "wok_en": "Sense perception; Reason",
+      "wok_kr": "감각 지각; 이성",
+      "task_en": "Test the claim that a photograph proves how a death occurred against a counter-example: an image that shows the scene but not what happened before it.",
+      "task_kr": "사진이 사망 경위를 증명한다는 주장을, 현장은 보여 주지만 그 전에 무슨 일이 있었는지는 보여 주지 않는 사진이라는 반례와 비교해 검토해 봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is Public Transit Security?",
+        "title_kr": "대중교통 보안이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Public transit</span> includes shared services such as buses and subway trains. Cities may provide security services to help people feel safer and respond to safety concerns. This article says New York is adding subway security after teenagers were charged in the killing of a Chinese immigrant chef. The headline does not say what measures are being added.",
+        "text_kr": "<span class=kw>대중교통</span>에는 버스나 지하철처럼 여러 사람이 함께 이용하는 교통수단이 포함됩니다. 도시는 시민의 안전을 돕고 위험에 대응하기 위해 보안 서비스를 제공할 수 있습니다. 이 기사에 따르면 중국 출신 이민자 요리사가 살해된 뒤 뉴욕이 지하철 보안을 강화하고 있습니다. 다만 제목에는 어떤 조치가 추가되는지 나오지 않습니다.",
+        "bilingual_en": "The report says security is increasing, but it does not specify the measures.",
+        "bilingual_kr": "보안이 강화된다는 내용은 있지만, 구체적인 조치는 기사에 나오지 않습니다.",
+        "speaking_en": "Name one question you would ask to learn what New York's added security involves.",
+        "speaking_kr": "뉴욕의 추가 보안 조치가 무엇인지 알아보기 위해 물어볼 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence summarizing what the article reports and one sentence noting what it leaves unknown.",
+        "writing_kr": "기사에서 보도한 내용 한 문장과 아직 알 수 없는 점 한 문장을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "public transit",
+            "kr": "대중교통"
+          },
+          {
+            "en": "security",
+            "kr": "보안"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Safety, Information, and Fairness",
+        "title_kr": "안전과 정보, 공정성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A serious crime can lead a city to review safety in public places, including transport systems. However, the article summary does not identify the new security measures, so readers should not assume they involve a particular technology or policy. It reports that teenagers were charged, which is not the same as saying a court has found them guilty. Good reporting distinguishes an accusation, a charge, and a proven finding.",
+        "text_kr": "중대한 범죄가 발생하면 도시는 대중교통을 포함한 공공장소의 안전을 다시 살펴볼 수 있습니다. 하지만 기사 요약에는 새 보안 조치가 무엇인지 나오지 않으므로 특정 기술이나 정책이 도입된다고 단정해서는 안 됩니다. 요약은 십 대들이 기소됐다고 전하지만, 이는 법원이 유죄라고 판단했다는 뜻과 다릅니다. 정확한 보도는 혐의, 기소, 유죄 판결을 구분합니다.",
+        "bilingual_en": "Being charged is not the same as being found guilty.",
+        "bilingual_kr": "기소됐다는 사실과 유죄 판결을 받았다는 사실은 다릅니다.",
+        "speaking_en": "Explain why a news report should say that a person was charged rather than call that person guilty before a verdict.",
+        "speaking_kr": "판결 전에 누군가를 유죄라고 단정하지 않고 ‘기소됐다’고 표현해야 하는 이유를 말해 봅시다.",
+        "writing_en": "Write a careful news sentence that reports the charge without assuming a verdict.",
+        "writing_kr": "판결을 미리 단정하지 않고 기소 사실을 전하는 문장을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "charge",
+            "kr": "기소하다; 혐의"
+          },
+          {
+            "en": "verdict",
+            "kr": "판결"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the article summary tell us about the added subway security?",
+          "q_kr": "기사 요약은 추가 지하철 보안 조치에 관해 무엇을 알려 주나요?",
+          "opts": [
+            {
+              "en": "It specifies the exact measures.",
+              "kr": "정확한 조치를 구체적으로 알려 줍니다.",
+              "correct": false
+            },
+            {
+              "en": "It says security is being increased but does not name the measures.",
+              "kr": "보안이 강화된다고 하지만 조치의 내용은 밝히지 않습니다.",
+              "correct": true
+            },
+            {
+              "en": "It says the charged teenagers have been found guilty.",
+              "kr": "기소된 십 대들이 유죄 판결을 받았다고 전합니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Applying the Story to Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와 연결해 보기",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines also use shared transport and public places, so questions about safety and fair treatment matter in their daily lives. They can look for clear information from official transport providers or local authorities rather than relying only on rumors after a frightening event. A person's immigrant background should not lead others to make assumptions about that person or a whole community. Safety discussions are strongest when they address evidence and protect everyone from unfair blame.",
+        "text_kr": "필리핀에 사는 한인도 대중교통과 공공장소를 이용하므로 안전과 공정한 대우에 관한 문제는 일상과 맞닿아 있습니다. 불안한 사건이 발생했을 때 소문에만 기대기보다 교통 운영 기관이나 지역 당국의 공식 정보를 확인할 수 있습니다. 누군가의 이민자 배경만으로 그 사람이나 공동체 전체를 판단해서는 안 됩니다. 근거를 살피고 누구에게도 부당한 책임을 돌리지 않을 때 안전에 관한 논의가 더 의미 있어집니다.",
+        "bilingual_en": "Community safety works best when reliable information is paired with fair treatment.",
+        "bilingual_kr": "믿을 만한 정보와 공정한 대우가 함께할 때 공동체의 안전을 더 잘 지킬 수 있습니다.",
+        "speaking_en": "Suggest two reliable ways a Korean resident in the Philippines could check a local transit safety update.",
+        "speaking_kr": "필리핀에 사는 한인이 지역 대중교통 안전 소식을 확인할 수 있는 믿을 만한 방법 두 가지를 말해 봅시다.",
+        "writing_en": "Write a brief message advising a community group how to discuss a safety incident without spreading rumors or blaming a whole group.",
+        "writing_kr": "소문을 퍼뜨리거나 특정 집단 전체를 탓하지 않으면서 안전 사건을 이야기하도록 공동체에 전하는 짧은 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official source",
+            "kr": "공식 출처"
+          },
+          {
+            "en": "fair treatment",
+            "kr": "공정한 대우"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Can More Security Make a Subway Safer?",
+        "title_kr": "보안 강화는 지하철을 더 안전하게 만들까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Adding security may help people feel safer or help staff respond to incidents, but its effects depend on what the measures are and how they are used. A policy should be judged by evidence about safety as well as its effects on privacy, access, and fair treatment. One tragic event can draw attention to a risk, but it does not by itself show which policy will work best. Cities need to explain their decisions and review whether the measures achieve their goals.",
+        "text_kr": "보안 조치는 시민의 안전감을 높이거나 직원이 사건에 대응하도록 도울 수 있지만, 실제 효과는 어떤 조치를 어떻게 시행하는지에 달려 있습니다. 정책은 안전에 관한 근거뿐 아니라 사생활, 이용 편의, 공정한 대우에 미치는 영향도 함께 따져야 합니다. 비극적인 사건 하나가 위험에 대한 관심을 높일 수는 있지만, 그것만으로 어떤 정책이 가장 효과적일지 알 수는 없습니다. 도시는 결정의 이유를 설명하고 조치가 목표를 이루는지 살펴봐야 합니다.",
+        "bilingual_en": "A safety policy should be judged by its results and by how fairly it treats people.",
+        "bilingual_kr": "안전 정책은 효과뿐 아니라 사람들을 얼마나 공정하게 대하는지도 기준으로 평가해야 합니다.",
+        "speaking_en": "State whether you support adding subway security, and give one benefit and one concern.",
+        "speaking_kr": "지하철 보안 강화에 찬성하는지 밝히고, 기대되는 점 한 가지와 우려되는 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph describing how a city should measure whether new transit security is successful.",
+        "writing_kr": "새 대중교통 보안 조치의 성공 여부를 도시가 어떻게 평가해야 할지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a city add security measures after a serious crime even when the specific measures and their likely effects have not yet been explained to the public?",
+        "debate_kr": "구체적인 조치와 예상 효과를 시민에게 아직 설명하지 않았더라도 중대 범죄 뒤에 보안 조치를 늘려야 할까요?",
+        "vocab": [
+          {
+            "en": "privacy",
+            "kr": "사생활"
+          },
+          {
+            "en": "effectiveness",
+            "kr": "효과성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the report tell us, and what does it leave unspecified?",
+      "Why is being charged different from being found guilty?",
+      "How can a city balance safety with privacy and fair treatment?"
+    ],
+    "suggestions_kr": [
+      "보도에서 알 수 있는 내용과 구체적으로 나오지 않은 내용은 무엇인가요?",
+      "기소와 유죄 판결은 왜 서로 다른가요?",
+      "도시는 안전과 사생활, 공정한 대우 사이에서 어떻게 균형을 잡을 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether added subway security makes passengers safer if the measures and their results are not specified?",
+      "question_kr": "추가 보안 조치의 내용과 결과가 구체적으로 제시되지 않았다면, 그것이 지하철 이용객을 더 안전하게 하는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences; Ethics",
+      "aok_kr": "인간과학; 윤리",
+      "wok_en": "Reason; Emotion",
+      "wok_kr": "이성; 감정",
+      "task_en": "Test the claim that more security always improves safety against a counter-example in which a measure causes unfair treatment without preventing harm.",
+      "task_kr": "보안 강화는 언제나 안전을 높인다는 주장을, 피해를 막지 못하면서 부당한 대우를 낳는 조치라는 반례와 비교해 검토해 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Does a Quality-of-Life Survey Ask?",
+        "title_kr": "삶의 질 설문은 무엇을 물을까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>survey</span> asks a group of people questions to learn about their views or experiences. This article reports that more Filipinos said their quality of life had worsened in a Social Weather Stations survey. <span class=kw>Quality of life</span> can refer to how people feel about their everyday well-being. The headline gives no figures or details about how the survey was conducted.",
+        "text_kr": "<span class=kw>설문조사</span>는 사람들에게 질문해 생각이나 경험을 알아보는 방법입니다. 이 기사에 따르면 사회기상관측소(SWS) 조사에서 삶의 질이 나빠졌다고 답한 필리핀인이 더 많았습니다. <span class=kw>삶의 질</span>은 일상에서 느끼는 전반적인 생활의 만족과 안녕을 뜻할 수 있습니다. 제목에는 수치나 조사 방법이 나와 있지 않습니다.",
+        "bilingual_en": "A survey reports what people said, but the headline alone does not show the numbers or method.",
+        "bilingual_kr": "설문은 사람들의 응답을 전하지만, 제목만으로는 수치나 조사 방법을 알 수 없습니다.",
+        "speaking_en": "Name one question you would ask before deciding what this survey result means.",
+        "speaking_kr": "이 설문 결과가 무엇을 뜻하는지 판단하기 전에 확인하고 싶은 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence stating what the headline reports and one detail it does not provide.",
+        "writing_kr": "제목이 전하는 내용 한 문장과 제목에 나오지 않는 정보 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "survey",
+            "kr": "설문조사"
+          },
+          {
+            "en": "quality of life",
+            "kr": "삶의 질"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Reading Survey Results Carefully",
+        "title_kr": "설문 결과를 신중하게 읽기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A survey can help researchers understand how people describe their own lives. To interpret a result, readers need details such as the question wording, the people surveyed, the timing, and the response options. The headline says more Filipinos reported a worsening in their quality of life, but it gives no percentages or further survey details. Without those details, readers should avoid guessing how large the change was or what caused it.",
+        "text_kr": "설문조사는 사람들이 자신의 삶을 어떻게 느끼는지 이해하는 데 도움을 줍니다. 결과를 해석하려면 질문의 표현, 조사 대상, 조사 시기, 응답 선택지 같은 정보가 필요합니다. 제목은 삶의 질이 나빠졌다고 답한 필리핀인이 더 많았다고 전하지만, 비율이나 자세한 조사 정보는 제시하지 않습니다. 이런 정보가 없으면 변화의 규모나 원인을 짐작해 단정하지 않는 것이 좋습니다.",
+        "bilingual_en": "Before interpreting a survey, check who was asked, what they were asked, and when.",
+        "bilingual_kr": "설문을 해석하기 전에 누구에게 무엇을 언제 물었는지 확인합시다.",
+        "speaking_en": "Explain why knowing the survey question and timing would help you interpret the result.",
+        "speaking_kr": "설문 질문과 조사 시기를 아는 것이 결과를 해석하는 데 왜 도움이 되는지 말해 봅시다.",
+        "writing_en": "Write two details you would look for before drawing a conclusion from this survey.",
+        "writing_kr": "이 설문 결과에 관해 결론을 내리기 전에 확인할 정보 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "interpret",
+            "kr": "해석하다"
+          },
+          {
+            "en": "respondent",
+            "kr": "응답자"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which information would help readers interpret a survey result?",
+          "q_kr": "설문 결과를 해석하는 데 도움이 되는 정보는 무엇인가요?",
+          "opts": [
+            {
+              "en": "The question wording and who was surveyed",
+              "kr": "질문의 표현과 조사 대상",
+              "correct": true
+            },
+            {
+              "en": "A guess about what caused the result",
+              "kr": "결과의 원인에 관한 추측",
+              "correct": false
+            },
+            {
+              "en": "An assumption that every person answered the same way",
+              "kr": "모든 사람이 같은 답을 했다는 가정",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What the Survey Could Mean for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와 설문 결과",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may notice changes in prices, services, or everyday routines, but this headline does not identify the reasons respondents felt their quality of life had worsened. Their own experiences can help them ask useful questions, yet one community's experience cannot stand in for the views of all Filipinos. To understand the wider picture, readers can seek the full survey details and compare them with other reliable information. Listening to different communities can reveal that people experience the same conditions in different ways.",
+        "text_kr": "필리핀에 사는 한인은 물가나 서비스, 일상의 변화에 주목할 수 있지만, 이 제목은 응답자들이 삶의 질이 나빠졌다고 느낀 이유를 밝히지 않습니다. 자신의 경험은 좋은 질문을 만드는 데 도움이 되지만, 한 공동체의 경험만으로 모든 필리핀인의 생각을 대신할 수는 없습니다. 전체 상황을 이해하려면 설문 세부 정보를 찾아보고 다른 믿을 만한 자료와 비교할 수 있습니다. 여러 공동체의 이야기를 들으면 같은 상황도 사람마다 다르게 경험한다는 점을 알 수 있습니다.",
+        "bilingual_en": "Personal experience can raise questions, but it cannot represent everyone's experience.",
+        "bilingual_kr": "개인의 경험은 질문을 던지는 데 도움이 되지만 모두의 경험을 대신하지는 못합니다.",
+        "speaking_en": "Describe one way a Korean family in the Philippines could compare its experiences with the survey without assuming they represent everyone.",
+        "speaking_kr": "필리핀에 사는 한인 가정이 자신의 경험을 모든 사람의 경험으로 여기지 않으면서 설문과 비교할 방법 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short note explaining why different communities should be heard when discussing quality of life.",
+        "writing_kr": "삶의 질을 이야기할 때 다양한 공동체의 목소리를 들어야 하는 이유를 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "community",
+            "kr": "공동체"
+          },
+          {
+            "en": "experience",
+            "kr": "경험"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Can One Survey Describe a Whole Country?",
+        "title_kr": "설문 하나로 한 나라 전체를 설명할 수 있을까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A well-designed survey can reveal patterns in how people feel, but no single headline explains every person's circumstances. The results depend on who was asked, how the questions were phrased, and how responses were collected. People's reported well-being matters, even though it may not capture every part of life or explain the causes of change. Responsible interpretation treats the result as useful evidence while recognizing what it cannot tell us.",
+        "text_kr": "잘 설계된 설문은 사람들이 어떻게 느끼는지에 관한 경향을 보여 줄 수 있지만, 제목 하나로 모든 사람의 상황을 설명할 수는 없습니다. 결과는 누구에게 어떤 표현으로 질문했고 응답을 어떻게 모았는지에 따라 달라질 수 있습니다. 사람들이 직접 말한 삶의 만족도는 중요하지만, 삶의 모든 면을 담거나 변화의 원인을 설명하지는 못할 수 있습니다. 책임 있게 해석하려면 설문 결과를 유용한 근거로 보되, 그 한계도 인정해야 합니다.",
+        "bilingual_en": "Survey results are evidence about people's reported experiences, not a complete picture of every life.",
+        "bilingual_kr": "설문 결과는 사람들이 보고한 경험에 관한 근거이지, 모든 삶을 완전히 보여 주는 그림은 아닙니다.",
+        "speaking_en": "State whether a national survey should guide public decisions, and name one limitation decision-makers should consider.",
+        "speaking_kr": "전국 설문이 공공 정책 결정에 참고가 되어야 하는지 입장을 밝히고, 결정권자가 고려할 한계 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how leaders should use survey findings when planning policies.",
+        "writing_kr": "정책을 세울 때 지도자들이 설문 결과를 어떻게 활용해야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should governments treat a survey showing worsening quality of life as a strong reason to change policy when the survey details are not included in the report?",
+        "debate_kr": "보도에 설문 세부 정보가 없더라도 삶의 질이 나빠졌다는 조사 결과를 정부가 정책 변경의 중요한 근거로 삼아야 할까요?",
+        "vocab": [
+          {
+            "en": "pattern",
+            "kr": "경향"
+          },
+          {
+            "en": "limitation",
+            "kr": "한계"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the headline tell us about Filipinos' reported quality of life?",
+      "What survey details would help you judge the result?",
+      "Can a national survey reflect the experience of every community?"
+    ],
+    "suggestions_kr": [
+      "제목은 필리핀 사람들의 삶의 질에 관해 무엇을 알려 주나요?",
+      "결과를 판단하려면 어떤 설문 정보를 확인해야 할까요?",
+      "전국 설문이 모든 공동체의 경험을 반영할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When a survey says more people feel their quality of life has worsened, how do we know whether it reflects a real change across the country?",
+      "question_kr": "더 많은 사람이 삶의 질이 나빠졌다고 느낀다는 설문 결과가 실제로 나라 전체의 변화를 반영하는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language; Reason",
+      "wok_kr": "언어; 이성",
+      "task_en": "Test the claim that the survey represents all Filipinos against a counter-example: a survey whose respondents do not reflect the wider population.",
+      "task_kr": "이 설문이 모든 필리핀인을 대표한다는 주장을, 응답자가 전체 인구의 구성을 반영하지 않는 설문이라는 반례와 비교해 검토해 봅시다."
+    }
+  },
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Lottery?",
+        "title_kr": "복권이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>lottery</span> is a game in which people buy tickets and numbers are drawn at random. In the Mega Lotto story, a widow from Bulacan reportedly won P44 million. A “lucky pick” means the ticket numbers were chosen for the player rather than selected by the player. Each draw is based on chance.",
+        "text_kr": "<span class=kw>복권</span>은 사람들이 표를 사고 무작위로 뽑힌 번호를 맞히는 게임입니다. 보도에 따르면 불라칸에 사는 한 미망인이 메가 로또에서 4,400만 페소를 받게 되었습니다. ‘럭키 픽’은 참가자가 직접 고르지 않고 번호 선택을 맡기는 방식입니다. 당첨 결과는 우연에 달려 있습니다.",
+        "bilingual_en": "A lucky pick changes who chooses the numbers, not the fact that the draw is random.",
+        "bilingual_kr": "럭키 픽은 번호를 고르는 사람만 바꿀 뿐, 추첨이 무작위라는 점은 바꾸지 않습니다.",
+        "speaking_en": "Explain in one sentence what a lucky pick does.",
+        "speaking_kr": "럭키 픽이 무엇인지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write two sentences explaining why a lottery win is based on chance.",
+        "writing_kr": "복권 당첨이 우연에 달려 있는 이유를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "lottery",
+            "kr": "복권"
+          },
+          {
+            "en": "random",
+            "kr": "무작위의"
+          },
+          {
+            "en": "jackpot",
+            "kr": "최고 당첨금"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Chance, Choices, and the Story",
+        "title_kr": "우연과 선택, 그리고 보도",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A lottery draw is designed so that the winning numbers are not predictable from a player’s personal choices. A lucky pick may be convenient for someone who does not want to choose numbers, but it does not guarantee a win. The report gives the winner’s location, prize, and number-selection method, but not more details about her. It is important not to fill those gaps with guesses.",
+        "text_kr": "복권 추첨에서는 참가자가 어떤 번호를 골랐는지와 관계없이 당첨 번호를 미리 예측하기 어렵습니다. 럭키 픽은 번호를 직접 고르기 싫은 사람에게 편리할 수 있지만 당첨을 보장하지는 않습니다. 보도에는 당첨자의 거주 지역과 상금, 번호 선택 방식이 나오지만 그 밖의 자세한 정보는 없습니다. 알려지지 않은 내용을 추측으로 채우지 않는 것이 중요합니다.",
+        "bilingual_en": "A winning story can be exciting, but one winner does not show that a method improves everyone’s odds.",
+        "bilingual_kr": "당첨 소식은 흥미롭지만, 한 사람의 사례만으로 특정 방식이 누구에게나 당첨 확률을 높인다고 말할 수는 없습니다.",
+        "speaking_en": "Tell a partner one fact in the report and one detail it does not provide.",
+        "speaking_kr": "기사에 나온 사실 한 가지와 기사에 나오지 않은 정보 한 가지를 짝에게 말해 봅시다.",
+        "writing_en": "Write one sentence describing the report and one sentence naming something it does not tell us.",
+        "writing_kr": "보도 내용을 한 문장으로 정리하고, 보도에 나오지 않은 정보를 한 문장으로 덧붙여 봅시다.",
+        "vocab": [
+          {
+            "en": "odds",
+            "kr": "확률"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does a lucky pick mean in this report?",
+          "q_kr": "이 보도에서 ‘럭키 픽’은 무엇을 뜻하나요?",
+          "opts": [
+            {
+              "en": "The player is guaranteed to win",
+              "kr": "참가자의 당첨이 보장된다",
+              "correct": false
+            },
+            {
+              "en": "The numbers are selected for the player",
+              "kr": "참가자 대신 번호를 선택해 준다",
+              "correct": true
+            },
+            {
+              "en": "The winning numbers are announced in advance",
+              "kr": "당첨 번호를 미리 알려 준다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Thinking About the Story in the Korean Community in the Philippines",
+        "title_kr": "필리핀 한인 사회에서 이 소식 생각하기",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may encounter local lottery news through English or Filipino-language media. Understanding words such as “jackpot” and “lucky pick” can help readers follow the report, while checking the source helps separate reported facts from rumor. A large prize may sound life-changing, but it is wise to treat lottery tickets as entertainment, not as a financial plan. The article does not provide enough information to judge the winner’s personal circumstances.",
+        "text_kr": "필리핀에 사는 한인들은 영어 또는 필리핀어 매체를 통해 현지 복권 소식을 접할 수 있습니다. ‘잭팟’이나 ‘럭키 픽’ 같은 표현을 알면 보도를 이해하는 데 도움이 되고, 출처를 확인하면 보도된 사실과 소문을 구분할 수 있습니다. 큰 상금은 인생을 바꿀 것처럼 느껴질 수 있지만, 복권을 재정 계획이 아니라 오락으로 보는 것이 현명합니다. 이 기사만으로 당첨자의 개인 사정을 판단할 수는 없습니다.",
+        "bilingual_en": "For readers in the Philippines, understanding the news also means knowing what it does not tell us.",
+        "bilingual_kr": "필리핀에 사는 독자에게 뉴스를 이해한다는 것은 기사에 나오지 않은 정보도 살피는 일입니다.",
+        "speaking_en": "Explain how a Korean resident in the Philippines could check whether a lottery story is reliable.",
+        "speaking_kr": "필리핀에 사는 한인이 복권 보도의 신뢰성을 어떻게 확인할 수 있을지 말해 봅시다.",
+        "writing_en": "Write a short note advising a friend to treat lottery play carefully, using this story as an example.",
+        "writing_kr": "이 보도를 예로 들어 복권을 신중하게 대해야 한다는 짧은 조언을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reliable",
+            "kr": "신뢰할 수 있는"
+          },
+          {
+            "en": "financial plan",
+            "kr": "재정 계획"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Luck, Risk, and Responsible Reporting",
+        "title_kr": "행운과 위험, 책임 있는 보도",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Lottery stories can inspire hope, but dramatic coverage may also make winning seem more common than it is. Readers should distinguish a true report of a winner from evidence about the odds of winning. There is also an ethical question about privacy: a person who wins may deserve to control how much of her life becomes public. A careful article can share verified facts without inviting unsupported assumptions about the winner.",
+        "text_kr": "복권 당첨 기사는 희망을 줄 수 있지만, 극적인 보도는 실제보다 당첨이 흔한 것처럼 느끼게 할 수도 있습니다. 독자는 당첨자가 있었다는 보도와 당첨 확률을 보여 주는 근거를 구분해야 합니다. 당첨자의 사생활을 얼마나 공개할지 본인이 결정할 권리가 있는지도 윤리적으로 생각해 볼 문제입니다. 책임 있는 보도는 확인된 사실을 전하되 당첨자에 대한 근거 없는 추측을 부추기지 않을 수 있습니다.",
+        "bilingual_en": "One person’s good fortune is a real event, but it is not proof that winning is likely.",
+        "bilingual_kr": "한 사람의 행운은 실제 사건이지만, 당첨 가능성이 높다는 증거는 아닙니다.",
+        "speaking_en": "State whether lottery reports should include a winner’s identity, and give one reason.",
+        "speaking_kr": "복권 보도에 당첨자의 신원을 공개해야 하는지 입장을 말하고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how news outlets can report jackpot wins responsibly.",
+        "writing_kr": "언론이 복권 당첨 소식을 어떻게 책임 있게 보도할 수 있는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should news reports about lottery winners emphasize the excitement of the prize or the low likelihood of winning?",
+        "debate_kr": "복권 당첨 보도는 상금의 기쁨을 강조해야 할까요, 당첨 가능성이 낮다는 점을 강조해야 할까요?",
+        "vocab": [
+          {
+            "en": "privacy",
+            "kr": "사생활"
+          },
+          {
+            "en": "likelihood",
+            "kr": "가능성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does a lucky pick change—and what does it not change?",
+      "What facts about the winner does the report leave unknown?",
+      "How can a news story about a jackpot affect readers’ ideas about risk?"
+    ],
+    "suggestions_kr": [
+      "럭키 픽은 무엇을 바꾸며, 무엇은 바꾸지 않을까요?",
+      "보도에서 당첨자에 관해 알 수 없는 정보는 무엇인가요?",
+      "잭팟 보도는 독자의 위험 인식에 어떤 영향을 줄 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a lottery method affects the chance of winning from a story about one winner?",
+      "question_kr": "당첨자 한 명의 이야기를 바탕으로 특정 복권 방식이 당첨 확률에 영향을 주는지 어떻게 알 수 있을까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that lucky picks improve the odds by comparing this single-winner story with what evidence about many lottery draws would be needed.",
+      "task_kr": "럭키 픽이 당첨 확률을 높인다는 주장을 검토해 봅시다. 이 한 명의 당첨 사례와 비교해, 여러 차례의 추첨에서 어떤 근거가 필요할지 생각해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is Logistics Support?",
+        "title_kr": "물류 지원이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Logistics</span> is the planning and movement of supplies, equipment, and services. The Philippines and Vietnam have signed a mutual logistics support deal, according to GMA News. “Mutual” means that support is intended to work in both directions. The headline does not explain exactly what the deal allows.",
+        "text_kr": "<span class=kw>물류</span>는 물자와 장비, 서비스를 계획하고 이동시키는 일입니다. GMA 뉴스에 따르면 필리핀과 베트남은 상호 물류 지원 협정을 맺었습니다. ‘상호’란 지원이 양방향으로 이루어지도록 한다는 뜻입니다. 다만 제목만으로는 협정이 구체적으로 무엇을 허용하는지 알 수 없습니다.",
+        "bilingual_en": "A logistics deal concerns how support may be arranged, but its exact rules depend on the agreement.",
+        "bilingual_kr": "물류 협정은 지원을 어떻게 마련할지 다루지만, 구체적인 규칙은 협정 내용에 달려 있습니다.",
+        "speaking_en": "Give one example of a supply or service that logistics might involve.",
+        "speaking_kr": "물류 지원에 포함될 수 있는 물자나 서비스를 한 가지 예로 들어 말해 봅시다.",
+        "writing_en": "Write a simple definition of logistics support and name the two countries in the report.",
+        "writing_kr": "물류 지원의 뜻을 쉽게 설명하고, 보도에 나온 두 나라를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "logistics",
+            "kr": "물류"
+          },
+          {
+            "en": "mutual",
+            "kr": "상호의"
+          },
+          {
+            "en": "agreement",
+            "kr": "협정"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Countries Make Support Deals",
+        "title_kr": "국가들은 왜 지원 협정을 맺을까요?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Countries may make logistics arrangements to clarify how supplies, services, or facilities can be supported when needed. Clear procedures can help cooperation, but the details matter: a headline alone cannot tell us which activities are covered or under what conditions. The report says the Philippines and Vietnam signed a deal, but it does not outline its provisions. Readers should wait for the text of the agreement or a fuller explanation before drawing conclusions.",
+        "text_kr": "국가들은 필요할 때 물자와 서비스, 시설을 어떻게 지원할지 명확히 하려고 물류 협정을 맺을 수 있습니다. 절차가 분명하면 협력이 쉬워질 수 있지만, 어떤 활동이 어떤 조건으로 포함되는지가 중요합니다. 제목만으로는 그 내용을 알 수 없습니다. 보도는 필리핀과 베트남이 협정을 체결했다고 전하지만 조항을 설명하지 않으므로, 결론을 내리기 전에 협정문이나 자세한 설명을 확인해야 합니다.",
+        "bilingual_en": "Knowing that an agreement exists is not the same as knowing what it permits.",
+        "bilingual_kr": "협정이 체결됐다는 사실을 아는 것과 협정이 무엇을 허용하는지 아는 것은 다릅니다.",
+        "speaking_en": "Explain why readers should not guess the deal’s provisions from its headline.",
+        "speaking_kr": "제목만 보고 협정 조항을 추측해서는 안 되는 이유를 설명해 봅시다.",
+        "writing_en": "Write two questions you would ask before describing what the agreement allows.",
+        "writing_kr": "협정이 허용하는 내용을 설명하기 전에 확인하고 싶은 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "provision",
+            "kr": "조항"
+          },
+          {
+            "en": "procedure",
+            "kr": "절차"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline tell us about the deal’s detailed provisions?",
+          "q_kr": "제목은 협정의 구체적인 조항에 대해 무엇을 알려 주나요?",
+          "opts": [
+            {
+              "en": "It lists every activity covered",
+              "kr": "포함된 모든 활동을 나열한다",
+              "correct": false
+            },
+            {
+              "en": "It does not outline them",
+              "kr": "구체적인 내용을 설명하지 않는다",
+              "correct": true
+            },
+            {
+              "en": "It says the deal is only one-way",
+              "kr": "협정이 한쪽 방향의 지원만 다룬다고 한다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What It Means for the Korean Community in the Philippines",
+        "title_kr": "필리핀 한인 사회에 어떤 의미가 있을까요?",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may follow regional agreements because cooperation between neighboring countries can affect the wider setting in which they live, work, or travel. However, this headline does not establish that the deal changes travel rules, business conditions, or everyday safety. Community members should rely on official details rather than assume a direct personal effect. Understanding what is confirmed—and what remains unknown—is part of being an informed resident.",
+        "text_kr": "필리핀에 사는 한인들은 이웃 국가 사이의 협력이 자신이 생활하고 일하고 이동하는 지역 환경에 영향을 줄 수 있어 이런 협정에 관심을 가질 수 있습니다. 하지만 이 제목만으로는 협정이 여행 규정이나 사업 환경, 일상적인 안전을 바꾼다고 볼 수 없습니다. 한인 사회 구성원들은 개인에게 직접 영향이 있다고 단정하기보다 공식 세부 내용을 확인해야 합니다. 확인된 사실과 아직 모르는 점을 구분하는 것은 현명한 지역 사회 구성원의 태도입니다.",
+        "bilingual_en": "Regional cooperation may matter to residents, but its practical effects must be checked rather than assumed.",
+        "bilingual_kr": "지역 협력은 주민에게 중요할 수 있지만, 실제 영향은 짐작하지 말고 확인해야 합니다.",
+        "speaking_en": "Describe one way a Korean resident in the Philippines could stay informed about the agreement without making assumptions.",
+        "speaking_kr": "필리핀에 사는 한인이 추측에 기대지 않고 협정 소식을 확인할 방법을 하나 말해 봅시다.",
+        "writing_en": "Write a short message explaining what Korean residents should verify before deciding whether the deal affects them.",
+        "writing_kr": "이 협정이 자신에게 영향을 주는지 판단하기 전에 한인 주민들이 확인해야 할 내용을 짧은 안내문으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "regional",
+            "kr": "지역의"
+          },
+          {
+            "en": "official",
+            "kr": "공식적인"
+          },
+          {
+            "en": "impact",
+            "kr": "영향"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Cooperation, Transparency, and Public Trust",
+        "title_kr": "협력과 투명성, 그리고 대중의 신뢰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A support agreement can create a framework for cooperation, but public understanding depends on clear information about its scope and limits. Transparency lets citizens discuss whether the arrangement serves public needs and how it is monitored. At the same time, not every operational detail must necessarily be public; some information may be sensitive. The challenge is to provide enough explanation for accountability without making unsupported claims about what the deal does.",
+        "text_kr": "지원 협정은 협력의 틀을 만들 수 있지만, 대중이 이를 이해하려면 협정의 범위와 한계를 분명히 알 수 있어야 합니다. 투명한 설명이 있어야 시민들은 협정이 공공의 필요에 맞는지, 어떻게 점검되는지 논의할 수 있습니다. 한편 운영과 관련된 모든 세부 사항을 반드시 공개해야 하는 것은 아니며, 민감한 정보도 있을 수 있습니다. 근거 없이 협정의 효과를 단정하지 않으면서도 책임성을 확보할 만큼 충분히 설명하는 것이 과제입니다.",
+        "bilingual_en": "Trust in an agreement depends not only on cooperation, but also on clear and accountable explanation.",
+        "bilingual_kr": "협정에 대한 신뢰는 협력뿐 아니라 명확하고 책임 있는 설명에도 달려 있습니다.",
+        "speaking_en": "State whether the public should be told the main limits of a logistics deal, and give one reason.",
+        "speaking_kr": "물류 협정의 주요 한계를 대중에게 알려야 하는지 입장을 말하고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how governments can explain a support agreement responsibly.",
+        "writing_kr": "정부가 지원 협정을 어떻게 책임 있게 설명할 수 있을지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "How much of a mutual logistics support agreement should governments explain publicly to balance transparency and operational sensitivity?",
+        "debate_kr": "투명성과 운영상 민감성을 고려할 때, 정부는 상호 물류 지원 협정의 내용을 어느 정도까지 공개해야 할까요?",
+        "vocab": [
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          },
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does “mutual” suggest about the support deal?",
+      "What information would help readers understand the agreement’s provisions?",
+      "How can governments balance public explanation with sensitive operational details?"
+    ],
+    "suggestions_kr": [
+      "‘상호’라는 말은 이 지원 협정에 대해 무엇을 시사하나요?",
+      "독자가 협정 조항을 이해하려면 어떤 정보가 더 필요할까요?",
+      "정부는 대중을 위한 설명과 민감한 운영 정보를 어떻게 조화시킬 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When a headline says two countries signed a support deal but gives no provisions, what can we reasonably claim to know?",
+      "question_kr": "두 나라가 지원 협정을 맺었다는 제목만 있고 조항이 공개되지 않았다면, 우리는 무엇을 안다고 합리적으로 말할 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the deal changes travel or business conditions against the counter-example that the headline does not describe any such provisions; list what evidence would settle the question.",
+      "task_kr": "이 협정이 여행이나 사업 환경을 바꾼다는 주장을, 제목에는 그런 조항이 설명되어 있지 않다는 반례와 비교해 봅시다. 이 문제를 판단하려면 어떤 근거가 필요한지 적어 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Dengue and Mosquitoes",
+        "title_kr": "뎅기열과 모기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Dengue</span> is an illness spread to people by infected mosquitoes. The report says cases have surged in the Andes and warns that El Niño could affect a wider region. El Niño is a climate pattern that can change weather conditions in different places. The headline does not give case numbers or name the countries affected.",
+        "text_kr": "<span class=kw>뎅기열</span>은 감염된 모기를 통해 사람에게 전파되는 질병입니다. 보도는 안데스 지역에서 환자가 크게 늘었고 엘니뇨가 더 넓은 지역에 영향을 줄 수 있다고 전합니다. 엘니뇨는 여러 지역의 날씨에 변화를 일으킬 수 있는 기후 현상입니다. 제목에는 환자 수나 영향을 받은 국가가 나오지 않습니다.",
+        "bilingual_en": "The report warns about a possible wider risk, but it does not say exactly where or how many people are affected.",
+        "bilingual_kr": "보도는 더 넓은 지역의 위험 가능성을 전하지만, 정확한 영향 지역이나 환자 수는 밝히지 않습니다.",
+        "speaking_en": "Explain in one sentence how dengue spreads to people.",
+        "speaking_kr": "뎅기열이 사람에게 어떻게 전파되는지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write one sentence about what the report says and one about what the headline leaves unspecified.",
+        "writing_kr": "보도에서 확인되는 내용 한 가지와 제목에 나오지 않은 내용 한 가지를 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "dengue",
+            "kr": "뎅기열"
+          },
+          {
+            "en": "mosquito",
+            "kr": "모기"
+          },
+          {
+            "en": "climate pattern",
+            "kr": "기후 현상"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Weather, Health, and Uncertainty",
+        "title_kr": "날씨와 건강, 그리고 불확실성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Weather can affect the conditions in which mosquitoes live and breed, so climate patterns may be relevant to dengue risk. But a possible connection does not prove that El Niño caused a particular surge. To understand the situation, readers need reliable case data, dates, locations, and expert explanations. The report warns of a risk across a wider region but does not specify the numbers or affected countries.",
+        "text_kr": "날씨는 모기가 살아가고 번식하는 환경에 영향을 줄 수 있어, 기후 현상은 뎅기열 위험과 관련될 수 있습니다. 하지만 관련성이 있을 가능성만으로 엘니뇨가 특정 지역의 환자 증가를 일으켰다고 증명되는 것은 아닙니다. 상황을 이해하려면 신뢰할 수 있는 환자 수와 기간, 지역 정보, 전문가의 설명이 필요합니다. 보도는 더 넓은 지역의 위험을 경고하지만 구체적인 수치나 국가는 밝히지 않습니다.",
+        "bilingual_en": "A climate pattern may influence health risks, but proving a cause requires more than noticing that two things happen together.",
+        "bilingual_kr": "기후 현상이 건강 위험에 영향을 줄 수 있지만, 두 현상이 함께 나타났다는 사실만으로 원인이 증명되지는 않습니다.",
+        "speaking_en": "Name one piece of evidence needed to test whether El Niño contributed to the dengue surge.",
+        "speaking_kr": "엘니뇨가 뎅기열 증가에 영향을 주었는지 확인하는 데 필요한 근거를 하나 말해 봅시다.",
+        "writing_en": "Write two questions that would help you check the report’s warning.",
+        "writing_kr": "보도의 경고를 확인하는 데 도움이 될 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "risk",
+            "kr": "위험"
+          },
+          {
+            "en": "cause",
+            "kr": "원인"
+          },
+          {
+            "en": "data",
+            "kr": "자료"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say about El Niño?",
+          "q_kr": "보도는 엘니뇨에 대해 무엇이라고 하나요?",
+          "opts": [
+            {
+              "en": "It could affect a wider region",
+              "kr": "더 넓은 지역에 영향을 줄 수 있다",
+              "correct": true
+            },
+            {
+              "en": "It has definitely caused every reported case",
+              "kr": "보고된 모든 환자의 원인이 확실히 엘니뇨다",
+              "correct": false
+            },
+            {
+              "en": "It has ended the dengue outbreak",
+              "kr": "뎅기열 유행을 끝냈다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Practical Awareness for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회를 위한 생활 속 대비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines can use this regional health story as a reminder to follow local health guidance and reduce mosquito bites. Practical steps include removing standing water where mosquitoes may breed and using appropriate protection, while seeking medical advice if illness is suspected. The article is about a surge in the Andes; it does not say that dengue cases have surged in the Philippines. Residents should check current local health updates rather than assume the same situation applies everywhere.",
+        "text_kr": "필리핀에 사는 한인들은 이 지역 보건 소식을 계기로 현지 보건 안내를 살피고 모기에 물리지 않도록 주의할 수 있습니다. 모기가 번식할 수 있는 고인 물을 없애고 적절한 보호 수단을 사용하는 것이 도움이 되며, 몸이 아프면 의료진의 조언을 구해야 합니다. 이 기사는 안데스 지역의 환자 증가를 다루며, 필리핀에서도 환자가 급증했다고 말하지는 않습니다. 어디서나 상황이 같다고 단정하지 말고 현지 보건 정보를 확인해야 합니다.",
+        "bilingual_en": "A regional health warning is a reason to stay informed, not proof that every country faces the same outbreak.",
+        "bilingual_kr": "지역 보건 경고는 정보를 확인할 계기이지, 모든 나라에서 같은 유행이 일어났다는 증거는 아닙니다.",
+        "speaking_en": "Tell a Korean friend in the Philippines one sensible prevention step and one source of local updates to check.",
+        "speaking_kr": "필리핀에 사는 한인 친구에게 뎅기열 예방 행동 한 가지와 확인할 현지 정보 출처 한 가지를 말해 봅시다.",
+        "writing_en": "Write a brief reminder for Korean residents explaining why they should check Philippine health updates rather than assume the Andes report applies locally.",
+        "writing_kr": "안데스 지역 보도가 필리핀에도 그대로 해당한다고 단정하지 말고 현지 보건 정보를 확인해야 하는 이유를 한인 주민에게 짧게 안내해 봅시다.",
+        "vocab": [
+          {
+            "en": "prevention",
+            "kr": "예방"
+          },
+          {
+            "en": "standing water",
+            "kr": "고인 물"
+          },
+          {
+            "en": "local guidance",
+            "kr": "현지 안내"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Communicating Risk Without Overstating It",
+        "title_kr": "위험을 과장하지 않고 알리기",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Public health warnings need to communicate possible danger clearly while distinguishing evidence from prediction. Saying El Niño could affect a wider region signals concern, not certainty about where cases will rise. Missing figures and country names make it especially important to consult more detailed health information before sharing dramatic claims. Responsible communication can encourage sensible prevention without creating unnecessary fear.",
+        "text_kr": "보건 경고는 가능한 위험을 분명히 알리면서도 확인된 사실과 예측을 구분해야 합니다. 엘니뇨가 더 넓은 지역에 영향을 줄 수 있다는 표현은 우려를 나타내지만, 어디에서 환자가 늘어날지 확정하는 말은 아닙니다. 환자 수와 국가명이 제시되지 않았으므로 자극적인 주장을 퍼뜨리기 전에 더 자세한 보건 정보를 확인하는 일이 특히 중요합니다. 책임 있는 소통은 불필요한 불안을 만들지 않으면서 예방 행동을 이끌 수 있습니다.",
+        "bilingual_en": "A good warning is serious about risk without presenting a possibility as a certainty.",
+        "bilingual_kr": "좋은 경고는 위험을 진지하게 다루면서도 가능성을 확정된 사실처럼 말하지 않습니다.",
+        "speaking_en": "State whether headlines about possible climate-related health risks should use cautious language, and explain why.",
+        "speaking_kr": "기후와 관련된 건강 위험 가능성을 다루는 제목에 신중한 표현이 필요한지 입장을 말하고 이유를 설명해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how journalists should report a possible link between El Niño and dengue.",
+        "writing_kr": "엘니뇨와 뎅기열 사이의 가능성 있는 연관성을 언론이 어떻게 보도해야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When reporting a possible climate-related disease threat, should news outlets emphasize urgent precaution or the uncertainty in the evidence?",
+        "debate_kr": "기후와 관련된 질병 위험 가능성을 보도할 때, 언론은 신속한 예방을 강조해야 할까요, 근거의 불확실성을 강조해야 할까요?",
+        "vocab": [
+          {
+            "en": "prediction",
+            "kr": "예측"
+          },
+          {
+            "en": "certainty",
+            "kr": "확실성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What information is missing from the headline about the dengue surge?",
+      "Why does a possible link between El Niño and dengue not automatically prove cause and effect?",
+      "How can residents in the Philippines respond to regional health news without assuming it applies locally?"
+    ],
+    "suggestions_kr": [
+      "뎅기열 증가에 관한 제목에서 빠진 정보는 무엇인가요?",
+      "엘니뇨와 뎅기열 사이의 연관 가능성이 왜 곧바로 인과관계를 증명하지는 않나요?",
+      "필리핀 주민들은 지역 보건 소식이 자국에도 그대로 해당한다고 단정하지 않으면서 어떻게 대응할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would let us distinguish a real climate-related contribution to dengue cases from a coincidence or an incomplete report?",
+      "question_kr": "뎅기열 환자 수에 대한 기후의 실제 영향을 우연한 동시 발생이나 불완전한 보도와 구별하려면 어떤 근거가 필요할까요?",
+      "aok_en": "Natural Sciences, Human Sciences",
+      "aok_kr": "자연과학, 인간과학",
+      "wok_en": "Reason, Sense perception",
+      "wok_kr": "이성, 감각 지각",
+      "task_en": "Test the claim that El Niño caused the dengue surge against the counter-example that the report gives no case numbers or country names; list the data needed to evaluate the claim.",
+      "task_kr": "엘니뇨가 뎅기열 증가의 원인이라는 주장을, 보도에 환자 수나 국가명이 제시되지 않았다는 점과 비교해 봅시다. 그 주장을 판단하는 데 필요한 자료를 적어 봅시다."
+    }
+  }
+}

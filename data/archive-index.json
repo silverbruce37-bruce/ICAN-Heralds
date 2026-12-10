@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-10",
+    "vol": 222,
+    "cover_en": "Photojournalist Recounts Drug War Death Images at Duterte ICC Trial",
+    "cover_kr": "두테르테 ICC 재판서 마약전쟁 사망 현장을 기록한 사진기자 증언",
+    "headlines_en": [
+      "New York Adds Subway Security After Immigrant Chef's Killing",
+      "More Filipinos Say Their Quality of Life Has Worsened",
+      "Bulacan Widow Wins Mega Lotto Jackpot With Lucky Pick",
+      "Philippines and Vietnam Sign Logistics Support Deal",
+      "Dengue Cases Surge in the Andes as El Niño Threatens Wider Region"
+    ],
+    "headlines_kr": [
+      "중국인 이민자 요리사 피살 뒤 뉴욕 지하철 보안 강화",
+      "삶의 질이 나빠졌다고 답한 필리핀인 늘어",
+      "불라칸 미망인, ‘럭키 픽’으로 메가 로또 당첨",
+      "필리핀·베트남, 상호 군수지원 협정 체결",
+      "안데스 지역 뎅기열 증가…엘니뇨 확산 우려"
+    ],
+    "tags": [
+      "Economy",
+      "Cooperation",
+      "Culture",
+      "Security",
+      "Safety"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "vol": 221,
     "cover_en": "ICC witness recalls Duterte’s early promise of peace",

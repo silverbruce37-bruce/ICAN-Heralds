@@ -1,0 +1,186 @@
+{
+ "version": 1,
+ "date": "2026-12-10",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-10/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "photojournalist documenting courtroom testimony",
+   "prompt": "Subject: photojournalist documenting courtroom testimony. Story context: A photojournalist has recounted images of drug war deaths during the ICC proceedings. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/korner1_2026_12_10_00_32_09.jpg",
+   "bytes": 30406,
+   "width": 1440,
+   "height": 960,
+   "luma": null,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-10T00:18:54Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-10/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "New York subway security officers",
+   "prompt": "Subject: New York subway security officers. Story context: New York is boosting security services on its subway after teenagers were charged in the killing of a Chinese immigrant chef, GMA News reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1012171/new-york-boosts-security-services-on-subway-after-teens-charged-in-killing-chinese-immigrant-chef/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/AFP__20261205__2307850749__v1__MidRes__NewYorkersMarchAgainstViolenceAfterChefAttack_2026_12_10_00_29_49.jpg",
+   "bytes": 67291,
+   "width": 1200,
+   "height": 800,
+   "luma": 68.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.8s]"
+    }
+   ],
+   "created_at": "2026-12-10T00:18:55Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-10/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Filipino household daily expenses",
+   "prompt": "Subject: Filipino household daily expenses. Story context: A Social Weather Stations survey found more Filipinos saying their quality of life had worsened, Philstar reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "~MVI~ (warped)",
+   "source_url": "https://www.philstar.com/headlines/2026/12/10/2575807/more-filipinos-say-quality-life-worsened-sws",
+   "image_url": "https://live.staticflickr.com/8726/16830899605_728ce3f5a3_b.jpg",
+   "bytes": 96327,
+   "width": 960,
+   "height": 720,
+   "luma": 98.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.5s]"
+    }
+   ],
+   "created_at": "2026-12-10T00:18:57Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-10/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "lottery ticket lucky numbers",
+   "prompt": "Subject: lottery ticket lucky numbers. Story context: GMA News reported that a widow from Bulacan won P44 million in the Mega Lotto using a “lucky pick” number system. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012176/bulacan-widow-wins-p44-m-in-mega-lotto-used-lucky-pick-number-system/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2025/12/pcso-2_2025_12_31_21_15_35.jpg",
+   "bytes": 85256,
+   "width": 960,
+   "height": 720,
+   "luma": 108.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-10T00:18:56Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "",
+   "status": "failed",
+   "query": "Philippines Vietnam flags agreement",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.2s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [1.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "miss (no usable openverse image) [1.3s]"
+    },
+    {
+     "provider": "flickr",
+     "result": "miss (flickr: HTTP Error 500: Internal Server Error) [4.2s]"
+    }
+   ]
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-10/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "mosquito prevention health worker",
+   "prompt": "Subject: mosquito prevention health worker. Story context: GMA News reported a surge in dengue cases in the Andes and a risk that El Niño could affect a broader region. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "groundreporter",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1012180/dengue-cases-surge-in-andes-as-el-ni-o-threatens-broader-region/story/",
+   "image_url": "https://live.staticflickr.com/8506/8572273746_c9c0d2b69a_b.jpg",
+   "bytes": 129689,
+   "width": 960,
+   "height": 720,
+   "luma": 127.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.2s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-10T00:18:59Z"
+  }
+ },
+ "generated_at": "2026-12-10T00:19:04Z"
+}

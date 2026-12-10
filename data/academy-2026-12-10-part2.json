@@ -1,0 +1,479 @@
+{
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Lottery?",
+        "title_kr": "복권이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>lottery</span> is a game in which people buy tickets and numbers are drawn at random. In the Mega Lotto story, a widow from Bulacan reportedly won P44 million. A “lucky pick” means the ticket numbers were chosen for the player rather than selected by the player. Each draw is based on chance.",
+        "text_kr": "<span class=kw>복권</span>은 사람들이 표를 사고 무작위로 뽑힌 번호를 맞히는 게임입니다. 보도에 따르면 불라칸에 사는 한 미망인이 메가 로또에서 4,400만 페소를 받게 되었습니다. ‘럭키 픽’은 참가자가 직접 고르지 않고 번호 선택을 맡기는 방식입니다. 당첨 결과는 우연에 달려 있습니다.",
+        "bilingual_en": "A lucky pick changes who chooses the numbers, not the fact that the draw is random.",
+        "bilingual_kr": "럭키 픽은 번호를 고르는 사람만 바꿀 뿐, 추첨이 무작위라는 점은 바꾸지 않습니다.",
+        "speaking_en": "Explain in one sentence what a lucky pick does.",
+        "speaking_kr": "럭키 픽이 무엇인지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write two sentences explaining why a lottery win is based on chance.",
+        "writing_kr": "복권 당첨이 우연에 달려 있는 이유를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "lottery",
+            "kr": "복권"
+          },
+          {
+            "en": "random",
+            "kr": "무작위의"
+          },
+          {
+            "en": "jackpot",
+            "kr": "최고 당첨금"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Chance, Choices, and the Story",
+        "title_kr": "우연과 선택, 그리고 보도",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A lottery draw is designed so that the winning numbers are not predictable from a player’s personal choices. A lucky pick may be convenient for someone who does not want to choose numbers, but it does not guarantee a win. The report gives the winner’s location, prize, and number-selection method, but not more details about her. It is important not to fill those gaps with guesses.",
+        "text_kr": "복권 추첨에서는 참가자가 어떤 번호를 골랐는지와 관계없이 당첨 번호를 미리 예측하기 어렵습니다. 럭키 픽은 번호를 직접 고르기 싫은 사람에게 편리할 수 있지만 당첨을 보장하지는 않습니다. 보도에는 당첨자의 거주 지역과 상금, 번호 선택 방식이 나오지만 그 밖의 자세한 정보는 없습니다. 알려지지 않은 내용을 추측으로 채우지 않는 것이 중요합니다.",
+        "bilingual_en": "A winning story can be exciting, but one winner does not show that a method improves everyone’s odds.",
+        "bilingual_kr": "당첨 소식은 흥미롭지만, 한 사람의 사례만으로 특정 방식이 누구에게나 당첨 확률을 높인다고 말할 수는 없습니다.",
+        "speaking_en": "Tell a partner one fact in the report and one detail it does not provide.",
+        "speaking_kr": "기사에 나온 사실 한 가지와 기사에 나오지 않은 정보 한 가지를 짝에게 말해 봅시다.",
+        "writing_en": "Write one sentence describing the report and one sentence naming something it does not tell us.",
+        "writing_kr": "보도 내용을 한 문장으로 정리하고, 보도에 나오지 않은 정보를 한 문장으로 덧붙여 봅시다.",
+        "vocab": [
+          {
+            "en": "odds",
+            "kr": "확률"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does a lucky pick mean in this report?",
+          "q_kr": "이 보도에서 ‘럭키 픽’은 무엇을 뜻하나요?",
+          "opts": [
+            {
+              "en": "The player is guaranteed to win",
+              "kr": "참가자의 당첨이 보장된다",
+              "correct": false
+            },
+            {
+              "en": "The numbers are selected for the player",
+              "kr": "참가자 대신 번호를 선택해 준다",
+              "correct": true
+            },
+            {
+              "en": "The winning numbers are announced in advance",
+              "kr": "당첨 번호를 미리 알려 준다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Thinking About the Story in the Korean Community in the Philippines",
+        "title_kr": "필리핀 한인 사회에서 이 소식 생각하기",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may encounter local lottery news through English or Filipino-language media. Understanding words such as “jackpot” and “lucky pick” can help readers follow the report, while checking the source helps separate reported facts from rumor. A large prize may sound life-changing, but it is wise to treat lottery tickets as entertainment, not as a financial plan. The article does not provide enough information to judge the winner’s personal circumstances.",
+        "text_kr": "필리핀에 사는 한인들은 영어 또는 필리핀어 매체를 통해 현지 복권 소식을 접할 수 있습니다. ‘잭팟’이나 ‘럭키 픽’ 같은 표현을 알면 보도를 이해하는 데 도움이 되고, 출처를 확인하면 보도된 사실과 소문을 구분할 수 있습니다. 큰 상금은 인생을 바꿀 것처럼 느껴질 수 있지만, 복권을 재정 계획이 아니라 오락으로 보는 것이 현명합니다. 이 기사만으로 당첨자의 개인 사정을 판단할 수는 없습니다.",
+        "bilingual_en": "For readers in the Philippines, understanding the news also means knowing what it does not tell us.",
+        "bilingual_kr": "필리핀에 사는 독자에게 뉴스를 이해한다는 것은 기사에 나오지 않은 정보도 살피는 일입니다.",
+        "speaking_en": "Explain how a Korean resident in the Philippines could check whether a lottery story is reliable.",
+        "speaking_kr": "필리핀에 사는 한인이 복권 보도의 신뢰성을 어떻게 확인할 수 있을지 말해 봅시다.",
+        "writing_en": "Write a short note advising a friend to treat lottery play carefully, using this story as an example.",
+        "writing_kr": "이 보도를 예로 들어 복권을 신중하게 대해야 한다는 짧은 조언을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reliable",
+            "kr": "신뢰할 수 있는"
+          },
+          {
+            "en": "financial plan",
+            "kr": "재정 계획"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Luck, Risk, and Responsible Reporting",
+        "title_kr": "행운과 위험, 책임 있는 보도",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Lottery stories can inspire hope, but dramatic coverage may also make winning seem more common than it is. Readers should distinguish a true report of a winner from evidence about the odds of winning. There is also an ethical question about privacy: a person who wins may deserve to control how much of her life becomes public. A careful article can share verified facts without inviting unsupported assumptions about the winner.",
+        "text_kr": "복권 당첨 기사는 희망을 줄 수 있지만, 극적인 보도는 실제보다 당첨이 흔한 것처럼 느끼게 할 수도 있습니다. 독자는 당첨자가 있었다는 보도와 당첨 확률을 보여 주는 근거를 구분해야 합니다. 당첨자의 사생활을 얼마나 공개할지 본인이 결정할 권리가 있는지도 윤리적으로 생각해 볼 문제입니다. 책임 있는 보도는 확인된 사실을 전하되 당첨자에 대한 근거 없는 추측을 부추기지 않을 수 있습니다.",
+        "bilingual_en": "One person’s good fortune is a real event, but it is not proof that winning is likely.",
+        "bilingual_kr": "한 사람의 행운은 실제 사건이지만, 당첨 가능성이 높다는 증거는 아닙니다.",
+        "speaking_en": "State whether lottery reports should include a winner’s identity, and give one reason.",
+        "speaking_kr": "복권 보도에 당첨자의 신원을 공개해야 하는지 입장을 말하고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how news outlets can report jackpot wins responsibly.",
+        "writing_kr": "언론이 복권 당첨 소식을 어떻게 책임 있게 보도할 수 있는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should news reports about lottery winners emphasize the excitement of the prize or the low likelihood of winning?",
+        "debate_kr": "복권 당첨 보도는 상금의 기쁨을 강조해야 할까요, 당첨 가능성이 낮다는 점을 강조해야 할까요?",
+        "vocab": [
+          {
+            "en": "privacy",
+            "kr": "사생활"
+          },
+          {
+            "en": "likelihood",
+            "kr": "가능성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does a lucky pick change—and what does it not change?",
+      "What facts about the winner does the report leave unknown?",
+      "How can a news story about a jackpot affect readers’ ideas about risk?"
+    ],
+    "suggestions_kr": [
+      "럭키 픽은 무엇을 바꾸며, 무엇은 바꾸지 않을까요?",
+      "보도에서 당첨자에 관해 알 수 없는 정보는 무엇인가요?",
+      "잭팟 보도는 독자의 위험 인식에 어떤 영향을 줄 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a lottery method affects the chance of winning from a story about one winner?",
+      "question_kr": "당첨자 한 명의 이야기를 바탕으로 특정 복권 방식이 당첨 확률에 영향을 주는지 어떻게 알 수 있을까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that lucky picks improve the odds by comparing this single-winner story with what evidence about many lottery draws would be needed.",
+      "task_kr": "럭키 픽이 당첨 확률을 높인다는 주장을 검토해 봅시다. 이 한 명의 당첨 사례와 비교해, 여러 차례의 추첨에서 어떤 근거가 필요할지 생각해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is Logistics Support?",
+        "title_kr": "물류 지원이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Logistics</span> is the planning and movement of supplies, equipment, and services. The Philippines and Vietnam have signed a mutual logistics support deal, according to GMA News. “Mutual” means that support is intended to work in both directions. The headline does not explain exactly what the deal allows.",
+        "text_kr": "<span class=kw>물류</span>는 물자와 장비, 서비스를 계획하고 이동시키는 일입니다. GMA 뉴스에 따르면 필리핀과 베트남은 상호 물류 지원 협정을 맺었습니다. ‘상호’란 지원이 양방향으로 이루어지도록 한다는 뜻입니다. 다만 제목만으로는 협정이 구체적으로 무엇을 허용하는지 알 수 없습니다.",
+        "bilingual_en": "A logistics deal concerns how support may be arranged, but its exact rules depend on the agreement.",
+        "bilingual_kr": "물류 협정은 지원을 어떻게 마련할지 다루지만, 구체적인 규칙은 협정 내용에 달려 있습니다.",
+        "speaking_en": "Give one example of a supply or service that logistics might involve.",
+        "speaking_kr": "물류 지원에 포함될 수 있는 물자나 서비스를 한 가지 예로 들어 말해 봅시다.",
+        "writing_en": "Write a simple definition of logistics support and name the two countries in the report.",
+        "writing_kr": "물류 지원의 뜻을 쉽게 설명하고, 보도에 나온 두 나라를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "logistics",
+            "kr": "물류"
+          },
+          {
+            "en": "mutual",
+            "kr": "상호의"
+          },
+          {
+            "en": "agreement",
+            "kr": "협정"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Countries Make Support Deals",
+        "title_kr": "국가들은 왜 지원 협정을 맺을까요?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Countries may make logistics arrangements to clarify how supplies, services, or facilities can be supported when needed. Clear procedures can help cooperation, but the details matter: a headline alone cannot tell us which activities are covered or under what conditions. The report says the Philippines and Vietnam signed a deal, but it does not outline its provisions. Readers should wait for the text of the agreement or a fuller explanation before drawing conclusions.",
+        "text_kr": "국가들은 필요할 때 물자와 서비스, 시설을 어떻게 지원할지 명확히 하려고 물류 협정을 맺을 수 있습니다. 절차가 분명하면 협력이 쉬워질 수 있지만, 어떤 활동이 어떤 조건으로 포함되는지가 중요합니다. 제목만으로는 그 내용을 알 수 없습니다. 보도는 필리핀과 베트남이 협정을 체결했다고 전하지만 조항을 설명하지 않으므로, 결론을 내리기 전에 협정문이나 자세한 설명을 확인해야 합니다.",
+        "bilingual_en": "Knowing that an agreement exists is not the same as knowing what it permits.",
+        "bilingual_kr": "협정이 체결됐다는 사실을 아는 것과 협정이 무엇을 허용하는지 아는 것은 다릅니다.",
+        "speaking_en": "Explain why readers should not guess the deal’s provisions from its headline.",
+        "speaking_kr": "제목만 보고 협정 조항을 추측해서는 안 되는 이유를 설명해 봅시다.",
+        "writing_en": "Write two questions you would ask before describing what the agreement allows.",
+        "writing_kr": "협정이 허용하는 내용을 설명하기 전에 확인하고 싶은 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "provision",
+            "kr": "조항"
+          },
+          {
+            "en": "procedure",
+            "kr": "절차"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline tell us about the deal’s detailed provisions?",
+          "q_kr": "제목은 협정의 구체적인 조항에 대해 무엇을 알려 주나요?",
+          "opts": [
+            {
+              "en": "It lists every activity covered",
+              "kr": "포함된 모든 활동을 나열한다",
+              "correct": false
+            },
+            {
+              "en": "It does not outline them",
+              "kr": "구체적인 내용을 설명하지 않는다",
+              "correct": true
+            },
+            {
+              "en": "It says the deal is only one-way",
+              "kr": "협정이 한쪽 방향의 지원만 다룬다고 한다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What It Means for the Korean Community in the Philippines",
+        "title_kr": "필리핀 한인 사회에 어떤 의미가 있을까요?",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may follow regional agreements because cooperation between neighboring countries can affect the wider setting in which they live, work, or travel. However, this headline does not establish that the deal changes travel rules, business conditions, or everyday safety. Community members should rely on official details rather than assume a direct personal effect. Understanding what is confirmed—and what remains unknown—is part of being an informed resident.",
+        "text_kr": "필리핀에 사는 한인들은 이웃 국가 사이의 협력이 자신이 생활하고 일하고 이동하는 지역 환경에 영향을 줄 수 있어 이런 협정에 관심을 가질 수 있습니다. 하지만 이 제목만으로는 협정이 여행 규정이나 사업 환경, 일상적인 안전을 바꾼다고 볼 수 없습니다. 한인 사회 구성원들은 개인에게 직접 영향이 있다고 단정하기보다 공식 세부 내용을 확인해야 합니다. 확인된 사실과 아직 모르는 점을 구분하는 것은 현명한 지역 사회 구성원의 태도입니다.",
+        "bilingual_en": "Regional cooperation may matter to residents, but its practical effects must be checked rather than assumed.",
+        "bilingual_kr": "지역 협력은 주민에게 중요할 수 있지만, 실제 영향은 짐작하지 말고 확인해야 합니다.",
+        "speaking_en": "Describe one way a Korean resident in the Philippines could stay informed about the agreement without making assumptions.",
+        "speaking_kr": "필리핀에 사는 한인이 추측에 기대지 않고 협정 소식을 확인할 방법을 하나 말해 봅시다.",
+        "writing_en": "Write a short message explaining what Korean residents should verify before deciding whether the deal affects them.",
+        "writing_kr": "이 협정이 자신에게 영향을 주는지 판단하기 전에 한인 주민들이 확인해야 할 내용을 짧은 안내문으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "regional",
+            "kr": "지역의"
+          },
+          {
+            "en": "official",
+            "kr": "공식적인"
+          },
+          {
+            "en": "impact",
+            "kr": "영향"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Cooperation, Transparency, and Public Trust",
+        "title_kr": "협력과 투명성, 그리고 대중의 신뢰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A support agreement can create a framework for cooperation, but public understanding depends on clear information about its scope and limits. Transparency lets citizens discuss whether the arrangement serves public needs and how it is monitored. At the same time, not every operational detail must necessarily be public; some information may be sensitive. The challenge is to provide enough explanation for accountability without making unsupported claims about what the deal does.",
+        "text_kr": "지원 협정은 협력의 틀을 만들 수 있지만, 대중이 이를 이해하려면 협정의 범위와 한계를 분명히 알 수 있어야 합니다. 투명한 설명이 있어야 시민들은 협정이 공공의 필요에 맞는지, 어떻게 점검되는지 논의할 수 있습니다. 한편 운영과 관련된 모든 세부 사항을 반드시 공개해야 하는 것은 아니며, 민감한 정보도 있을 수 있습니다. 근거 없이 협정의 효과를 단정하지 않으면서도 책임성을 확보할 만큼 충분히 설명하는 것이 과제입니다.",
+        "bilingual_en": "Trust in an agreement depends not only on cooperation, but also on clear and accountable explanation.",
+        "bilingual_kr": "협정에 대한 신뢰는 협력뿐 아니라 명확하고 책임 있는 설명에도 달려 있습니다.",
+        "speaking_en": "State whether the public should be told the main limits of a logistics deal, and give one reason.",
+        "speaking_kr": "물류 협정의 주요 한계를 대중에게 알려야 하는지 입장을 말하고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how governments can explain a support agreement responsibly.",
+        "writing_kr": "정부가 지원 협정을 어떻게 책임 있게 설명할 수 있을지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "How much of a mutual logistics support agreement should governments explain publicly to balance transparency and operational sensitivity?",
+        "debate_kr": "투명성과 운영상 민감성을 고려할 때, 정부는 상호 물류 지원 협정의 내용을 어느 정도까지 공개해야 할까요?",
+        "vocab": [
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          },
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does “mutual” suggest about the support deal?",
+      "What information would help readers understand the agreement’s provisions?",
+      "How can governments balance public explanation with sensitive operational details?"
+    ],
+    "suggestions_kr": [
+      "‘상호’라는 말은 이 지원 협정에 대해 무엇을 시사하나요?",
+      "독자가 협정 조항을 이해하려면 어떤 정보가 더 필요할까요?",
+      "정부는 대중을 위한 설명과 민감한 운영 정보를 어떻게 조화시킬 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When a headline says two countries signed a support deal but gives no provisions, what can we reasonably claim to know?",
+      "question_kr": "두 나라가 지원 협정을 맺었다는 제목만 있고 조항이 공개되지 않았다면, 우리는 무엇을 안다고 합리적으로 말할 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the deal changes travel or business conditions against the counter-example that the headline does not describe any such provisions; list what evidence would settle the question.",
+      "task_kr": "이 협정이 여행이나 사업 환경을 바꾼다는 주장을, 제목에는 그런 조항이 설명되어 있지 않다는 반례와 비교해 봅시다. 이 문제를 판단하려면 어떤 근거가 필요한지 적어 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Dengue and Mosquitoes",
+        "title_kr": "뎅기열과 모기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Dengue</span> is an illness spread to people by infected mosquitoes. The report says cases have surged in the Andes and warns that El Niño could affect a wider region. El Niño is a climate pattern that can change weather conditions in different places. The headline does not give case numbers or name the countries affected.",
+        "text_kr": "<span class=kw>뎅기열</span>은 감염된 모기를 통해 사람에게 전파되는 질병입니다. 보도는 안데스 지역에서 환자가 크게 늘었고 엘니뇨가 더 넓은 지역에 영향을 줄 수 있다고 전합니다. 엘니뇨는 여러 지역의 날씨에 변화를 일으킬 수 있는 기후 현상입니다. 제목에는 환자 수나 영향을 받은 국가가 나오지 않습니다.",
+        "bilingual_en": "The report warns about a possible wider risk, but it does not say exactly where or how many people are affected.",
+        "bilingual_kr": "보도는 더 넓은 지역의 위험 가능성을 전하지만, 정확한 영향 지역이나 환자 수는 밝히지 않습니다.",
+        "speaking_en": "Explain in one sentence how dengue spreads to people.",
+        "speaking_kr": "뎅기열이 사람에게 어떻게 전파되는지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write one sentence about what the report says and one about what the headline leaves unspecified.",
+        "writing_kr": "보도에서 확인되는 내용 한 가지와 제목에 나오지 않은 내용 한 가지를 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "dengue",
+            "kr": "뎅기열"
+          },
+          {
+            "en": "mosquito",
+            "kr": "모기"
+          },
+          {
+            "en": "climate pattern",
+            "kr": "기후 현상"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Weather, Health, and Uncertainty",
+        "title_kr": "날씨와 건강, 그리고 불확실성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Weather can affect the conditions in which mosquitoes live and breed, so climate patterns may be relevant to dengue risk. But a possible connection does not prove that El Niño caused a particular surge. To understand the situation, readers need reliable case data, dates, locations, and expert explanations. The report warns of a risk across a wider region but does not specify the numbers or affected countries.",
+        "text_kr": "날씨는 모기가 살아가고 번식하는 환경에 영향을 줄 수 있어, 기후 현상은 뎅기열 위험과 관련될 수 있습니다. 하지만 관련성이 있을 가능성만으로 엘니뇨가 특정 지역의 환자 증가를 일으켰다고 증명되는 것은 아닙니다. 상황을 이해하려면 신뢰할 수 있는 환자 수와 기간, 지역 정보, 전문가의 설명이 필요합니다. 보도는 더 넓은 지역의 위험을 경고하지만 구체적인 수치나 국가는 밝히지 않습니다.",
+        "bilingual_en": "A climate pattern may influence health risks, but proving a cause requires more than noticing that two things happen together.",
+        "bilingual_kr": "기후 현상이 건강 위험에 영향을 줄 수 있지만, 두 현상이 함께 나타났다는 사실만으로 원인이 증명되지는 않습니다.",
+        "speaking_en": "Name one piece of evidence needed to test whether El Niño contributed to the dengue surge.",
+        "speaking_kr": "엘니뇨가 뎅기열 증가에 영향을 주었는지 확인하는 데 필요한 근거를 하나 말해 봅시다.",
+        "writing_en": "Write two questions that would help you check the report’s warning.",
+        "writing_kr": "보도의 경고를 확인하는 데 도움이 될 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "risk",
+            "kr": "위험"
+          },
+          {
+            "en": "cause",
+            "kr": "원인"
+          },
+          {
+            "en": "data",
+            "kr": "자료"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say about El Niño?",
+          "q_kr": "보도는 엘니뇨에 대해 무엇이라고 하나요?",
+          "opts": [
+            {
+              "en": "It could affect a wider region",
+              "kr": "더 넓은 지역에 영향을 줄 수 있다",
+              "correct": true
+            },
+            {
+              "en": "It has definitely caused every reported case",
+              "kr": "보고된 모든 환자의 원인이 확실히 엘니뇨다",
+              "correct": false
+            },
+            {
+              "en": "It has ended the dengue outbreak",
+              "kr": "뎅기열 유행을 끝냈다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Practical Awareness for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회를 위한 생활 속 대비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines can use this regional health story as a reminder to follow local health guidance and reduce mosquito bites. Practical steps include removing standing water where mosquitoes may breed and using appropriate protection, while seeking medical advice if illness is suspected. The article is about a surge in the Andes; it does not say that dengue cases have surged in the Philippines. Residents should check current local health updates rather than assume the same situation applies everywhere.",
+        "text_kr": "필리핀에 사는 한인들은 이 지역 보건 소식을 계기로 현지 보건 안내를 살피고 모기에 물리지 않도록 주의할 수 있습니다. 모기가 번식할 수 있는 고인 물을 없애고 적절한 보호 수단을 사용하는 것이 도움이 되며, 몸이 아프면 의료진의 조언을 구해야 합니다. 이 기사는 안데스 지역의 환자 증가를 다루며, 필리핀에서도 환자가 급증했다고 말하지는 않습니다. 어디서나 상황이 같다고 단정하지 말고 현지 보건 정보를 확인해야 합니다.",
+        "bilingual_en": "A regional health warning is a reason to stay informed, not proof that every country faces the same outbreak.",
+        "bilingual_kr": "지역 보건 경고는 정보를 확인할 계기이지, 모든 나라에서 같은 유행이 일어났다는 증거는 아닙니다.",
+        "speaking_en": "Tell a Korean friend in the Philippines one sensible prevention step and one source of local updates to check.",
+        "speaking_kr": "필리핀에 사는 한인 친구에게 뎅기열 예방 행동 한 가지와 확인할 현지 정보 출처 한 가지를 말해 봅시다.",
+        "writing_en": "Write a brief reminder for Korean residents explaining why they should check Philippine health updates rather than assume the Andes report applies locally.",
+        "writing_kr": "안데스 지역 보도가 필리핀에도 그대로 해당한다고 단정하지 말고 현지 보건 정보를 확인해야 하는 이유를 한인 주민에게 짧게 안내해 봅시다.",
+        "vocab": [
+          {
+            "en": "prevention",
+            "kr": "예방"
+          },
+          {
+            "en": "standing water",
+            "kr": "고인 물"
+          },
+          {
+            "en": "local guidance",
+            "kr": "현지 안내"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Communicating Risk Without Overstating It",
+        "title_kr": "위험을 과장하지 않고 알리기",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Public health warnings need to communicate possible danger clearly while distinguishing evidence from prediction. Saying El Niño could affect a wider region signals concern, not certainty about where cases will rise. Missing figures and country names make it especially important to consult more detailed health information before sharing dramatic claims. Responsible communication can encourage sensible prevention without creating unnecessary fear.",
+        "text_kr": "보건 경고는 가능한 위험을 분명히 알리면서도 확인된 사실과 예측을 구분해야 합니다. 엘니뇨가 더 넓은 지역에 영향을 줄 수 있다는 표현은 우려를 나타내지만, 어디에서 환자가 늘어날지 확정하는 말은 아닙니다. 환자 수와 국가명이 제시되지 않았으므로 자극적인 주장을 퍼뜨리기 전에 더 자세한 보건 정보를 확인하는 일이 특히 중요합니다. 책임 있는 소통은 불필요한 불안을 만들지 않으면서 예방 행동을 이끌 수 있습니다.",
+        "bilingual_en": "A good warning is serious about risk without presenting a possibility as a certainty.",
+        "bilingual_kr": "좋은 경고는 위험을 진지하게 다루면서도 가능성을 확정된 사실처럼 말하지 않습니다.",
+        "speaking_en": "State whether headlines about possible climate-related health risks should use cautious language, and explain why.",
+        "speaking_kr": "기후와 관련된 건강 위험 가능성을 다루는 제목에 신중한 표현이 필요한지 입장을 말하고 이유를 설명해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how journalists should report a possible link between El Niño and dengue.",
+        "writing_kr": "엘니뇨와 뎅기열 사이의 가능성 있는 연관성을 언론이 어떻게 보도해야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When reporting a possible climate-related disease threat, should news outlets emphasize urgent precaution or the uncertainty in the evidence?",
+        "debate_kr": "기후와 관련된 질병 위험 가능성을 보도할 때, 언론은 신속한 예방을 강조해야 할까요, 근거의 불확실성을 강조해야 할까요?",
+        "vocab": [
+          {
+            "en": "prediction",
+            "kr": "예측"
+          },
+          {
+            "en": "certainty",
+            "kr": "확실성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What information is missing from the headline about the dengue surge?",
+      "Why does a possible link between El Niño and dengue not automatically prove cause and effect?",
+      "How can residents in the Philippines respond to regional health news without assuming it applies locally?"
+    ],
+    "suggestions_kr": [
+      "뎅기열 증가에 관한 제목에서 빠진 정보는 무엇인가요?",
+      "엘니뇨와 뎅기열 사이의 연관 가능성이 왜 곧바로 인과관계를 증명하지는 않나요?",
+      "필리핀 주민들은 지역 보건 소식이 자국에도 그대로 해당한다고 단정하지 않으면서 어떻게 대응할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would let us distinguish a real climate-related contribution to dengue cases from a coincidence or an incomplete report?",
+      "question_kr": "뎅기열 환자 수에 대한 기후의 실제 영향을 우연한 동시 발생이나 불완전한 보도와 구별하려면 어떤 근거가 필요할까요?",
+      "aok_en": "Natural Sciences, Human Sciences",
+      "aok_kr": "자연과학, 인간과학",
+      "wok_en": "Reason, Sense perception",
+      "wok_kr": "이성, 감각 지각",
+      "task_en": "Test the claim that El Niño caused the dengue surge against the counter-example that the report gives no case numbers or country names; list the data needed to evaluate the claim.",
+      "task_kr": "엘니뇨가 뎅기열 증가의 원인이라는 주장을, 보도에 환자 수나 국가명이 제시되지 않았다는 점과 비교해 봅시다. 그 주장을 판단하는 데 필요한 자료를 적어 봅시다."
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-10",
+  "header_date_line": "THURSDAY, DECEMBER 10, 2026 | PHILIPPINES | VOL. 222",
+  "dashboard": {
+    "php_krw_rate": "20.54",
+    "weather_en": "29°C Partly Cloudy",
+    "weather_kr": "29°C 구름 조금",
+    "date": "2026.12.10",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:2",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 26°",
+    "weather_range_kr": "최고 34° / 최저 26°",
+    "weather_pop": 18,
+    "date_iso": "2026-12-10",
+    "updated_at_pht": "2026-12-10 08:17 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Photojournalist Recounts Drug War Death Images at Duterte ICC Trial",
+    "headline_kr": "두테르테 ICC 재판서 마약전쟁 사망 현장을 기록한 사진기자 증언",
+    "subtitle_en": "A photojournalist has recounted images of drug war deaths during the ICC proceedings. The testimony places the recording and examination of evidence at the center of the case.",
+    "subtitle_kr": "사진기자가 ICC 절차에서 마약전쟁 사망 현장을 담은 사진에 관해 증언했습니다. 이번 증언은 사건에서 증거를 기록하고 검토하는 일이 중요하게 다뤄지고 있음을 보여줍니다.",
+    "body_en": [
+      "A photojournalist testified in the International Criminal Court proceedings involving former Philippine president Rodrigo Duterte, recounting pictures of deaths during the drug war, GMA News reported. The headline identifies the testimony and the subject of the images, but does not provide further details about what each picture showed.",
+      "Rappler reported that witness and photojournalist Raffy Lerma flagged what he described as “strange” patterns in drug war deaths described as “nanlaban.” His account, alongside the report of his testimony about photographs, puts questions about how events were documented and interpreted in the public eye.",
+      "For Korean residents in the Philippines, the proceedings are a reminder that public claims about serious events need to be examined through evidence and a fair process. Accountability means asking who recorded the evidence, how it is assessed, and whether competing accounts can be tested; the headlines do not establish the outcome of the trial."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 로드리고 두테르테 전 필리핀 대통령과 관련된 국제형사재판소 절차에서 한 사진기자가 마약전쟁 사망 현장을 담은 사진들에 관해 증언했습니다. 보도 제목은 증언과 사진의 주제를 전하지만, 사진마다 어떤 장면이 담겼는지는 밝히지 않았습니다.",
+      "라플러는 증인인 사진기자 라피 레르마가 ‘난라반’으로 묘사된 마약전쟁 사망 사건에서 ‘이상한’ 양상을 지적했다고 보도했습니다. 사진에 대한 증언과 그의 설명은 사건이 어떻게 기록되고 해석됐는지를 둘러싼 질문을 드러냅니다.",
+      "필리핀에 거주하는 한국인에게 이번 절차는 중대한 사건에 관한 주장을 증거와 공정한 절차를 통해 살펴야 한다는 점을 환기합니다. 책임성을 따지려면 누가 증거를 기록했는지, 어떻게 검토되는지, 서로 다른 설명을 검증할 기회가 있는지 물어야 합니다. 다만 기사 제목만으로 재판의 결론을 단정할 수는 없습니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012170/rodrigo-duterte-icc-trial-december-9-2026-photojournalist-recounts-pictures-of-drug-war-deaths/story/",
+    "image_seed": "cover-2026-12-10",
+    "image_query": "photojournalist documenting courtroom testimony",
+    "image_caption": "Illustration: A photojournalist and courtroom documents; based on GMA News reporting, December 10, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "New York Adds Subway Security After Immigrant Chef's Killing",
+    "headline_kr": "중국인 이민자 요리사 피살 뒤 뉴욕 지하철 보안 강화",
+    "lead_en": "New York is boosting security services on its subway after teenagers were charged in the killing of a Chinese immigrant chef, GMA News reported. The headline does not specify the added measures.",
+    "lead_kr": "GMA 뉴스에 따르면 중국인 이민자 요리사를 살해한 혐의로 청소년들이 기소된 뒤 뉴욕시가 지하철 보안 서비스를 강화하고 있습니다. 보도 제목에는 구체적인 강화 조치가 제시되지 않았습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1012171/new-york-boosts-security-services-on-subway-after-teens-charged-in-killing-chinese-immigrant-chef/story/",
+    "image_seed": "feat-2026-12-10",
+    "image_query": "New York subway security officers",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "More Filipinos Say Their Quality of Life Has Worsened",
+      "headline_kr": "삶의 질이 나빠졌다고 답한 필리핀인 늘어",
+      "summary_en": "A Social Weather Stations survey found more Filipinos saying their quality of life had worsened, Philstar reported. The headline gives no figures or further survey details.",
+      "summary_kr": "필스타에 따르면 사회기상관측소(SWS) 조사에서 삶의 질이 나빠졌다고 답한 필리핀인이 더 많았습니다. 보도 제목에는 수치나 추가 조사 내용이 제시되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/10/2575807/more-filipinos-say-quality-life-worsened-sws",
+      "image_seed": "news1-2026-12-10",
+      "image_query": "Filipino household daily expenses",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Bulacan Widow Wins Mega Lotto Jackpot With Lucky Pick",
+      "headline_kr": "불라칸 미망인, ‘럭키 픽’으로 메가 로또 당첨",
+      "summary_en": "GMA News reported that a widow from Bulacan won P44 million in the Mega Lotto using a “lucky pick” number system. The headline does not provide further details about the winner.",
+      "summary_kr": "GMA 뉴스는 불라칸의 한 미망인이 ‘럭키 픽’ 번호 선택 방식으로 메가 로또에서 4,400만 페소에 당첨됐다고 보도했습니다. 제목 외에 당첨자에 관한 추가 정보는 제시되지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012176/bulacan-widow-wins-p44-m-in-mega-lotto-used-lucky-pick-number-system/story/",
+      "image_seed": "news2-2026-12-10",
+      "image_query": "lottery ticket lucky numbers",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines and Vietnam Sign Logistics Support Deal",
+      "headline_kr": "필리핀·베트남, 상호 군수지원 협정 체결",
+      "summary_en": "The Philippines and Vietnam signed a mutual logistics support deal, GMA News reported. The headline does not outline the agreement's provisions.",
+      "summary_kr": "GMA 뉴스에 따르면 필리핀과 베트남이 상호 군수지원 협정을 체결했습니다. 보도 제목에는 협정의 세부 조항이 담기지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012187/ph-vietnam-sign-mutual-logistics-support-deal/story/",
+      "image_seed": "news3-2026-12-10",
+      "image_query": "Philippines Vietnam flags agreement",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Dengue Cases Surge in the Andes as El Niño Threatens Wider Region",
+      "headline_kr": "안데스 지역 뎅기열 증가…엘니뇨 확산 우려",
+      "summary_en": "GMA News reported a surge in dengue cases in the Andes and a risk that El Niño could affect a broader region. The headline does not specify case numbers or affected countries.",
+      "summary_kr": "GMA 뉴스는 안데스 지역에서 뎅기열 환자가 늘고 있으며 엘니뇨가 더 넓은 지역에 영향을 미칠 우려가 있다고 보도했습니다. 제목에는 환자 수나 해당 국가가 제시되지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/world/1012180/dengue-cases-surge-in-andes-as-el-ni-o-threatens-broader-region/story/",
+      "image_seed": "news4-2026-12-10",
+      "image_query": "mosquito prevention health worker",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The state of being responsible for one's actions and having to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "Accountability requires people to explain how evidence was recorded and assessed.",
+    "example_kr": "책임성을 지키려면 증거를 어떻게 기록하고 평가했는지 설명해야 합니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A group needs a clear rule for who must explain a decision or action. Accountability names that duty.",
+      "rule_kr": "01단계 — 어떤 결정이나 행동을 누가 설명해야 하는지 공동체에는 분명한 기준이 필요합니다. ‘Accountability’는 그 설명 책임을 가리킵니다.",
+      "reality_en": "Step 02 — The value is trust: people can see who is responsible and ask questions. In real life, that means giving a clear account of how evidence was recorded or judged.",
+      "reality_kr": "02단계 — 여기서 중요한 가치는 신뢰입니다. 누가 책임지는지 알고 질문할 수 있으면 신뢰가 현실에서 드러납니다. 증거를 어떻게 기록하고 판단했는지 설명하는 일이 한 예입니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if nobody can check the explanation or question the evidence. A promise to answer is not enough if the process cannot be examined.",
+      "sandcastle_kr": "03단계 — 설명을 확인하거나 증거에 질문할 방법이 없으면 그 기준은 모래성처럼 무너집니다. 답하겠다는 약속만 있고 절차를 살펴볼 수 없다면 충분하지 않습니다.",
+      "new_axis_en": "Step 04 — Today's ICC testimony makes a useful new measure: responsibility should include both explaining how images were recorded and allowing evidence to be tested fairly.",
+      "new_axis_kr": "04단계 — 오늘 ICC 증언을 통해 책임성을 새롭게 살펴볼 수 있습니다. 사진이 어떻게 기록됐는지 설명하는 일과 증거를 공정하게 검증할 기회를 함께 보장해야 합니다.",
+      "kid_prompt_en": "Today's story shows a photojournalist explaining images in court; what would make that explanation accountable, and how would you write your own example?",
+      "kid_prompt_kr": "오늘 기사에서는 사진기자가 법정에서 사진에 관해 설명합니다. 어떤 점이 갖춰져야 그 설명이 책임성을 갖는지 생각해 보고, 너만의 예문을 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that public testimony is an important way to support accountability in a court case? Use today's story and the word “accountability” to explain your view.",
+    "det_question_kr": "법정에서 공개 증언을 하는 것이 책임성을 뒷받침하는 중요한 방법이라고 생각하나요? 오늘 기사와 ‘accountability’를 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Give a reason. 3. Use the photojournalist's testimony as evidence. 4. End by explaining how accountability matters.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. 이유를 제시합니다. 3. 사진기자의 증언을 근거로 듭니다. 4. 책임성이 왜 중요한지 설명하며 마무리합니다.",
+    "det_link_en": "Use the cover story's report that a photojournalist recounted images of drug war deaths during the ICC proceedings.",
+    "det_link_kr": "커버 스토리에서 사진기자가 ICC 절차 중 마약전쟁 사망 현장 사진에 관해 증언했다는 내용을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How can we know whether visual evidence gives a reliable account of a past event?",
+    "tok_question_kr": "시각 자료가 과거 사건을 신뢰할 만하게 설명하는지 우리는 어떻게 알 수 있을까요?",
+    "aok_en": "History · Human Sciences",
+    "aok_kr": "역사 · 인간과학",
+    "wok_en": "Sense perception · Reason",
+    "wok_kr": "감각 지각 · 이성",
+    "claim_en": "A photograph can contribute evidence about an event, but a careful reader needs context and a way to examine how it was recorded and interpreted.",
+    "claim_kr": "사진은 사건에 관한 증거가 될 수 있지만, 신중한 독자라면 사진이 어떻게 기록되고 해석됐는지 살펴볼 맥락과 방법도 필요합니다.",
+    "counterclaim_en": "Even with context, a photograph may leave out what happened before or after the moment shown, so it cannot by itself settle every question about an event.",
+    "counterclaim_kr": "맥락을 살펴도 사진에는 촬영 순간의 앞뒤 상황이 담기지 않을 수 있으므로, 사진만으로 사건에 관한 모든 의문을 해결할 수는 없습니다.",
+    "teded_keyword": "photographic evidence",
+    "teded_why_en": "Look for a lesson explaining how photographs can serve as evidence and why viewers should consider context and limits.",
+    "teded_why_kr": "사진이 어떻게 증거로 쓰일 수 있는지, 또 보는 사람이 맥락과 한계를 왜 살펴야 하는지 설명하는 수업을 찾아보세요.",
+    "think_task_en": "List what a photograph might show, what it might leave out, and what questions a court should ask before relying on it.",
+    "think_task_kr": "사진이 보여줄 수 있는 것과 담지 못할 수 있는 것을 나누어 적고, 법원이 사진을 근거로 삼기 전에 어떤 질문을 해야 할지 생각해 보세요.",
+    "dig_deeper_en": "Find an official ICC primary source about the proceedings, then compare what it says about testimony with the news headline. Note what each source does and does not establish.",
+    "dig_deeper_kr": "절차에 관한 ICC 공식 1차 자료를 찾아 보도 제목과 증언에 관한 설명을 비교하세요. 각 자료가 무엇을 확인해 주고 무엇은 확인해 주지 않는지 적어 보세요.",
+    "essay_task_en": "In about 150 words, discuss whether visual evidence can create reliable historical knowledge. Use History and Human Sciences as your Areas of Knowledge, and Sense perception and Reason as your Ways of Knowing. Refer to the reported ICC testimony, while distinguishing what the headline establishes from what it leaves open.",
+    "essay_task_kr": "시각 자료가 신뢰할 만한 역사적 지식을 만들 수 있는지 약 150단어로 논하세요. 지식 영역으로 역사와 인간과학을, 인식 방법으로 감각 지각과 이성을 사용하세요. 보도된 ICC 증언을 언급하되, 기사 제목이 확인해 주는 내용과 여전히 열려 있는 내용을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "In a hypothetical planning discussion about testimony like the photojournalist's reported ICC account, the court needs a process for examining evidence. The witness needs a fair chance to explain how the images were recorded. The defense needs a meaningful opportunity to test the account, while the public needs a clear understanding of what the evidence can establish. Hearing time is limited, so giving more time to one purpose leaves less for another. The report does not say how the court resolved these needs.",
+      "scenario_kr": "사진기자가 ICC에서 증언했다는 보도와 같은 상황을 가정해, 법원이 증거를 검토할 절차를 논의하고 있습니다. 증인은 사진이 어떻게 기록됐는지 설명할 공정한 기회가 필요합니다. 변호인은 증언을 충분히 검증할 기회를 원하고, 대중은 증거로 무엇을 확인할 수 있는지 분명히 알고 싶어 합니다. 심리 시간은 한정돼 있어 한 목적에 시간을 더 주면 다른 목적에 쓸 시간은 줄어듭니다. 보도에는 법원이 이런 요구를 어떻게 조정했는지 나오지 않습니다.",
+      "constraints": [
+        {
+          "en": "More time for the witness to explain how images were recorded leaves less time for the defense to test the account.",
+          "kr": "증인이 사진의 기록 과정을 설명하는 데 시간을 더 쓰면 변호인이 증언을 검증할 시간은 줄어듭니다."
+        },
+        {
+          "en": "The hearing has limited time, so the process cannot give unlimited attention to every question.",
+          "kr": "심리 시간은 한정돼 있어 모든 질문에 제한 없이 시간을 배정할 수 없습니다."
+        },
+        {
+          "en": "If the process is too compressed for careful explanation or testing, the public may be left less able to judge what the evidence establishes.",
+          "kr": "설명이나 검증 절차가 지나치게 압축되면 대중은 증거가 무엇을 확인해 주는지 판단하기 어려워질 수 있습니다."
+        }
+      ],
+      "question_en": "Design a hearing plan that balances explanation, testing, and public understanding under limited time. Explain what you would sacrifice first, what you would protect, and why.",
+      "question_kr": "시간이 한정된 상황에서 설명, 검증, 대중의 이해를 조화시키는 심리 계획을 설계하세요. 무엇을 먼저 양보하고 무엇을 지킬지, 그 이유와 함께 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Accountability",
+          "meaning_en": "Responsibility for actions and an obligation to explain them",
+          "meaning_kr": "행동에 대한 책임과 그 행동을 설명할 의무",
+          "role_in_dilemma_en": "Accountability asks the witness and court to make clear how the images and their examination support the account.",
+          "role_in_dilemma_kr": "책임성은 증인과 법원이 사진과 그 검토 과정이 증언을 어떻게 뒷받침하는지 분명히 설명하도록 합니다."
+        },
+        {
+          "word": "Fairness",
+          "meaning_en": "Impartial and just treatment",
+          "meaning_kr": "편견 없이 공정하고 정당하게 대우하는 것",
+          "role_in_dilemma_en": "Fairness focuses attention on the defense's need for a genuine chance to test the witness's account.",
+          "role_in_dilemma_kr": "공정성은 변호인이 증언을 실질적으로 검증할 기회를 얻어야 한다는 점을 짚어 줍니다."
+        },
+        {
+          "word": "Transparency",
+          "meaning_en": "Openness that makes actions or information easier to see and understand",
+          "meaning_kr": "행동이나 정보를 살펴보고 이해하기 쉽게 공개하는 것",
+          "role_in_dilemma_en": "Transparency names the public's need to understand what the evidence can establish without treating the headline as a full account.",
+          "role_in_dilemma_kr": "투명성은 기사 제목을 전체 설명으로 오해하지 않으면서 증거가 무엇을 확인해 주는지 대중이 이해해야 한다는 요구를 나타냅니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability asks for an explanation of how the images were recorded and assessed; Fairness protects the defense's chance to test the account. Transparency helps the public see what the evidence does and does not establish.",
+          "body_kr": "Accountability는 사진의 기록·평가 과정을 설명하라는 요구이고, Fairness는 변호인이 증언을 검증할 기회를 지키는 가치입니다. Transparency는 증거가 무엇을 확인하고 무엇은 확인하지 못하는지 대중이 알 수 있게 합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The witness needs room to explain, the defense needs room to test, and the public needs clarity, but hearing time is limited. The reported headline does not settle how the images were assessed or how these competing needs should be balanced.",
+          "body_kr": "증인은 설명할 여유가, 변호인은 검증할 여유가, 대중은 명확한 이해가 필요하지만 심리 시간은 한정돼 있습니다. 보도 제목만으로는 사진이 어떻게 평가됐는지, 서로 다른 요구를 어떻게 조율할지 알 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the plan reserves time for the witness's explanation, THEN it may strengthen Accountability but leave less time for Fairness through questioning. IF it reserves more time for testing, THEN it may strengthen Fairness but make Transparency harder if the evidence's context is left unclear.",
+          "body_kr": "IF 계획이 증인의 설명 시간을 보장한다면 Accountability를 높일 수 있지만, 질문을 통한 Fairness의 시간은 줄어듭니다. IF 검증 시간을 더 보장한다면 Fairness를 지킬 수 있지만, 증거의 맥락이 불분명해져 Transparency가 약해질 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a process that makes the explanation and the opportunity to test it visible, rather than maximizing either one alone. Set the standard as accountable evidence that can be fairly examined and clearly understood.",
+          "body_kr": "설명이나 검증 중 하나만 극대화하기보다, 설명과 검증 기회가 모두 드러나는 절차를 선택하세요. 증거가 책임 있게 설명되고 공정하게 검토되며 명확히 이해될 수 있는지를 기준으로 삼으세요."
+        }
+      ]
+    }
+  }
+}
