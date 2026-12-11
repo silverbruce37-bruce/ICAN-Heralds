@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "date": "2026-12-12",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-12/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "police investigation courthouse",
+   "prompt": "Subject: police investigation courthouse. Story context: The DOJ issued an immigration lookout order against 14 people in connection with the investigation. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012357/doj-issues-immigration-lookout-order-vs-14-in-basti-roque-s-death/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2020/11/doj_2020_11_06_00_40_16.jpg",
+   "bytes": 76119,
+   "width": 1440,
+   "height": 960,
+   "luma": null,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-11T16:11:04Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-12/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "immigration investigation documents",
+   "prompt": "Subject: immigration investigation documents. Story context: The DOJ issued an immigration lookout order against 14 people in connection with the investigation into Basti Roque’s death, GMA News reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News · Nation",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012357/doj-issues-immigration-lookout-order-vs-14-in-basti-roque-s-death/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2020/11/doj_2020_11_06_00_40_16.jpg",
+   "bytes": 76119,
+   "width": 1200,
+   "height": 800,
+   "luma": 96.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-11T16:11:04Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-12/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "seafarer identity document",
+   "prompt": "Subject: seafarer identity document. Story context: Rappler reports that the validity of seafarers’ identity documents is now 10 years. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/philippines/marcos-jr-extends-seafarers-identity-document-validity/",
+   "image_url": "https://www.rappler.com/tachyon/2023/02/Ship_MaritimeIndustryAuthority_January172023.jpg",
+   "bytes": 70285,
+   "width": 960,
+   "height": 720,
+   "luma": 114.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.7s]"
+    }
+   ],
+   "created_at": "2026-12-11T16:11:07Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-12/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Korean cultural lounge",
+   "prompt": "Subject: Korean cultural lounge. Story context: The Manila Bulletin reports that the Korean Embassy in Taguig is offering a ‘little taste of Korea’ through its K-Lounge. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Jun Acullador",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/2561/3703326589_d0b7d2712f_b.jpg",
+   "bytes": 92590,
+   "width": 960,
+   "height": 720,
+   "luma": 137.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [2.0s]"
+    }
+   ],
+   "created_at": "2026-12-11T16:11:08Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-12/news3.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "flood control planning",
+   "prompt": "Subject: flood control planning. Story context: The Philippine Star reports that the Department of Public Works and Highways and the University of the Philippines signed a flood-control deal. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.philstar.com/headlines/2026/12/11/2576078/dpwh-sign-flood-control-deal",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/East_Lateral_Road_Megadike_Pampanga_%28Province%3B_2023-08-26%29_E911a_11.jpg/1920px-East_Lateral_Road_Megadike_Pampanga_%28Province%3B_2023-08-26%29_E911a_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 137017,
+   "width": 960,
+   "height": 720,
+   "luma": 130.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.3s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.4s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [2.5s]"
+    }
+   ],
+   "created_at": "2026-12-11T16:11:12Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-12/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "barrierless toll gate",
+   "prompt": "Subject: barrierless toll gate. Story context: GMA News reports that barrier-less toll gates have been launched and that Dizon warned of a fine for people who evade toll fees. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News · Nation",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012338/barrier-less-toll-gates-launched-dizon-warns-of-p1k-fine-for-fee-evaders/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Barrier-less_toll_gates_launched_Dizon_warns_of_P1K_fine_for_abusive_motorists_20261211_2026_12_11_14_22_17.jpg",
+   "bytes": 104174,
+   "width": 960,
+   "height": 720,
+   "luma": 137.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.1s]"
+    }
+   ],
+   "created_at": "2026-12-11T16:11:08Z"
+  }
+ },
+ "generated_at": "2026-12-11T16:11:12Z"
+}

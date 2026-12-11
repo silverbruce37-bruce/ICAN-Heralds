@@ -1,0 +1,491 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is an Investigation?",
+        "title_kr": "수사란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Authorities are investigating Basti Roque’s death. An <span class=kw>investigation</span> is a process of gathering information to understand what happened. The Department of Justice (DOJ) reportedly issued an immigration lookout order for 14 people connected with the probe. That order is an investigative measure, not proof that anyone is guilty.",
+        "text_kr": "당국은 Basti Roque의 사망 사건을 <span class=kw>수사</span>하고 있습니다. 수사는 무슨 일이 있었는지 알아보기 위해 정보를 모으는 과정입니다. 보도에 따르면 법무부(DOJ)는 수사와 관련된 14명을 대상으로 출입국 감시 명령을 내렸습니다. 이 명령은 수사 조치이지, 누군가의 유죄를 입증하는 것은 아닙니다.",
+        "bilingual_en": "Being included in an investigative measure does not mean a person has been found guilty.",
+        "bilingual_kr": "수사 조치의 대상이 되었다고 해서 유죄 판결을 받은 것은 아닙니다.",
+        "speaking_en": "Explain in one sentence why an investigation is different from a verdict.",
+        "speaking_kr": "수사와 유죄 판결이 어떻게 다른지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence explaining what an investigation does.",
+        "writing_kr": "수사가 하는 일을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "investigation",
+            "kr": "수사"
+          },
+          {
+            "en": "guilty",
+            "kr": "유죄인"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why Restraint Matters",
+        "title_kr": "맥락과 신중함이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A lawyer for members of Upsilon has urged the public not to rush to judgment. Early reports may not contain all the facts, and people mentioned in a probe may have different roles. A lookout order signals an official investigative step, but it is not the same as a court deciding guilt. Careful reporting separates confirmed information from allegations and unknowns.",
+        "text_kr": "Upsilon 회원들의 변호사는 대중이 성급하게 판단하지 말아 달라고 요청했습니다. 초기 보도에는 모든 사실이 담기지 않을 수 있고, 수사에서 언급된 사람들의 역할도 서로 다를 수 있습니다. 감시 명령은 공식적인 수사 조치이지만 법원이 유죄를 판단하는 것과는 다릅니다. 신중한 보도는 확인된 정보와 의혹, 아직 모르는 점을 구분합니다.",
+        "bilingual_en": "A responsible reader asks what is confirmed—and what is still unknown.",
+        "bilingual_kr": "책임감 있는 독자는 확인된 사실과 아직 밝혀지지 않은 점을 구분합니다.",
+        "speaking_en": "Name one question you would ask before deciding what happened in the case.",
+        "speaking_kr": "이 사건을 판단하기 전에 확인하고 싶은 질문 하나를 말해 봅시다.",
+        "writing_en": "Write one confirmed detail and one thing that remains unknown in the report.",
+        "writing_kr": "보도에서 확인된 사실 하나와 아직 모르는 점 하나를 나누어 써 봅시다.",
+        "vocab": [
+          {
+            "en": "restraint",
+            "kr": "신중함"
+          },
+          {
+            "en": "allegation",
+            "kr": "의혹"
+          },
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the reported lookout order establish?",
+          "q_kr": "보도된 감시 명령이 입증하는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "That all 14 people are guilty",
+              "kr": "14명 모두가 유죄라는 사실",
+              "correct": false
+            },
+            {
+              "en": "That an investigative measure was taken",
+              "kr": "수사 조치가 이루어졌다는 사실",
+              "correct": true
+            },
+            {
+              "en": "That a court has completed the trial",
+              "kr": "법원의 재판이 끝났다는 사실",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 미치는 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may encounter local crime news through social media, group chats, or English-language reports. Before sharing a claim about this case, check whether a reliable outlet reports it and whether it is confirmed or only alleged. Avoid naming or blaming individuals based on rumors. This habit helps protect both community trust and the fairness owed to people involved in an investigation.",
+        "text_kr": "필리핀에 사는 한인들은 소셜 미디어나 단체 채팅방, 영어 뉴스로 현지 사건 소식을 접할 수 있습니다. 이 사건에 관한 내용을 공유하기 전에 신뢰할 만한 언론이 보도했는지, 확인된 사실인지 단순한 의혹인지 살펴보세요. 소문만으로 특정인을 지목하거나 비난하지 않는 것이 중요합니다. 이런 습관은 공동체의 신뢰와 수사 대상자에게 보장되어야 할 공정성을 지키는 데 도움이 됩니다.",
+        "bilingual_en": "Check before sharing: a rumor can spread faster than verified information.",
+        "bilingual_kr": "공유하기 전에 확인하세요. 소문은 검증된 정보보다 빠르게 퍼질 수 있습니다.",
+        "speaking_en": "Tell a classmate two checks Korean residents in the Philippines can make before sharing this news.",
+        "speaking_kr": "필리핀 한인들이 이 소식을 공유하기 전에 할 수 있는 확인 두 가지를 짝에게 말해 봅시다.",
+        "writing_en": "Write a short message reminding a community group to share this case responsibly.",
+        "writing_kr": "이 사건을 책임감 있게 공유하자고 알리는 짧은 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reliable source",
+            "kr": "신뢰할 만한 출처"
+          },
+          {
+            "en": "rumor",
+            "kr": "소문"
+          },
+          {
+            "en": "fairness",
+            "kr": "공정성"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "News about an investigation can serve the public interest by explaining official actions and asking questions. But naming people or repeating unverified claims can harm reputations and may encourage unfair judgment before the facts are known. Readers and journalists must balance transparency with accuracy and respect for due process. The lookout order in this story should be described as a reported investigative measure, not as a verdict.",
+        "text_kr": "수사 관련 보도는 당국의 조치를 설명하고 질문을 제기함으로써 공익에 기여할 수 있습니다. 하지만 확인되지 않은 주장을 반복하거나 특정인을 지목하면 평판에 피해를 주고, 사실이 밝혀지기 전에 부당한 판단을 부추길 수 있습니다. 독자와 언론은 투명성뿐 아니라 정확성과 적법 절차에 대한 존중도 함께 고려해야 합니다. 이 사건의 감시 명령은 유죄 판결이 아니라 보도된 수사 조치로 설명해야 합니다.",
+        "bilingual_en": "Transparency matters, but it must not turn an investigative step into a public verdict.",
+        "bilingual_kr": "투명한 보도는 중요하지만, 수사 조치를 여론의 유죄 판결로 바꾸어서는 안 됩니다.",
+        "speaking_en": "State whether news reports should name people under investigation, and give one reason for your view.",
+        "speaking_kr": "수사 대상자의 이름을 보도해야 하는지 입장을 밝히고, 이유 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph balancing the public's right to know with a person's right to fair treatment.",
+        "writing_kr": "대중의 알 권리와 개인이 공정한 대우를 받을 권리를 함께 고려해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should news outlets identify people named in an investigative order before a court has decided the case?",
+        "debate_kr": "법원이 사건을 판단하기 전에 언론은 수사 명령에 언급된 사람들의 신원을 공개해야 할까요?",
+        "vocab": [
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          },
+          {
+            "en": "due process",
+            "kr": "적법 절차"
+          },
+          {
+            "en": "public interest",
+            "kr": "공익"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What can an immigration lookout order tell us—and what can it not tell us?",
+      "Why might a lawyer ask the public not to rush to judgment?",
+      "How can you check whether a claim about an ongoing investigation is reliable?"
+    ],
+    "suggestions_kr": [
+      "출입국 감시 명령으로 알 수 있는 점과 알 수 없는 점은 무엇인가요?",
+      "변호사는 왜 대중에게 성급하게 판단하지 말라고 요청할 수 있을까요?",
+      "진행 중인 수사에 관한 주장이 믿을 만한지 어떻게 확인할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether an official investigative action is evidence of guilt or simply a step in gathering information?",
+      "question_kr": "공식적인 수사 조치가 유죄의 증거인지, 단지 정보를 모으는 단계인지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간 과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that being named in a lookout order means a person is guilty: identify what the report actually says and give a counter-example of an investigative step that does not prove guilt.",
+      "task_kr": "감시 명령에 이름이 올랐으므로 유죄라는 주장을 검토해 봅시다. 보도에 실제로 적힌 내용을 확인하고, 유죄를 입증하지 않는 다른 수사 조치의 예를 들어 반박해 봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is an Immigration Lookout Order?",
+        "title_kr": "출입국 감시 명령이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "GMA News reports that the Department of Justice (DOJ) issued an immigration lookout order for 14 people in connection with the investigation into Basti Roque’s death. Such an order is a reported investigative measure involving immigration authorities. It does not itself decide whether anyone committed a crime. A court’s finding of guilt is a separate matter.",
+        "text_kr": "GMA News는 법무부(DOJ)가 Basti Roque 사망 사건 수사와 관련해 14명을 대상으로 출입국 감시 명령을 내렸다고 보도했습니다. 이 명령은 출입국 당국과 관련된 수사 조치로 보도되었습니다. 명령 자체가 누군가의 범죄 여부를 결정하는 것은 아닙니다. 유죄 판단은 법원이 별도로 내리는 것입니다.",
+        "bilingual_en": "An immigration lookout order is a reported investigative measure, not a finding of guilt.",
+        "bilingual_kr": "출입국 감시 명령은 보도된 수사 조치이지 유죄 판결이 아닙니다.",
+        "speaking_en": "Explain the difference between an investigative measure and a court decision.",
+        "speaking_kr": "수사 조치와 법원의 판단이 어떻게 다른지 설명해 봅시다.",
+        "writing_en": "Write a one-sentence summary of what the DOJ reportedly did.",
+        "writing_kr": "DOJ가 보도에 따라 취한 조치를 한 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "immigration",
+            "kr": "출입국"
+          },
+          {
+            "en": "measure",
+            "kr": "조치"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why Accuracy Matters",
+        "title_kr": "맥락과 정확성이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The order concerns 14 people in a death investigation, but the report does not make those people guilty. A careful reader distinguishes the DOJ's reported action from any allegation about an individual's role and from a court's final decision. The available information also does not explain every person's connection to the probe. Keeping these points separate prevents a headline from being mistaken for proof.",
+        "text_kr": "이 명령은 사망 사건 수사와 관련된 14명을 대상으로 하지만, 그 자체로 이들의 유죄를 뜻하지는 않습니다. 신중한 독자는 보도된 DOJ의 조치와 개인의 역할에 관한 의혹, 법원의 최종 판단을 각각 구분합니다. 현재 알려진 내용만으로는 각 사람이 수사와 어떤 관계인지 모두 알 수 없습니다. 이런 차이를 구분해야 제목을 증거로 오해하지 않습니다.",
+        "bilingual_en": "A number of people under an order is not the same as a number of people found guilty.",
+        "bilingual_kr": "명령 대상자의 수와 유죄가 확정된 사람의 수는 같은 말이 아닙니다.",
+        "speaking_en": "Describe one detail in the report and one conclusion that the report does not support.",
+        "speaking_kr": "보도에 나온 사실 하나와 보도만으로는 내릴 수 없는 결론 하나를 말해 봅시다.",
+        "writing_en": "Write two short statements: one fact from the report and one question still unanswered.",
+        "writing_kr": "보도에서 확인된 사실 하나와 아직 답을 모르는 질문 하나를 각각 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "probe",
+            "kr": "수사"
+          },
+          {
+            "en": "conclusion",
+            "kr": "결론"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say about the DOJ's order?",
+          "q_kr": "DOJ의 명령에 대해 보도는 무엇이라고 설명하나요?",
+          "opts": [
+            {
+              "en": "It is a reported investigative measure, not a finding of guilt",
+              "kr": "보도된 수사 조치이며 유죄 판결은 아니다",
+              "correct": true
+            },
+            {
+              "en": "It proves all 14 people committed a crime",
+              "kr": "14명 모두가 범죄를 저질렀음을 입증한다",
+              "correct": false
+            },
+            {
+              "en": "It is the court's final decision in the case",
+              "kr": "사건에 대한 법원의 최종 판단이다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 미치는 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families and residents in the Philippines may follow the case through local English-language news or social media. When reading about immigration measures, they should rely on reputable reports and avoid assuming that a named person has been convicted or that the order changes their own immigration status. If they need personal legal or immigration advice, they should consult an appropriate qualified professional rather than infer it from this report. Careful reading helps the community discuss local news without spreading unsupported claims.",
+        "text_kr": "필리핀에 사는 한인 가족과 주민들은 현지 영어 뉴스나 소셜 미디어로 이 사건을 접할 수 있습니다. 출입국 관련 조치에 관한 보도를 읽을 때는 신뢰할 만한 언론을 확인하고, 이름이 언급된 사람이 유죄 판결을 받았다거나 이 명령이 자신의 체류 자격에 영향을 준다고 섣불리 짐작하지 마세요. 개인의 법률·출입국 문제는 기사만으로 판단하지 말고 자격을 갖춘 전문가에게 문의해야 합니다. 신중하게 읽으면 근거 없는 주장을 퍼뜨리지 않고 현지 소식을 나눌 수 있습니다.",
+        "bilingual_en": "A report about someone else's immigration measure does not automatically explain your own status.",
+        "bilingual_kr": "다른 사람에 대한 출입국 조치 보도가 내 체류 자격을 설명해 주는 것은 아닙니다.",
+        "speaking_en": "Give a practical tip for a Korean community member reading this report online.",
+        "speaking_kr": "온라인에서 이 보도를 읽는 필리핀 한인에게 도움이 될 조언 한 가지를 말해 봅시다.",
+        "writing_en": "Write a two-sentence reminder for a Korean community chat about checking this news carefully.",
+        "writing_kr": "이 소식을 신중히 확인하자는 두 문장짜리 안내를 한인 단체 채팅방에 올린다고 생각하고 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reputable",
+            "kr": "신뢰할 만한"
+          },
+          {
+            "en": "immigration status",
+            "kr": "체류 자격"
+          },
+          {
+            "en": "qualified professional",
+            "kr": "자격을 갖춘 전문가"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Public reporting on an official order can help people understand how an investigation is proceeding. At the same time, readers may wrongly treat the word “order” as proof of guilt or assume that every person named has the same role. Good reporting explains what the measure means, what is confirmed, and what remains unknown. The central challenge is to inform the public without prejudging the people involved.",
+        "text_kr": "공식 명령에 대한 보도는 수사가 어떻게 진행되는지 대중이 이해하는 데 도움이 될 수 있습니다. 반면 독자는 ‘명령’이라는 말을 유죄의 증거로 오해하거나, 이름이 언급된 모든 사람이 같은 역할을 했다고 생각할 수 있습니다. 좋은 보도는 해당 조치의 의미와 확인된 사실, 아직 밝혀지지 않은 점을 설명합니다. 핵심 과제는 사건 관계자들을 미리 단정하지 않으면서 대중에게 필요한 정보를 전하는 것입니다.",
+        "bilingual_en": "Explaining an official action clearly can inform readers without judging the people involved.",
+        "bilingual_kr": "공식 조치를 정확히 설명하면 관계자를 미리 판단하지 않으면서도 독자에게 정보를 전할 수 있습니다.",
+        "speaking_en": "State whether a news report should explain the limits of an immigration lookout order, and give a reason.",
+        "speaking_kr": "언론이 출입국 감시 명령의 한계도 설명해야 하는지 입장을 밝히고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how a headline could report the order without implying guilt.",
+        "writing_kr": "유죄를 암시하지 않으면서 해당 명령을 전할 수 있는 제목에 대한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When reporting an immigration lookout order, should news outlets prioritize speed or explain the order's limits before drawing attention to the names involved?",
+        "debate_kr": "출입국 감시 명령을 보도할 때 언론은 속보를 우선해야 할까요, 아니면 관련자의 이름을 강조하기 전에 명령의 한계를 설명해야 할까요?",
+        "vocab": [
+          {
+            "en": "prejudge",
+            "kr": "미리 판단하다"
+          },
+          {
+            "en": "interpretation",
+            "kr": "해석"
+          },
+          {
+            "en": "limit",
+            "kr": "한계"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the reported order tell readers, and what does it leave unanswered?",
+      "Why should a report distinguish an investigative measure from a court finding?",
+      "How can a headline inform people without suggesting that anyone is guilty?"
+    ],
+    "suggestions_kr": [
+      "보도된 명령으로 알 수 있는 점과 아직 답을 알 수 없는 점은 무엇인가요?",
+      "보도에서 수사 조치와 법원의 판단을 구분해야 하는 이유는 무엇인가요?",
+      "누군가의 유죄를 암시하지 않으면서 독자에게 정보를 전하는 제목은 어떻게 만들 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How does the wording of a news report shape what we believe an official immigration order proves?",
+      "question_kr": "뉴스 보도의 표현은 공식 출입국 명령이 무엇을 입증한다고 우리가 믿는지에 어떤 영향을 줄까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간 과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the order proves guilt: compare the report's wording with a counter-example of an official investigative action that gathers information without deciding a case.",
+      "task_kr": "명령이 유죄를 입증한다는 주장을 검토해 봅시다. 보도에 사용된 표현을 살펴보고, 사건의 결론을 내리지 않은 채 정보를 모으는 공식 수사 조치의 사례를 들어 반박해 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Longer-Valid Seafarer ID",
+        "title_kr": "유효 기간이 길어진 선원 신분증",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Rappler reports that the validity of seafarers’ identity documents has been extended to 10 years. A <span class=kw>validity period</span> is the length of time a document can be used before it expires. Seafarers and their families can check the report for details about the change. A longer validity period does not mean every related document or requirement has changed.",
+        "text_kr": "Rappler는 선원 신분증의 <span class=kw>유효 기간</span>이 10년으로 연장되었다고 보도했습니다. 유효 기간은 문서가 만료되기 전까지 사용할 수 있는 기간입니다. 선원과 가족은 변경 내용을 자세히 확인하기 위해 보도를 살펴볼 수 있습니다. 유효 기간이 길어졌다고 해서 관련된 모든 서류나 요건도 바뀐 것은 아닙니다.",
+        "bilingual_en": "A 10-year validity period applies to the identity document described in the report, not automatically to every document a seafarer uses.",
+        "bilingual_kr": "10년 유효 기간은 보도에 나온 신분증에 해당하며 선원이 쓰는 모든 서류에 자동으로 적용되는 것은 아닙니다.",
+        "speaking_en": "Explain what a document's validity period means.",
+        "speaking_kr": "문서의 유효 기간이 무엇을 뜻하는지 설명해 봅시다.",
+        "writing_en": "Write one sentence stating the reported change to seafarers’ identity documents.",
+        "writing_kr": "선원 신분증에 관한 보도 내용을 한 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "validity period",
+            "kr": "유효 기간"
+          },
+          {
+            "en": "identity document",
+            "kr": "신분증"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why It Matters",
+        "title_kr": "맥락과 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A seafarer's identity document helps identify its holder in connection with seafaring work. Extending its validity to 10 years may mean fewer renewals for people covered by the change, but readers should check the full report for eligibility, start dates, and procedures. The report concerns the validity of this identity document; it should not be confused with a passport, visa, or every other work-related document. Knowing exactly which document changed helps prevent costly misunderstandings.",
+        "text_kr": "선원 신분증은 선원 업무와 관련해 소지자의 신원을 확인하는 데 쓰입니다. 대상자에게 유효 기간을 10년으로 연장하면 갱신 횟수가 줄어들 수 있지만, 대상 요건과 시행 시점, 절차는 보도 전문에서 확인해야 합니다. 이 보도는 해당 신분증의 유효 기간에 관한 것이므로 여권이나 비자, 다른 업무 관련 서류와 혼동해서는 안 됩니다. 어떤 서류가 바뀌었는지 정확히 아는 것이 불필요한 혼란을 막아 줍니다.",
+        "bilingual_en": "Before acting on a document change, check exactly which document and which people it covers.",
+        "bilingual_kr": "서류 변경에 따라 행동하기 전에 어떤 서류와 사람에게 적용되는지 정확히 확인하세요.",
+        "speaking_en": "Name one detail a seafarer should verify before relying on the reported 10-year validity.",
+        "speaking_kr": "보도된 10년 유효 기간을 참고하기 전에 선원이 확인해야 할 사항 한 가지를 말해 봅시다.",
+        "writing_en": "Write a checklist with two questions a seafarer could ask about the change.",
+        "writing_kr": "선원이 변경 사항에 대해 물어볼 확인 질문 두 가지를 목록으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "renewal",
+            "kr": "갱신"
+          },
+          {
+            "en": "eligibility",
+            "kr": "대상 요건"
+          },
+          {
+            "en": "procedure",
+            "kr": "절차"
+          }
+        ],
+        "quiz": {
+          "q_en": "What change does the report describe?",
+          "q_kr": "보도는 어떤 변화를 설명하나요?",
+          "opts": [
+            {
+              "en": "Seafarers’ identity documents are valid for 10 years",
+              "kr": "선원 신분증의 유효 기간이 10년이다",
+              "correct": true
+            },
+            {
+              "en": "All seafarers’ travel documents have the same new validity",
+              "kr": "모든 선원 여행 서류의 유효 기간이 똑같이 바뀌었다",
+              "correct": false
+            },
+            {
+              "en": "Seafarers no longer need identity documents",
+              "kr": "선원에게 더 이상 신분증이 필요하지 않다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 미치는 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may have family members or colleagues working at sea, or may need to help someone understand a local report. They can share the news as a prompt to check the relevant seafarer's identity document and official guidance, rather than assuming the change applies to every passport, visa, or nationality. Families should confirm dates and requirements with an appropriate official source before making travel or work plans. Clear explanations can help people avoid unnecessary worry and missed renewals.",
+        "text_kr": "필리핀에 사는 한인 가운데는 선원으로 일하는 가족이나 동료가 있을 수 있고, 현지 보도의 내용을 알아보도록 도와야 할 수도 있습니다. 이 소식을 계기로 해당 선원 신분증과 공식 안내를 확인하되, 모든 여권·비자나 국적에 같은 변경 사항이 적용된다고 짐작해서는 안 됩니다. 가족은 여행이나 근무 계획을 세우기 전에 적절한 공식 출처를 통해 시행 시점과 요건을 확인해야 합니다. 내용을 정확히 설명하면 불필요한 걱정이나 갱신 누락을 줄이는 데 도움이 됩니다.",
+        "bilingual_en": "For families in the Philippines, the practical first step is to check the exact document and the official guidance.",
+        "bilingual_kr": "필리핀에 사는 가족이 먼저 할 일은 해당 서류와 공식 안내를 정확히 확인하는 것입니다.",
+        "speaking_en": "Suggest two practical steps a Korean family in the Philippines could take after reading this report.",
+        "speaking_kr": "이 보도를 읽은 필리핀 한인 가족이 할 수 있는 실천 방법 두 가지를 제안해 봅시다.",
+        "writing_en": "Write a short note to a family member explaining what should be checked before renewing a seafarer's document.",
+        "writing_kr": "선원 신분증을 갱신하기 전에 확인할 점을 가족에게 알려 주는 짧은 메모를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official guidance",
+            "kr": "공식 안내"
+          },
+          {
+            "en": "requirement",
+            "kr": "요건"
+          },
+          {
+            "en": "renew",
+            "kr": "갱신하다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A longer validity period may reduce paperwork and repeat visits, which could make life easier for seafarers and their families. However, a long-lasting document still needs to be managed carefully, and people must understand which document changed and what other requirements remain. The benefit of less frequent renewal should be weighed against the need for clear information and reliable ways to check whether a document is current. This article raises a broader question: how can a government simplify paperwork without making important rules harder to track?",
+        "text_kr": "유효 기간이 길어지면 서류 작업과 반복 방문이 줄어 선원과 가족의 생활이 편리해질 수 있습니다. 하지만 오래 사용할 수 있는 서류도 잘 관리해야 하며, 어떤 서류가 바뀌었는지와 다른 요건이 남아 있는지 알아야 합니다. 갱신 횟수가 줄어드는 장점과 서류의 유효 상태를 확인할 수 있는 명확한 안내의 필요성을 함께 살펴봐야 합니다. 이 기사는 정부가 중요한 규정을 놓치지 않도록 하면서 서류 절차를 어떻게 간소화할 수 있는지 생각하게 합니다.",
+        "bilingual_en": "Fewer renewals can save time, but clear guidance still matters.",
+        "bilingual_kr": "갱신 횟수가 줄면 시간을 아낄 수 있지만, 명확한 안내는 여전히 중요합니다.",
+        "speaking_en": "State whether extending an identity document's validity is a good way to reduce paperwork, and give one reason.",
+        "speaking_kr": "신분증 유효 기간 연장이 서류 절차를 줄이는 좋은 방법인지 입장을 밝히고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph balancing the convenience of fewer renewals with the need for clear document rules.",
+        "writing_kr": "갱신 횟수가 줄어드는 편리함과 명확한 서류 규정의 필요성을 함께 고려해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should governments extend the validity of identity documents to reduce renewals, even if people still need clear reminders about which documents and requirements remain current?",
+        "debate_kr": "갱신 절차를 줄이기 위해 정부가 신분증 유효 기간을 연장해야 할까요? 그렇더라도 어떤 서류와 요건이 유효한지 알리는 안내는 계속 필요할까요?",
+        "vocab": [
+          {
+            "en": "paperwork",
+            "kr": "서류 작업"
+          },
+          {
+            "en": "convenience",
+            "kr": "편리함"
+          },
+          {
+            "en": "current",
+            "kr": "현재 유효한"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Which document does the report say now has a 10-year validity?",
+      "What should seafarers check before relying on the reported change?",
+      "How might fewer renewals help a seafarer and their family?"
+    ],
+    "suggestions_kr": [
+      "보도에 따르면 어떤 서류의 유효 기간이 10년으로 바뀌었나요?",
+      "보도된 변경 사항을 참고하기 전에 선원은 무엇을 확인해야 할까요?",
+      "갱신 횟수가 줄면 선원과 가족에게 어떤 도움이 될 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a reported change to one identity document also affects other documents or requirements?",
+      "question_kr": "신분증 하나의 변경 사항이 다른 서류나 요건에도 적용되는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Mathematics",
+      "aok_kr": "인간 과학, 수학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that a 10-year identity-document validity means all a seafarer's documents are valid for 10 years: identify the specific claim in the report and give a counter-example of a different document with its own validity rules.",
+      "task_kr": "신분증 유효 기간이 10년이므로 선원의 모든 서류도 10년간 유효하다는 주장을 검토해 봅시다. 보도에 실제로 나온 내용을 확인하고, 별도의 유효 기간 규정이 있을 수 있는 다른 서류의 예를 들어 반박해 봅시다."
+    }
+  }
+}

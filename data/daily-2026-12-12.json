@@ -1,0 +1,250 @@
+{
+  "edition_date": "2026-12-12",
+  "header_date_line": "SATURDAY, DECEMBER 12, 2026 | PHILIPPINES | VOL. 224",
+  "dashboard": {
+    "php_krw_rate": "20.66",
+    "weather_en": "27°C Clear",
+    "weather_kr": "27°C 맑음",
+    "date": "2026.12.12",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 33° / Low 25°",
+    "weather_range_kr": "최고 33° / 최저 25°",
+    "weather_pop": 7,
+    "date_iso": "2026-12-12",
+    "updated_at_pht": "2026-12-12 00:08 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Authorities investigate Basti Roque’s death as calls for restraint grow",
+    "headline_kr": "바스티 로케 사망 수사 진행…성급한 판단 자제 목소리",
+    "subtitle_en": "The DOJ issued an immigration lookout order against 14 people in connection with the investigation. A lawyer for Upsilon members urged the public not to rush to judgment.",
+    "subtitle_kr": "법무부는 수사와 관련해 14명을 대상으로 출입국 감시 명령을 내렸습니다. 입실론 측 변호인은 대중에게 성급한 판단을 자제해 달라고 요청했습니다.",
+    "body_en": [
+      "The Department of Justice issued an immigration lookout order against 14 people in connection with the investigation into Basti Roque’s death, GMA News reported. The headline identifies the order as part of an investigation; it does not establish guilt.",
+      "GMA News also reported that eight fraternity members appeared before Quezon City police amid a hazing probe. Separately, a lawyer for Upsilon members urged the public not to rush to judgment. These developments put a central question in view: how can investigators pursue the case while the public distinguishes an investigation from a conclusion?",
+      "For Korean residents in the Philippines, the case is a reminder to follow verified updates and avoid treating suspicion as proof. Accountability means that people and institutions should answer for their actions through a fair process. In this case, that includes seeking clear answers without deciding in advance who is responsible."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 법무부는 바스티 로케 사망 사건 수사와 관련해 14명을 대상으로 출입국 감시 명령을 내렸습니다. 이 명령은 수사와 관련된 조치이며, 누군가의 유죄를 확정하는 것은 아닙니다.",
+      "GMA 뉴스는 또 괴롭힘 의혹 수사와 관련해 프랫 회원 8명이 케손시티 경찰에 출석했다고 보도했습니다. 별도로 입실론 측 변호인은 대중에게 성급한 판단을 하지 말아 달라고 요청했습니다. 수사가 진행되는 동안 대중은 의혹과 결론을 구분해야 합니다.",
+      "필리핀에 거주하는 한국인도 확인된 보도를 따라가고, 의혹을 입증된 사실처럼 받아들이지 않는 태도가 필요합니다. ‘책임성’은 개인과 기관이 공정한 절차를 통해 자신의 행동에 답해야 한다는 뜻입니다. 이 사건에서는 책임을 묻는 일과 미리 책임자를 단정하지 않는 일이 함께 중요합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012357/doj-issues-immigration-lookout-order-vs-14-in-basti-roque-s-death/story/",
+    "image_seed": "cover-2026-12-12",
+    "image_query": "police investigation courthouse",
+    "image_caption": "Photo: Illustrative image of a police investigation and courthouse; AI-generated, December 12, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "DOJ places 14 people on immigration lookout in Basti Roque probe",
+    "headline_kr": "바스티 로케 수사 관련 14명 출입국 감시 명령",
+    "lead_en": "The DOJ issued an immigration lookout order against 14 people in connection with the investigation into Basti Roque’s death, GMA News reported. The order is a reported investigative measure, not a finding of guilt.",
+    "lead_kr": "GMA 뉴스에 따르면 법무부는 바스티 로케 사망 사건 수사와 관련해 14명을 대상으로 출입국 감시 명령을 내렸습니다. 보도된 내용만으로는 이들의 유죄가 확정된 것이 아닙니다.",
+    "source_name": "GMA News · Nation",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012357/doj-issues-immigration-lookout-order-vs-14-in-basti-roque-s-death/story/",
+    "image_seed": "feat-2026-12-12",
+    "image_query": "immigration investigation documents",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Seafarers’ ID validity extended to 10 years",
+      "headline_kr": "선원 신분증 유효기간 10년으로 연장",
+      "summary_en": "Rappler reports that the validity of seafarers’ identity documents is now 10 years. Filipino seafarers and their families can check the report for details on the change.",
+      "summary_kr": "라플러는 선원 신분증의 유효기간이 10년으로 연장됐다고 보도했습니다. 필리핀 선원과 가족은 변경 내용을 보도에서 확인할 수 있습니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/philippines/marcos-jr-extends-seafarers-identity-document-validity/",
+      "image_seed": "news1-2026-12-12",
+      "image_query": "seafarer identity document",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Korean Embassy’s K-Lounge offers a taste of Korea",
+      "headline_kr": "한국대사관 K-라운지, 한국을 맛보는 공간 마련",
+      "summary_en": "The Manila Bulletin reports that the Korean Embassy in Taguig is offering a ‘little taste of Korea’ through its K-Lounge. The headline does not provide further event details.",
+      "summary_kr": "마닐라 불러틴은 타기그 주재 한국대사관이 K-라운지를 통해 ‘작은 한국의 맛’을 선보인다고 보도했습니다. 제목에는 행사에 관한 자세한 내용은 담기지 않았습니다.",
+      "image_seed": "news2-2026-12-12",
+      "image_query": "Korean cultural lounge",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "DPWH and UP sign flood-control agreement",
+      "headline_kr": "공공사업도로부와 필리핀대, 홍수 관리 협약 체결",
+      "summary_en": "The Philippine Star reports that the Department of Public Works and Highways and the University of the Philippines signed a flood-control deal. The headline does not specify the agreement’s terms.",
+      "summary_kr": "필리핀 스타는 공공사업도로부와 필리핀대학교가 홍수 관리 협약을 맺었다고 보도했습니다. 협약의 구체적인 내용은 제목에 제시되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/11/2576078/dpwh-sign-flood-control-deal",
+      "image_seed": "news3-2026-12-12",
+      "image_query": "flood control planning",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Barrier-less toll gates launched; fee evaders face warning",
+      "headline_kr": "무차단기 톨게이트 도입…통행료 회피에 경고",
+      "summary_en": "GMA News reports that barrier-less toll gates have been launched and that Dizon warned of a fine for people who evade toll fees. Drivers should follow the toll operator’s instructions.",
+      "summary_kr": "GMA 뉴스는 무차단기 톨게이트가 도입됐으며, 디손이 통행료 회피자에게 벌금을 부과할 수 있다고 경고했다고 보도했습니다. 운전자는 톨게이트 운영자의 안내를 따라야 합니다.",
+      "source_name": "GMA News · Nation",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012338/barrier-less-toll-gates-launched-dizon-warns-of-p1k-fine-for-fee-evaders/story/",
+      "image_seed": "news4-2026-12-12",
+      "image_query": "barrierless toll gate",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions and required to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "Accountability requires a fair process before anyone is blamed.",
+    "example_kr": "책임성을 지키려면 누군가를 비난하기 전에 공정한 절차를 거쳐야 합니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A community needs a clear rule for who must explain a decision or action. Without that rule, people may pass responsibility to someone else.",
+      "rule_kr": "01단계 — 공동체에는 누가 결정이나 행동을 설명해야 하는지 정하는 규칙이 필요합니다. 그런 규칙이 없으면 서로 책임을 떠넘길 수 있습니다.",
+      "reality_en": "Step 02 — That rule makes trust visible: people can ask questions and receive an answer. In real life, accountability means a fair chance to explain and a clear way to check what happened.",
+      "reality_kr": "02단계 — 이 규칙은 질문하고 답을 들을 수 있게 해 신뢰를 눈에 보이게 합니다. 현실에서 책임성이란 설명할 기회와 사실을 확인할 방법이 있다는 뜻입니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people are blamed before evidence is checked, or if no one has to answer for a decision. The outside may look orderly, but the rule no longer protects fairness.",
+      "sandcastle_kr": "03단계 — 증거를 확인하기 전에 누군가를 탓하거나, 아무도 결정에 답하지 않아도 된다면 규칙은 모래성처럼 무너집니다. 겉으로는 질서가 있어 보여도 공정성을 지키지 못합니다.",
+      "new_axis_en": "Step 04 — In today’s investigation, the new test is responsible answers without a rush to judgment. Ask both whether the facts are being checked and whether people are being treated fairly.",
+      "new_axis_kr": "04단계 — 오늘의 수사에서 새 기준은 성급한 판단 없이 책임 있는 답을 구하는 것입니다. 사실을 확인하고 있는지, 관련된 사람을 공정하게 대하는지 함께 살펴보세요.",
+      "kid_prompt_en": "Use accountability to write one sentence about how people can seek answers in today’s investigation without deciding guilt in advance—what would you write?",
+      "kid_prompt_kr": "오늘의 수사에서 유죄를 미리 단정하지 않으면서 답을 구하는 방법을 ‘책임성’을 넣어 한 문장으로 써 보세요. 어떤 문장을 쓰겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that the public should wait for verified evidence before judging people connected to an investigation? Use today’s cover story and the word accountability to explain your view.",
+    "det_question_kr": "수사와 관련된 사람들을 판단하기 전에 대중이 확인된 증거를 기다려야 한다는 데 동의하나요, 동의하지 않나요? 오늘의 커버 기사와 ‘책임성’이라는 단어를 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use a detail from the cover story. 4. Explain how accountability supports your view.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 듭니다. 3. 커버 기사의 내용을 근거로 씁니다. 4. 책임성이 자신의 의견을 어떻게 뒷받침하는지 설명합니다.",
+    "det_link_en": "Use the report of the immigration lookout order and the lawyer’s call not to rush to judgment as evidence.",
+    "det_link_kr": "출입국 감시 명령 보도와 성급한 판단을 자제해 달라는 변호인의 요청을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we know when evidence is strong enough to justify a public conclusion about responsibility?",
+    "tok_question_kr": "책임에 관한 공개적인 결론을 내리기에 증거가 충분한지는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Emotion",
+    "wok_kr": "이성 · 감정",
+    "claim_en": "A reported investigative measure shows that authorities are pursuing a case, but by itself it does not prove that a person is guilty.",
+    "claim_kr": "수사 조치가 보도됐다는 사실은 당국이 사건을 조사하고 있음을 보여 주지만, 그 자체로 누구의 유죄를 입증하지는 않습니다.",
+    "counterclaim_en": "Waiting for complete evidence before saying anything publicly can also make it harder for communities to ask questions or demand answers.",
+    "counterclaim_kr": "증거가 완전히 갖춰질 때까지 공개적으로 말하지 않는 태도는 공동체가 질문하고 답을 요구하기 어렵게 만들 수도 있습니다.",
+    "teded_keyword": "due process evidence",
+    "teded_why_en": "Look for a lesson explaining how fair procedures and evidence help distinguish an investigation from a finding of guilt.",
+    "teded_why_kr": "공정한 절차와 증거가 수사와 유죄 판단을 어떻게 구분하는지 설명하는 자료를 찾아보세요.",
+    "think_task_en": "Separate the cover story’s reported actions from any conclusion about guilt: list what is stated and what remains unproven.",
+    "think_task_kr": "커버 기사에 보도된 조치와 유죄에 관한 결론을 구분해 보세요. 기사에서 확인된 내용과 아직 입증되지 않은 내용을 각각 적으세요.",
+    "dig_deeper_en": "Find the DOJ’s primary notice or official statement about the immigration lookout order, then compare its wording with the news report.",
+    "dig_deeper_kr": "출입국 감시 명령에 관한 법무부의 공식 공지나 발표를 찾아 뉴스 보도와 표현을 비교해 보세요.",
+    "essay_task_en": "Write about 150 words on whether the public can responsibly judge a case while an investigation is ongoing. Use Human Sciences to consider how investigations produce knowledge and Ethics to examine fair treatment. Discuss Reason and Emotion, and support your view with the reported lookout order and the lawyer’s call for restraint.",
+    "essay_task_kr": "수사가 진행 중인 사건을 대중이 책임 있게 판단할 수 있는지 약 150단어로 쓰세요. 인간과학의 관점에서 수사가 지식을 만들어 내는 방식을 살펴보고, 윤리의 관점에서 공정한 대우를 검토하세요. 이성과 감정을 논하며 출입국 감시 명령 보도와 변호인의 자제 요청을 근거로 활용하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The DOJ has issued an immigration lookout order against 14 people in connection with the investigation into Basti Roque’s death. Eight fraternity members have appeared before Quezon City police amid a hazing probe, and a lawyer for Upsilon members has urged the public not to rush to judgment. Investigators need to pursue the case, while the members need a fair process and the public wants answers. In deciding what should be communicated and when, these needs compete for limited time and public attention. A response that emphasizes quick public answers may put fairness at risk, while silence may leave questions unanswered.",
+      "scenario_kr": "법무부는 바스티 로케 사망 사건 수사와 관련해 14명을 대상으로 출입국 감시 명령을 내렸습니다. 괴롭힘 의혹 수사와 관련해 프랫 회원 8명이 케손시티 경찰에 출석했고, 입실론 측 변호인은 대중에게 성급한 판단을 자제해 달라고 요청했습니다. 수사 당국은 사건을 수사해야 하고, 관련 회원들은 공정한 절차를 필요로 하며, 대중은 답을 원합니다. 무엇을 언제 알릴지 정할 때 이 요구들은 제한된 시간과 대중의 관심을 두고 충돌합니다. 빠른 공개 답변을 우선하면 공정성이 위험해질 수 있고, 아무것도 알리지 않으면 질문이 해소되지 않을 수 있습니다.",
+      "constraints": [
+        {
+          "en": "The public wants answers, but quickly naming responsibility can conflict with the members’ need for a fair process.",
+          "kr": "대중은 답을 원하지만, 책임자를 서둘러 지목하면 관련 회원들의 공정한 절차 요구와 충돌할 수 있습니다."
+        },
+        {
+          "en": "Investigators and the public have limited time and attention; explaining every detail immediately may compete with careful fact-checking.",
+          "kr": "수사 당국과 대중이 쓸 수 있는 시간과 관심은 한정돼 있습니다. 모든 내용을 즉시 설명하려는 일은 신중한 사실 확인과 충돌할 수 있습니다."
+        },
+        {
+          "en": "If public answers are prioritized before fair treatment, the members may bear the cost; if restraint becomes silence, the public bears the cost of unanswered questions.",
+          "kr": "공정한 대우보다 공개 답변을 먼저 내세우면 관련 회원들이 그 대가를 치를 수 있습니다. 반대로 자제가 침묵으로 이어지면 대중이 답을 얻지 못하는 부담을 집니다."
+        }
+      ],
+      "question_en": "Design a communication and accountability plan for the investigation that works with limited time and attention. Explain what you would disclose first, what you would delay, and what you would sacrifice to protect both fair treatment and the public’s ability to seek answers.",
+      "question_kr": "시간과 대중의 관심이 한정된 상황에서 수사를 위한 소통 및 책임 계획을 설계하세요. 무엇을 먼저 공개하고 무엇을 미룰지, 공정한 대우와 대중의 답을 구할 권리를 지키기 위해 무엇을 포기할지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Accountability",
+          "meaning_en": "Responsibility to explain actions",
+          "meaning_kr": "행동을 설명할 책임",
+          "role_in_dilemma_en": "Accountability asks investigators and public communicators to explain what they can confirm without presenting an allegation as a conclusion.",
+          "role_in_dilemma_kr": "책임성은 수사 당국과 대중에게 정보를 전달하는 이들이 의혹을 결론처럼 말하지 않으면서 확인된 내용을 설명하도록 합니다."
+        },
+        {
+          "word": "due process",
+          "meaning_en": "Fair legal procedures",
+          "meaning_kr": "공정한 법적 절차",
+          "role_in_dilemma_en": "Due process highlights the members’ need for fair treatment while the investigation proceeds.",
+          "role_in_dilemma_kr": "적법 절차는 수사가 진행되는 동안 관련 회원들이 공정한 대우를 받아야 한다는 점을 드러냅니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "Openness about actions and decisions",
+          "meaning_kr": "행동과 결정의 공개성",
+          "role_in_dilemma_en": "Transparency focuses attention on what the public is told about the case and what remains unanswered.",
+          "role_in_dilemma_kr": "투명성은 사건에 관해 대중에게 무엇을 알리고 무엇이 아직 답을 얻지 못했는지 살펴보게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability names the duty to explain; due process names the members’ need for fair treatment; transparency names the public’s need for information. The plan must hold all three in view.",
+          "body_kr": "책임성은 설명할 의무를, 적법 절차는 관련 회원들의 공정한 대우 요구를, 투명성은 대중의 정보 요구를 가리킵니다. 계획은 이 세 가지를 함께 고려해야 합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The public’s demand for answers can conflict with the members’ fair-process needs, while investigators must pursue the case. The headlines do not settle who is responsible or exactly what can be confirmed, so transparency cracks if it becomes premature certainty.",
+          "body_kr": "대중이 답을 원하는 마음은 관련 회원들의 공정한 절차 요구와 충돌할 수 있고, 수사 당국은 사건을 계속 수사해야 합니다. 기사 제목만으로는 책임자가 누구인지, 무엇이 정확히 확인됐는지 알 수 없으므로 성급한 확신은 투명성을 무너뜨릴 수 있습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF communicators share only confirmed procedural updates, THEN due process is better protected, but the public may wait longer for answers. IF they prioritize quick, detailed disclosure, THEN transparency may feel stronger at first, but accountability is weakened if unverified claims are presented as facts.",
+          "body_kr": "IF 확인된 절차상의 진행 내용만 알린다면 THEN 적법 절차를 더 잘 지킬 수 있지만 대중은 답을 더 오래 기다릴 수 있습니다. IF 빠르고 자세한 공개를 우선한다면 THEN 처음에는 투명성이 높아 보일 수 있지만, 확인되지 않은 주장을 사실처럼 전하면 책임성이 약해집니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of verified transparency: share confirmed updates promptly, mark what remains unknown, and protect due process. This sacrifices the appearance of instant answers to strengthen accountability without declaring guilt in advance.",
+          "body_kr": "확인된 내용을 투명하게 알리는 기준을 세우세요. 확인된 진행 상황은 제때 공개하고, 아직 모르는 점을 분명히 밝히며, 적법 절차를 지키는 것입니다. 즉각적인 답을 주는 듯한 인상을 일부 포기하더라도 유죄를 미리 단정하지 않는 책임성을 지킬 수 있습니다."
+        }
+      ]
+    }
+  }
+}

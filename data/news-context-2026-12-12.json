@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:08:17.070038+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "title": "Upsilon lawyer urges public not to rush judgment on members linked to Basti Roque's death",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012386/upsilon-lawyer-urges-public-not-to-rush-judgment-on-members-linked-to-basti-roque-s-death/story/",
+      "summary": "A lawyer representing the Upsilon Sigma Phi fraternity on Friday appealed to the public to withhold judgment on the alleged involvement of some fraternity members in the suspected hazing-related death of University of the Philippines Dilima",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T23:21:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "77-year-old man arrested for selling fake land titles",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1012384/77-year-old-man-arrested-for-selling-fake-land-titles/story/",
+      "summary": "A 77-year-old man has been arrested for allegedly selling fake land titles, marking his latest arrest for the same modus operandi.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T23:02:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "LOOK: Marcos' Cabinet officials gather at Malacañan Palace",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012383/look-marcos-cabinet-officials-gather-at-malaca-an-palace/story/",
+      "summary": "President Ferdinand “Bongbong” Marcos Jr. on Friday gathered many of his Cabinet officials at Malacañan Palace, according to a post from the Presidential Communications Office (PCO).",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T22:55:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC allowed conditions for Alston's court appearance in Rodrigo Duterte trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012381/icc-allowed-conditions-for-alston-s-court-appearance-in-rodrigo-duterte-trial/story/",
+      "summary": "Trial Chamber III had granted the prosecution\"s request for special conditions for the court appearance of former UN Special Rapporteur Philip Alston, two weeks before he testified at the International Criminal Court (ICC) trial of former P",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T22:46:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Harry and Meghan among millions whose passport data may have been breached",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012380/harry-and-meghan-among-millions-whose-passport-data-may-have-been-breached/story/",
+      "summary": "Britain said on Friday it was urgently investigating a potential breach of British nationals' data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travell",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T22:14:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte can't deny ownership of bank accounts, prosecution says",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012378/sara-duterte-can-t-deny-ownership-of-bank-accounts-prosecution-says/story/",
+      "summary": "The House prosecution team on Friday said that Vice President Sara Duterte\"s denial of ownership of her bank accounts does not have evidentiary weight because she did not present documents proving her assertion.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T21:38:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "5 SC justices object to threshold ruling: 'Not a political question'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012374/5-sc-justices-object-to-threshold-ruling-not-a-political-question/story/",
+      "summary": "While the Supreme Court (SC) ultimately junked the petitions against the Senate impeachment court\"s threshold ruling, five justices aired their dissent, saying that the case was not just a matter of political question.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T21:08:10+08:00",
+      "cite": true
+    },
+    {
+      "title": "14 under immigration lookout amid probe into Basti Roque’s death",
+      "link": "https://www.rappler.com/philippines/immigration-lookout-nico-sebastian-roque-investigation-december-11-2026/",
+      "summary": "An immigration lookout bulletin order is only for monitoring purposes and does not prohibit individuals from leaving the Philippines",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T19:25:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Astronomers spot 2 supermassive black holes in close proximity",
+      "link": "https://www.rappler.com/science/earth-space/astronomers-spot-2-supermassive-black-holes-in-close-proximity/",
+      "summary": "The two black holes are projected to be about 570 light-years apart. That is rather close for such massive objects with immense gravitational pull.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T19:23:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "Escudero respects SC decision, maintains 16 votes needed to convict Sara Duterte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012370/escudero-respects-sc-decision-maintains-16-votes-needed-to-convict-sara-duterte/story/",
+      "summary": "Senate impeachment court presiding officer Francis “Chiz” Escudero said Friday he respects the Supreme Court decision rejecting the petitions on the voting threshold, but maintained that his position that 16 votes should be the baseline for",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T19:23:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte defense team finalizing formal offer of evidence",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012369/sara-duterte-defense-team-finalizing-formal-offer-of-evidence/story/",
+      "summary": "Vice President Sara Duterte\"s defense team is finalizing its formal offer of evidence, which it is required to submit by the December 14 deadline.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T19:14:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "DepEd, PH Red Cross launch nationwide 3-year emergency response program",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012368/deped-ph-red-cross-launch-nationwide-3-year-emergency-response-program/story/",
+      "summary": "The Department of Education (DepEd) and the Philippine Red Cross (PRC) on Friday formalized an agreement that established a three-year partnership to train teachers in students in first aid, life support, and emergency lockdown procedures.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T19:10:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate’s 14-person majority needs to vote as one to convict VP Sara. Who could flip?",
+      "link": "https://www.rappler.com/newsbreak/inside-track/list-potential-swing-voters-senate-majority-sara-duterte-impeachment-trial/",
+      "summary": "Numerous senators are seen as swing votes in the decade's most consequential domestic trial, one that will impact the landscape of the 2028 elections",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T19:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Seafarers’ ID now valid for 10 years",
+      "link": "https://www.rappler.com/philippines/marcos-jr-extends-seafarers-identity-document-validity/",
+      "summary": "President Ferdinand Marcos Jr. says the government also plans to roll out an online renewal system for the Seafarer's Identity Document",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T18:59:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC: Conviction vote requirement a 'political question' up to Senate to decide",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012365/sc-conviction-vote-requirement-a-political-question-up-to-senate-to-decide/story/",
+      "summary": "Voting 9-5, the Supreme Court (SC) has ruled that the decision on how to compute the two-thirds conviction requirement in impeachment trial proceedings is \"purely a political question\" that only the Senate can decide.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T18:46:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Mang Inasal at 23: Building on growth, brand strength, and Filipino flavor",
+      "link": "https://www.rappler.com/brandrap/mang-inasal-23rd-anniversary/",
+      "summary": "Mang Inasal's growth spans from its IloIlo branch in 2003 to currently having 600 stores nationwide",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T18:41:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "Punch the monkey dies, Japan’s Ichikawa zoo says",
+      "link": "https://www.rappler.com/people/obituary/punch-monkey-dies/",
+      "summary": "The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backstory",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T18:31:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "In ruling, Supreme Court leaves final say on impeach vote count to Senate",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576199/ruling-supreme-court-leaves-final-say-impeach-vote-count-senate",
+      "summary": "It said that while the petitions had merit, they could not be granted as the issue on the constitutionality of the Senate’s September ruling lowering the threshold was a political question.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T18:28:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "The Green Report: The biggest environment stories of 2026",
+      "link": "https://www.rappler.com/environment/the-green-report-biggest-stories-2026/",
+      "summary": "Catch the episode on December 12, at 5 pm",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T18:26:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOJ issues immigration lookout order vs. 14 in Basti Roque's death",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012357/doj-issues-immigration-lookout-order-vs-14-in-basti-roque-s-death/story/",
+      "summary": "The Department of Justice (DOJ) has issued an Immigration Lookout Bulletin Order (ILBO) against 14 individuals in connection with the ongoing investigation into the death of University of the Philippines Diliman student Nico Sebastian \"Bast",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T17:54:10+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan orders arrest of Gardiola, daughters over malversation, graft charges",
+      "link": "https://www.rappler.com/philippines/sandiganbayan-orders-arrest-edwin-gardiola-daughters-malversation-graft/",
+      "summary": "The warrants and hold departure orders issued by the Sandiganbayan First and Seventh divisions also cover a private contractor and several ex-officials of the DPWH-Bulacan 1st District Engineering Office",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T17:35:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Arrest warrant out vs. CWS Rep. Gardiola, others over flood control projects in Bulacan",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012355/arrest-warrant-out-vs-cws-rep-gardiola-others-over-flood-control-projects-in-bulacan/story/",
+      "summary": "The Sandiganbayan First and Seventh Divisions have ordered the arrest of Construction Workers Solidarity (CWS) Inc. party-list Rep. Edwin Gardiola and 17 others in connection with malversation and graft charges over alleged anomalous flood ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T17:31:31+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Videos falsely link ICC judge’s ‘waste of time’ remark to witness testimony",
+      "link": "https://www.rappler.com/newsbreak/fact-check/video-icc-judge-waste-time-witness-rodrigo-duterte-trial/",
+      "summary": "ICC Judge Joanna Korner's remark was referring to delays in submitting the preparation logs for the next witness, not to the testimony of Filipino photojournalist Raffy Lerma, contrary to what the viral videos suggest",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T17:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Free West PH Sea Christmas concert set on Dec. 14 in UP Diliman",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012348/free-west-ph-sea-istmas-concert-set-on-dec-14-in-up-diliman/story/",
+      "summary": "Filipino musicians and performers, headlined by acts such as Imago, Noel Cabangon, fitterkarma, and more, are set to perform at a free Christmas concert in the West Philippine Sea (WPS) on December 14, a special event dedicated to Filipino ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T16:51:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: ICC judge Joanna Korner did not say Duterte must be released",
+      "link": "https://www.rappler.com/newsbreak/fact-check/icc-judge-joanna-korner-saying-rodrigo-duterte-released-fake/",
+      "summary": "Several detector tools flagged the video as AI-generated. Rappler has previously debunked similar videos bearing the same fake quote falsely attributed to Korner.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T16:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Laguna mayor, city exec dismissed from service over P19M job order contracts",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012346/laguna-mayor-city-exec-dismissed-from-service-over-p19m-job-order-contracts/story/",
+      "summary": "The Office of the Ombudsman ordered the dismissal from service of San Pablo, Laguna, Mayor Arcadio “Najie” Gapangada, Jr. and another city official for grave misconduct over P19 million worth of job order (JO) contracts entered into by the ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T15:45:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "8 frat brods of Basti Roque appear before QC police amid hazing probe",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012345/8-frat-brods-of-basti-roque-appear-before-qc-police-amid-hazing-probe/story/",
+      "summary": "Eight members of the Upsilon Sigma Phi appeared before investigators at Camp Karingal, Quezon City on Friday amid the probe into the alleged hazing death of their fraternity brod, University of the Philippines (UP) Diliman student Nico Seba",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T15:42:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "Barrier-less toll gates launched; Dizon warns of P1K fine for fee evaders",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012338/barrier-less-toll-gates-launched-dizon-warns-of-p1k-fine-for-fee-evaders/story/",
+      "summary": "The pilot testing of barrier-less toll gates has kicked off in several expressways, with Transportation Secretary Vince Dizon warning motorists not to cheat the new system as they may face a penalty.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T14:33:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lazaro: DFA, DND play different roles on China",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576153/lazaro-dfa-dnd-play-different-roles-china",
+      "summary": "The statement follows a DFA media release defending Lazaro's allegedly over-accommodating approach toward Beijing.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T14:28:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "CIDG seeks travel ban vs persons of interest in Basti Roque's death",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576140/cidg-seeks-travel-ban-vs-persons-interest-basti-roques-death",
+      "summary": "If a court grants it, the hold departure order would prevent the people it names from leaving the Philippines while the investigation into Roque's death is ongoing.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T14:20:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Will P97.5-B in deleted DPWH projects return? Watchdog warns of bicam fight",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576130/will-p975-b-deleted-dpwh-projects-return-watchdog-warns-bicam-fight",
+      "summary": "The P97.5 billion worth of DPWH projects removed by the Senate could become a major sticking point in negotiations over the proposed 2027 national budget.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T12:21:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "UP could be held liable for Basti Roque's death, says Kapunan",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576133/could-be-held-liable-basti-roques-death-says-kapunan",
+      "summary": "The University of the Philippines could be held liable under the Anti-Hazing Act of 2018 over the death of an Upsilon Sigma Phi neophyte, lawyer Lorna Kapunan said on Friday, December 11.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T11:12:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC: Bar examination results released on January 8",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576061/sc-bar-examination-results-released-january-8",
+      "summary": "The results of this year’s Bar examinations will be released on Jan. 8, 2027, the Supreme Court announced yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH: Watch your diet during holiday season",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576066/doh-watch-your-diet-during-holiday-season",
+      "summary": "The Department of Health has urged Filipinos to use “Pinggang Pinoy” as a guide when preparing meals for the holiday season.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "7 armed Pinoys nabbed in Sabah",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576073/7-armed-pinoys-nabbed-sabah",
+      "summary": "Seven Filipinos, including two police officers, are being held in Malaysia after Malaysian authorities intercepted their boat carrying firearms, which acciden[1]tally entered the waters off Lahad Datu in Sabah on Tuesday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DPWH, UP sign flood control deal",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576078/dpwh-sign-flood-control-deal",
+      "summary": "Before the approval of infrastructure investments, flood control analyses and studies will be provided by the University of the Philippines to the Department of Public Works and Highways.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DND: Keep military out of politics",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576084/dnd-keep-military-out-politics",
+      "summary": "Reiterating that the country’s soldiers will remain non-partisan, the Department of National Defense (DND) and Armed Forces of the Philippines (AFP) have denounced anew those trying to drag the military into meddling in politics.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Vena Energy wins 2 gold awards at AmCham Philippines 2026 Corporate Social Impact Awards",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORTJxZHZabEpObDVrVTZPUmhxT2k0WWh6UzVIQmdwUDJaNU0wc3V0RXJqajBvQjhfUWczQ0c0aWNCdXVKdEpsR3F6WG1ERWVuZHNSZzZPLS1RbzJ4eVFWemFFOW81U3EzZmJtaF9RUzBET1lEZmFlZmZTZ2hhVDY0VVJrR1BJMHUzb0F4azFDSGstOHp3M1RjSjZrdk13dVFkZWo4ZWtQUTdqNEtZQjVreDk0emdVVEh6cWY2NU9aRG81TmI2a25Kb0l3?oc=5",
+      "summary": "Vena Energy wins 2 gold awards at AmCham Philippines 2026 Corporate Social Impact Awards BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-11T13:44:34+00:00",
+      "cite": false
+    },
+    {
+      "title": "Manufacturing is new hope for PH says Salceda",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHoxazJRYzBvZEIwQjNZYkRGeWhycEczclZYblBzcmVic240RFRnRUpWeHNTNFhnOUtmdVV1X1dyX0dGSlFnUFVMOG5yREQzRkZmR01yYUZyX3ZHTURvQnpFdG00blBNTXpYS2JTQ05MU2ZTODNVLUJQLVQ0eGVVdnBOWS15M2M5bzhF0gGQAUFVX3lxTFBMdGp1MWlGNklUUkN1bW9RdUFpUGg0MTdxQmVBekFpNUh1X1JQY3g4ZjAwZmNhenlRdkZVWlhYbnZ1czNoUGtsUzNQby1rTjE5aTc2c3hfVHJSc0Vrc3pTU2s2dUp1NHFRUDlmdHJZUlk5eE1wSzFXWGRLSlc4UGtoRGtJUnNoSkY2WFBHaGIwTQ?oc=5",
+      "summary": "Manufacturing is new hope for PH says Salceda Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-11T13:17:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "First MMFF parade outside Metro Manila to start at Robinsons Bacolod",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbVVPSDl5VGd0OXpRUkUxS2RNM3ZBVzVXeUlpZ3lpaDRoUjJBTXZIMUlBY2tmU1h4aTgyOXN3RWR6eDJCcllDMlQ4M2t6bWs5UnRWdG5hOWJvczFYbE15UkVES1hfVkNTemdJc2FQV1R0d3FMZV9EbVBNaHEzeFZ0WDkwaTczZmY5amtUTkVneHI3MVJQa2d5cWJUM2NCQQ?oc=5",
+      "summary": "First MMFF parade outside Metro Manila to start at Robinsons Bacolod Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-11T10:04:35+00:00",
+      "cite": false
+    },
+    {
+      "title": "Free app tells Metro Manila when malls, stations and churches will be crowded",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3dSNGpmb3ZYRnV6MndEc25LYTFseEZ1dmUzdnNSUWE5ZEhvT0RNeDRFeEJtXzIxZWhRUmFOS0lSVEhrUmdkcWdObHpHanowZkhUMzZWTGlhZkFsSVZZMk5tZVQ4dmJwYlRLN2J5aU4yd1Rzam53TjJKczRlUU5aNloyc0NNTkZLNnNiUkcxQ2VIMzE0Wmg3WlpwX2ZKWVVaLXBUMmZMWnM?oc=5",
+      "summary": "Free app tells Metro Manila when malls, stations and churches will be crowded Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-11T08:40:31+00:00",
+      "cite": false
+    },
+    {
+      "title": "First MMFF Parade outside Metro Manila to be held in Bacolod on Dec. 12",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlFMR2U3R2ViMUlYVWlUWG1iNDV3Ykx5cGNKenpuLThuVEJlZFg5dTdzanNoeHFxTTlYY3hrc3RHMzJPTXRLYlkzMnZvZTRxazRJMG10QnZzYS1xdmlySFdkX3padlU5aVJwMkZTOC12eEwzV3ZHTnBmUkhYcVU3bWhxLXZCenAyb1d1MmVBVVJSeklPWmxyVUpHMi12QzFDTW9WZFB6RFU3aHNwN3E3V0VkcUp5MkliRFFWTk01cUtmNXM?oc=5",
+      "summary": "First MMFF Parade outside Metro Manila to be held in Bacolod on Dec. 12 GMA Network",
+      "source": "GMA Network",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-11T08:04:14+00:00",
+      "cite": false
+    },
+    {
+      "title": "The Philippines’ biggest comedy stars Vice Ganda and Vic Sotto bring “The Greatest Showdown” to international cinemas",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOM215Z1FrN1lROWdHSWNlcWdZYlFucERucl9KOUR2bktnLVpPaUVWelFBU0h2ZHVRVmQ3OXM2Z1pfZEU4RV9kbTZuQ3pDNnRyVnJSd3o2NVJVOWk2WUNMQURONlo3U0FweXZuemxZZlNCdGRlazk1bXlodTUyRnBRUkp0aExoNWtzZ2l1bURhT0ZBeFpFYUN0R0Nqb3V3ZGZUXzBEMktiQ1Z6TXY2QWhqWkY1eWcwZFhJc2JzbHktenR4U0ZKZ21xYkNDOFJ0R2t5NDVhVjhwN2R3VVN5Y3lxYTJkYmR6ZTIzNXc3UzFucl9xdlQ3R3daVmxTanFBNV9laVdFTlZEVi1oWWZwU0NKdzE0U2g?oc=5",
+      "summary": "The Philippines’ biggest comedy stars Vice Ganda and Vic Sotto bring “The Greatest Showdown” to international cinemas ABS-CBN Corporate",
+      "source": "ABS-CBN Corporate",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-11T07:53:02+00:00",
+      "cite": false
+    },
+    {
+      "title": "Korean Embassy in Taguig offers ‘a little taste of Korea’ with K-Lounge",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2RjUE9RZnhNdXF6dHl1THgzVWVRUmtUVzdSV1FYX0Z3eVkxX2ktWHlLeU1lV3ZfSVVyVUMwUXFybHQwbzFIdm1ZV0Z6ZE1FaEx6SGhXMmpHUzRldjRyVmZfSU1IbWFmc1VhRk02N00wYVNoQ3N1cUxCMmROaXlSNDFoV3hhMDh2VEd2Y1RpSFpWYVVFdkNubnhpS0VfQkJBRmJpVkhnV0JTbG9FZS1wdjR5ZVpzNTJnaDJZdV9ib29ZZ094V2lSSg?oc=5",
+      "summary": "Korean Embassy in Taguig offers ‘a little taste of Korea’ with K-Lounge Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-11T07:48:28+00:00",
+      "cite": false
+    },
+    {
+      "title": "BMW Philippines launches the iX3 – The first Neue Klasse model",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeFlVNjR3bzBJTTA5Z0hjTkl2bXNtbkNBSXNfWnNjNk9GUHRYR1V1YWJiMEV4MlRjLUtWc3Q1NUI2MnppcEpIWFpvM2h6ay0tenQ3dmpnTmJkT0VVVTB5NDg2eGMwR3ZLb1FfTEh2SmlfRTFpSmNzSHNHaFBkWklXekgxdzR5NkFRdGJNb0dtdXIxYl9pRmdv?oc=5",
+      "summary": "BMW Philippines launches the iX3 – The first Neue Klasse model YugaAuto",
+      "source": "YugaAuto",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-11T06:55:50+00:00",
+      "cite": false
+    }
+  ]
+}

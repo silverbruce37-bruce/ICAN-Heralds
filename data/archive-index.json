@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-12",
+    "vol": 224,
+    "cover_en": "Authorities investigate Basti Roque’s death as calls for restraint grow",
+    "cover_kr": "바스티 로케 사망 수사 진행…성급한 판단 자제 목소리",
+    "headlines_en": [
+      "DOJ places 14 people on immigration lookout in Basti Roque probe",
+      "Seafarers’ ID validity extended to 10 years",
+      "Korean Embassy’s K-Lounge offers a taste of Korea",
+      "DPWH and UP sign flood-control agreement",
+      "Barrier-less toll gates launched; fee evaders face warning"
+    ],
+    "headlines_kr": [
+      "바스티 로케 수사 관련 14명 출입국 감시 명령",
+      "선원 신분증 유효기간 10년으로 연장",
+      "한국대사관 K-라운지, 한국을 맛보는 공간 마련",
+      "공공사업도로부와 필리핀대, 홍수 관리 협약 체결",
+      "무차단기 톨게이트 도입…통행료 회피에 경고"
+    ],
+    "tags": [
+      "Security",
+      "Safety",
+      "Economy",
+      "Culture",
+      "Cooperation"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "vol": 223,
     "cover_en": "Photos at ICC trial illustrate claims of a systematic drug war",
