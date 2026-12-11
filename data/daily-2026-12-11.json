@@ -1,0 +1,250 @@
+{
+  "edition_date": "2026-12-11",
+  "header_date_line": "FRIDAY, DECEMBER 11, 2026 | PHILIPPINES | VOL. 223",
+  "dashboard": {
+    "php_krw_rate": "20.66",
+    "weather_en": "29°C Mainly Clear",
+    "weather_kr": "29°C 대체로 맑음",
+    "date": "2026.12.11",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:1",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 26°",
+    "weather_range_kr": "최고 34° / 최저 26°",
+    "weather_pop": 59,
+    "date_iso": "2026-12-11",
+    "updated_at_pht": "2026-12-11 08:20 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Photos at ICC trial illustrate claims of a systematic drug war",
+    "headline_kr": "ICC 재판서 사진으로 드러난 ‘체계적’ 마약 전쟁 주장",
+    "subtitle_en": "Witness Go used photographs to tell the court how he viewed the drug war as systematic. The testimony puts evidence—and the limits of what images can establish—at the center of the case.",
+    "subtitle_kr": "고 증인은 사진을 통해 마약 전쟁이 체계적이었다고 본 이유를 법정에서 설명했습니다. 이번 증언은 증거의 역할과 사진만으로 입증할 수 있는 범위를 함께 부각합니다.",
+    "body_en": [
+      "At the International Criminal Court trial of former Philippine president Rodrigo Duterte, witness Go used photographs to describe what he called the systematic nature of the drug war, Rappler reported. The account is part of the testimony being heard in the case.",
+      "Photographs can help a witness show what was documented and explain how separate scenes may be understood. But an image does not, by itself, answer every question about what happened or establish the wider meaning of an event. Careful readers should distinguish what the photographs show from the witness’s interpretation of them.",
+      "For Korean residents in the Philippines, the case is a reminder that important legal proceedings depend on evidence being examined closely and fairly. The word of the day is “evidence”: readers can ask what each photograph supports, what it cannot establish alone, and how the court should assess the witness’s account."
+    ],
+    "body_kr": [
+      "라플러 보도에 따르면, 로드리고 두테르테 전 필리핀 대통령의 국제형사재판소(ICC) 재판에서 고 증인은 사진을 활용해 마약 전쟁이 체계적으로 이뤄졌다고 본 이유를 설명했습니다. 이 내용은 재판에서 다뤄지는 증언의 일부입니다.",
+      "사진은 증인이 무엇을 기록했는지 보여주고, 여러 장면을 어떻게 이해하는지 설명하는 데 도움이 될 수 있습니다. 그러나 사진 한 장만으로 사건의 모든 경위나 더 넓은 의미가 입증되는 것은 아닙니다. 독자는 사진에 실제로 담긴 내용과 증인의 해석을 구분해 살펴볼 필요가 있습니다.",
+      "필리핀에 사는 한국인에게도 이번 재판은 중요한 법적 판단이 증거를 꼼꼼하고 공정하게 살피는 과정에 달려 있음을 보여줍니다. 오늘의 단어는 ‘evidence(증거)’입니다. 각 사진이 무엇을 뒷받침하는지, 사진만으로는 무엇을 확정할 수 없는지, 법원이 증언을 어떻게 평가해야 하는지 생각해 볼 수 있습니다."
+    ],
+    "source_name": "Rappler",
+    "source_url": "https://www.rappler.com/philippines/vincent-go-icc-testimony-how-systematic-rodrigo-duterte-drug-war/",
+    "image_seed": "cover-2026-12-11",
+    "image_query": "courtroom witness reviewing photographs",
+    "image_caption": "Photo: Illustrative image of a witness reviewing photographs in court (AI-generated, December 11, 2026).",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "PNP-CIDG asks Basti Roque’s fellow neophytes to come forward",
+    "headline_kr": "PNP-CIDG, 바스티 로케의 동료 신입 회원들에 제보 요청",
+    "lead_en": "The PNP-CIDG is urging fellow neophytes of Basti Roque to come forward, Rappler reported. The appeal follows a separate report that Upsilon members failed to appear before the CIDG in the death probe; the headlines do not state what the agency’s request may uncover.",
+    "lead_kr": "라플러에 따르면 PNP-CIDG는 바스티 로케와 함께 활동한 신입 회원들에게 나서 달라고 요청했습니다. 앞서 GMA 뉴스는 사망 사건 조사와 관련해 업실론 회원들이 CIDG에 출석하지 않았다고 보도했지만, 이번 요청으로 어떤 내용이 밝혀질지는 아직 알 수 없습니다.",
+    "source_name": "Rappler",
+    "source_url": "https://www.rappler.com/people/crimes/pnp-cidg-urges-nico-sebastian-roque-fellow-neophytes-come-forward/",
+    "image_seed": "feat-2026-12-11",
+    "image_query": "police investigation evidence interview",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "SWS: Fewer Filipinos optimistic about the economy",
+      "headline_kr": "SWS 조사: 경제를 낙관하는 필리핀 성인 감소",
+      "summary_en": "GMA News reports that fewer adult Filipinos are optimistic about the economy and more expect conditions to worsen. The headline offers no survey figures.",
+      "summary_kr": "GMA 뉴스는 경제를 낙관하는 필리핀 성인이 줄고, 상황이 나빠질 것으로 보는 사람은 늘었다고 보도했습니다. 헤드라인에는 조사 수치가 제시되지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012283/sws-fewer-adult-filipinos-optimistic-about-economy-more-expect-it-to-worsen/story/",
+      "image_seed": "news1-2026-12-11",
+      "image_query": "Filipino shoppers market economy",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Guadalupe pilgrimage concludes with Manila celebration",
+      "headline_kr": "과달루페 성모 전국 순례, 마닐라 축하 행사로 마무리",
+      "summary_en": "A nationwide pilgrimage honoring Our Lady of Guadalupe has ended with a two-day celebration in Manila, GMA News reports. The headline does not provide further details about the events.",
+      "summary_kr": "GMA 뉴스에 따르면 과달루페 성모를 기리는 전국 순례가 마닐라에서 열린 이틀간의 축하 행사로 마무리됐습니다. 헤드라인에는 행사에 관한 추가 내용은 담기지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012291/our-lady-of-guadalupe-nationwide-pilgrimage-ends-in-2-day-celebration-in-manila/story/",
+      "image_seed": "news2-2026-12-11",
+      "image_query": "Manila religious pilgrimage celebration",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "South Korea plans visa-free entry for Filipino tour groups",
+      "headline_kr": "한국, 필리핀 단체 관광객 무비자 입국 추진",
+      "summary_en": "Human Resources Online reports that South Korea plans to introduce visa-free entry for Filipino tourist groups from September 2027. The headline does not specify the program’s conditions.",
+      "summary_kr": "Human Resources Online은 한국이 2027년 9월부터 필리핀 단체 관광객의 무비자 입국을 도입할 계획이라고 보도했습니다. 헤드라인에는 제도의 구체적인 조건은 나와 있지 않습니다.",
+      "image_seed": "news3-2026-12-11",
+      "image_query": "Filipino tourists Korea travel",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "EU warns consumers about toys sold online",
+      "headline_kr": "EU, 온라인 판매 장난감 주의 당부",
+      "summary_en": "The EU has warned consumers to be wary of toys sold online ahead of Christmas, GMA News reports. The headline does not identify specific products or risks.",
+      "summary_kr": "GMA 뉴스에 따르면 EU는 크리스마스를 앞두고 온라인에서 판매되는 장난감에 주의하라고 경고했습니다. 헤드라인에는 특정 제품이나 위험 요인이 언급되지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/world/1012293/be-wary-of-toys-sold-online-eu-warns-before-istmas/story/",
+      "image_seed": "news4-2026-12-11",
+      "image_query": "online toy shopping safety",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "Evidence",
+    "pronunciation": "/ˈevɪdəns/",
+    "type": "noun",
+    "definition_en": "Facts, objects, or information that help show whether something is true.",
+    "definition_kr": "어떤 사실이 참인지 판단하는 데 도움이 되는 정보나 자료.",
+    "example_en": "The witness used photographs as evidence in court.",
+    "example_kr": "증인은 법정에서 사진을 증거로 사용했다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A community needs shared rules for deciding what to believe. Evidence is information people can examine together before making a decision.",
+      "rule_kr": "01단계 — 사람들은 무엇을 믿을지 함께 판단할 기준이 필요합니다. 증거는 결정을 내리기 전에 함께 살펴볼 수 있는 정보입니다.",
+      "reality_en": "Step 02 — That shared check can build fairness and trust. In court, people look at evidence to help decide what happened.",
+      "reality_kr": "02단계 — 함께 확인하는 과정은 공정성과 신뢰를 키울 수 있습니다. 법정에서는 무슨 일이 있었는지 판단하기 위해 증거를 살펴봅니다.",
+      "sandcastle_en": "Step 03 — The rule cracks when people treat one picture as proof of everything. A photograph can show a scene, but it may not explain its full cause or meaning.",
+      "sandcastle_kr": "03단계 — 사진 한 장이 모든 것을 증명한다고 여길 때 기준은 무너집니다. 사진은 한 장면을 보여줄 수 있지만, 전체 원인이나 의미까지 설명하지는 못할 수 있습니다.",
+      "new_axis_en": "Step 04 — Today’s ICC story asks readers to check both what the photographs show and how the witness interprets them. A stronger rule is to ask what each piece of evidence supports and what remains uncertain.",
+      "new_axis_kr": "04단계 — 오늘 ICC 기사는 사진에 실제로 담긴 내용과 증인의 해석을 함께 살피라고 합니다. 더 나은 기준은 증거가 무엇을 뒷받침하고 무엇이 아직 불확실한지 묻는 것입니다.",
+      "kid_prompt_en": "Look at today’s story and write one line about what a photograph can prove and what you would still want to know—what would you write?",
+      "kid_prompt_kr": "오늘 기사에서 사진이 무엇을 보여줄 수 있는지, 또 무엇을 더 알고 싶은지 한 문장으로 써 보세요. 어떤 문장을 쓰겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that photographs are strong evidence in a court case? Use today’s story and explain your view.",
+    "det_question_kr": "법정에서 사진은 강력한 증거가 될 수 있다는 의견에 동의하나요, 반대하나요? 오늘 기사와 연결해 생각을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use the witness’s photographs in today’s story as an example. 4. Add a limit or conclusion.",
+    "det_structure_kr": "1. 자신의 입장을 밝힙니다. 2. 이유를 하나 듭니다. 3. 오늘 기사에 나온 증인의 사진을 사례로 씁니다. 4. 한계나 결론을 덧붙입니다.",
+    "det_link_en": "Use the cover story’s distinction between what photographs show and what a witness interprets as your evidence.",
+    "det_link_kr": "커버 스토리에서 사진에 담긴 내용과 증인의 해석을 구분한 대목을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How can we know whether visual evidence supports a wider claim about events?",
+    "tok_question_kr": "시각적 증거가 사건에 관한 더 넓은 주장을 뒷받침하는지 우리는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Sense perception · Reason",
+    "wok_kr": "감각 지각 · 이성",
+    "claim_en": "Photographs can help document scenes, but understanding their wider significance requires interpretation.",
+    "claim_kr": "사진은 장면을 기록하는 데 도움이 되지만, 더 넓은 의미를 이해하려면 해석이 필요합니다.",
+    "counterclaim_en": "A photograph may preserve details that a witness’s memory or spoken account does not, so it can sometimes support a claim more directly than interpretation alone.",
+    "counterclaim_kr": "사진은 증인의 기억이나 말로 한 설명에 담기지 않은 세부를 보존할 수 있으므로, 때로는 해석만으로 한 주장보다 직접적인 근거가 될 수 있습니다.",
+    "teded_keyword": "Photographic evidence",
+    "teded_why_en": "Look for how a photograph can provide information while still needing context and careful interpretation.",
+    "teded_why_kr": "사진이 정보를 제공하면서도 맥락과 신중한 해석을 필요로 하는 이유를 살펴보세요.",
+    "think_task_en": "Choose one photograph described in a news report you have read and separate what can be observed from what someone claims it means.",
+    "think_task_kr": "읽은 뉴스에 묘사된 사진 하나를 고르고, 눈으로 확인할 수 있는 내용과 누군가가 부여한 의미를 나눠 보세요.",
+    "dig_deeper_en": "Find a primary source connected to the ICC testimony, such as an official court document, and compare what it states with the news account.",
+    "dig_deeper_kr": "ICC 증언과 관련된 공식 법원 문서 같은 1차 자료를 찾아, 문서의 내용과 뉴스 보도를 비교해 보세요.",
+    "essay_task_en": "Write about 150 words on whether visual evidence can justify a claim about a wider pattern. In Human Sciences, consider how photographs are interpreted; in Ethics, consider the duties involved in presenting them. Use Sense perception and Reason as your Ways of Knowing, and address one counterclaim.",
+    "essay_task_kr": "시각적 증거가 더 넓은 양상에 관한 주장을 정당화할 수 있는지 약 150단어로 쓰세요. 인간과학에서는 사진의 해석 방식을, 윤리에서는 사진을 제시할 때의 책임을 살펴보세요. 인식 방법인 감각 지각과 이성을 활용하고 반대 주장도 하나 다루세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "At the ICC trial, witness Go uses photographs to describe what he views as the systematic nature of the drug war. The witness needs the images to help explain his account, while the parties to the case need a fair chance to assess what the images support. Judges must consider the photographs without treating a single image as proof of more than it shows. The headlines do not settle how much weight each photograph should receive, so the decision must balance explanation with careful limits.",
+      "scenario_kr": "ICC 재판에서 고 증인은 사진을 활용해 자신이 마약 전쟁의 체계적 성격이라고 보는 바를 설명합니다. 증인은 자신의 설명을 뒷받침할 사진이 필요하고, 사건 당사자들은 사진이 무엇을 뒷받침하는지 공정하게 살필 기회를 필요로 합니다. 재판부는 사진에 담긴 내용 이상을 한 장의 사진만으로 입증된 것처럼 다루지 않으면서 이를 검토해야 합니다. 헤드라인만으로는 각 사진에 어느 정도의 증거 가치를 부여할지 알 수 없으므로, 설명과 신중한 한계 설정을 함께 고려해야 합니다.",
+      "constraints": [
+        {
+          "en": "The witness needs photographs to explain his account, while the parties need room to challenge what the images can establish.",
+          "kr": "증인은 설명을 위해 사진이 필요하지만, 사건 당사자들은 사진이 무엇을 입증하는지 검토하고 다툴 여지가 필요합니다."
+        },
+        {
+          "en": "The court must assess the images within the limits of what they show; the headlines do not specify how much hearing time or other capacity is available.",
+          "kr": "재판부는 사진에 실제로 담긴 범위 안에서 이를 평가해야 합니다. 헤드라인에는 심리 시간이나 다른 자원이 얼마나 उपलब्ध한지 나와 있지 않습니다."
+        },
+        {
+          "en": "If the court gives the images too little weight, the witness’s account may be harder to understand; if it gives them too much, claims beyond the images may be treated as established.",
+          "kr": "사진에 너무 적은 비중을 두면 증인의 설명을 이해하기 어려워질 수 있고, 지나치게 큰 비중을 두면 사진이 보여주지 않는 주장까지 확정된 것처럼 받아들여질 수 있습니다."
+        }
+      ],
+      "question_en": "Design a fair way to assess the photographs and the witness’s interpretation. Explain the trade-offs, and say what you would sacrifice and what you would safeguard first.",
+      "question_kr": "사진과 증인의 해석을 공정하게 평가할 방법을 설계하세요. 어떤 상충 관계가 있는지 설명하고, 무엇을 먼저 포기하고 무엇을 지킬지 근거를 들어 쓰세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "Evidence",
+          "meaning_en": "Information that helps show whether something is true.",
+          "meaning_kr": "어떤 사실이 참인지 판단하는 데 도움이 되는 정보.",
+          "role_in_dilemma_en": "Evidence helps the judges decide what the photographs support and where the witness’s wider interpretation begins.",
+          "role_in_dilemma_kr": "증거라는 말은 재판부가 사진이 무엇을 뒷받침하는지, 증인의 더 넓은 해석이 어디서 시작되는지 구분하게 합니다."
+        },
+        {
+          "word": "Context",
+          "meaning_en": "The circumstances around an event or fact.",
+          "meaning_kr": "사건이나 사실을 둘러싼 상황.",
+          "role_in_dilemma_en": "Context points to the need to consider the circumstances behind each photograph rather than treating it as a complete account.",
+          "role_in_dilemma_kr": "맥락은 사진 한 장을 전체 설명으로 여기지 않고, 사진을 둘러싼 상황을 살펴야 한다는 점을 드러냅니다."
+        },
+        {
+          "word": "Impartiality",
+          "meaning_en": "Fairness by not favoring one side.",
+          "meaning_kr": "한쪽에 치우치지 않는 공정성.",
+          "role_in_dilemma_en": "Impartiality names the judges’ challenge: assess the witness’s account while allowing the parties to examine what the images establish.",
+          "role_in_dilemma_kr": "공정성은 증인의 설명을 평가하면서도 당사자들이 사진의 입증 범위를 검토하게 해야 하는 재판부의 과제를 가리킵니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use Evidence for what the photographs support, Context for what surrounds each image, and Impartiality for fair assessment of the witness’s account and the parties’ examination.",
+          "body_kr": "Evidence는 사진이 뒷받침하는 내용을, Context는 각 사진을 둘러싼 상황을, Impartiality는 증언 평가와 당사자들의 검토를 공정하게 하는 기준을 가리킵니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The witness needs photographs to explain his view, while the parties need to assess their limits; the rule cracks if an image is treated as a complete account. The headlines do not settle how much weight each image deserves.",
+          "body_kr": "증인은 사진으로 자신의 관점을 설명하려 하고 당사자들은 사진의 한계를 살피려 합니다. 사진을 완전한 설명으로 취급하면 기준이 흔들립니다. 헤드라인만으로는 각 사진에 얼마만큼의 비중을 둘지 알 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the court gives Evidence greater weight, THEN the witness’s account may be clearer, but Context may be overlooked. IF it limits each image to what it directly shows, THEN Impartiality may be strengthened, but the wider account may be harder to explain.",
+          "body_kr": "IF 법원이 Evidence에 더 큰 비중을 두면 THEN 증인의 설명이 선명해질 수 있지만 Context를 놓칠 수 있습니다. IF 사진마다 직접 보여주는 범위로 판단을 제한하면 THEN Impartiality를 지킬 수 있지만 전체적인 설명은 더 어려워질 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of transparent limits: state what each photograph supports, what Context is needed, and what remains uncertain. This protects Impartiality without treating Evidence as either conclusive on its own or irrelevant.",
+          "body_kr": "판단 기준은 한계를 투명하게 밝히는 것으로 세우세요. 각 사진이 무엇을 뒷받침하는지, 어떤 Context가 필요한지, 무엇이 아직 불확실한지 구분합니다. 이렇게 하면 Evidence를 단독으로 모든 것을 입증하는 자료로 보거나 무의미한 것으로 치부하지 않으면서 Impartiality를 지킬 수 있습니다."
+        }
+      ]
+    }
+  }
+}

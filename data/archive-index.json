@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-11",
+    "vol": 223,
+    "cover_en": "Photos at ICC trial illustrate claims of a systematic drug war",
+    "cover_kr": "ICC 재판서 사진으로 드러난 ‘체계적’ 마약 전쟁 주장",
+    "headlines_en": [
+      "PNP-CIDG asks Basti Roque’s fellow neophytes to come forward",
+      "SWS: Fewer Filipinos optimistic about the economy",
+      "Guadalupe pilgrimage concludes with Manila celebration",
+      "South Korea plans visa-free entry for Filipino tour groups",
+      "EU warns consumers about toys sold online"
+    ],
+    "headlines_kr": [
+      "PNP-CIDG, 바스티 로케의 동료 신입 회원들에 제보 요청",
+      "SWS 조사: 경제를 낙관하는 필리핀 성인 감소",
+      "과달루페 성모 전국 순례, 마닐라 축하 행사로 마무리",
+      "한국, 필리핀 단체 관광객 무비자 입국 추진",
+      "EU, 온라인 판매 장난감 주의 당부"
+    ],
+    "tags": [
+      "Cooperation",
+      "Economy",
+      "Culture",
+      "Security",
+      "Safety"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "vol": 222,
     "cover_en": "Photojournalist Recounts Drug War Death Images at Duterte ICC Trial",

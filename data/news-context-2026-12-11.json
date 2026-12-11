@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:20:00.653105+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "title": "NAPOLCOM dismisses cop over alleged sexual abuse of 14-year-old girl",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012296/napolcom-dismisses-cop-over-alleged-sexual-abuse-of-14-year-old-girl/story/",
+      "summary": "The National Police Commission (NAPOLCOM) has dismissed a police officer from the service for grave misconduct and conduct unbecoming of a police officer in connection with the alleged sexual abuse of a 14-year-old girl.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T08:02:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "BDO chief sees little reason for optimism in 2027",
+      "link": "https://www.rappler.com/business/bdo-nestor-tan-2027-outlook-flat/",
+      "summary": "Once the Iran war hit, it was ‘just expected that things will get worse,’ says BDO president and CEO Nestor Tan, who maintains a flat outlook for 2027",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T07:10:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Be wary of toys sold online, EU warns before Christmas",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012293/be-wary-of-toys-sold-online-eu-warns-before-istmas/story/",
+      "summary": "The EU has a message for parents as they rush to buy presents before Christmas: watch out for dangerous toys bought online.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T06:55:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP-CIDG urges Basti Roque’s fellow neophytes to come forward",
+      "link": "https://www.rappler.com/people/crimes/pnp-cidg-urges-nico-sebastian-roque-fellow-neophytes-come-forward/",
+      "summary": "‘We will be issuing another subpoena. Material po kasi ang statement nila sa amin,’ says Police Major General Robert Morico II, director of the PNP-CIDG",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T06:45:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012292/israel-s-eisenkot-ousts-netanyahu-takes-power-with-fragile-new-government/story/",
+      "summary": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader's grip on power but faces daunting challenges at ",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T05:38:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "Our Lady of Guadalupe nationwide pilgrimage ends in 2-day celebration in Manila",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1012291/our-lady-of-guadalupe-nationwide-pilgrimage-ends-in-2-day-celebration-in-manila/story/",
+      "summary": "Two-day celebration of the nationwide pilgrimage of the image of Our Lady of Guadalupe begins on Friday, December 11, 2026, according to the Archdiocese of Manila.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T04:45:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte camp urges ICC: Drop prosecution's bid for 10 new evidence items",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012289/rodrigo-duterte-camp-urges-icc-drop-prosecution-s-bid-for-10-new-evidence-items/story/",
+      "summary": "Former President Rodrigo Duterte\"s defense team has asked the International Criminal Court (ICC) to reject the prosecution\"s request to add 10 new items to its official evidence list.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T02:27:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tourist arrested for killing of 20-year-old student",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1012288/tourist-arrested-for-killing-of-20-year-old-student/story/",
+      "summary": "A foreign tourist was arrested by Philippine officials after he slashed the neck of a 20-year-old student at a bar in Intramuros, Manila.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T02:03:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lalaking sisilbihan ng arrest warrant, patay nang manlaban umano sa mga aaresto sa kaniyang NBI agents",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1012287/lalaking-sisilbihan-ng-arrest-warrant-patay-nang-manlaban-umano-sa-mga-aaresto-sa-kaniyang-nbi-a/story/",
+      "summary": "Nasawi ang isang lalaki sa Pangasinan matapos makipagbarilan sa mga operatiba ng National Bureau of Investigation (NBI) na magsisilbi sa kaniya ng arrest warrant na inilabas noong 1990 dahil sa ilegal na pagmamay-ari ng baril.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T01:42:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "EXPLAINER: What are the 12 Scams of Christmas?",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012286/explainer-what-are-the-12-scams-of-istmas/story/",
+      "summary": "With Christmas just around the corner, the Cybercrime Investigation and Coordinating Center (CICC) warned against several scams that could be done online, calling them the “12 Scams of Christmas”.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T01:25:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "SWS: Fewer adult Filipinos optimistic about economy, more expect it to worsen",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012283/sws-fewer-adult-filipinos-optimistic-about-economy-more-expect-it-to-worsen/story/",
+      "summary": "Fewer adult Filipinos expect the economy to improve, while more say the situation will worsen in the next 12 months, according to the Third Quarter 2026 Social Weather Survey (SWS).",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T00:58:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "1 mananaya, nasolo ang P183M jackpot sa Super Lotto 6/49",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1012282/1-mananaya-nasolo-ang-p183m-jackpot-sa-super-lotto-6-49/story/",
+      "summary": "Isang mananaya ang sobrang saya ngayong Pasko at paldong-paldo na sasalubungin ang 2027 matapos na masolo ang P183 milyong jackpot prize sa Super Lotto 6/49 draw nitong Huwebes, December 10, 2026.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-11T00:47:58+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+      "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+      "summary": "Bookmark this page for the latest developments in former president Rodrigo Duterte’s landmark trial at the International Criminal Court",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T00:15:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "Through photos, witness Go tells ICC how ‘systematic’ Duterte’s drug war was",
+      "link": "https://www.rappler.com/philippines/vincent-go-icc-testimony-how-systematic-rodrigo-duterte-drug-war/",
+      "summary": "'We've never seen such a systematic way of killings. So, I felt that it was very different and it needed to be documented properly,' Filipino photojournalist Vincent Go tells the International Criminal Court Trial Chamber III",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-11T00:14:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte ICC Trial December 10, 2026: Killings relived through photos",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012281/rodrigo-duterte-icc-trial-december-10-2026-killings-relived-through-photos/story/",
+      "summary": "Manila-based photojournalist Vincent Go delivered the final testimony of 2026 at former President Rodrigo Duterte\"s trial at the International Criminal Court (ICC), recounting the stories behind the images he took during the drug war.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-11T00:07:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC: Bar examination results released on January 8",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576061/sc-bar-examination-results-released-january-8",
+      "summary": "The results of this year’s Bar examinations will be released on Jan. 8, 2027, the Supreme Court announced yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH: Watch your diet during holiday season",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576066/doh-watch-your-diet-during-holiday-season",
+      "summary": "The Department of Health has urged Filipinos to use “Pinggang Pinoy” as a guide when preparing meals for the holiday season.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "7 armed Pinoys nabbed in Sabah",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576073/7-armed-pinoys-nabbed-sabah",
+      "summary": "Seven Filipinos, including two police officers, are being held in Malaysia after Malaysian authorities intercepted their boat carrying firearms, which acciden[1]tally entered the waters off Lahad Datu in Sabah on Tuesday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DPWH, UP sign flood control deal",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576078/dpwh-sign-flood-control-deal",
+      "summary": "Before the approval of infrastructure investments, flood control analyses and studies will be provided by the University of the Philippines to the Department of Public Works and Highways.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DND: Keep military out of politics",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576084/dnd-keep-military-out-politics",
+      "summary": "Reiterating that the country’s soldiers will remain non-partisan, the Department of National Defense (DND) and Armed Forces of the Philippines (AFP) have denounced anew those trying to drag the military into meddling in politics.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ERC: VAT removal ‘low-hanging fruit’ to cut power costs",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576090/erc-vat-removal-low-hanging-fruit-cut-power-costs",
+      "summary": "Removing value-added tax from electricity bills is a “low-hanging fruit” that the Philippines can pick to quickly lower power rates, according to the Energy Regulatory Commission.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Justice for Duterte's victims, political prisoners sought",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576095/justice-dutertes-victims-political-prisoners-sought",
+      "summary": "Human rights group converged in Liwasang Bonifacio in Manila yesterday to call for accountability over human rights violations and in observance of International Human Rights Day.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘SC ruling on VP trial paves way for December 17 verdict’",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576102/sc-ruling-vp-trial-paves-way-december-17-verdict",
+      "summary": "There’s no more stopping the Dec. 17 day of verdict for Vice President Sara Duterte, with the Supreme Court finally ruling against her plea to block a ruling approved by the Senate impeachment court setting a lower number of votes for her c",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fewer Pinoys expect better life in 2027 – SWS",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576106/fewer-pinoys-expect-better-life-2027-sws",
+      "summary": "Fewer Filipinos expect the quality of their life to improve in the next 12 months, a recent survey conducted by Social Weather Stations showed.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP has leads on Cusi’s location",
+      "link": "https://www.philstar.com/headlines/2026/12/11/2576107/pnp-has-leads-cusis-location",
+      "summary": "Police are closing in on former energy secretary Alfonso Cusi, who was ordered arrested by the Sandiganbayan along with Sen. Loren Legarda and her son Batangas Rep. Leandro Leviste for plunder, Interior Secretary Jonvic Remulla announced ye",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-11T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Three UP Los Baños grads excel in December 2026 Agriculturists Licensure exam",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012278/three-up-los-ba-os-grads-excel-in-december-2026-agriculturists-licensure-exam/story/",
+      "summary": "Three graduates from the University of the Philippines Los Baños (UPLB) clinched the top spots in the December 2026 Agriculturists Licensure Examination, the Professional Regulation Commission (PRC) announced.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T23:40:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Drug-related deaths after Rodrigo Duterte term done in 'revenge' - ICC witness",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012277/drug-related-deaths-after-rodrigo-duterte-term-done-in-revenge-icc-witness/story/",
+      "summary": "A witness for the prosecution in former President Rodrigo Duterte\"s trial at the International Criminal Court\"s (ICC) said that there were still drug-related deaths when his administration ended -- but they were likely due to gang-related, ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T23:38:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution: Limiting voting to judges who were legally, factually present benefits all",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012272/prosecution-limiting-voting-to-judges-who-were-legally-factually-present-benefits-all/story/",
+      "summary": "\"All members mean [those] legally and factually qualified to vote...What I really find it strange is that it was perceived as favoring the prosecution,” Rep. Gerville Luistro said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T23:34:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "RESULTS: December 2026 Agriculturists Licensure Examination",
+      "link": "https://www.rappler.com/bulletin-board/examination-results/agriculturists-licensure-december-2026/",
+      "summary": "PRESS RELEASE: 8,390 out of 11,574 passed the December 2026 Agriculturists Licensure Examination",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-10T23:33:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "Upsilon members fail to appear before CIDG in Basti Roque death probe",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012258/upsilon-members-fail-to-appear-before-cidg-in-basti-roque-death-probe/story/",
+      "summary": "No members of Upsilon Sigma Phi appeared before the Philippine National Police-Criminal Investigation and Detection Group (PNP-CIDG) in connection with the ongoing investigation into the death of University of the Philippines student Nico S",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T22:52:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte's ICC trial adjourns for 2026; to resume on January 12, 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012268/rodrigo-duterte-s-icc-trial-adjourns-for-2026-to-resume-on-january-12-2027/story/",
+      "summary": "The trial of former President Rodrigo Duterte has wrapped up its last session 2026 with witness Vincent Go\"s testimony, with the resumption set on January 12, 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T22:18:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Two lotto bettors won major prizes of P183M and P1.7M in the Thursday, December 10, 2026, draw",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012267/two-lotto-bettors-won-jackpot-prizes-in-the-thursday-december-11-2026-draw/story/",
+      "summary": "Two bettors scored major wins in the lotto draws on Thursday, December 10, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T22:05:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC witness recalls documenting 900 killings in Duterte drug war | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-10-2026/",
+      "summary": "Today’s headlines: Rodrigo Duterte, Basti Roque, National budget",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-10T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Inhumane’: Basti Roque’s father reacts to son’s initial autopsy results",
+      "link": "https://www.rappler.com/people/crimes/video-nico-sebastian-roque-father-reaction-initial-autopsy-results/",
+      "summary": "The parents of Nico Sebastian ‘Basti’ Roque meet with the Philippine National Police-Criminal Investigation and Detection Group to get updates on the probe into the death of their 19-year-old son",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-10T21:55:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Witness at ICC trial: Dead drug war suspects brought to hospitals for show",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012263/witness-at-icc-trial-dead-drug-war-suspects-brought-to-hospitals-for-show/story/",
+      "summary": "A witness for the prosecution at former President Rodrigo Duterte\"s International Criminal Court trial in The Hague said police would often take slain drug war suspects to the hospital for display.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T21:18:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "South Korea parliament impeaches chief justice over martial law cases",
+      "link": "https://www.rappler.com/world/asia-pacific/south-korea-parliament-impeaches-chief-justice-martial-law-cases/",
+      "summary": "It is the first time in South Korea's modern history that a chief justice has been impeached",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-10T20:44:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "Robin creates 'AI spokesperson' to express his dismay over SC decision denying his petition on conviction vote requirement",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012255/robin-creates-ai-spokesperson-to-express-his-dismay-over-sc-decision-denying-his-petition-in-senate-im/story/",
+      "summary": "Senator Robin Padilla on Thursday introduced an \"artificial intelligence spokesperson\" to express his disappointment in the Supreme Court decision to deny his petition challenging the Senate impeachment court's ruling on computing the two-t",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T20:12:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "Photojournalist tells ICC he mapped over 900 drug war scenes, describes killings as systematic",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012251/photojournalist-tells-icc-he-mapped-over-900-drug-war-scenes-describes-killings-as-systematic/story/",
+      "summary": "The prosecution\"s fifth witness in the trial of former president Rodrigo Duterte recounted before the International Criminal Court (ICC) how the killings appeared to be systematic.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-10T19:44:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "GTA VI won’t break Clair Obscur’s Game Awards record. But how many can it win?",
+      "link": "https://www.rappler.com/technology/gaming/gta-vi-game-awards-2026-nominations-schedule/",
+      "summary": "Rockstar’s multi-billion blockbuster leads the 2026 nominations with eight nods, but even a clean sweep would leave it one trophy short of last year’s record nine wins",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-10T19:29:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "EU bans AI nudification apps",
+      "link": "https://www.rappler.com/technology/eu-bans-ai-nudification-apps/",
+      "summary": "As EU prohibits AI nudification, Philippine lawmakers seek stronger protections against deepfake abuse",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-10T18:56:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Amihan', easterlies to bring rains to parts of PH",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaWNwbFBHWDRLZW4xeXNEaGJoT0lyNVUyU1ZVNlRHT01vZ0U5UlpuazJsMGdWMkFRdC1xUnlvdDJ0Zl94Wm9ub2tINEtncFZDNDhqUllGd3pWdTJkTWZpRUxla3RHNDN2VnN6ekRuN24yVlJsYVdabHIyd040ZDNSWG43dkM?oc=5",
+      "summary": "'Amihan', easterlies to bring rains to parts of PH Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-10T23:16:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "‘Love the Philippines’ drive goes global Dec. 23",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTTZTbU0wdlE4MHRMMGxjQ01QbVdINzdlaWxXVnNza1RORHlVMWpnc3ZQNEcxY1FuY2YzckUxUk1RRDEtR1BoOEI0UWpMYTR0dFR2cUZiRGlWcExaSy1XeW5HOWo3SG8tUm1LTjljNXlOYUUwV3RzbEFaVUF5bHdVQmhub1dUNXVCMm81NW13bHI?oc=5",
+      "summary": "‘Love the Philippines’ drive goes global Dec. 23 BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-10T14:35:39+00:00",
+      "cite": false
+    },
+    {
+      "title": "South Korea to introduce visa-free entry for Filipino tourist groups from September 2027",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdXozYmU4LVgyQjQybDNSbEI3Wkk5Y1B4SzVMdUE0SDR6RWhoOW9HZ0sxMU80WE5uZFZ6aHFLVnplSU0tWU1nanRMTUFHSnV3b2hoTlh0dDNlaEdGSlBrbEVLanh6MkpmdHFQU3lsOFFQd3BnX1JpQmxCTVVxX1Q3MG9kYi01S212Z2EwcHVyb29ZbFp1d0xHcGlfUVFTMDhZLWZRbTc0Y3ZRaGpNdEk3b2k1cnBxdnh2c29JRGtJSnM5UXM?oc=5",
+      "summary": "South Korea to introduce visa-free entry for Filipino tourist groups from September 2027 Human Resources Online",
+      "source": "Human Resources Online",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-10T14:11:57+00:00",
+      "cite": false
+    },
+    {
+      "title": "Metro councils approve new Mabuhay Lanes",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQek9xem1sMlNBVm5OX0o3Z19PMEF5aVdYREcwaXcwUWFDTG9rNWFKTkkxaU9Idkh0QnhqZ2V2NGc4UFh0M2dOcnF3azNLWTN6NVlrbFhMSzhQREhOdXJYNG5mdElvTWZ5cHVkdEtuU0dWaTVjV0p1UVFTcWpzUTBpemhheWhkUlN3ZFp6WlV2Z1NwQ2hDZXY40gGcAUFVX3lxTE1aY0pmUkZuSUtDOVhnZWlzbzIzVld4MXVqUl84dzh4NU5KYXE2RXNieHFvUnJSX0ZWTlNPcUNUQzRIMTBmdG9sZTM4R0JSVFRNYVpHME52bTYxdFZNLUNKSjV1dGM0cnN2NTlQQmtOc2NteXh5WW5kbDU5TmZuWkhUM29fUWtKaTNISjZteTFzazdJaXEzUlRQaTBCMg?oc=5",
+      "summary": "Metro councils approve new Mabuhay Lanes The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-10T14:05:47+00:00",
+      "cite": false
+    },
+    {
+      "title": "NCR condo market sales up but caution rules",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMk95OXFqWHo4M2k4azV5TjVHa2RXTzZuNVZUSVduQXN0aEVkaElGWlZOSkxnQ1FaaUp5TmhwNWt2eWtJdVVlVXhrUnNzVVlHZ1dqUF83YllocHNQcmRCZmliczBXTjZ4UHg5Q0YzcjhRQmUwblFLWjIzak5kR0kyWGhMSEZ3U0JSYVNPeFVR?oc=5",
+      "summary": "NCR condo market sales up but caution rules BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-10T12:58:39+00:00",
+      "cite": false
+    }
+  ]
+}

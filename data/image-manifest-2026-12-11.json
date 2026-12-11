@@ -1,0 +1,197 @@
+{
+ "version": 1,
+ "date": "2026-12-11",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-11/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "courtroom witness reviewing photographs",
+   "prompt": "Subject: courtroom witness reviewing photographs. Story context: Witness Go used photographs to tell the court how he viewed the drug war as systematic. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/philippines/vincent-go-icc-testimony-how-systematic-rodrigo-duterte-drug-war/",
+   "image_url": "https://www.rappler.com/tachyon/2026/12/vincent-go-duterte-icc-trial-december-10-2026-006-scaled.jpg",
+   "bytes": 93049,
+   "width": 1440,
+   "height": 960,
+   "luma": 112.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.9s]"
+    }
+   ],
+   "created_at": "2026-12-11T00:22:16Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-11/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "police investigation evidence interview",
+   "prompt": "Subject: police investigation evidence interview. Story context: The PNP-CIDG is urging fellow neophytes of Basti Roque to come forward, Rappler reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/people/crimes/pnp-cidg-urges-nico-sebastian-roque-fellow-neophytes-come-forward/",
+   "image_url": "https://www.rappler.com/tachyon/2026/12/PNP-CIDG-Director-Morico-scaled.jpg",
+   "bytes": 124944,
+   "width": 1200,
+   "height": 800,
+   "luma": 123.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.8s]"
+    }
+   ],
+   "created_at": "2026-12-11T00:22:16Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-11/news1.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Filipino shoppers market economy",
+   "prompt": "Subject: Filipino shoppers market economy. Story context: GMA News reports that fewer adult Filipinos are optimistic about the economy and more expect conditions to worsen. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012283/sws-fewer-adult-filipinos-optimistic-about-economy-more-expect-it-to-worsen/story/",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pike_Place_Market_produce_stall%2C_ca._1965_-_DPLA_-_6d051156d0bcccc369c76b9fe953abd7_%28page_1%29.jpg/1920px-Pike_Place_Market_produce_stall%2C_ca._1965_-_DPLA_-_6d051156d0bcccc369c76b9fe953abd7_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "bytes": 126968,
+   "width": 960,
+   "height": 720,
+   "luma": 124.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.9s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [1.1s]"
+    }
+   ],
+   "created_at": "2026-12-11T00:22:19Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-11/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Manila religious pilgrimage celebration",
+   "prompt": "Subject: Manila religious pilgrimage celebration. Story context: A nationwide pilgrimage honoring Our Lady of Guadalupe has ended with a two-day celebration in Manila, GMA News reports. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Arian Zwegers",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012291/our-lady-of-guadalupe-nationwide-pilgrimage-ends-in-2-day-celebration-in-manila/story/",
+   "image_url": "https://live.staticflickr.com/7143/6501278681_2229a1ef1c_b.jpg",
+   "bytes": 65274,
+   "width": 960,
+   "height": 720,
+   "luma": 103.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-11T00:22:19Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-11/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Filipino tourists Korea travel",
+   "prompt": "Subject: Filipino tourists Korea travel. Story context: Human Resources Online reports that South Korea plans to introduce visa-free entry for Filipino tourist groups from September 2027. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "chocoholiccynic",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/5456/29553662653_458dd81491_b.jpg",
+   "bytes": 66767,
+   "width": 960,
+   "height": 720,
+   "luma": 122.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.9s]"
+    }
+   ],
+   "created_at": "2026-12-11T00:22:22Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-11/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "online toy shopping safety",
+   "prompt": "Subject: online toy shopping safety. Story context: The EU has warned consumers to be wary of toys sold online ahead of Christmas, GMA News reports. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "World Bank Photo Collection",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1012293/be-wary-of-toys-sold-online-eu-warns-before-istmas/story/",
+   "image_url": "https://live.staticflickr.com/6040/6359022103_dd403b231c_b.jpg",
+   "bytes": 150647,
+   "width": 960,
+   "height": 720,
+   "luma": 119.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.1s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.7s]"
+    }
+   ],
+   "created_at": "2026-12-11T00:22:22Z"
+  }
+ },
+ "generated_at": "2026-12-11T00:22:22Z"
+}
