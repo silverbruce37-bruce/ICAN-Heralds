@@ -1,0 +1,251 @@
+{
+  "edition_date": "2026-12-13",
+  "header_date_line": "SUNDAY, DECEMBER 13, 2026 | PHILIPPINES | VOL. 225",
+  "dashboard": {
+    "php_krw_rate": "20.66",
+    "weather_en": "28°C Mainly Clear",
+    "weather_kr": "28°C 대체로 맑음",
+    "date": "2026.12.13",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "metno:fair_day",
+    "weather_source": "MET Norway",
+    "weather_range_en": "High 34° / Low 25°",
+    "weather_range_kr": "최고 34° / 최저 25°",
+    "date_iso": "2026-12-13",
+    "updated_at_pht": "2026-12-13 08:20 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Budget Watchdogs Press for Transparency in Bicam Talks",
+    "headline_kr": "예산 심의 투명성 요구하는 감시단체들",
+    "subtitle_en": "Reports say watchdogs were allowed into bicameral budget deliberations, while another report says they protested being kept out of the floor. The distinction puts public access and clear explanations at the center of the debate.",
+    "subtitle_kr": "예산안 양원협의회 심의에 감시단체들이 참여할 수 있게 됐다는 보도가 나왔지만, 다른 보도는 이들이 회의장 바닥에 들어가지 못한 데 항의했다고 전했습니다. 공개 참여의 범위와 명확한 설명이 논쟁의 핵심으로 떠올랐습니다.",
+    "body_en": [
+      "The bicameral conference committee has begun deliberations on the 2027 budget. Rappler reported that watchdog groups were allowed inside the deliberations in what it called a historic first, while GMA News said the committee opened its doors to budget watchdogs amid calls for transparency.",
+      "But access does not necessarily mean every part of a process is open. Philstar reported that budget watchdogs protested being kept out of the bicam floor. The headlines do not explain the precise terms of access, so readers should distinguish the reported entry into deliberations from the reported protest about the floor.",
+      "For Korean residents who follow public services and government spending in the Philippines, this is a reminder to look for both access and accountability: who can observe decisions, what information is available, and whether officials explain the outcome. Accountability means being answerable for decisions; the headlines show why transparency is also about making the boundaries of participation clear."
+    ],
+    "body_kr": [
+      "2027년도 예산안 양원협의회 심의가 시작됐습니다. 래플러는 예산 감시단체들이 심의에 참여할 수 있게 된 일을 역사적인 첫 사례라고 보도했고, GMA 뉴스도 투명성 요구 속에 위원회가 감시단체들에 문을 열었다고 전했습니다.",
+      "하지만 참여가 모든 절차의 완전한 공개를 뜻하는 것은 아닙니다. 필스타는 감시단체들이 양원협의회 회의장 바닥에 들어가지 못한 데 항의했다고 보도했습니다. 보도된 내용만으로는 참여 조건을 정확히 알 수 없으므로, 심의 참여 허용과 회의장 출입을 둘러싼 항의를 구분해 살펴볼 필요가 있습니다.",
+      "필리핀의 공공 서비스와 정부 지출을 지켜보는 한국 교민에게 이번 소식은 참여 기회와 책임성을 함께 확인해야 한다는 점을 보여줍니다. 누가 결정을 지켜볼 수 있는지, 어떤 정보가 공개되는지, 결과에 대해 당국이 설명하는지가 중요합니다. 책임성은 결정에 대해 설명하고 책임지는 태도입니다. 투명성은 참여의 범위까지 분명히 하는 데서 시작합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012454/bicam-opens-doors-to-budget-watchdogs-amid-transparency-calls/story/",
+    "image_seed": "cover-2026-12-13",
+    "image_query": "budget committee public observers",
+    "image_caption": "Illustration: A committee meeting with public observers, based on reports about budget deliberations (AI-generated, December 13, 2026).",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "Kanlaon Logs Moderately Explosive Eruption",
+    "headline_kr": "칸라온 화산, 중간 수준 폭발성 분화 기록",
+    "lead_en": "A moderately explosive eruption was recorded at Kanlaon Volcano on December 13, GMA News reported. Residents and travelers should follow official advisories for current safety guidance; the headline alone does not provide further details.",
+    "lead_kr": "GMA 뉴스는 12월 13일 칸라온 화산에서 중간 수준의 폭발성 분화가 기록됐다고 보도했습니다. 주민과 여행객은 최신 안전 지침을 공식 안내를 통해 확인해야 합니다. 헤드라인만으로는 추가 상황을 알 수 없습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/regions/1012461/moderately-explosive-eruption-logged-in-kanlaon-volcano-on-dec-13/story/",
+    "image_seed": "feat-2026-12-13",
+    "image_query": "Kanlaon volcano eruption",
+    "desk": "Safety Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Extension of LPG Tax Holiday Possible",
+      "headline_kr": "LPG 세금 유예 연장 가능성",
+      "summary_en": "Philstar reports that an extension of the LPG tax holiday is possible. The headline does not specify timing or the effect on prices.",
+      "summary_kr": "필스타는 LPG 세금 유예가 연장될 가능성이 있다고 보도했습니다. 헤드라인에는 시점이나 가격에 미칠 영향은 제시되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/13/2576529/extension-lpg-tax-holiday-possible",
+      "image_seed": "news1-2026-12-13",
+      "image_query": "LPG cooking gas cylinder",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Marcos, First Lady Attend Guadalupe Thanksgiving Mass",
+      "headline_kr": "마르코스 대통령 부부, 과달루페 감사 미사 참석",
+      "summary_en": "Philstar reports that Marcos and the First Lady attended a Guadalupe thanksgiving mass. The headline gives no further details about the event.",
+      "summary_kr": "필스타는 마르코스 대통령과 영부인이 과달루페 감사 미사에 참석했다고 보도했습니다. 헤드라인에는 행사에 관한 추가 정보가 없습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/13/2576528/marcos-fl-attend-guadalupe-thanksgiving-mass",
+      "image_seed": "news2-2026-12-13",
+      "image_query": "church thanksgiving mass",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Japan Extends Security Aid to the Philippines",
+      "headline_kr": "일본, 필리핀에 안보 지원 제공",
+      "summary_en": "GMA News reported that Japan extended security aid to the Philippines. The headline identifies the countries involved but does not describe the aid's details.",
+      "summary_kr": "GMA 뉴스는 일본이 필리핀에 안보 지원을 제공했다고 보도했습니다. 헤드라인에는 두 나라가 언급됐지만 지원의 구체적 내용은 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012445/japan-extends-4-3-billion-security-aid-to-philippines/story/",
+      "image_seed": "news3-2026-12-13",
+      "image_query": "Japan Philippines security cooperation",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Two Malabon Fires Hurt Eight, Affect Hundreds of Families",
+      "headline_kr": "말라본 화재 두 건으로 8명 부상, 수백 가구 피해",
+      "summary_en": "GMA News reports that two fires in Malabon City left eight people hurt and affected more than 600 families. Residents should rely on local authorities for current assistance and safety information.",
+      "summary_kr": "GMA 뉴스에 따르면 말라본시에서 발생한 화재 두 건으로 8명이 다치고 600가구가 넘는 가정이 피해를 입었습니다. 주민들은 지원 및 안전 정보를 현지 당국을 통해 확인해야 합니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012458/8-hurt-over-600-families-affected-after-2-fires-hit-malabon-city/story/",
+      "image_seed": "news4-2026-12-13",
+      "image_query": "fire affected neighborhood",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions and required to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "Public observers can ask for accountability in budget decisions.",
+    "example_kr": "시민 감시단체는 예산 결정에 대한 책임 있는 설명을 요구할 수 있습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — When people share a decision, they need a rule for who must explain what they did. That rule makes responsibility visible.",
+      "rule_kr": "01단계 — 사람들이 함께 결정을 내릴 때는 누가 무엇을 했는지 설명해야 하는지 정해야 합니다. 그 약속이 책임을 눈에 보이게 합니다.",
+      "reality_en": "Step 02 — Accountability supports trust. In real life, it means people can ask decision-makers to explain a choice and respond to the answer.",
+      "reality_kr": "02단계 — 책임성은 신뢰를 지탱합니다. 실제로는 사람들이 결정한 이들에게 선택의 이유를 묻고 답을 들을 수 있다는 뜻입니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people can ask questions but no one gives a clear answer, or if important decisions cannot be seen.",
+      "sandcastle_kr": "03단계 — 질문은 할 수 있어도 명확한 답이 없거나 중요한 결정을 볼 수 없다면, 그 약속은 모래성처럼 무너집니다.",
+      "new_axis_en": "Step 04 — In today's budget story, accountability needs more than a doorway: people need clear access to information and explanations of decisions.",
+      "new_axis_kr": "04단계 — 오늘 예산 기사에서 책임성은 문을 열어 두는 것만으로 충분하지 않습니다. 결정에 관한 정보와 설명도 분명해야 합니다.",
+      "kid_prompt_en": "Connect accountability to the budget-watchdog story and write one sentence about what a decision-maker should explain—what would you write?",
+      "kid_prompt_kr": "예산 감시단체 기사와 책임성을 연결해 결정한 사람이 무엇을 설명해야 하는지 한 문장으로 써 보세요. 여러분은 어떻게 쓰겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that public observers should be able to see government budget discussions? Use today's story and the word accountability to explain your view.",
+    "det_question_kr": "정부 예산 논의를 시민 감시단체가 지켜볼 수 있어야 한다는 주장에 동의하나요, 반대하나요? 오늘 기사와 accountability라는 단어를 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use the reported access and protest as evidence. 4. Conclude with what accountability should require.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 보도된 참여 허용과 항의를 근거로 씁니다. 4. 책임성에 필요한 조건을 말하며 마무리합니다.",
+    "det_link_en": "Use the cover story's reports of watchdog access and protest as evidence, while noting that the headlines do not specify the exact terms of access.",
+    "det_link_kr": "커버 스토리에 나온 감시단체의 참여 허용과 항의를 근거로 쓰되, 참여 조건은 헤드라인에 구체적으로 나오지 않았다는 점을 기억하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does access to a decision-making process affect what we can claim to know about that process?",
+    "tok_question_kr": "의사결정 과정에 접근할 수 있는지는 그 과정에 대해 우리가 안다고 주장할 수 있는 내용에 어떤 영향을 미칠까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "Reports of watchdog access support the claim that some observers could enter deliberations, but do not establish the exact boundaries of that access.",
+    "claim_kr": "감시단체가 심의에 참여했다는 보도는 일부 참관인이 들어갈 수 있었음을 뒷받침하지만, 참여 범위의 정확한 경계까지 입증하지는 않습니다.",
+    "counterclaim_en": "Even without full access, observers may learn about a process through records and reporting, so physical presence is not the only route to knowledge.",
+    "counterclaim_kr": "모든 절차를 직접 볼 수 없더라도 기록과 보도를 통해 과정을 알 수 있으므로, 현장 참여만이 지식에 이르는 유일한 길은 아닙니다.",
+    "teded_keyword": "government transparency",
+    "teded_why_en": "Look for a lesson explaining how public access to government information can support scrutiny and where transparency may have limits.",
+    "teded_why_kr": "정부 정보에 대한 시민의 접근이 감시를 어떻게 돕는지, 투명성에는 어떤 한계가 있을 수 있는지 설명하는 자료를 찾아보세요.",
+    "think_task_en": "Compare the reports that watchdogs entered deliberations and protested being kept off the floor; identify what each headline supports and what it leaves unknown.",
+    "think_task_kr": "감시단체가 심의에 참여했다는 보도와 회의장 바닥에 들어가지 못해 항의했다는 보도를 비교하고, 각 헤드라인이 뒷받침하는 내용과 알 수 없는 내용을 구분하세요.",
+    "dig_deeper_en": "Find a primary source from the bicameral conference committee or the relevant legislature describing observer access, then compare its wording with today's headlines.",
+    "dig_deeper_kr": "양원협의회나 관련 의회가 감시단체의 참여 범위를 설명한 1차 자료를 찾아 오늘 헤드라인의 표현과 비교하세요.",
+    "essay_task_en": "Write about 150 words on what public observers can know about budget decisions. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Consider whether access alone is enough to support a reliable claim.",
+    "essay_task_kr": "시민 참관인이 예산 결정에 관해 무엇을 알 수 있는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 참여 기회만으로 신뢰할 만한 주장을 뒷받침하기에 충분한지 살펴보세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "Budget watchdogs want meaningful access to the bicameral committee's deliberations so they can examine decisions. Committee members must conduct the budget talks, while the public needs a clear account of how decisions are made. Reports say watchdogs were allowed inside deliberations and also report that they protested being kept out of the floor. The headlines do not explain the access rules or how the committee handled the protest. You must propose a limited access plan that gives observers useful scrutiny while preserving a workable deliberation process.",
+      "scenario_kr": "예산 감시단체들은 양원협의회 심의를 살펴볼 수 있도록 실질적인 참여 기회를 원합니다. 위원회 위원들은 예산 협의를 진행해야 하고, 시민들은 결정이 어떻게 이뤄지는지 명확히 알고 싶어 합니다. 보도에 따르면 감시단체들은 심의에 참여할 수 있었지만, 회의장 바닥에 들어가지 못한 데 항의하기도 했습니다. 헤드라인에는 참여 규칙이나 위원회가 항의에 어떻게 대응했는지는 나오지 않습니다. 참관인에게 유용한 감시 기회를 주면서도 심의가 원활히 진행되도록 제한된 참여 방안을 설계해야 합니다.",
+      "constraints": [
+        {
+          "en": "Watchdogs' need to observe decisions may conflict with committee members' need to conduct deliberations without unrestricted access.",
+          "kr": "감시단체가 결정을 지켜보려는 필요는 위원회가 제한 없는 출입 없이 심의를 진행해야 하는 필요와 충돌할 수 있습니다."
+        },
+        {
+          "en": "Access is limited by the committee's ability to hold workable deliberations, while the headlines do not establish what access arrangements are available.",
+          "kr": "참여 범위는 위원회가 심의를 원활히 진행할 수 있는지에 달려 있지만, 헤드라인에는 가능한 참여 방식이 제시되지 않았습니다."
+        },
+        {
+          "en": "If the committee prioritizes closed deliberations, the public may bear the cost of reduced visibility; if it prioritizes broad access, committee members may bear the cost of a harder-to-manage process.",
+          "kr": "위원회가 비공개 심의를 우선하면 시민이 결정 과정을 덜 볼 수 있고, 폭넓은 참여를 우선하면 위원회가 심의를 운영하기 더 어려워질 수 있습니다."
+        }
+      ],
+      "question_en": "Design a concrete access plan for watchdogs and explain how you would balance scrutiny with workable deliberations. Given the limits in the reports, what would you sacrifice and what would you safeguard first, and how would you justify that choice?",
+      "question_kr": "감시단체의 참여 방안을 구체적으로 설계하고, 감시와 원활한 심의 사이의 균형을 설명하세요. 보도에 나온 한계를 고려할 때 무엇을 포기하고 무엇을 먼저 지킬지, 그 선택을 어떻게 정당화하겠습니까?",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "responsibility to explain actions",
+          "meaning_kr": "행동을 설명할 책임",
+          "role_in_dilemma_en": "Accountability asks committee members to explain how the access plan works and what it allows observers to see.",
+          "role_in_dilemma_kr": "책임성은 위원회가 참여 방안의 작동 방식과 참관인이 볼 수 있는 범위를 설명하도록 요구합니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "openness to public scrutiny",
+          "meaning_kr": "공개적으로 살펴볼 수 있는 상태",
+          "role_in_dilemma_en": "Transparency highlights what watchdogs and the public lose if deliberations remain difficult to observe.",
+          "role_in_dilemma_kr": "투명성은 심의를 살펴보기 어려울 때 감시단체와 시민이 잃게 되는 것이 무엇인지 보여줍니다."
+        },
+        {
+          "word": "capacity",
+          "meaning_en": "ability to do or contain something",
+          "meaning_kr": "무언가를 수행하거나 수용할 수 있는 능력",
+          "role_in_dilemma_en": "Capacity draws attention to whether the committee can manage the access it offers while continuing its deliberations.",
+          "role_in_dilemma_kr": "수용 능력은 위원회가 심의를 이어가면서 제공하는 참여 기회를 감당할 수 있는지 살펴보게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use transparency for the watchdogs' need to observe, accountability for the committee's duty to explain, and capacity for its ability to manage access. These values pull in different directions.",
+          "body_kr": "투명성은 감시단체의 참관 필요를, 책임성은 위원회의 설명 의무를, 수용 능력은 참여를 감당할 수 있는지를 나타냅니다. 이 가치들은 서로 다른 방향으로 작용합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Watchdogs seek access while the committee must keep deliberations workable. The rule cracks where reports of entry and protest leave the actual access boundaries and explanations unsettled.",
+          "body_kr": "감시단체는 참여를 원하고 위원회는 심의를 원활히 진행해야 합니다. 참여 허용과 항의가 함께 보도됐지만 실제 범위와 설명은 밝혀지지 않은 지점에서 기존 규칙에 틈이 생깁니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the committee offers broader observation, THEN transparency may improve, but it must test its capacity to manage the process. IF it limits observation, THEN deliberations may be easier to manage, but it must strengthen accountability so the public is not left without explanations.",
+          "body_kr": "IF 위원회가 참관 범위를 넓히면 THEN 투명성이 높아질 수 있지만 심의를 운영할 수 있는 수용 능력을 확인해야 합니다. IF 참관을 제한하면 THEN 심의 운영은 쉬워질 수 있지만 시민이 설명을 듣지 못하는 일이 없도록 책임성을 강화해야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a plan by the quality of scrutiny and explanation it provides for the access the committee can actually manage. Make the access boundary and the committee's accountability clear rather than treating either maximum access or maximum restriction as the only goal.",
+          "body_kr": "위원회가 실제로 감당할 수 있는 참여 범위 안에서 감시와 설명이 얼마나 충실히 이뤄지는지를 기준으로 계획을 선택하세요. 참여를 무조건 넓히거나 제한하기보다 범위와 위원회의 책임을 분명히 하는 것을 목표로 삼으세요."
+        }
+      ]
+    }
+  }
+}

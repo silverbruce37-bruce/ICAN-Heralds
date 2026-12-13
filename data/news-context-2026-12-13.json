@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:19:38.542503+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "title": "PHLPost suspends acceptance of US-bound mail items",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012463/phlpost-suspends-acceptance-of-us-bound-mail-items/story/",
+      "summary": "The Philippine Postal Corporation (PHLPost) on Saturday announced that it temporarily suspended acceptance of letters and parcels bound for the United States.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T07:43:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marine group calls for proper necropsies of over 70 dead sea turtles in Romblon",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1012462/marine-group-calls-for-proper-necropsies-of-over-70-dead-sea-turtles-in-romblon/story/",
+      "summary": "A marine protection group called proper necropsies and examination on the more than 70 sea turtles or pawikans found dead on the coastal areas in Romblon last November.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T07:35:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Moderately explosive eruption logged in Kanlaon Volcano on Dec. 13",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1012461/moderately-explosive-eruption-logged-in-kanlaon-volcano-on-dec-13/story/",
+      "summary": "A moderately explosive eruption was recorded at the summit of Kanlaon Volcano on early Sunday, the Philippine Institute of Volcanology and Seismology (PHIVOLCS) said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T07:21:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Trump urges Zelenskiy to go to Moscow for peace talks",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012460/trump-urges-zelenskiy-to-go-to-moscow-for-peace-talks/story/",
+      "summary": "US President Donald Trump confirmed on Saturday that he spoke with Ukrainian President Volodymyr Zelenskiy a day earlier, describing the phone call positively but expressing frustration that Russia and Ukraine have yet to reach a peace deal",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T07:15:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012459/north-korea-warns-japan-s-missile-deployments-will-become-targets-for-its-strategic-weapons/story/",
+      "summary": "North Korea warned on Saturday that Japanese military sites hosting long-range strike weapons would become targets for its strategic weapons, accusing Tokyo of pursuing dangerous military expansion, state media KCNA reported.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T07:06:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "8 hurt, over 600 families affected after 2 fires hit Malabon City",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1012458/8-hurt-over-600-families-affected-after-2-fires-hit-malabon-city/story/",
+      "summary": "Two separate fires broke out at residential areas of Malabon City early Sunday, leaving at least eight people injured, displacing over 600 families, as both incidents reached the fifth alarm.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T06:48:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam opens doors to budget watchdogs amid transparency calls",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012454/bicam-opens-doors-to-budget-watchdogs-amid-transparency-calls/story/",
+      "summary": "Budget watchdogs were allowed to attend the bicameral conference committee deliberations on House Bill No. 10858 or the proposed 2027 national budget for the first time on Saturday, opening proceedings that had traditionally been held behin",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T00:29:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOST unveils 3D-printed house",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576525/dost-unveils-3d-printed-house",
+      "summary": "Government housing may soon be constructed with the help of a 3D printer.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos, FL attend Guadalupe thanksgiving mass",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576528/marcos-fl-attend-guadalupe-thanksgiving-mass",
+      "summary": "President Marcos and First Lady Liza Marcos attended a thanksgiving mass at the Quirino Grandstand in Manila yesterday, marking the closing of the Philippine Pilgrimage of Our Lady of Guadalupe.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Extension of LPG tax holiday possible",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576529/extension-lpg-tax-holiday-possible",
+      "summary": "The excise tax on liquefied petroleum gas may remain suspended as the price of Dubai crude stays above the $80-per-barrel threshold.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate issues show cause order vs Malou Tiquia",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576530/senate-issues-show-cause-order-vs-malou-tiquia",
+      "summary": "Political analyst Malou Tiquia is in hot water for saying P3 billion changed hands ahead of the Dec. 17 verdict on Vice President Sara Duterte’s trial, with the impeachment court issuing a show cause against her, and Sen. Panfilo Lacson pus",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOTr revives 12-day free Christmas train rides",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576534/dotr-revives-12-day-free-christmas-train-rides",
+      "summary": "In celebration of the Christmas season, the Department of Transportation will bring back its 12-day free train ride for various sectors of commuters starting tomorrow.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "OCTA: Most online comments favor VP conviction",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576548/octa-most-online-comments-favor-vp-conviction",
+      "summary": "More active Filipino Facebook users are leaning toward the conviction of Vice President Sara Duterte in her Senate impeachment trial, a sentiment analysis conducted by OCTA Research showed.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara asks supporters to pray",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576551/sara-asks-supporters-pray",
+      "summary": "Vice President Sara Duterte asked her supporters to pray, as senators are set to vote on the pending impeachment case against her on Dec. 17, according to her spokesman.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Budget watchdogs protest being kept out of bicam floor",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576553/budget-watchdogs-protest-being-kept-out-bicam-floor",
+      "summary": "The Senate and the House of Representatives started the bicameral conference committee meeting yesterday to reconcile their differing versions of the proposed 2027 national budget.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Another Filipino killed fighting for Russia – report",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576558/another-filipino-killed-fighting-russia-report",
+      "summary": "Another Filipino has reportedly been killed while fighting for the Russian Armed Forces in Ukraine, bringing the alleged death toll to four.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Batchmates claim Basti initiated paddle session",
+      "link": "https://www.philstar.com/headlines/2026/12/13/2576565/batchmates-claim-basti-initiated-paddle-session",
+      "summary": "It was Nico Sebastian “Basti” Roque who initiated a half-swing paddle session with fraternity brothers as part of their lambingan during a private gathering in Quezon City on Nov. 28, his frat mates tagged as “persons of interest” in his de",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-13T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Over 70 dead sea turtles found along Romblon coasts",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1012451/over-70-dead-sea-turtles-found-along-romblon-coasts/story/",
+      "summary": "More than 70 dead sea turtles, or pawikan, have been found along the coastal areas of Romblon province.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-12T23:54:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "PhilHealth expands benefits for heart attack care",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012450/philhealth-expands-benefits-for-heart-attack-care/story/",
+      "summary": "PhilHealth now offers expanded benefits for patients suffering from heart attacks, covering various stages of treatment, from emergency transport to initial hospital management, an official said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-12T23:14:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Viral na unggoy na si Punch na palaging may dalang stuffed toy, pumanaw na",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1012448/viral-na-unggoy-na-si-punch-na-palaging-may-dalang-stuffed-toy-pumanaw-na/story/",
+      "summary": "Pumanaw na si Punch, ang viral na Japanese macaque matapos lumaking walang magulang at tanging isang stuffed toy na orangutan lamang ang karamay sa Ichikawa Zoo.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-12T22:46:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Suansing defends House budget additions amid insertion 'red flags'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012446/suansing-defends-house-budget-additions-amid-insertion-red-flags/story/",
+      "summary": "House Committee on Appropriations chair and Nueva Ecija Rep. Mikaela Suansing on Saturday defended the additional funding allocated by the House of Representatives for transportation, education and agriculture, amid concerns raised by budge",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T22:26:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "Japan extends ¥4.3-billion security aid to Philippines",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012445/japan-extends-4-3-billion-security-aid-to-philippines/story/",
+      "summary": "Japan has extended a ¥4.3 billion (P1.7 billion) grant to strengthen the Philippines\" naval and aerial surveillance capabilities, reaffirming its commitment to bolstering defense and security ties with Manila.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T22:20:07+08:00",
+      "cite": true
+    },
+    {
+      "title": "House says no to pork barrel; Senate urges faster, responsible spending",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012442/house-says-no-to-pork-barrel-senate-urges-faster-responsible-spending/story/",
+      "summary": "House appropriations panel chairperson Mikaela Suansing opened Saturday's bicameral conference committee deliberations by rejecting allegations that the House of Representatives made P1 trillion worth of insertions in the proposed 2027 nati",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T21:23:58+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque's parents dispute fraternity batchmates' affidavit on paddling incident",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012441/basti-roque-s-parents-dispute-fraternity-batchmates-affidavit-on-paddling-incident/story/",
+      "summary": "Lilian and Nelson Roque, parents of University of the Philippines Diliman student and Upsilon Sigma Phi neophyte Nico Sebastian “Basti” Roque, on Saturday denied claims made by his fraternity batchmates in their joint affidavit, particularl",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T20:59:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Budget watchdogs confront Mika Suansing over transparency as bicam begins",
+      "link": "https://www.rappler.com/philippines/budget-watchdogs-confront-mika-suansing-transparency-bicam-begins/",
+      "summary": "'We are unhappy with the way that civil service organizations have been treated,' a representative of a budget watchdog says",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T18:24:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOJ: 15 on immigration lookout for Pokémon card trading linked to money laundering",
+      "link": "https://www.rappler.com/philippines/immigration-lookout-pokemon-cards-money-laundering/",
+      "summary": "This comes just after NBI director Melvin Matibag says that several unnamed politicians are supposedly involved in these activities",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T17:57:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Town mayors league call for restoration rural infrastructure funds",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012431/town-mayors-league-call-for-restoration-rural-infrastructure-funds/story/",
+      "summary": "The League of Municipalities of the Philippines (LMP) appealed Saturday to both the House of Representatives and the Senate to restore funding for vital rural infrastructure projects under the proposed P7.2-trillion national budget for 2027",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T17:44:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Historic first: Budget watchdogs allowed inside bicam deliberations",
+      "link": "https://www.rappler.com/philippines/civil-society-organizations-2027-budget-bicam-in-person/",
+      "summary": "Civil society organizations walked 7.2 kilometers from Quezon City to the Philippine International Convention Center in Pasay City, as a call to Congress to allow them to observe the budget hearing in-person",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T17:21:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam deliberations for 2027 budget begin",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012427/bicam-deliberations-for-2027-budget-begin/story/",
+      "summary": "The bicameral conference committee deliberations on the 2027 national budget kicked off on Saturday afternoon at the Philippine International Convention Center (PICC) in Pasay City, with the House of Representatives and the Senate hoping to",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T17:06:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "The Green Report: The biggest environment stories of 2026",
+      "link": "https://www.rappler.com/environment/the-green-report-biggest-stories-2026/",
+      "summary": "Catch the episode on December 12, at 5 pm",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T17:00:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "How Save Me Elbi became a saving grace for Los Baños’ music community",
+      "link": "https://www.rappler.com/people/artists/save-me-elbi-weekdaze-los-banos-music-community/",
+      "summary": "Mixing fun themes with fresh acts, Save Me Elbi connects local bands, student creatives, and homegrown artists through indie Los Baños gigs",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T17:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "How the Supreme Court voted on Sara Duterte petition on the voting threshold",
+      "link": "https://www.rappler.com/philippines/national-news/supreme-court-voted-sara-duterte-petition-voting-threshold/",
+      "summary": "Five Supreme Court Justices dissented on the decision",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T16:55:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOJ issues lookout order vs. 15 persons over Pokemon cards money laundering probe",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012430/doj-issues-lookout-order-vs-15-persons-over-pokemon-cards-money-laundering-probe/story/",
+      "summary": "The Department of Justice has issued an Immigration Lookout Bulletin Order (ILBO) against 15 individuals in relation to its investigation into alleged money laundering schemes that involve the use of high-value Pokémon trading cards.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T16:51:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam deliberation of 2027 budget begins",
+      "link": "https://www.rappler.com/philippines/video-bicameral-conference-committee-deliberations-2027-budget/",
+      "summary": "Watch the livestream of the bicam deliberation for the 2027 budget at 4 pm.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T16:08:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "AREIT raises cash dividend by 8% in Q3 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012421/areit-raises-cash-dividend-by-8-in-q3-2026/story/",
+      "summary": "Ayala Land-backed real estate investment trust AREIT Inc. is raising its third-quarter cash dividend by 8% to P0.679 per share, supported by a strong financial performance in the first nine months of 2026.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T15:31:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Political analyst receives Senate's show cause order over bribery claims",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012416/political-analyst-receives-senate-s-show-cause-order-over-bribery-claims/story/",
+      "summary": "Political analyst Malou Tiquia confirmed Saturday that she has received the show cause order (SCO) issued by the Senate impeachment court.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T14:13:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "The week in photos: December 5-11, 2026",
+      "link": "https://www.rappler.com/world/global-affairs/the-week-in-photos-december-5-11-2026/",
+      "summary": "A recap of news, sports, lifestyle, entertainment, and human interest images from the Philippines and around the globe",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T13:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution leaves Sara Duterte's fate to senator-judges as verdict nears",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012413/prosecution-leaves-sara-duterte-s-fate-to-senator-judges-as-verdict-nears/story/",
+      "summary": "The House prosecution panel said Saturday it has already fulfilled its mandate in the impeachment trial of Vice President Sara Duterte and now leaves the final decision to the senator-judges as the December 17, 2026 verdict approaches.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-12T13:12:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pet doctor who worked as janitor now co-owns Dubai vet clinic",
+      "link": "https://www.rappler.com/people/profiles/doctor-dhanilo-cabudoy-janitor-owner-dubai-veterinary-clinic/",
+      "summary": "‘It was humbling, but I never allowed that experience to destroy my confidence,’ says Dr. Dhanilo Cabudoy, who went from cleaning floors to co-owning a veterinary clinic in Dubai",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T13:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "AI helped find a weakness in internet security. What does it mean for your digital privacy?",
+      "link": "https://www.rappler.com/technology/features/ai-found-weakness-internet-security-what-does-it-mean-digital-privacy/",
+      "summary": "AI researchers from Anthropic and OpenAI have uncovered a vulnerability in elliptic curve cryptography, prompting urgent calls for organizations to upgrade their online security amid concerns over future threats from advanced AI models",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-12T12:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PBBM, First Lady join Catholic faithful in Marian pilgrimage culmination",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc2h0ZWdoTTJxVVVXMmpFSmhFNEYxMUpSSlVBdXRCQTBJWDUyZGdfWDY5Q2hHdVp5cHBfM2pWZlRoR0tFOTZDV19RNzBxXzgzaElhdGo4ejIwb0ZaOEI1ejJRMlNYeHdxWXNreGkyU2g0WmxYNGFYQVpiS3VwanlJUUM4Mk1LTkNEN1hUVlRFVldfYnN2cFJEX1lKYlVBS0Z0RTBjRg?oc=5",
+      "summary": "PBBM, First Lady join Catholic faithful in Marian pilgrimage culmination Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-13T00:11:25+00:00",
+      "cite": false
+    },
+    {
+      "title": "12/12/26 National Security and Korean News and Commentary",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWJFT0J2b21FSGtwVXFqQl9sSkFBVkd5Q2d5MEpPZGZPV2k1elhQbldoNDNGWkw4RzJLWHdSRmpxU243WjFHX0FXMGR4a3g1SC1idUlnQTdkWjRtSkdxWFlveUQ0UWZIUzBLQTVDc2IzVlJxc0N0T0RtX09RUnFSQWxPMTJqMnhTc2pYRTFlZjM3eHlnb2gzZlVDRUp3NWc?oc=5",
+      "summary": "12/12/26 National Security and Korean News and Commentary Small Wars Journal",
+      "source": "Small Wars Journal",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-12T19:33:06+00:00",
+      "cite": false
+    },
+    {
+      "title": "ICYMI: Cebu’s Good Cup Coffee is now open in Makati",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTXRLSmpXd2tiQmhmWFFVVnpULTBBN0RDZXdEZjZnOElnWnhOT2JCZU12THZKM2VYRTdTSDV3NHdGb3lfVUNraFBaU2ZBWHdFM2t1UnN1OVZ0Z3l1b25NQ1NWa19Kd1hrU2pkZEhLbENtbzlNdlQzLVhzU1BRR1dzRVhxai0?oc=5",
+      "summary": "ICYMI: Cebu’s Good Cup Coffee is now open in Makati Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-12T17:55:37+00:00",
+      "cite": false
+    },
+    {
+      "title": "XPENG opens its largest Metro Manila EV showroom in QC",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWkzamU2OVBTeFdCakJISXI1QWZHTGJhVFdLcTBmRGh4S3VmT1l2eXZTMW1kdHU4SjlHME5jQndXQlhYUk95TFF6dGFJVGJKQnJ2Y3BIcFJZWmhpdTJkS3VCNTE5UGJVXy03WGpLY0xZM0NuaHNHRWtKd3NXN25BczdYU0lXd9IBiwFBVV95cUxPc1MyVzFrdzZfdlNJSzBhVkRaeHo4YnRVMHZhMmQyVWdkMkpqWXBzNW1hS3NyZE1COWRKbVI4UWtaQWhjc1JHbi1nQV9hcDRnVXdkSnE3ZHhkd0tKZXRMWnVlOHVWSGdLOGdFaFFXLUthalZIOVcybi1ZUG9KS0loM1gzeUtMR3pVS3RZ?oc=5",
+      "summary": "XPENG opens its largest Metro Manila EV showroom in QC Back End News",
+      "source": "Back End News",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-12T13:30:29+00:00",
+      "cite": false
+    },
+    {
+      "title": "No vacation for Metro Manila cops as Christmas rush approaches",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYXprWEVvRTUxS1NmQXFGR1NZaks1WjBmQm01X0x2UWRXWnRmVkNOcHkyV1NSX3lPTVBmUlpWLU1ybGVRd0ZzNDlrUWVNYXBuRHJPT1FwR2I3UlhoTzVfYzFXMUNGcGladTZ2NnNZc2tCSmkxbVUyLUtZV1pKZDFCeTNJek51NW9Tam45R0FhYWh0SEhqYW5Bd2l1RWFqZkhpNVhjeFJzcFM2SzlxZkxfMVoyVWU?oc=5",
+      "summary": "No vacation for Metro Manila cops as Christmas rush approaches ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-12T13:21:09+00:00",
+      "cite": false
+    }
+  ]
+}

@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-13",
+    "vol": 225,
+    "cover_en": "Budget Watchdogs Press for Transparency in Bicam Talks",
+    "cover_kr": "예산 심의 투명성 요구하는 감시단체들",
+    "headlines_en": [
+      "Kanlaon Logs Moderately Explosive Eruption",
+      "Extension of LPG Tax Holiday Possible",
+      "Marcos, First Lady Attend Guadalupe Thanksgiving Mass",
+      "Japan Extends Security Aid to the Philippines",
+      "Two Malabon Fires Hurt Eight, Affect Hundreds of Families"
+    ],
+    "headlines_kr": [
+      "칸라온 화산, 중간 수준 폭발성 분화 기록",
+      "LPG 세금 유예 연장 가능성",
+      "마르코스 대통령 부부, 과달루페 감사 미사 참석",
+      "일본, 필리핀에 안보 지원 제공",
+      "말라본 화재 두 건으로 8명 부상, 수백 가구 피해"
+    ],
+    "tags": [
+      "Culture",
+      "Cooperation",
+      "Safety",
+      "Economy"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "vol": 224,
     "cover_en": "Authorities investigate Basti Roque’s death as calls for restraint grow",

@@ -1,0 +1,177 @@
+{
+ "version": 1,
+ "date": "2026-12-13",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-13/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "budget committee public observers",
+   "prompt": "Subject: budget committee public observers. Story context: Reports say watchdogs were allowed into bicameral budget deliberations, while another report says they protested being kept out of the floor. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012454/bicam-opens-doors-to-budget-watchdogs-amid-transparency-calls/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-13_002350_2026_12_13_00_24_21.jpg",
+   "bytes": 180015,
+   "width": 1440,
+   "height": 960,
+   "luma": 121.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.6s]"
+    }
+   ],
+   "created_at": "2026-12-13T00:21:49Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-13/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Kanlaon volcano eruption",
+   "prompt": "Subject: Kanlaon volcano eruption. Story context: A moderately explosive eruption was recorded at Kanlaon Volcano on December 13, GMA News reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1012461/moderately-explosive-eruption-logged-in-kanlaon-volcano-on-dec-13/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/kanlaon_eruption_121326_2026_12_13_07_19_03.jpg",
+   "bytes": 47156,
+   "width": 1200,
+   "height": 800,
+   "luma": 110.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [2.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.4s]"
+    }
+   ],
+   "created_at": "2026-12-13T00:21:48Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-13/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "LPG cooking gas cylinder",
+   "prompt": "Subject: LPG cooking gas cylinder. Story context: Philstar reports that an extension of the LPG tax holiday is possible. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/13/2576529/extension-lpg-tax-holiday-possible",
+   "image_url": "https://media.philstar.com/photos/2026/12/12/9_2026-12-12_23-25-33.jpg",
+   "bytes": 121678,
+   "width": 960,
+   "height": 720,
+   "luma": 122.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.0s]"
+    }
+   ],
+   "created_at": "2026-12-13T00:21:51Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-13/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "church thanksgiving mass",
+   "prompt": "Subject: church thanksgiving mass. Story context: Philstar reports that a government official and the First Lady attended a Guadalupe thanksgiving mass. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/13/2576528/marcos-fl-attend-guadalupe-thanksgiving-mass",
+   "image_url": "https://media.philstar.com/photos/2026/12/12/10_2026-12-12_23-22-58.jpg",
+   "bytes": 220832,
+   "width": 960,
+   "height": 720,
+   "luma": 137.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.7s]"
+    }
+   ],
+   "created_at": "2026-12-13T00:21:52Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-13/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Japan Philippines security cooperation",
+   "prompt": "Subject: Japan Philippines security cooperation. Story context: GMA News reported that Japan extended security aid to the Philippines. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012445/japan-extends-4-3-billion-security-aid-to-philippines/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2020/09/000_1G54EY_2020_09_23_20_04_46.jpg",
+   "bytes": 23283,
+   "width": 960,
+   "height": 720,
+   "luma": 118.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-13T00:21:52Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-13/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "fire affected neighborhood",
+   "prompt": "Subject: fire affected neighborhood. Story context: GMA News reports that two fires in Malabon City left eight people hurt and affected more than 600 families. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "World Bank Photo Collection",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012458/8-hurt-over-600-families-affected-after-2-fires-hit-malabon-city/story/",
+   "image_url": "https://live.staticflickr.com/6236/6359018635_3b1c238ab8_b.jpg",
+   "bytes": 148887,
+   "width": 960,
+   "height": 720,
+   "luma": 116.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.2s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.0s]"
+    }
+   ],
+   "created_at": "2026-12-13T00:21:54Z"
+  }
+ },
+ "generated_at": "2026-12-13T00:21:54Z"
+}
