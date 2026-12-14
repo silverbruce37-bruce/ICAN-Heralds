@@ -1,0 +1,503 @@
+{
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Familiar Face on Screen",
+        "title_kr": "화면 속 익숙한 얼굴",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Lee Majors was an <span class=kw>actor</span>, a person who performs roles in films or television shows. He starred in the television series ‘The Six Million Dollar Man’ and ‘The Fall Guy.’ The report says he died at age 87, but the headline does not explain how or when. We should not guess at details that the report has not provided.",
+        "text_kr": "리 메이저스는 영화나 TV 프로그램에서 역할을 연기하는 <span class=kw>배우</span>였습니다. 그는 TV 시리즈 ‘The Six Million Dollar Man’과 ‘The Fall Guy’에 출연했습니다. 보도에 따르면 그는 87세에 세상을 떠났지만, 제목에는 사망 원인이나 시점이 나오지 않습니다. 기사에 없는 내용을 추측해서 사실처럼 말하지 않는 것이 중요합니다.",
+        "bilingual_en": "A headline can tell us who died and their age without telling us why.",
+        "bilingual_kr": "제목으로 사망자와 나이는 알 수 있어도, 사망 원인까지 알 수 있는 것은 아닙니다.",
+        "speaking_en": "Name one fact the headline gives and one detail it leaves unknown.",
+        "speaking_kr": "제목에서 알 수 있는 사실 하나와 아직 모르는 정보 하나를 말해 봅시다.",
+        "writing_en": "Write one sentence stating a confirmed fact and one sentence naming an unknown detail.",
+        "writing_kr": "확인된 사실을 한 문장으로 쓰고, 아직 알 수 없는 내용을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "actor",
+            "kr": "배우"
+          },
+          {
+            "en": "headline",
+            "kr": "기사 제목"
+          },
+          {
+            "en": "detail",
+            "kr": "세부 정보"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Entertainment News Matters",
+        "title_kr": "연예 뉴스가 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Television performers can become familiar to audiences through characters and stories that people remember for years. News about an actor’s death may therefore matter to viewers who grew up watching the shows, as well as to people interested in television history. A headline is only a starting point: a fuller report may provide dates, statements, or other verified details. Until those details are available, separating what is known from what is unknown helps prevent rumors.",
+        "text_kr": "TV 배우는 시청자들이 오랫동안 기억하는 인물과 이야기를 통해 친숙해질 수 있습니다. 그래서 배우의 사망 소식은 그 프로그램을 보며 자란 시청자나 TV의 역사에 관심 있는 사람들에게 의미가 있을 수 있습니다. 제목은 정보를 알아보는 출발점일 뿐이며, 자세한 기사에는 날짜나 확인된 발언 등이 담길 수 있습니다. 그런 정보가 나오기 전까지 사실과 미확인 내용을 구분하면 소문이 퍼지는 것을 막는 데 도움이 됩니다.",
+        "bilingual_en": "A performer’s influence can last through the stories audiences remember.",
+        "bilingual_kr": "배우의 영향력은 시청자들이 기억하는 이야기 속에 오래 남을 수 있습니다.",
+        "speaking_en": "Explain how a television character or show can stay in viewers’ memories.",
+        "speaking_kr": "TV 속 인물이나 프로그램이 시청자의 기억에 오래 남는 이유를 설명해 봅시다.",
+        "writing_en": "Write two questions you would check before sharing a report about a celebrity’s death.",
+        "writing_kr": "유명인의 사망 소식을 공유하기 전에 확인할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "audience",
+            "kr": "시청자"
+          },
+          {
+            "en": "verified",
+            "kr": "확인된"
+          },
+          {
+            "en": "rumor",
+            "kr": "소문"
+          }
+        ],
+        "quiz": {
+          "q_en": "What should a reader do when a headline leaves important details unknown?",
+          "q_kr": "제목에 중요한 정보가 빠져 있다면 독자는 어떻게 해야 할까요?",
+          "opts": [
+            {
+              "en": "Guess the missing details",
+              "kr": "빠진 내용을 추측한다",
+              "correct": false
+            },
+            {
+              "en": "Separate confirmed facts from unknown details",
+              "kr": "확인된 사실과 모르는 내용을 구분한다",
+              "correct": true
+            },
+            {
+              "en": "Treat every online comment as a fact",
+              "kr": "온라인 댓글을 모두 사실로 여긴다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Remembering a Star in the Philippines",
+        "title_kr": "필리핀 한인 사회에서 배우를 기억하기",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may encounter this news through international entertainment coverage, streaming services, or conversations with local friends. People of different ages may know the actor from different broadcasts or may not know his work at all. Families can use the report as a chance to compare how television memories differ across generations, while checking reliable sources for details. No single show or celebrity represents everyone’s experience.",
+        "text_kr": "필리핀에 사는 한인들은 해외 연예 뉴스, 스트리밍 서비스, 현지 친구들과의 대화를 통해 이 소식을 접할 수 있습니다. 세대에 따라 배우를 서로 다른 방송에서 알 수도 있고, 그의 작품을 전혀 모를 수도 있습니다. 가족끼리 믿을 만한 자료를 확인하면서 세대별 TV 기억이 어떻게 다른지 이야기해 볼 수 있습니다. 어떤 프로그램이나 유명인도 모든 사람의 경험을 대표하지는 않습니다.",
+        "bilingual_en": "People in one community can share a place yet have different television memories.",
+        "bilingual_kr": "같은 공동체에 살아도 TV를 기억하는 방식은 사람마다 다를 수 있습니다.",
+        "speaking_en": "Ask a family member or friend about a show they remember, then compare it with your own experience.",
+        "speaking_kr": "가족이나 친구에게 기억에 남는 TV 프로그램을 묻고, 내 경험과 비교해 봅시다.",
+        "writing_en": "Write a short note about how people in a Korean family in the Philippines might learn about international entertainment news.",
+        "writing_kr": "필리핀에 사는 한인 가족이 해외 연예 뉴스를 접하는 방법을 짧게 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "generation",
+            "kr": "세대"
+          },
+          {
+            "en": "community",
+            "kr": "공동체"
+          },
+          {
+            "en": "streaming service",
+            "kr": "스트리밍 서비스"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Who Shapes an Actor’s Legacy?",
+        "title_kr": "배우의 유산은 누가 만드는가?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A public figure’s legacy is shaped by more than a list of roles. Viewers, critics, journalists, and later generations may remember the same performer in different ways. A news report also makes choices about which facts to emphasize, while responsible reporting distinguishes verified information from speculation. Readers can appreciate an actor’s cultural impact while still asking what evidence supports claims about that impact.",
+        "text_kr": "유명인의 유산은 출연 작품 목록만으로 만들어지지 않습니다. 시청자와 평론가, 기자, 후대 사람들은 한 배우를 서로 다르게 기억할 수 있습니다. 뉴스 보도는 어떤 사실을 강조할지 선택하며, 책임 있는 보도라면 확인된 정보와 추측을 구분합니다. 독자는 배우가 문화에 미친 영향을 돌아보면서도, 그 영향에 관한 주장이 어떤 근거를 갖는지 질문할 수 있습니다.",
+        "bilingual_en": "A legacy is remembered by people, but claims about it still need evidence.",
+        "bilingual_kr": "한 사람의 유산은 사람들의 기억 속에 남지만, 그에 대한 주장에는 근거가 필요합니다.",
+        "speaking_en": "State whether audiences or critics have more influence on an actor’s legacy, and give one reason.",
+        "speaking_kr": "배우의 유산에 시청자와 평론가 중 누가 더 큰 영향을 준다고 생각하는지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how people should judge an actor’s cultural legacy.",
+        "writing_kr": "배우가 문화에 남긴 유산을 어떤 기준으로 평가해야 할지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a celebrity’s legacy be judged mainly by their work, or also by how audiences remember it?",
+        "debate_kr": "유명인의 유산은 주로 작품으로 평가해야 할까요, 아니면 시청자들의 기억도 함께 고려해야 할까요?",
+        "vocab": [
+          {
+            "en": "legacy",
+            "kr": "유산"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "speculation",
+            "kr": "추측"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What can we safely conclude from a short headline?",
+      "Why do people remember television shows from earlier generations?",
+      "How can we check whether a detail in a celebrity news story is reliable?"
+    ],
+    "suggestions_kr": [
+      "짧은 제목만 보고 무엇을 확실히 알 수 있을까요?",
+      "사람들은 왜 이전 세대의 TV 프로그램을 기억할까요?",
+      "유명인 뉴스의 세부 정보가 믿을 만한지 어떻게 확인할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether a performer had a lasting cultural influence: through records of their work, audience memories, or both?",
+      "question_kr": "한 배우가 오래가는 문화적 영향력을 지녔는지 어떻게 알 수 있을까요? 작품 기록, 시청자의 기억, 또는 두 가지 모두를 통해 알 수 있을까요?",
+      "aok_en": "The Arts; History",
+      "aok_kr": "예술; 역사",
+      "wok_en": "Memory; Reason",
+      "wok_kr": "기억; 이성",
+      "task_en": "Test the claim that a television star is remembered by every generation against a counter-example of a young viewer who has never seen the shows.",
+      "task_kr": "TV 스타는 모든 세대에게 기억된다는 주장을, 그 프로그램을 본 적이 없는 젊은 시청자의 사례와 비교해 검토해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Scam Hub?",
+        "title_kr": "사기 거점이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>scam</span> is a dishonest plan to trick someone, often to take money or personal information. A scam hub is a place or organized operation connected to many scams. The report says a US-led group is targeting scam hubs in Southeast Asia, but the headline does not name the group’s members or explain its planned actions. Those details should not be treated as known.",
+        "text_kr": "<span class=kw>사기</span>는 돈이나 개인정보를 빼앗으려고 사람을 속이는 부정한 행위입니다. 사기 거점은 여러 사기 활동과 연결된 장소나 조직적인 운영망을 뜻합니다. 보도에 따르면 미국이 주도하는 단체가 동남아시아의 사기 거점을 겨냥하고 있지만, 제목에는 참여 구성원이나 구체적인 조치가 나오지 않습니다. 따라서 그 세부 내용을 이미 확인된 사실처럼 여기면 안 됩니다.",
+        "bilingual_en": "A report can identify a target without explaining exactly what the group will do.",
+        "bilingual_kr": "보도에서 목표를 밝혀도 단체가 어떤 조치를 할지는 알 수 없을 수 있습니다.",
+        "speaking_en": "Explain in one sentence what a scam is and in one sentence what remains unknown about the group.",
+        "speaking_kr": "사기가 무엇인지 한 문장으로 설명하고, 그 단체에 관해 아직 모르는 점도 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one safe rule for responding to a suspicious message.",
+        "writing_kr": "수상한 메시지를 받았을 때 지킬 안전 수칙 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "scam",
+            "kr": "사기"
+          },
+          {
+            "en": "hub",
+            "kr": "거점"
+          },
+          {
+            "en": "personal information",
+            "kr": "개인정보"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Cooperation May Matter",
+        "title_kr": "국가 간 협력이 필요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Scams can affect people in more than one country: a person targeted by a message, an online account, and the people operating a scheme may be in different places. That can make investigation and prevention difficult for one authority acting alone. Cooperation between countries can help share information and coordinate responses, but the headline does not say what this particular group will do. Effective action also needs evidence, lawful procedures, and protection for people who may be victims.",
+        "text_kr": "사기는 한 나라를 넘어 여러 지역의 사람들에게 영향을 줄 수 있습니다. 메시지를 받은 사람과 온라인 계정, 사기 조직이 서로 다른 곳에 있을 수도 있습니다. 그래서 한 기관만으로 조사하고 예방하기 어려울 수 있습니다. 국가 간 협력은 정보를 나누고 대응을 조율하는 데 도움이 될 수 있지만, 이 단체가 실제로 어떤 조치를 할지는 제목에 나와 있지 않습니다. 효과적인 대응에는 근거와 법적 절차, 피해를 입었을 수 있는 사람들에 대한 보호도 필요합니다.",
+        "bilingual_en": "Cross-border problems may require cooperation, but cooperation still needs clear rules.",
+        "bilingual_kr": "국경을 넘는 문제에는 협력이 필요할 수 있지만, 협력에도 분명한 규칙이 있어야 합니다.",
+        "speaking_en": "Give one reason countries might share information when investigating scams.",
+        "speaking_kr": "사기를 조사할 때 여러 나라가 정보를 공유해야 하는 이유를 하나 말해 봅시다.",
+        "writing_en": "Write a sentence naming one benefit and one safeguard needed in a joint anti-scam effort.",
+        "writing_kr": "공동 사기 대응의 장점 한 가지와 필요한 안전장치 한 가지를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "cooperation",
+            "kr": "협력"
+          },
+          {
+            "en": "investigation",
+            "kr": "조사"
+          },
+          {
+            "en": "safeguard",
+            "kr": "안전장치"
+          }
+        ],
+        "quiz": {
+          "q_en": "Why might countries cooperate to address scams?",
+          "q_kr": "사기에 대응할 때 여러 나라가 협력하는 이유는 무엇일까요?",
+          "opts": [
+            {
+              "en": "Scams can involve people or operations in different places",
+              "kr": "사기는 서로 다른 지역의 사람이나 조직과 관련될 수 있다",
+              "correct": true
+            },
+            {
+              "en": "The headline lists every member of the group",
+              "kr": "기사 제목에 단체 구성원이 모두 나와 있다",
+              "correct": false
+            },
+            {
+              "en": "Working together removes the need for evidence",
+              "kr": "함께 일하면 근거가 필요 없어진다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Practical Awareness for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 실생활 대비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may use local and international messaging, banking, and shopping services, so suspicious requests can arrive through different channels. This report does not identify specific scams or say that any particular Korean resident is at risk. General precautions still help: do not share passwords or one-time codes, check a request through an official contact channel, and report suspected fraud to appropriate local authorities or service providers. Families can discuss these steps without forwarding alarming, unverified messages.",
+        "text_kr": "필리핀에 사는 한인들은 현지와 해외의 메신저, 은행, 쇼핑 서비스를 이용하므로 여러 경로로 수상한 연락을 받을 수 있습니다. 이 보도는 특정 사기 수법을 밝히거나 한인 주민이 위험에 처했다고 말하지 않습니다. 그래도 비밀번호나 일회용 인증번호를 알려 주지 않고, 공식 연락처로 요청을 확인하며, 사기가 의심되면 관련 현지 기관이나 서비스 제공자에게 알리는 기본 수칙이 도움이 됩니다. 가족끼리 이런 방법을 이야기하되, 확인되지 않은 불안한 메시지를 전달하지 않는 것도 중요합니다.",
+        "bilingual_en": "Being prepared means checking suspicious requests, not assuming every message is a threat.",
+        "bilingual_kr": "대비한다는 것은 모든 메시지를 위험하다고 단정하는 게 아니라, 수상한 요청을 확인하는 것입니다.",
+        "speaking_en": "Role-play how you would verify a message asking for a password or payment.",
+        "speaking_kr": "비밀번호나 송금을 요구하는 메시지를 어떻게 확인할지 역할극으로 연습해 봅시다.",
+        "writing_en": "Create a three-step safety checklist for a Korean family living in the Philippines.",
+        "writing_kr": "필리핀에 사는 한인 가족을 위한 사기 예방 수칙 세 가지를 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "one-time code",
+            "kr": "일회용 인증번호"
+          },
+          {
+            "en": "official channel",
+            "kr": "공식 연락 경로"
+          },
+          {
+            "en": "fraud",
+            "kr": "사기 행위"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Security, Evidence, and Rights",
+        "title_kr": "안전, 근거, 그리고 권리",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Targeting scam hubs may sound like a clear goal, but readers need more information to judge how a campaign works and whether it is fair or effective. Authorities should distinguish suspects from victims, use reliable evidence, and follow legal rules. International cooperation may strengthen investigations, yet it also raises questions about accountability and who checks the actions taken. Strong public safety and protection of individual rights should be considered together.",
+        "text_kr": "사기 거점을 겨냥한다는 말은 분명한 목표처럼 들리지만, 대응 방식이 공정하고 효과적인지 판단하려면 더 많은 정보가 필요합니다. 당국은 용의자와 피해자를 구분하고, 믿을 만한 근거를 사용하며, 법적 절차를 따라야 합니다. 국제 협력은 조사를 강화할 수 있지만, 책임을 누가 지고 조치를 누가 감독하는지도 중요한 질문입니다. 공공의 안전과 개인의 권리를 함께 고려해야 합니다.",
+        "bilingual_en": "A campaign against scams should protect people without treating every suspect as proven guilty.",
+        "bilingual_kr": "사기 대응은 사람들을 보호하되, 의심만으로 누구나 유죄라고 단정해서는 안 됩니다.",
+        "speaking_en": "State which safeguard should be most important in an international anti-scam campaign and explain why.",
+        "speaking_kr": "국제 사기 대응에서 가장 중요한 안전장치가 무엇인지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how governments can balance effective investigations with people’s rights.",
+        "writing_kr": "정부가 효과적인 수사와 사람들의 권리를 어떻게 조화시킬 수 있는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should governments be allowed to share more personal data across borders to investigate scam networks, or should privacy limits come first?",
+        "debate_kr": "사기 조직을 수사하기 위해 정부가 국경을 넘어 더 많은 개인정보를 공유해도 될까요, 아니면 사생활 보호가 우선일까요?",
+        "vocab": [
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          },
+          {
+            "en": "privacy",
+            "kr": "사생활 보호"
+          },
+          {
+            "en": "suspect",
+            "kr": "용의자"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What details would help us judge whether this group’s plan is effective?",
+      "How can people check a suspicious request without spreading it?",
+      "What rights should be protected during an international investigation?"
+    ],
+    "suggestions_kr": [
+      "이 단체의 계획이 효과적인지 판단하려면 어떤 정보가 더 필요할까요?",
+      "수상한 요청을 퍼뜨리지 않으면서 확인하려면 어떻게 해야 할까요?",
+      "국제 수사 과정에서 어떤 권리를 보호해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would let us know that an international effort has actually reduced scams rather than simply announced a plan?",
+      "question_kr": "국제적인 대응이 계획 발표에 그치지 않고 실제로 사기를 줄였다고 알려면 어떤 근거가 필요할까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Reason; Language",
+      "wok_kr": "이성; 언어",
+      "task_en": "Test the claim that a US-led group can reduce scams by comparing it with a counter-example in which scammers move their activity to a different platform or place.",
+      "task_kr": "미국 주도 단체가 사기를 줄일 수 있다는 주장을, 사기 조직이 다른 플랫폼이나 지역으로 활동을 옮기는 반례와 비교해 검토해 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding the Report",
+        "title_kr": "보도 내용 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>shooting</span> is an incident in which a firearm is used to shoot. The report says two people were killed in a shooting at a Christmas party in Quezon City. The headline does not say who was responsible, why it happened, or what the police found. We should wait for confirmed information rather than fill in those missing details ourselves.",
+        "text_kr": "<span class=kw>총격 사건</span>은 총기가 발사된 사건을 말합니다. 보도에 따르면 케손시티의 크리스마스 파티에서 총격이 발생해 두 명이 숨졌습니다. 제목에는 책임자가 누구인지, 사건이 왜 일어났는지, 경찰이 무엇을 확인했는지는 나오지 않습니다. 빠진 내용을 짐작해 채우기보다 확인된 정보를 기다려야 합니다.",
+        "bilingual_en": "A serious headline gives some facts, but it may leave the cause and responsibility unknown.",
+        "bilingual_kr": "심각한 사건의 제목에도 사실 일부만 담길 수 있으며, 원인과 책임은 아직 모를 수 있습니다.",
+        "speaking_en": "State two facts in the report and one important question that remains unanswered.",
+        "speaking_kr": "보도에서 확인된 사실 두 가지와 아직 답을 모르는 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write a neutral one-sentence summary without adding an unconfirmed cause or suspect.",
+        "writing_kr": "확인되지 않은 원인이나 용의자를 덧붙이지 말고, 중립적인 한 문장으로 요약해 봅시다.",
+        "vocab": [
+          {
+            "en": "shooting",
+            "kr": "총격 사건"
+          },
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          },
+          {
+            "en": "responsibility",
+            "kr": "책임"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Responsible Reporting After Violence",
+        "title_kr": "폭력 사건을 책임 있게 보도하기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "After a violent incident, early information can be incomplete or change as authorities investigate. Reliable reporting separates confirmed details from claims that have not been checked, and avoids presenting a motive or suspect as fact without evidence. Readers can compare updates from reputable news sources and official statements, while remembering that an investigation may take time. Respectful coverage also considers the people harmed and avoids spreading graphic or private material.",
+        "text_kr": "폭력 사건이 발생한 직후에는 정보가 부족하거나 당국의 조사에 따라 달라질 수 있습니다. 믿을 만한 보도는 확인된 내용과 아직 검증되지 않은 주장을 구분하고, 근거 없이 동기나 용의자를 사실처럼 전하지 않습니다. 독자는 신뢰할 만한 언론 보도와 공식 발표를 비교해 볼 수 있으며, 조사에는 시간이 걸릴 수 있다는 점도 기억해야 합니다. 책임 있는 보도는 피해를 입은 사람들을 배려하고, 자극적이거나 사적인 자료를 퍼뜨리지 않습니다.",
+        "bilingual_en": "In breaking news, careful updates are more useful than fast guesses.",
+        "bilingual_kr": "속보에서는 빠른 추측보다 신중하게 확인된 정보가 더 유용합니다.",
+        "speaking_en": "Explain one way a reader can check whether a claim about the incident has been confirmed.",
+        "speaking_kr": "사건에 관한 주장이 확인된 내용인지 알아보는 방법 하나를 설명해 봅시다.",
+        "writing_en": "Write two rules for sharing updates about a violent incident respectfully.",
+        "writing_kr": "폭력 사건 소식을 배려하며 공유하기 위한 규칙 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "motive",
+            "kr": "동기"
+          },
+          {
+            "en": "reputable",
+            "kr": "신뢰할 만한"
+          },
+          {
+            "en": "investigation",
+            "kr": "조사"
+          }
+        ],
+        "quiz": {
+          "q_en": "What is a responsible response to an unconfirmed claim about a shooting?",
+          "q_kr": "총격 사건에 관한 확인되지 않은 주장을 접했을 때 책임 있는 대응은 무엇일까요?",
+          "opts": [
+            {
+              "en": "Share it immediately as a fact",
+              "kr": "즉시 사실처럼 공유한다",
+              "correct": false
+            },
+            {
+              "en": "Check reputable reporting or official updates",
+              "kr": "신뢰할 만한 보도나 공식 발표를 확인한다",
+              "correct": true
+            },
+            {
+              "en": "Add a likely motive to make the story clearer",
+              "kr": "이야기를 분명하게 보이도록 그럴듯한 동기를 덧붙인다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Community Care for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 안전과 배려",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may hear about the incident through local news or community messages. The report does not establish a wider threat to Korean residents, so it is important not to create unnecessary fear. Families can check current information through reliable local sources, follow relevant safety guidance, and contact trusted people if they are directly concerned. Community members should avoid forwarding unverified names, images, or claims, and should respect the privacy of those affected.",
+        "text_kr": "필리핀에 사는 한인들은 현지 뉴스나 공동체 메시지를 통해 사건 소식을 접할 수 있습니다. 이 보도만으로 한인 주민 전체를 향한 더 큰 위협이 확인된 것은 아니므로 불필요한 불안을 만들지 않는 것이 중요합니다. 가족은 신뢰할 만한 현지 매체에서 최신 정보를 확인하고, 관련 안전 안내를 따르며, 직접 걱정되는 일이 있으면 믿을 만한 사람에게 연락할 수 있습니다. 확인되지 않은 이름이나 사진, 주장을 전달하지 말고 피해를 입은 사람들의 사생활을 존중해야 합니다.",
+        "bilingual_en": "Community safety means staying informed without turning an unverified report into a wider warning.",
+        "bilingual_kr": "공동체의 안전을 지키려면 정보를 확인하되, 검증되지 않은 사건을 더 큰 위협으로 부풀리지 않아야 합니다.",
+        "speaking_en": "Practice telling a friend how to check local safety information without repeating rumors.",
+        "speaking_kr": "소문을 되풀이하지 않고 현지 안전 정보를 확인하는 방법을 친구에게 설명해 봅시다.",
+        "writing_en": "Draft a calm, respectful message reminding a family group to use verified updates.",
+        "writing_kr": "가족 단체 대화방에서 확인된 정보만 살펴보자고 차분하고 배려 있게 안내하는 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "community",
+            "kr": "공동체"
+          },
+          {
+            "en": "privacy",
+            "kr": "사생활"
+          },
+          {
+            "en": "verified update",
+            "kr": "확인된 최신 정보"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Safety, Information, and Fairness",
+        "title_kr": "안전, 정보, 그리고 공정성",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A shooting at a public gathering raises difficult questions about safety, but this headline alone cannot show what caused the event or which prevention measures would have worked. Public discussion should rely on evidence from investigations and avoid blaming people or groups without support. Sharing useful safety information can help, while sensational or inaccurate posts may harm victims and increase fear. A thoughtful response weighs public interest against accuracy, privacy, and care for those affected.",
+        "text_kr": "공공 모임에서 발생한 총격은 안전에 관한 중요한 질문을 던지지만, 제목만으로는 사건의 원인이나 어떤 예방책이 효과가 있었을지 알 수 없습니다. 사회적 논의는 조사에서 나온 근거에 바탕을 두고, 근거 없이 개인이나 집단을 비난하지 않아야 합니다. 유용한 안전 정보를 나누는 것은 도움이 될 수 있지만, 자극적이거나 부정확한 게시물은 피해자에게 상처를 주고 불안을 키울 수 있습니다. 공익과 정확성, 사생활 보호, 피해자를 향한 배려를 함께 고려해야 합니다.",
+        "bilingual_en": "Public safety discussions are strongest when they are evidence-based and humane.",
+        "bilingual_kr": "공공 안전에 관한 논의는 근거에 바탕을 두고 사람을 배려할 때 더 바람직합니다.",
+        "speaking_en": "State whether public safety or privacy should receive greater attention in reporting this incident, and explain your reasoning.",
+        "speaking_kr": "이 사건을 보도할 때 공공 안전과 사생활 보호 중 무엇에 더 주의를 기울여야 하는지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how news outlets should balance public safety information with the privacy of people affected.",
+        "writing_kr": "언론이 공공 안전 정보와 피해를 입은 사람들의 사생활을 어떻게 조화시켜야 할지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "After a shooting at a public event, should news outlets prioritize sharing as much information as possible, or limit details to protect privacy and prevent misinformation?",
+        "debate_kr": "공공 행사에서 총격이 발생한 뒤 언론은 가능한 한 많은 정보를 전해야 할까요, 아니면 사생활 보호와 허위 정보 방지를 위해 세부 내용을 제한해야 할까요?",
+        "vocab": [
+          {
+            "en": "public interest",
+            "kr": "공익"
+          },
+          {
+            "en": "accuracy",
+            "kr": "정확성"
+          },
+          {
+            "en": "prevention",
+            "kr": "예방"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Which details in the report are confirmed, and which remain unknown?",
+      "How can readers avoid spreading rumors after a violent incident?",
+      "How should journalists balance public safety and privacy?"
+    ],
+    "suggestions_kr": [
+      "보도에서 확인된 내용은 무엇이고, 아직 모르는 것은 무엇일까요?",
+      "폭력 사건 뒤 독자는 어떻게 소문이 퍼지는 것을 막을 수 있을까요?",
+      "기자는 공공 안전과 사생활 보호를 어떻게 조화시켜야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How should we decide which early reports about a violent incident count as knowledge when official details may still change?",
+      "question_kr": "공식 정보가 아직 바뀔 수 있는 상황에서 폭력 사건에 관한 초기 보도 중 무엇을 지식으로 받아들여야 할지 어떻게 판단할까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language; Sense perception",
+      "wok_kr": "언어; 감각 지각",
+      "task_en": "Test the claim that a widely shared post gives an accurate account of the shooting against a counter-example in which later verified reporting corrects an early error.",
+      "task_kr": "널리 공유된 게시물이 총격 사건을 정확히 설명한다는 주장을, 이후 확인된 보도가 초기 오류를 바로잡는 반례와 비교해 검토해 봅시다."
+    }
+  }
+}

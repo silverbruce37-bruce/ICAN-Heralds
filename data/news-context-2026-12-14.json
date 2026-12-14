@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:17:59.801368+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "[Vantage Point] Semirara: National interest is not a blank check",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-semirara-mining-auction-national-interest-not-blank-check/",
+      "summary": "The Consunjis are not owed a renewal; it is owed lawful, transparent competition from the government.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T08:04:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lee Majors, star of TV’s ‘Six Million Dollar Man’ and ‘Fall Guy,’ dies at 87",
+      "link": "https://www.rappler.com/people/obituary/lee-majors-six-million-dollar-man-fall-guy-dies/",
+      "summary": "Majors was one half of a celebrity super couple with fellow 1970s TV megastar Farrah Fawcett, star of the hit series 'Charlie's Angels'",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T07:38:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012542/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/story/",
+      "summary": "China's Xi Jinping and other world leaders began arriving in Florida Sunday for the G20 summit hosted by Donald Trump, with simmering trade tensions and the intractable Ukraine conflict likely to top the agenda.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-14T07:13:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Ghosts' of Corona trial loom over Cayetanos' Sara impeach votes – analyst",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576606/ghosts-corona-trial-loom-over-cayetanos-sara-impeach-votes-analyst",
+      "summary": "Both siblings voted to convict former the former chief justice over his failure to fully disclose assets in his SALN.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T07:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Jacky Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012538/liang-killing-spurs-talk-on-anti-asian-violence-nyc-mayor-tells-nbc/story/",
+      "summary": "The death of a Chinese immigrant beaten by teenagers on a New York City subway has sparked a \"far overdue conversation\" about violence and harassment against Asian Americans, despite a lack of evidence the attack was motivated by hatred, Ne",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-14T04:00:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam agrees to increase DOLE's 2027 budget to P60.4 billion",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012528/bicam-agrees-to-increase-dole-s-2027-budget-to-p60-4-billion/story/",
+      "summary": "The bicameral conference committee agreed to increase the proposed budget of the Department of Labor and Employment (DOLE) for next year.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-14T02:32:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Santa Claus' at 4 na iba, sugatan nang bumagsak ang sinasakyan nilang helicopter sa Muntinlupa",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1012535/santa-claus-at-4-na-iba-sugatan-nang-bumagsak-ang-sinasakyan-nilang-helicopter-sa-muntinlupa/story/",
+      "summary": "Lima katao--kabilang ang gumaganap na Santa Claus-- ang nasugatan matapos bumagsak ang sinasakyan nilang helicopter sa Alabang Country Club sa Muntinlupa City nitong Linggo.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-14T02:11:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "New Israel foreign minister reaches out to world, vows to care on Palestinian suffering",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012534/new-israel-foreign-minister-reaches-out-to-world-vows-to-care-on-palestinian-suffering/story/",
+      "summary": "Yair Lapid warned against an Israeli tendency to cast all criticism as antisemitism following the unprecedented October 7, 2023 attack by Hamas.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-14T02:05:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "2 nag-iinuman sa isang Christmas party sa Quezon City, patay sa pamamaril",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1012533/2-nag-iinuman-sa-isang-istmas-party-sa-quezon-city-patay-sa-pamamaril/story/",
+      "summary": "Dalawa katao ang nasawi habang tatlo pa ang sugatan sa nangyaring pamamaril sa Quezon City. Nangyari ang insidente habang may idinaraos na Christmas party sa lugar.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-14T01:51:07+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam approves P43.99-B DOJ budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012529/bicam-approves-p43-99-b-doj-budget/story/",
+      "summary": "The bicameral conference committee has approved the proposed P43.99 billion budget of the Department of Justice (DOJ) that include programs against human trafficking, cybercrime and online sexual abuse against children, according to Senator",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-14T00:39:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "30 biz, labor groups back DFA chief",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576668/30-biz-labor-groups-back-dfa-chief",
+      "summary": "A total of 30 business, labor and civil society organizations have thrown their support for Foreign Affairs Secretary Theresa Lazaro’s continued leadership and advancing a calibrated and pragmatic foreign policy, as it warned that geopoliti",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "US-led group targets Southeast Asia scam hubs",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576671/us-led-group-targets-southeast-asia-scam-hubs",
+      "summary": "The United States is stepping up its campaign to dismantle online scam networks operating across Southeast Asia through a contact group composed of 12 partner nations, including the Philippines.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "President Marcos: Pinoys’ hope, faith can’t be extinguished",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576673/president-marcos-pinoys-hope-faith-cant-be-extinguished",
+      "summary": "Hope and faith will never be extinguished despite the trials Filipinos are facing, President Marcos said following a mass for the feast of the Virgin Mary.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Comelec to political, party-list groups: Register by December 18",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576674/comelec-political-party-list-groups-register-december-18",
+      "summary": "Political parties, coalitions and party-list groups have until this Friday to file their applications for registration and other required documents ahead of the 2028 general elections, according to the Commission on Elections.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PHLPost suspends US-bound mail, parcels",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576679/phlpost-suspends-us-bound-mail-parcels",
+      "summary": "Airline restrictions have prompted the Philippine Postal Corp. (PHLPost) to suspend the receipt of mails and parcels bound for the United States during the holiday season.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "CHED gets more funds from bicam",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576680/ched-gets-more-funds-bicam",
+      "summary": "The Commission on Higher Education (CHED) will receive a P6.1-billion increase in its budget next year to expand college scholarships and student financial assistance after House and Senate bicameral conference committee members approved ra",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senator says 14 votes needed to convict VP",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576681/senator-says-14-votes-needed-convict-vp",
+      "summary": "Two-thirds of the 20 active senator-judges or about 14 would be needed to convict Vice President Sara Duterte, Sen. Erwin Tulfo maintained yesterday, adding that the Senate impeachment court’s verdict set on Dec. 17 is locked in, barring an",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DBM OKs early procurement ahead of budget approval",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576682/dbm-oks-early-procurement-ahead-budget-approval",
+      "summary": "State agencies may start procurement preparations for next year even before the national budget is approved, to speed up the delivery of public services, as long as no contract is awarded without legal funding.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate probe eyed on death of Upsilon neophyte",
+      "link": "https://www.philstar.com/headlines/2026/12/14/2576684/senate-probe-eyed-death-upsilon-neophyte",
+      "summary": "Senate President Sherwin Gatchalian will file a resolution seeking a Senate investigation into the suspected hazing death of University of the Philippines student Nico Sebastian “Basti” Roque, saying the chamber will invite – and subpoena i",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-14T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Weakened Trump goes to G20 in Florida in search of win",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012526/weakened-trump-goes-to-g20-in-florida-in-search-of-win/story/",
+      "summary": "Donald Trump is in need of a headline-grabbing summit after devastating midterm election results left him weakened politically and cemented his standing as a lame-duck president.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T23:45:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam on budget adjourns, to resume Monday",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012522/bicam-on-budget-adjourns-to-resume-monday/story/",
+      "summary": "The bicameral conference committee working to reconcile the disagreeing provisions in the Senate and House budget bills adjourned on Sunday evening, to resume deliberations on Monday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T22:35:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Sunday, Dec. 13, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012524/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-sunday-dec-13-2026/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Sunday, December 13, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-13T22:33:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "In remembering Basti Roque, loved ones speak of his brilliance, genuine care",
+      "link": "https://www.rappler.com/people/obituary/remembering-nico-sebastian-roque-alleged-hazing-victim/",
+      "summary": "Described as an intelligent student and an affectionate son and brother, Nico Sebastian ‘Basti’ Roque is the latest young life lost allegedly due to hazing",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T22:25:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pope Leo appoints Archbishop Brown as representative in Australia",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012521/pope-leo-appoints-archbishop-brown-as-representative-in-australia/story/",
+      "summary": "Apostolic Nuncio Archbishop Charles Brown has been appointed as the representative of Pope Leo XIV in Australia, CBCP News reported.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T22:00:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T21:21:42+08:00",
+      "cite": true
+    },
+    {
+      "title": "Technical officials lament flight issues as 2026 Batang Pinoy opens",
+      "link": "https://www.rappler.com/newsbreak/inside-track/technical-sports-officials-flight-issues-batang-pinoy-2026/",
+      "summary": "Technical officials from different sports say they were kept in the dark until the very last minute about whether or not they would be able to make it to Bacolod for Batang Pinoy",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T21:08:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam approves P6.11-billion increase in CHED's 2027 budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012518/bicam-approves-p6-11-billion-increase-in-ched-s-2027-budget/story/",
+      "summary": "The bicam approved a P6,110,849,000 increase in the Commission on Higher Education\"s (CHED) 2027 budget, combining the separate funding hikes proposed by the House and Senate panels.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T21:02:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam adopts P30.64-billion 2027 budget for Congress",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012515/bicam-adopts-p30-64-billion-2027-budget-for-congress/story/",
+      "summary": "The bicameral conference committee adopted a P30.64-billion allocation for Congress\" 2027 budget--P8 billion lower than its funding under the 2026 General Appropriations Act (GAA).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T19:17:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bacolod’s iconic blind broadcaster Joe Gabuat dies at 84",
+      "link": "https://www.rappler.com/people/obituary/bacolod-blind-broadcaster-joe-gabuat-dies/",
+      "summary": "With his intelligent, fierce, and in-depth daily commentaries on his noontime radio program, Gabuat earned the moniker ‘Agong Joe Gabuat’",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T18:57:20+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Inside the Newsroom] When Sara Duterte faced the impeachment court",
+      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-sara-duterte-impeachment-court/",
+      "summary": "The Vice President shifted from her usual blunt persona, remaining calm throughout the proceedings",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PAWS files animal cruelty complaint against Malabon priest over Easter dove ritual",
+      "link": "https://www.rappler.com/philippines/paws-animal-cruelty-complaint-malabon-priest-easter-dove-ritual/",
+      "summary": "For violations resulting in an animal's death, the law provides for imprisonment of one year, six months, and one day to two years, and/or a fine of up to P100,000 upon conviction",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T15:42:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Who can vote on VP Sara's impeachment? Escudero awaits report by Dec. 17",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012501/who-can-vote-on-vp-sara-s-impeachment-escudero-awaits-report-by-dec-17/story/",
+      "summary": "Senate impeachment court presiding officer Francis “Chiz” Escudero said he is waiting for the report on the multiplicand or the base number of senator-judges who can vote on the fate of Vice President Sara Duterte in her impeachment trial.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T15:07:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "How Tagaytay City Oval became a shared community hub",
+      "link": "https://www.rappler.com/people/human-interest/tagaytay-city-oval-shared-community-hub/",
+      "summary": "From school dance practices to afternoon walks, locals share how the newly upgraded oval evolved into one of the city’s favorite gathering spots",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T15:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DA urges more farm investments as agriculture employment declines",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012500/da-urges-more-farm-investments-as-agriculture-employment-declines/story/",
+      "summary": "The Department of Agriculture (DA) is urging increased investments in the agriculture and fisheries sectors to reverse declining employment and improve the livelihoods of farmers and fisherfolk.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T14:55:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate to probe alleged hazing linked to Basti Roque's death -- Sherwin Gatchalian",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012497/senate-to-probe-alleged-hazing-linked-to-basti-roque-s-death-sherwin-gatchalian/story/",
+      "summary": "The Senate will investigate the death of University of the Philippines Diliman student Nico Sebastian “Basti” Roque, whose family suspects he was a victim of fraternity hazing, Senate President Sherwin Gatchalian said on Sunday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T14:34:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "Baguio’s Iñigo Anton makes history, wins Formula 4 championship in Malaysia",
+      "link": "https://www.rappler.com/people/athletes/inigo-anton-history-formula-4-championship-malaysia-2026/",
+      "summary": "The championship adds to Iñigo Anton’s 2025 Formula 4 Southeast Asia Rookie Cup title, marking his progression from the leading newcomer in that series to an overall championship winner.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-13T14:28:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Erwin Tulfo urges Pinoys to 'move forward' after Sara Duterte impeachment decision",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012495/erwin-tulfo-urges-pinoys-to-move-forward-after-sara-duterte-impeachment-decision/story/",
+      "summary": "Senator Erwin Tulfo on Sunday urged the public to accept whatever the outcome of the impeachment proceedings against Vice President Sara Duterte may be, as the December 17, 2026 verdict approaches.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T14:24:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "37% of DENR water impounding facilities not operational as El Niño looms",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012493/37-of-denr-water-impounding-facilities-not-operational-as-el-ni-o-looms/story/",
+      "summary": "Nearly four in 10 water impounding facilities maintained by the Department of Environment and Natural Resources (DENR) are either undergoing rehabilitation or assessment, threatening the agency's efforts to protect newly planted trees from ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T14:16:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman rejects Navy colonel's appeal, upholds sexual harassment charges",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012490/ombudsman-rejects-navy-colonel-s-appeal-upholds-sexual-harassment-charges/story/",
+      "summary": "The Office of the Ombudsman has denied Philippine Navy Col. Roy Papica Abad\"s motion for reconsideration, upholding its decision to file criminal charges against him over alleged sexual harassment of a Navy personnel member who served as hi",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T13:52:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lawmakers expect 'contentious' bicam deliberations for 2027 budget on Day 2",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012483/lawmakers-expect-contentious-bicam-deliberations-for-2027-budget-on-day-2/story/",
+      "summary": "The second day of the bicameral conference committee deliberations on the 2027 national budget will continue on Sunday afternoon, with allocations to several government agencies expected to be part of \"contentious\" discussions.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-13T12:32:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fair weather, isolated rain showers across PH on Monday",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPekhXa3hEWDBqRlh2VThLQ2x2V0x4dGpfRy1SU2Q1M1BlS3lESTlkRGY0Y2o0YzN1ck50MkRsSi1wWFBtVjI4anpRMkkyODB4VzBtdU5uYWNMbF9MN1F6WWl2VWxqY2Nmclk3X3JwOWFiOEhZR0lFd0Q3WElwX2xQU2lxWVZFWWpRXzY2ZzVB?oc=5",
+      "summary": "Fair weather, isolated rain showers across PH on Monday Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-13T23:22:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "PH wins 6th straight East Asia Cup title, qualifies for Asian Baseball Championship",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTlJwQzRSeWl1MXRzVWVSaEVnbXBvR0Nvek8zRkp5dG5tWlV2MDVCTzR2RGxOcEZJdEEyVTg1NGtYUUVfS09pcVFFQUY2dDdhaUlwRk5FUzdlTjAtOW1Pb3RQdkhpOWxqY2RGVlRHSlVlTmJRTmRYMlBaVE0tNHFzSU1PeFM0b0tYUTcxTERJYUN6d21FWE1VR1hMTnpvTldZZGdzVHJ2TF9VRVdQdDlnUkR3ZlI1Q2Q4ektnZUpaWWpSejBvTnpYSmZmZ0dRUmlrY0V4TTNFa1I?oc=5",
+      "summary": "PH wins 6th straight East Asia Cup title, qualifies for Asian Baseball Championship ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-13T22:09:26+00:00",
+      "cite": false
+    },
+    {
+      "title": "Easterlies to bring cloudy skies, isolated rains over Metro Manila, rest of PH",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUxJQUI1VmJTbFZmWVhWbEk4cS1FSjUyRWZoUDRtcG00akZ4RWFsOFdnay0xeklqNDhxcm9oQ010eFRCS3YydXZpbmdqLWRxNy1xb1dMMmxuQlpGZjl1UE9xNm9zN0RGcDhUSHRLVnl1YzdmUnJUZzBjTlF3QVpHOVd5Y05JSW9PVFlWeHZXRjYyMlFhUnpXck1NVjZjZkpZS3NTMkROUDFCcS1qZzRDejA3ZG83dkFhLTFlY0xkNC1jREFKai1wS0dBNWhBT2Nzd2QzQmhR0gHbAUFVX3lxTE5CbGdHQ2Y3bENJZTVROEVUUHQ0M05TMkJRaWVlMDlWa1BMVGk5MUp1UG9oUUxhTzkwcDlxa20yT2FCQ2NRTGRVajZLTFFoSzlveVdhRDZVdXV6Z0tpZUhoTE9mNk9fQWpFZVI4aEphRGRYMUdQUEFHbEpvbnBqQzViSnpYcWNMX2haTDVHLUluRE1uaVYwcnUyZGlVVEsyQjNySzZQc3pFM2VLanpvaUJXNEZLeE94V2tEemhzdjZJVnBJUDZQbWczQjJ5YkE4TGdvNFYxZWZkV1Ixcw?oc=5",
+      "summary": "Easterlies to bring cloudy skies, isolated rains over Metro Manila, rest of PH GMA Network",
+      "source": "GMA Network",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-13T20:16:13+00:00",
+      "cite": false
+    },
+    {
+      "title": "Hataw Pilipinas gets shot at Olympic berth",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMThaMXQyMmxpdzVKdXlOTEhkN3FFM1RjdjlkcHRIMnQxenBwY1lESGl6X29MOFd2ODZZZG9EVFZIVWFmYTZmQ054Ymh3aFEtN21xTWtfSkV5Nmt4a0h1aUpoRnZvU0ktS0hFYkxuVHNTa2VjdThSbUFlc0NDV3pCOGVR?oc=5",
+      "summary": "Hataw Pilipinas gets shot at Olympic berth Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-13T19:01:30+00:00",
+      "cite": false
+    },
+    {
+      "title": "XPENG opens largest Metro Manila showroom",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2VEaThwemZTN2xkRnpmeGNBOEFIR09jX0drZTNGczFILTZRRUJXdEdGYW41d3NIbkNaVmpiNUtqQUhzV0paVnhGTUJvREhtakZBS3pSMDVINlpmb28xM0p5VXdHbFdhTmo0SnhZdERKbUdWNEZjS3NrMDNTVkFDNA?oc=5",
+      "summary": "XPENG opens largest Metro Manila showroom Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-13T18:32:15+00:00",
+      "cite": false
+    }
+  ]
+}

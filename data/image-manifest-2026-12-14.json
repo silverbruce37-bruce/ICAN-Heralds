@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-14",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-14/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine budget committee meeting documents",
+   "prompt": "Subject: Philippine budget committee meeting documents. Story context: The bicameral conference committee has agreed to increase the labor department’s proposed 2027 funding. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012528/bicam-agrees-to-increase-dole-s-2027-budget-to-p60-4-billion/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/dole_bicam_2026_12_14_02_28_07.jpg",
+   "bytes": 57346,
+   "width": 1440,
+   "height": 960,
+   "luma": 110.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.7s]"
+    }
+   ],
+   "created_at": "2026-12-14T00:20:27Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-14/feat.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "helicopter emergency response Muntinlupa",
+   "prompt": "Subject: helicopter emergency response Muntinlupa. Story context: GMA News reports that a helicopter carrying a person dressed as Santa Claus and four others crashed in Muntinlupa, leaving them injured. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "digitalpimp.",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/balita/1012535/santa-claus-at-4-na-iba-sugatan-nang-bumagsak-ang-sinasakyan-nilang-helicopter-sa-muntinlupa/story/",
+   "image_url": "https://live.staticflickr.com/8749/17210147536_53b4df7e48_b.jpg",
+   "bytes": 150902,
+   "width": 1200,
+   "height": 800,
+   "luma": 115.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [2.6s]"
+    }
+   ],
+   "created_at": "2026-12-14T00:20:30Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-14/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "government budget papers meeting",
+   "prompt": "Subject: government budget papers meeting. Story context: The committee agreed on a P60.4-billion budget for the Department of Labor and Employment. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012528/bicam-agrees-to-increase-dole-s-2027-budget-to-p60-4-billion/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/dole_bicam_2026_12_14_02_28_07.jpg",
+   "bytes": 51720,
+   "width": 960,
+   "height": 720,
+   "luma": 112.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.1s]"
+    }
+   ],
+   "created_at": "2026-12-14T00:20:28Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-14/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "classic television actor portrait",
+   "prompt": "Subject: classic television actor portrait. Story context: Rappler reports the death of the star of ‘The Six Million Dollar Man’ and ‘The Fall Guy.’ The headline identifies his age but gives no further details. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/people/obituary/lee-majors-six-million-dollar-man-fall-guy-dies/",
+   "image_url": "https://www.rappler.com/tachyon/2026/12/2026-12-13T164249Z_1472754700_RC247PAGIVOX_RTRMADP_3_PEOPLE-LEEMAJORS-scaled.jpg",
+   "bytes": 69433,
+   "width": 960,
+   "height": 720,
+   "luma": 164.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-14T00:20:31Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-14/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Southeast Asia cybercrime investigation",
+   "prompt": "Subject: Southeast Asia cybercrime investigation. Story context: Philstar reports that a US-led group is targeting scam hubs in Southeast Asia. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/14/2576671/us-led-group-targets-southeast-asia-scam-hubs",
+   "image_url": "https://media.philstar.com/photos/2026/12/13/10_2026-12-13_21-35-30.jpg",
+   "bytes": 44299,
+   "width": 960,
+   "height": 720,
+   "luma": 106.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-14T00:20:32Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-14/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Quezon City police investigation",
+   "prompt": "Subject: Quezon City police investigation. Story context: GMA News reports that two people drinking at a Christmas party in Quezon City were killed in a shooting. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Gdfrdymldo1999",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/balita/1012533/2-nag-iinuman-sa-isang-istmas-party-sa-quezon-city-patay-sa-pamamaril/story/",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/National_Bureau_of_Investigation_%28Philippines%29_18.jpg",
+   "bytes": 59203,
+   "width": 960,
+   "height": 720,
+   "luma": 178.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.8s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.6s]"
+    }
+   ],
+   "created_at": "2026-12-14T00:20:35Z"
+  }
+ },
+ "generated_at": "2026-12-14T00:20:35Z"
+}

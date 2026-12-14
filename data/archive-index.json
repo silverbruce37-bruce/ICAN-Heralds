@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-14",
+    "vol": 226,
+    "cover_en": "Bicam agrees to raise DOLE’s 2027 budget to P60.4 billion",
+    "cover_kr": "예산 조정위, DOLE의 2027년 예산을 604억 페소로 늘리기로 합의",
+    "headlines_en": [
+      "Helicopter crash in Muntinlupa leaves Santa Claus and four others injured",
+      "Bicam agrees to increase DOLE’s 2027 budget",
+      "Lee Majors, star of ‘The Six Million Dollar Man,’ dies at 87",
+      "US-led group targets Southeast Asia scam hubs",
+      "Two people killed in shooting at Quezon City Christmas party"
+    ],
+    "headlines_kr": [
+      "문틴루파 헬기 추락으로 산타클로스와 4명 부상",
+      "예산 조정위, DOLE 2027년 예산 증액 합의",
+      "《600만 달러의 사나이》 주연 리 메이저스, 87세로 별세",
+      "미국 주도 협의체, 동남아 사기 거점 대응 나서",
+      "케손시티 크리스마스 파티 총격으로 2명 사망"
+    ],
+    "tags": [
+      "Safety",
+      "Cooperation",
+      "Culture",
+      "Economy"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "vol": 225,
     "cover_en": "Budget Watchdogs Press for Transparency in Bicam Talks",

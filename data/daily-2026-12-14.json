@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-14",
+  "header_date_line": "MONDAY, DECEMBER 14, 2026 | PHILIPPINES | VOL. 226",
+  "dashboard": {
+    "php_krw_rate": "20.66",
+    "weather_en": "28°C Clear",
+    "weather_kr": "28°C 맑음",
+    "date": "2026.12.14",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 25°",
+    "weather_range_kr": "최고 34° / 최저 25°",
+    "weather_pop": 51,
+    "date_iso": "2026-12-14",
+    "updated_at_pht": "2026-12-14 08:18 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Bicam agrees to raise DOLE’s 2027 budget to P60.4 billion",
+    "headline_kr": "예산 조정위, DOLE의 2027년 예산을 604억 페소로 늘리기로 합의",
+    "subtitle_en": "The bicameral conference committee has agreed to increase the labor department’s proposed 2027 funding. The headline gives the agreed total, but not how the money will be used.",
+    "subtitle_kr": "상·하원 합동 예산조정위원회가 노동부의 2027년 예산을 늘리기로 합의했습니다. 보도된 제목에는 합의된 총액이 나와 있지만, 예산의 구체적인 사용처는 제시되지 않았습니다.",
+    "body_en": [
+      "The bicameral conference committee agreed to increase the Department of Labor and Employment’s 2027 budget to P60.4 billion, according to GMA News. The headline identifies the department and the agreed amount; it does not specify which programs or services will receive the additional funding.",
+      "For workers and employers, the key question now is how the approved funding will translate into services. The headline alone does not answer that question, so readers should distinguish the budget agreement from details about its eventual allocation or results.",
+      "A public budget carries a responsibility of accountability: decision-makers should be able to explain what the money is intended to support and how the public can assess the outcome. For Korean residents in the Philippines, the department’s funding is a reason to follow official updates on labor services, without assuming that any particular program has already received more."
+    ],
+    "body_kr": [
+      "GMA News에 따르면 상·하원 합동 예산조정위원회는 노동고용부(DOLE)의 2027년 예산을 604억 페소로 늘리기로 합의했습니다. 보도 제목은 해당 부처와 합의된 총액을 밝히지만, 추가 예산을 어떤 사업이나 서비스에 쓸지는 설명하지 않습니다.",
+      "근로자와 고용주에게 중요한 점은 확정된 예산이 실제 서비스로 어떻게 이어지는지입니다. 보도된 제목만으로는 그 질문에 답할 수 없으므로, 예산 합의와 구체적인 배분 계획 또는 집행 결과를 구분해 살펴볼 필요가 있습니다.",
+      "공공 예산에는 책임성이 따릅니다. 예산을 결정한 사람들은 돈이 무엇을 지원하기 위한 것인지 설명하고, 시민이 결과를 어떻게 확인할 수 있는지도 밝혀야 합니다. 필리핀에 거주하는 한국인도 노동 서비스에 관한 공식 발표를 지켜볼 수 있지만, 특정 사업에 이미 예산이 더 배정됐다고 단정해서는 안 됩니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012528/bicam-agrees-to-increase-dole-s-2027-budget-to-p60-4-billion/story/",
+    "image_seed": "cover-2026-12-14",
+    "image_query": "Philippine budget committee meeting documents",
+    "image_caption": "Photo: AI-generated illustration of a public budget meeting; based on GMA News, December 14, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "Helicopter crash in Muntinlupa leaves Santa Claus and four others injured",
+    "headline_kr": "문틴루파 헬기 추락으로 산타클로스와 4명 부상",
+    "lead_en": "GMA News reports that a helicopter carrying a person dressed as Santa Claus and four others crashed in Muntinlupa, leaving them injured. The headline does not provide further details about the cause or the extent of their injuries.",
+    "lead_kr": "GMA News에 따르면 산타클로스 복장을 한 사람과 다른 4명이 탄 헬기가 문틴루파에서 추락해 탑승자들이 다쳤습니다. 보도 제목에는 사고 원인이나 부상 정도가 나와 있지 않습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/balitambayan/balita/1012535/santa-claus-at-4-na-iba-sugatan-nang-bumagsak-ang-sinasakyan-nilang-helicopter-sa-muntinlupa/story/",
+    "image_seed": "feat-2026-12-14",
+    "image_query": "helicopter emergency response Muntinlupa",
+    "desk": "Safety Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Bicam agrees to increase DOLE’s 2027 budget",
+      "headline_kr": "예산 조정위, DOLE 2027년 예산 증액 합의",
+      "summary_en": "The committee agreed on a P60.4-billion budget for the Department of Labor and Employment. The headline does not identify how the funds will be allocated.",
+      "summary_kr": "위원회는 노동고용부의 예산을 604억 페소로 정하는 데 합의했습니다. 보도 제목에는 예산의 구체적인 배분 내역이 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012528/bicam-agrees-to-increase-dole-s-2027-budget-to-p60-4-billion/story/",
+      "image_seed": "news1-2026-12-14",
+      "image_query": "government budget papers meeting",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Lee Majors, star of ‘The Six Million Dollar Man,’ dies at 87",
+      "headline_kr": "《600만 달러의 사나이》 주연 리 메이저스, 87세로 별세",
+      "summary_en": "Rappler reports the death of the star of ‘The Six Million Dollar Man’ and ‘The Fall Guy.’ The headline identifies his age but gives no further details.",
+      "summary_kr": "라플러는 《600만 달러의 사나이》와 《더 폴 가이》에 출연한 배우의 별세 소식을 전했습니다. 제목에는 향년만 나와 있습니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/people/obituary/lee-majors-six-million-dollar-man-fall-guy-dies/",
+      "image_seed": "news2-2026-12-14",
+      "image_query": "classic television actor portrait",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "US-led group targets Southeast Asia scam hubs",
+      "headline_kr": "미국 주도 협의체, 동남아 사기 거점 대응 나서",
+      "summary_en": "Philstar reports that a US-led group is targeting scam hubs in Southeast Asia. The headline does not specify the group’s members or its planned actions.",
+      "summary_kr": "필스타는 미국 주도 협의체가 동남아시아의 사기 거점을 겨냥하고 있다고 보도했습니다. 제목에는 참여 주체나 구체적인 대응 계획이 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/14/2576671/us-led-group-targets-southeast-asia-scam-hubs",
+      "image_seed": "news3-2026-12-14",
+      "image_query": "Southeast Asia cybercrime investigation",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Two people killed in shooting at Quezon City Christmas party",
+      "headline_kr": "케손시티 크리스마스 파티 총격으로 2명 사망",
+      "summary_en": "GMA News reports that two people drinking at a Christmas party in Quezon City were killed in a shooting. The headline does not give further details about the incident.",
+      "summary_kr": "GMA News에 따르면 케손시티의 크리스마스 파티에서 술을 마시던 두 사람이 총격으로 숨졌습니다. 보도 제목에는 사건에 관한 추가 정보가 없습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/balitambayan/balita/1012533/2-nag-iinuman-sa-isang-istmas-party-sa-quezon-city-patay-sa-pamamaril/story/",
+      "image_seed": "news4-2026-12-14",
+      "image_query": "Quezon City police investigation",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The state of being responsible for decisions and actions and expected to explain them.",
+    "definition_kr": "결정과 행동에 책임을 지고, 그 이유를 설명해야 하는 상태.",
+    "example_en": "Accountability means explaining how public funds are used.",
+    "example_kr": "책임성이란 공공 자금이 어떻게 쓰이는지 설명하는 것을 뜻한다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — When a group shares a decision, it needs a rule for who must explain what they chose. Accountability names that duty.",
+      "rule_kr": "01단계 — 여러 사람이 함께 결정할 때는 누가 선택의 이유를 설명해야 하는지 정해야 해요. Accountability는 그 설명 책임을 가리켜요.",
+      "reality_en": "Step 02 — That rule can build trust. In real life, people can see it when decision-makers explain what public money is meant to support.",
+      "reality_kr": "02단계 — 이 규칙은 신뢰를 만들 수 있어요. 결정한 사람들이 공공 자금의 용도를 설명하면, 사람들은 책임성이 실제로 드러나는 모습을 볼 수 있어요.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if nobody can check what happened or ask who made the decision.",
+      "sandcastle_kr": "03단계 — 아무도 결과를 확인할 수 없고 누가 결정했는지 물을 수도 없다면, 이 규칙은 모래성처럼 무너져요.",
+      "new_axis_en": "Step 04 — With the DOLE budget agreement, ask for both a clear explanation and a way to check what the funds support; a promise alone is not enough.",
+      "new_axis_kr": "04단계 — DOLE 예산 합의에서는 용도에 대한 명확한 설명과 실제 사용을 확인할 방법을 함께 살펴봐요. 설명하겠다는 말만으로는 충분하지 않아요.",
+      "kid_prompt_en": "Today, the headline gives an agreed budget total; what would decision-makers need to explain for you to trust the choice, and what sentence would you write?",
+      "kid_prompt_kr": "오늘 기사에는 합의된 예산 총액이 나와 있어요. 여러분이 그 결정을 믿으려면 결정한 사람들이 무엇을 설명해야 할까요? 여러분의 문장으로 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that explaining how a public budget will be used is as important as announcing its total? Use today’s DOLE budget story and one reason to support your view.",
+    "det_question_kr": "공공 예산의 총액을 발표하는 것만큼 그 예산의 사용처를 설명하는 것도 중요하다는 의견에 동의하나요, 동의하지 않나요? 오늘 DOLE 예산 기사와 이유 하나를 들어 답하세요.",
+    "det_structure_en": "1. State your opinion. 2. Give one reason. 3. Use the DOLE budget headline as evidence. 4. End with a clear conclusion.",
+    "det_structure_kr": "1. 의견을 밝히세요. 2. 이유를 하나 제시하세요. 3. DOLE 예산 기사를 근거로 드세요. 4. 결론을 분명히 맺으세요.",
+    "det_link_en": "Use the cover story’s agreed budget total and its note that the headline does not specify how funds will be used.",
+    "det_link_kr": "커버스토리에 나온 합의 예산 총액과, 보도 제목에는 구체적인 사용처가 없다는 점을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the information included in a news headline shape what readers can reasonably know about a public decision?",
+    "tok_question_kr": "뉴스 제목에 포함된 정보는 공공 결정에 대해 독자가 합리적으로 알 수 있는 범위를 어떻게 정할까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A headline that names an agreed budget total supports the claim that a budget agreement was reported, but not a claim about how the funds will be spent.",
+    "claim_kr": "합의된 예산 총액을 밝힌 제목은 예산 합의가 보도됐다는 주장은 뒷받침하지만, 자금이 어떻게 쓰일지에 관한 주장은 뒷받침하지 않습니다.",
+    "counterclaim_en": "A headline is only a brief summary; the full report or official budget documents may contain allocation details that the headline leaves out.",
+    "counterclaim_kr": "제목은 짧은 요약일 뿐이므로, 본문이나 공식 예산 문서에는 제목에 빠진 세부 배분 내용이 있을 수 있습니다.",
+    "teded_keyword": "public budgeting accountability",
+    "teded_why_en": "Look for a lesson explaining how public budgets are decided, monitored, and connected to accountability.",
+    "teded_why_kr": "공공 예산이 어떻게 결정되고 점검되며 책임성과 연결되는지 설명하는 학습 자료를 찾아보세요.",
+    "think_task_en": "Separate what the DOLE budget headline states from what it leaves unknown, then name one additional piece of evidence needed to judge how the funds will be used.",
+    "think_task_kr": "DOLE 예산 제목에 명시된 내용과 알 수 없는 내용을 나누고, 예산 사용처를 판단하려면 어떤 추가 근거가 필요한지 하나 적으세요.",
+    "dig_deeper_en": "Find a primary source, such as an official budget document or committee record, and check whether it explains the DOLE funding allocation beyond the reported total.",
+    "dig_deeper_kr": "공식 예산 문서나 위원회 기록 같은 1차 자료를 찾아, 보도된 총액 외에 DOLE 예산의 세부 배분이 설명돼 있는지 확인하세요.",
+    "essay_task_en": "Write about 150 words on what a reader can know from a headline about a public budget. Use Human Sciences and Ethics as your Areas of Knowledge and Language and Reason as your Ways of Knowing. Distinguish the reported agreement from information that needs further evidence.",
+    "essay_task_kr": "공공 예산에 관한 제목만으로 독자가 무엇을 알 수 있는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 보도된 합의와 추가 근거가 필요한 정보를 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The bicameral conference committee agreed to increase the Department of Labor and Employment’s 2027 budget to P60.4 billion. DOLE needs room to carry out its work, while lawmakers must decide how public funds are allocated and explain their choice. Workers and employers need labor services, but the headline does not say which programs will receive the funds. With limited public resources, making one allocation can leave less room for another, and the reported agreement alone does not settle the priorities.",
+      "scenario_kr": "상·하원 합동 예산조정위원회는 DOLE의 2027년 예산을 604억 페소로 늘리기로 합의했습니다. DOLE에는 업무를 수행할 예산이 필요하고, 의원들은 공공 자금의 배분을 결정하고 그 이유를 설명해야 합니다. 근로자와 고용주는 노동 관련 서비스를 필요로 하지만, 보도 제목에는 어떤 사업에 예산이 돌아갈지 나와 있지 않습니다. 공공 자원이 한정돼 있으므로 한쪽에 배분하면 다른 쪽에 돌아갈 몫이 줄 수 있으며, 보도된 합의만으로는 우선순위가 정해지지 않습니다.",
+      "constraints": [
+        {
+          "en": "DOLE needs funding to carry out its work, while lawmakers must choose how much public funding goes to this department and how much remains for other public needs.",
+          "kr": "DOLE는 업무를 수행할 예산이 필요하지만, 의원들은 이 부처에 얼마를 배정하고 다른 공공 수요에 얼마를 남길지 정해야 합니다."
+        },
+        {
+          "en": "The committee has reached a reported budget agreement, but the headline does not provide program-level allocation details for readers to assess.",
+          "kr": "위원회가 예산 합의에 이르렀지만, 보도 제목에는 독자가 살펴볼 수 있는 사업별 배분 내역이 없습니다."
+        },
+        {
+          "en": "If the decision protects DOLE’s funding, people relying on other public services may have less room in the wider budget; if it does not, DOLE’s work may have less funding.",
+          "kr": "DOLE 예산을 우선 보호하면 다른 공공 서비스에 기대는 사람들에게 돌아갈 예산이 줄 수 있고, 그렇지 않으면 DOLE 업무에 쓸 자금이 줄 수 있습니다."
+        }
+      ],
+      "question_en": "Design a budget-allocation and public-explanation plan that responds to DOLE, lawmakers, and workers or employers. Explain the trade-offs, what you would sacrifice first, and what you would safeguard first under limited public resources.",
+      "question_kr": "DOLE, 의원, 근로자 또는 고용주의 필요를 고려해 예산 배분과 설명 계획을 세우세요. 상충하는 가치 사이의 선택을 설명하고, 공공 자원이 한정된 상황에서 무엇을 먼저 포기하고 무엇을 우선 지킬지 근거와 함께 쓰세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility to explain decisions",
+          "meaning_kr": "결정을 설명할 책임",
+          "role_in_dilemma_en": "Accountability asks lawmakers to explain why they chose DOLE’s funding level and how people can assess the allocation.",
+          "role_in_dilemma_kr": "accountability는 의원들이 왜 DOLE 예산을 그렇게 정했는지, 사람들이 배분 결과를 어떻게 살펴볼 수 있는지 설명하게 합니다."
+        },
+        {
+          "word": "allocation",
+          "meaning_en": "The act of distributing resources",
+          "meaning_kr": "자원을 나누어 배정하는 일",
+          "role_in_dilemma_en": "Allocation names the choice between funding DOLE’s work and leaving resources for other public needs.",
+          "role_in_dilemma_kr": "allocation은 DOLE 업무에 예산을 배정할지, 다른 공공 수요에 자원을 남길지 선택하는 일을 가리킵니다."
+        },
+        {
+          "word": "trade-off",
+          "meaning_en": "A balance between competing choices",
+          "meaning_kr": "서로 경쟁하는 선택 사이의 맞바꿈",
+          "role_in_dilemma_en": "Trade-off makes visible that protecting one part of the budget can leave less room for another public need.",
+          "role_in_dilemma_kr": "trade-off는 예산의 한 부분을 우선하면 다른 공공 수요에 쓸 여지가 줄 수 있음을 보여 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use allocation to name where the funds go, trade-off to describe what competing need may receive less, and accountability to identify who must explain the decision.",
+          "body_kr": "allocation으로 예산이 어디에 배정되는지, trade-off로 어떤 다른 수요에 돌아갈 몫이 줄 수 있는지, accountability로 누가 결정을 설명해야 하는지 짚으세요."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "DOLE needs funding for its work, while lawmakers must allocate public resources and workers or employers need labor services. The headline reports a total agreement but does not settle program allocations, so accountability cannot be judged from the headline alone.",
+          "body_kr": "DOLE는 업무 예산이 필요하고, 의원들은 공공 자원을 배분해야 하며, 근로자와 고용주는 노동 서비스를 필요로 합니다. 제목은 총액 합의를 전하지만 사업별 배분은 밝히지 않으므로, 제목만으로는 accountability를 판단할 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF lawmakers protect DOLE’s allocation, THEN they support its funding but may leave less for other needs; IF they reserve more for other needs, THEN those needs gain room but DOLE may have less. In either branch, accountability requires explaining the trade-off.",
+          "body_kr": "IF 의원들이 DOLE 배정을 우선하면 THEN 해당 부처의 예산을 보호하지만 다른 수요에 돌아갈 몫이 줄 수 있습니다. IF 다른 수요를 위해 더 남기면 THEN 그 수요에 여지가 생기지만 DOLE 예산은 줄 수 있으며, 어느 쪽이든 accountability를 위해 trade-off를 설명해야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard that pairs the greatest justified public benefit with a clear explanation and a way to review the allocation. Protect transparent reasoning first, rather than treating the headline’s total as proof that every need is met.",
+          "body_kr": "공공에 가장 타당한 이익을 분명한 설명과 배분 검토 방법에 연결하는 기준을 세우세요. 제목에 나온 총액만으로 모든 수요가 충족됐다고 여기기보다 투명한 판단 과정을 우선 보호하세요."
+        }
+      ]
+    }
+  }
+}
