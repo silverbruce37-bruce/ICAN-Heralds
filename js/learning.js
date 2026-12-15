@@ -108,10 +108,15 @@
         }
 
         function refresh(silent) {
+            // Restore the steps solved in an earlier visit BEFORE deciding which step is next.
+            if (silent && solved.length) {
+                gated.forEach(function (li) {
+                    if (solved.indexOf(li.getAttribute('data-step') || '') !== -1) markSolved(li, true);
+                });
+            }
             var unlockedNext = true;
             steps.forEach(function (li) {
                 if (!li.classList.contains('cd-alg-gated')) return;
-                var stepNo = li.getAttribute('data-step') || '';
                 li.classList.remove('cd-gate-current', 'cd-gate-locked');
                 if (li.classList.contains('cd-gate-solved')) return;
                 if (unlockedNext) {
@@ -121,12 +126,6 @@
                     li.classList.add('cd-gate-locked');
                 }
             });
-            // Pre-solved steps can unlock the queue on reload.
-            if (silent && solved.length) {
-                gated.forEach(function (li) {
-                    if (solved.indexOf(li.getAttribute('data-step') || '') !== -1) markSolved(li, true);
-                });
-            }
         }
 
         gated.forEach(function (li) {
