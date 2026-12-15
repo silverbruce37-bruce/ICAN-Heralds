@@ -487,6 +487,48 @@ Return ONLY valid JSON (no markdown fences) with this exact structure:
         {\"step\": \"04\", \"title_en\": \"Build a New Axis · Decide\", \"title_kr\": \"새로운 축 세우기 · 최종 결정\", \"body_en\": \"The decision the learner should reach, stated as a new value axis rather than a yes/no vote (1-2 sentences)\", \"body_kr\": \"같은 내용의 한국어 1-2문장\"}
       ]
     }
+  },
+  \"learning_boost\": {
+    \"think_gate\": {
+      \"steps\": [
+        {\"step\": \"01\", \"kind\": \"choice\", \"question_en\": \"A short checkpoint answered BEFORE the learner may read step 01's conclusion — one sentence, ends with a question mark\", \"question_kr\": \"같은 점검 질문의 한국어\", \"options\": [\"three short English options; exactly one is correct\", \"second option\", \"third option\"], \"options_kr\": [\"선택지 1 한국어\", \"선택지 2 한국어\", \"선택지 3 한국어\"], \"answer\": 0, \"explain_en\": \"One sentence telling what the right answer shows about this step\", \"explain_kr\": \"같은 설명의 한국어\"},
+        {\"step\": \"02\", \"kind\": \"choice\", \"question_en\": \"Checkpoint for step 02: the learner must pick the crack / core cause before the conclusion opens\", \"question_kr\": \"02단계 점검 질문 한국어\", \"options\": [\"correct option\", \"plausible but wrong\", \"clearly wrong\"], \"options_kr\": [\"정답 한국어\", \"그럴듯한 오답\", \"명백한 오답\"], \"answer\": 0, \"explain_en\": \"...\", \"explain_kr\": \"...\"},
+        {\"step\": \"03\", \"kind\": \"choice\", \"question_en\": \"Checkpoint for step 03: which IF → THEN trade-off is the real one?\", \"question_kr\": \"03단계 점검 질문 한국어\", \"options\": [\"correct option\", \"wrong option\", \"wrong option\"], \"options_kr\": [\"정답 한국어\", \"오답\", \"오답\"], \"answer\": 0, \"explain_en\": \"...\", \"explain_kr\": \"...\"},
+        {\"step\": \"04\", \"kind\": \"choice\", \"question_en\": \"Checkpoint for step 04: which standard is closest to the new value axis (never yes/no)?\", \"question_kr\": \"04단계 점검 질문 한국어\", \"options\": [\"correct option\", \"wrong option\", \"wrong option\"], \"options_kr\": [\"정답 한국어\", \"오답\", \"오답\"], \"answer\": 0, \"explain_en\": \"...\", \"explain_kr\": \"...\"}
+      ]
+    },
+    \"steelman\": {
+      \"headline_en\": \"Steelman Counter · survive the sharpest attack\",
+      \"headline_kr\": \"반대편 반격 방어전 · 가장 날카로운 반론을 견디기\",
+      \"prompt_en\": \"Your opponent pushes back like this. How do you answer?\",
+      \"prompt_kr\": \"상대가 이렇게 반격합니다. 어떻게 막을래요?\",
+      \"stances\": [
+        {\"id\": \"stance_a\", \"label_en\": \"The first side of today's dilemma — a real position a learner could take\", \"label_kr\": \"첫 번째 입장 한국어\", \"summary_en\": \"What this stance decides first (one short line)\", \"summary_kr\": \"이 입장이 먼저 정하는 것\", \"attack_en\": \"The single sharpest counterargument to this stance, 1-2 sentences, using only facts from today's story and naming who pays the cost\", \"attack_kr\": \"같은 반론의 한국어\", \"frames\": [
+          {\"label_en\": \"Concede, then pivot\", \"label_kr\": \"인정하고 전환\", \"template_en\": \"It is true that ______, but ______ because ______.\", \"template_kr\": \"______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다.\"},
+          {\"label_en\": \"Reframe the choice\", \"label_kr\": \"선택의 틀 다시 잡기\", \"template_en\": \"The real choice is not ______ but ______, so ______.\", \"template_kr\": \"진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다.\"},
+          {\"label_en\": \"Name the cost of giving in\", \"label_kr\": \"양보의 비용 짚기\", \"template_en\": \"Without ______, ______ will happen, and ______ pays for it most.\", \"template_kr\": \"______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다.\"}
+        ]},
+        {\"id\": \"stance_b\", \"label_en\": \"The opposite side of the same dilemma\", \"label_kr\": \"반대편 입장 한국어\", \"summary_en\": \"...\", \"summary_kr\": \"...\", \"attack_en\": \"The sharpest counterargument to this second stance (1-2 sentences, story facts only)\", \"attack_kr\": \"...\", \"frames\": [
+          {\"label_en\": \"Concede, then pivot\", \"label_kr\": \"인정하고 전환\", \"template_en\": \"It is true that ______, but ______ because ______.\", \"template_kr\": \"______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다.\"},
+          {\"label_en\": \"Reframe the choice\", \"label_kr\": \"선택의 틀 다시 잡기\", \"template_en\": \"The real choice is not ______ but ______, so ______.\", \"template_kr\": \"진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다.\"},
+          {\"label_en\": \"Name the cost of giving in\", \"label_kr\": \"양보의 비용 짚기\", \"template_en\": \"Without ______, ______ will happen, and ______ pays for it most.\", \"template_kr\": \"______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다.\"}
+        ]}
+      ]
+    },
+    \"vocab_transfer\": {
+      \"word\": \"today's word_of_day word, copied exactly\",
+      \"stage1\": {\"sentence_en\": \"One sentence from today's cover story with today's word replaced by ______ (keep the grammar of the sentence)\", \"sentence_kr\": \"같은 문장의 한국어 (빈칸 포함)\", \"answer\": \"today's word\", \"accept\": [\"today's word\", \"its plural or inflected form\"], \"explain_en\": \"One sentence: why this word fits the blank\", \"explain_kr\": \"같은 설명의 한국어\"},
+      \"stage2\": {\"prompt_en\": \"One question moving today's word into the learner's own life (time, money, study, family), answerable in one sentence\", \"prompt_kr\": \"같은 질문의 한국어\", \"example_en\": \"A model one-sentence answer a 12-15 year old could write, using today's word\", \"example_kr\": \"모범 답의 한국어\"},
+      \"stage3\": {\"prompt_en\": \"A DET-style one-minute question that today's word can answer\", \"prompt_kr\": \"같은 질문의 한국어\", \"skeleton\": [
+        {\"label_en\": \"Position\", \"label_kr\": \"입장\", \"hint_en\": \"I agree / disagree that …\", \"hint_kr\": \"나는 …에 동의한다\"},
+        {\"label_en\": \"Reason with today's word\", \"label_kr\": \"오늘의 단어로 이유\", \"hint_en\": \"… because the ______ of …\", \"hint_kr\": \"… 왜냐하면 ______의 배분이 …\"},
+        {\"label_en\": \"Close\", \"label_kr\": \"마무리\", \"hint_en\": \"For this reason, …\", \"hint_kr\": \"이런 이유로 …\"}
+      ], \"example_en\": \"One model DET answer skeleton using today's word\"}
+    },
+    \"rubric\": {
+      \"evidence_words\": [\"4-6 real words from today's story a good answer would use (not the word of the day)\"],
+      \"linkers\": [\"however\", \"therefore\", \"because\", \"for example\"]
+    }
   }
 }
 
@@ -505,6 +547,10 @@ IMPORTANT RULES:
 - knowledge_layer.complex_dilemma is shown to learners as a Conundrum card; keep its title exactly “Conundrum · Complex Problem-Solving” / “Conundrum · 복합 난제 해결 과제”.
 - complex_dilemma.linked_vocab is the vocabulary bridge: 2-3 items, and the first word must be today's word_of_day word copied exactly. Use the standard dictionary meaning — never invent a definition. Each role_in_dilemma line must point at a specific part of this scenario (who must explain, what is traded away, who carries the cost), not a generic usage note.
 - complex_dilemma.solving_algorithm must hold exactly four steps with step values 01, 02, 03, 04 and these titles: “Decode with Vocabulary” / “어휘로 난제 해독”, “Map Constraints & Cracks” / “제약·사상누각 점검”, “IF → THEN Path Search” / “IF → THEN 경로 탐색”, “Build a New Axis · Decide” / “새로운 축 세우기 · 최종 결정”.
+- learning_boost makes the learner think before reading a conclusion. think_gate.steps must hold exactly four checkpoints, one for each solving_algorithm step (step 01→01 … 04→04), written so the answer is not guessable from the question: each asks about the core cause, the vocabulary, the real IF→THEN trade-off, or the decision standard of that step. Every checkpoint has exactly three options, only one correct, and answer is the 0-based index of the correct option. Never make the checkpoint a copy of the conclusion sentence. Each explain_en says what the right answer lets the learner see.
+- learning_boost.steelman.stances must hold exactly two stances: two real positions a learner could defend on today's dilemma (not a yes/no pair), each with a one-line summary, one sharpest counterargument that names who pays the cost, and exactly three rebuttal frames with fill-in-the-blank templates (______). Stances and attacks must use only facts today's story supports.
+- learning_boost.vocab_transfer carries today's word three steps: stage1 is one sentence from today's cover story with the word replaced by ______ (keep grammar), stage2 is a one-sentence question about the learner's own day or allowance with a model answer, stage3 is the DET skeleton where today's word is a required card. stage1.answer is today's word copied exactly.
+- learning_boost.rubric.evidence_words: 4-6 real words from today's story that a careful answer would use (never the word of the day). Every Korean line must read like natural Korean written for learners.
 - The four algorithm steps must build on each other: 01 uses the linked vocabulary to name the conflicting values, 02 names the stakeholder conflict and where the current rule cracks, 03 gives two IF … THEN … branches with the trade-off each one buys, 04 states a decision standard (a new value axis), never a yes/no answer. Reuse the linked words by name across the steps, keep each body to 1-2 sentences, and use only facts the story supports.
 - The dilemma scenario must never invent numbers, people, organisations or quotes. If the story gives no figure, the scenario names no figure.
 - aok values must come from: Mathematics, Natural Sciences, Human Sciences, History, The Arts, Ethics. wok values from: Language, Sense perception, Emotion, Reason, Imagination, Faith, Intuition, Memory.
@@ -544,6 +590,17 @@ if ! validate_daily_json "$(cat "data/daily-${DATE}.json")"; then
     exit 1
 fi
 validate_dashboard "data/daily-${DATE}.json" || true
+
+# ─── Step 1.7: Learning boost (Think-First Gate · Steelman · Vocab Transfer · Rubric) ───
+# The four interactive learning layers live in daily["learning_boost"]. The model writes
+# them with the edition; this step fills anything it left out from the Conundrum, the word
+# and the practice prompt, so the build never depends on a perfectly obedient model.
+echo "[1.7/5] Filling learning_boost (gate · steelman · vocab transfer · rubric)..."
+if [ -f scripts/learning-boost.py ]; then
+    python3 scripts/learning-boost.py --date "$DATE" || echo "  WARNING: learning-boost step failed — inject-direct derives the blocks instead"
+else
+    echo "  scripts/learning-boost.py missing — inject-direct derives the blocks instead"
+fi
 
 # ─── Step 2: Weekly Content (if needed) ─────────────
 WEEKLY_FILE="data/weekly-${CURRENT_WEEK}.json"
@@ -730,6 +787,9 @@ fi
 # ─── Step 3: Inject Content ─────────────────────────
 echo "[3/5] Building HTML from data..."
 python3 scripts/inject-direct.py
+if ! python3 scripts/learning-boost.py --check --date "$DATE" 2>&1 | sed 's/^/  /'; then
+    echo "  WARNING: learning_boost check reported gaps — the page keeps the derived blocks"
+fi
 
 # ─── Step 4: Post-processing ────────────────────────
 echo "[4/5] Post-processing..."

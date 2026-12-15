@@ -9,6 +9,7 @@
     <meta name="description" content="필리핀 한인 커뮤니티를 위한 프리미엄 데일리 뉴스 · 맛집 · 여행 · 문화">
     <link rel="apple-touch-icon" href="images/main_article.png">
     <link rel="stylesheet" href="css/style.css?v=20261215_v20">
+    <link rel="stylesheet" href="css/learning.css?v=20261215_v20">
 </head>
 <body>
     <div class="cosmos-bg" aria-hidden="true">
@@ -514,6 +515,77 @@
                 <span class="walg-prompt-line" aria-hidden="true"></span>
             </div>
         </section>
+        <section class="vt-sec" id="vocab-transfer">
+            <div class="vt-head">
+                <div>
+                    <span class="vt-kicker">🔁 <span class="en-content">VOCAB TRANSFER · 3 STAGES</span><span class="kr-content">어휘 3단 전이 훈련 · 세 단계</span></span>
+                    <h3 class="vt-title"><span class="en-content">One word, three places: the article, my life, the test</span><span class="kr-content">단어 하나를 세 곳으로: 기사 속 · 내 삶 · 시험 실전</span></h3>
+                    <p class="vt-lede"><span class="en-content">Knowing the meaning is stage zero. Move “allocation” into a sentence you own.</span><span class="kr-content">뜻을 아는 것은 0단계입니다. ‘allocation’, 이 단어를 내 문장으로 옮겨 보세요.</span></p>
+                </div>
+                <span class="vt-badge"><span class="en-content">Today’s word · allocation</span><span class="kr-content">오늘의 단어 · allocation</span></span>
+            </div>
+            <div class="vt-grid">
+                <article class="vt-card vt-card-1">
+                    <span class="vt-stage">STAGE 1 · <span class="en-content">In the article</span><span class="kr-content">기사 속</span></span>
+                    <p class="vt-prompt"><span class="en-content">The two headlines put ______ and scrutiny side by side: public spending choices matter, and so does the ability to examine how those choices were made.</span><span class="kr-content">두 기사는 ______와 감시를 나란히 놓습니다. 공공 지출을 어디에 쓸지도 중요하지만, 그 선택이 어떻게 내려졌는지 살펴볼 수 있는지도 중요합니다.</span></p>
+                    <div class="vt-row">
+                        <input type="text" class="vt-input" id="vtStage1" autocomplete="off" spellcheck="false" placeholder="allocation">
+                        <button type="button" class="lb-btn" id="vtStage1Check"><span class="en-content">Check</span><span class="kr-content">확인</span></button>
+                    </div>
+                    <p class="vt-feedback" id="vtStage1Fb" hidden></p>
+                    <p class="vt-explain" id="vtStage1Explain" hidden><span class="en-content">Allocation is the distribution of something for a particular purpose — here, the money the bicam approved for 2027.</span><span class="kr-content">allocation은 특정 목적을 위해 자원을 나누어 배정하는 일입니다. 여기서는 합동위원회가 승인한 2027년 예산이 그 대상입니다.</span></p>
+                </article>
+                <article class="vt-card vt-card-2">
+                    <span class="vt-stage">STAGE 2 · <span class="en-content">In my life</span><span class="kr-content">내 삶 속</span></span>
+                    <p class="vt-prompt"><span class="en-content">If you changed the allocation of your study hours or your monthly allowance tomorrow, what would you move — and what would you give up? One sentence.</span><span class="kr-content">내일 공부 시간이나 한 달 용돈의 allocation을 바꾼다면, 무엇을 옮기고 무엇을 포기하겠어요? 한 문장으로 쓰세요.</span></p>
+                    <textarea class="vt-textarea" id="vtStage2" rows="2" placeholder="If you changed the allocation of your study hours or your monthly allowance tomorrow, what would you move — and what would you give up? One sentence."></textarea>
+                    <div class="vt-row vt-row-end">
+                        <button type="button" class="lb-btn lb-btn-quiet" id="vtStage2Example"><span class="en-content">See a model line</span><span class="kr-content">모범 문장 보기</span></button>
+                        <span class="vt-count" id="vtStage2Count">0</span>
+                    </div>
+                    <p class="vt-explain" id="vtStage2Model" hidden><span class="en-content">I would change the allocation of my evening: forty minutes from scrolling to vocabulary, and I would give up one game round.</span><span class="kr-content">저녁의 allocation을 바꾸겠습니다. 스크롤에 쓰던 40분을 어휘 학습으로 옮기고, 게임 한 판을 포기하겠습니다.</span></p>
+                </article>
+                <article class="vt-card vt-card-3">
+                    <span class="vt-stage">STAGE 3 · <span class="en-content">Test run · DET skeleton</span><span class="kr-content">시험 실전 · DET 뼈대</span></span>
+                    <p class="vt-prompt"><span class="en-content">Do you agree or disagree that a public budget should be easy for ordinary people to examine? Use today's 2027 budget story and “allocation” in three lines.</span><span class="kr-content">공공 예산은 일반 시민이 쉽게 살펴볼 수 있어야 한다는 의견에 동의하나요? 오늘 2027년 예산 기사와 ‘allocation’을 세 줄 안에 사용해 보세요.</span></p>
+                    <div class="vt-wordcard" id="vtWordCard" role="button" tabindex="0">
+                        <span class="vt-wordcard-tag"><span class="en-content">Required card</span><span class="kr-content">필수 카드</span></span>
+                        <span class="vt-wordcard-word">allocation</span>
+                        <span class="vt-wordcard-hint"><span class="en-content">Tap to drop it into the focused line</span><span class="kr-content">누르면 커서가 있는 줄에 들어갑니다</span></span>
+                    </div>
+                    <div class="vt-slots">
+                            <div class="vt-slot" data-slot="0">
+                                <span class="vt-slot-num">01</span>
+                                <div class="vt-slot-body">
+                                    <span class="vt-slot-label"><span class="en-content">Position</span><span class="kr-content">입장</span></span>
+                                    <span class="vt-slot-hint"><span class="en-content">I agree / disagree that …</span><span class="kr-content">나는 …에 동의한다 / 동의하지 않는다</span></span>
+                                    <input type="text" class="vt-slot-input" data-slot="0" placeholder="…">
+                                </div>
+                            </div>
+                            <div class="vt-slot" data-slot="1">
+                                <span class="vt-slot-num">02</span>
+                                <div class="vt-slot-body">
+                                    <span class="vt-slot-label"><span class="en-content">Reason with today's word</span><span class="kr-content">오늘의 단어로 이유</span></span>
+                                    <span class="vt-slot-hint"><span class="en-content">… because the ______ of public money decides …</span><span class="kr-content">… 왜냐하면 공적 자금의 ______이 …를 정하기 때문이다</span></span>
+                                    <input type="text" class="vt-slot-input" data-slot="1" placeholder="…">
+                                </div>
+                            </div>
+                            <div class="vt-slot" data-slot="2">
+                                <span class="vt-slot-num">03</span>
+                                <div class="vt-slot-body">
+                                    <span class="vt-slot-label"><span class="en-content">Close</span><span class="kr-content">마무리</span></span>
+                                    <span class="vt-slot-hint"><span class="en-content">For this reason, …</span><span class="kr-content">이런 이유로 …</span></span>
+                                    <input type="text" class="vt-slot-input" data-slot="2" placeholder="…">
+                                </div>
+                            </div></div>
+                    <p class="vt-model" id="vtModel" hidden><span class="en-content">I agree that a public budget should be easy to examine, because the allocation of public money decides which services reach people. However, an open document only helps if someone actually reads it, so the check has to be published. For this reason, I would keep both the budget and the check public.</span><span class="kr-content">DET 구조: 입장 → 이유(오늘의 단어) → 마무리</span></p>
+                    <div class="vt-row vt-row-end">
+                        <button type="button" class="lb-btn" id="vtStage3Check"><span class="en-content">Check my skeleton</span><span class="kr-content">뼈대 점검</span></button>
+                    </div>
+                    <p class="vt-feedback" id="vtStage3Fb" hidden></p>
+                </article>
+            </div>
+        </section>
         
         <section id="tok-lab" class="tok-lab">
             <div class="tok-head">
@@ -627,15 +699,51 @@
                     </div>
                     <div class="cd-vocab-row"><div class="cd-vocab-chip cd-vocab-anchor"><span class="cd-vocab-badge"><span class="en-content">Today&rsquo;s word</span><span class="kr-content">오늘의 단어</span></span><span class="cd-vocab-word">allocation</span><span class="cd-vocab-mean"><span class="en-content">distribution for a purpose</span><span class="kr-content">목적에 따른 배분</span></span><span class="cd-vocab-role"><span class="en-content">Allocation helps you identify how officials distribute limited public funds and which choices watchdogs want to examine.</span><span class="kr-content">allocation은 당국이 한정된 공공 자금을 어떻게 나누는지, 감시단체가 어떤 선택을 살펴보려 하는지 보게 합니다.</span></span></div><div class="cd-vocab-chip"><span class="cd-vocab-badge"><span class="en-content">Support word</span><span class="kr-content">보조 어휘</span></span><span class="cd-vocab-word">scrutiny</span><span class="cd-vocab-mean"><span class="en-content">careful examination</span><span class="kr-content">면밀한 검토</span></span><span class="cd-vocab-role"><span class="en-content">Scrutiny names the watchdogs’ need to examine budget choices, which may compete with moving the process forward quickly.</span><span class="kr-content">scrutiny는 감시단체가 예산 결정을 살펴보려는 필요를 가리키며, 이는 절차를 신속히 진행하려는 요구와 충돌할 수 있습니다.</span></span></div><div class="cd-vocab-chip"><span class="cd-vocab-badge"><span class="en-content">Support word</span><span class="kr-content">보조 어휘</span></span><span class="cd-vocab-word">scarcity</span><span class="cd-vocab-mean"><span class="en-content">a shortage of something needed</span><span class="kr-content">필요한 것의 부족</span></span><span class="cd-vocab-role"><span class="en-content">Scarcity draws attention to the limit on public funds and the trade-offs residents may face if some needs are prioritized over others.</span><span class="kr-content">scarcity는 공공 자금의 한계와 일부 필요를 우선할 때 주민이 감수할 수 있는 선택의 대가를 드러냅니다.</span></span></div></div>
                 </div>
-                <div class="cd-alg">
+                <div class="cd-alg" data-gate-count="4">
                     <div class="cd-alg-head">
                         <div>
                             <span class="tok-dilemma-label"><span class="en-content">Solving algorithm · four steps from words to a decision</span><span class="kr-content">난제 해결 알고리즘 · 어휘에서 결정까지 네 단계</span></span>
                             <p class="cd-alg-lede"><span class="en-content">Do not jump to an answer. Walk the four steps in order and let the vocabulary carry the reasoning.</span><span class="kr-content">곧바로 답으로 뛰지 마세요. 네 단계를 차례로 걸으며, 어휘가 사고를 운반하게 하세요.</span></p>
                         </div>
-                        <span class="cd-alg-badge">01 → 04</span>
+                        <div class="cd-alg-head-side"><button type="button" class="cd-alg-showall" data-open-all="1"><span class="en-content">Show all (teacher)</span><span class="kr-content">전체 보기 (교사용)</span></button><span class="cd-alg-badge">01 → 04</span></div>
                     </div>
-                    <ol class="cd-alg-track"><li class="cd-alg-step"><span class="cd-alg-num">01</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">Decode with Vocabulary</span><span class="kr-content">어휘로 난제 해독</span></h4><p class="cd-alg-text"><span class="en-content">Use allocation for the distribution of limited funds, scrutiny for watchdogs’ examination of choices, and scarcity for the limits on resources. These words show the conflict between moving decisions forward and making them carefully reviewable.</span><span class="kr-content">allocation은 한정된 자금의 배분, scrutiny는 감시단체의 결정 검토, scarcity는 자원의 한계를 가리킵니다. 이 어휘는 결정을 진행하는 일과 충분히 점검할 수 있게 하는 일 사이의 갈등을 보여 줍니다.</span></p></div></li><li class="cd-alg-step cd-alg-branch"><span class="cd-alg-num">02</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">Map Constraints &amp; Cracks</span><span class="kr-content">제약·사상누각 점검</span></h4><p class="cd-alg-text"><span class="en-content">Officials need the approved process to move forward, while watchdogs seek scrutiny and residents need public services. The headlines do not settle what every allocation funds or how its effects will be checked, so trust can crack if explanations are missing.</span><span class="kr-content">당국은 승인된 절차를 진행해야 하고, 감시단체는 점검을 원하며, 주민에게는 공공 서비스가 필요합니다. 헤드라인은 각 배분의 용도나 효과를 확인하는 방법을 밝히지 않으므로 설명이 부족하면 신뢰가 흔들릴 수 있습니다.</span></p></div></li><li class="cd-alg-step cd-alg-branch"><span class="cd-alg-num">03</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">IF → THEN Path Search</span><span class="kr-content">IF → THEN 경로 탐색</span></h4><p class="cd-alg-text"><span class="en-content">IF officials prioritize speed, THEN the process may move forward sooner, but scrutiny of allocation may be harder to complete. IF they build in more scrutiny, THEN choices may be easier to examine, but scarcity of time could slow the process.</span><span class="kr-content">IF 당국이 신속성을 우선하면 THEN 절차가 더 빨리 진행될 수 있지만 allocation에 대한 scrutiny를 충분히 마치기 어려울 수 있습니다. IF 더 많은 점검 절차를 마련하면 THEN 결정을 살펴보기 쉬워질 수 있지만 시간 부족으로 진행이 늦어질 수 있습니다.</span></p></div></li><li class="cd-alg-step"><span class="cd-alg-num">04</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">Build a New Axis · Decide</span><span class="kr-content">새로운 축 세우기 · 최종 결정</span></h4><p class="cd-alg-text"><span class="en-content">Choose a standard of timely, explainable allocation: move the process forward while making the choices and their reasons available for scrutiny. Judge success by whether residents can see how scarcity shaped the decision, not by speed alone.</span><span class="kr-content">신속하면서도 설명 가능한 배분을 기준으로 삼으세요. 절차를 진행하되 선택과 그 이유를 점검할 수 있게 해야 합니다. 속도만이 아니라 주민이 자원의 한계가 결정에 어떻게 반영됐는지 확인할 수 있는지를 기준으로 성과를 판단하세요.</span></p></div></li></ol>
+                    <ol class="cd-alg-track"><li class="cd-alg-step cd-alg-gated" data-step="01"><span class="cd-alg-num">01</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">Decode with Vocabulary</span><span class="kr-content">어휘로 난제 해독</span></h4>
+                        <div class="cd-gate" data-step="01">
+                            <div class="cd-gate-head">
+                                <span class="cd-gate-tag">🔒 <span class="en-content">STEP 01 · THINK FIRST</span><span class="kr-content">STEP 01 · 먼저 생각하기</span></span>
+                                <span class="cd-gate-hint"><span class="en-content">Unlock the conclusion</span><span class="kr-content">결론 잠금 해제</span></span>
+                            </div>
+                            <p class="cd-gate-q"><span class="en-content">Today's story runs on three linked words. Which one names the act of deciding how public money is divided among purposes?</span><span class="kr-content">오늘 난제는 세 개의 연결 어휘로 움직입니다. 공공 자금을 어떤 목적에 따라 나누는 ‘행위’를 가리키는 단어는 무엇일까요?</span></p>
+                            <div class="cd-gate-opts"><button type="button" class="cd-gate-opt" data-correct="1" data-index="0"><span class="cd-gate-key">A</span><span class="cd-gate-opt-text"><span class="en-content">allocation</span><span class="kr-content">allocation</span><span class="cd-gate-note"><span class="en-content">distributing something for a purpose</span><span class="kr-content">목적에 따라 나누어 배정하는 일</span></span></span></button><button type="button" class="cd-gate-opt" data-correct="0" data-index="1"><span class="cd-gate-key">B</span><span class="cd-gate-opt-text"><span class="en-content">scrutiny</span><span class="kr-content">scrutiny</span><span class="cd-gate-note"><span class="en-content">careful examination of a decision</span><span class="kr-content">결정을 면밀히 살펴보는 일</span></span></span></button><button type="button" class="cd-gate-opt" data-correct="0" data-index="2"><span class="cd-gate-key">C</span><span class="cd-gate-opt-text"><span class="en-content">scarcity</span><span class="kr-content">scarcity</span><span class="cd-gate-note"><span class="en-content">a shortage of what is needed</span><span class="kr-content">필요한 것이 모자라는 상태</span></span></span></button></div>
+                            <p class="cd-gate-fb" data-ok-en="Correct — the conclusion is open now." data-ok-kr="정답입니다. 이제 결론이 열립니다." data-no-en="Not yet. Read the step's question again and try another option." data-no-kr="아직입니다. 이 단계의 질문을 다시 읽고 다른 답을 골라 보세요." hidden></p>
+                        </div><p class="cd-alg-text cd-alg-conclusion"><span class="en-content">Use allocation for the distribution of limited funds, scrutiny for watchdogs’ examination of choices, and scarcity for the limits on resources. These words show the conflict between moving decisions forward and making them carefully reviewable.</span><span class="kr-content">allocation은 한정된 자금의 배분, scrutiny는 감시단체의 결정 검토, scarcity는 자원의 한계를 가리킵니다. 이 어휘는 결정을 진행하는 일과 충분히 점검할 수 있게 하는 일 사이의 갈등을 보여 줍니다.</span></p></div></li><li class="cd-alg-step cd-alg-branch cd-alg-gated" data-step="02"><span class="cd-alg-num">02</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">Map Constraints &amp; Cracks</span><span class="kr-content">제약·사상누각 점검</span></h4>
+                        <div class="cd-gate" data-step="02">
+                            <div class="cd-gate-head">
+                                <span class="cd-gate-tag">🔒 <span class="en-content">STEP 02 · THINK FIRST</span><span class="kr-content">STEP 02 · 먼저 생각하기</span></span>
+                                <span class="cd-gate-hint"><span class="en-content">Unlock the conclusion</span><span class="kr-content">결론 잠금 해제</span></span>
+                            </div>
+                            <p class="cd-gate-q"><span class="en-content">Where exactly does the current rule crack? Pick the sentence the headlines actually support.</span><span class="kr-content">지금 규칙이 금이 가는 지점은 어디일까요? 헤드라인이 실제로 뒷받침하는 문장을 고르세요.</span></p>
+                            <div class="cd-gate-opts"><button type="button" class="cd-gate-opt" data-correct="0" data-index="0"><span class="cd-gate-key">A</span><span class="cd-gate-opt-text"><span class="en-content">The total was approved, so we already know every allocation was checked.</span><span class="kr-content">총액이 승인되었으므로 모든 배분이 이미 점검되었다는 것을 우리는 압니다.</span></span></button><button type="button" class="cd-gate-opt" data-correct="1" data-index="1"><span class="cd-gate-key">B</span><span class="cd-gate-opt-text"><span class="en-content">Watchdogs left before the allocation could be examined, and no report shows how each peso will be checked.</span><span class="kr-content">배분을 살펴보기 전에 감시단체가 떠났고, 각 페소를 어떻게 점검할지 보여 주는 보고서는 없습니다.</span></span></button><button type="button" class="cd-gate-opt" data-correct="0" data-index="2"><span class="cd-gate-key">C</span><span class="cd-gate-opt-text"><span class="en-content">The walkout stopped the whole budget process, so no money will move at all.</span><span class="kr-content">퇴장 때문에 예산 절차 전체가 멈췄으므로 자금은 전혀 집행되지 않을 것입니다.</span></span></button></div>
+                            <p class="cd-gate-fb" data-ok-en="Correct — the conclusion is open now." data-ok-kr="정답입니다. 이제 결론이 열립니다." data-no-en="Not yet. Read the step's question again and try another option." data-no-kr="아직입니다. 이 단계의 질문을 다시 읽고 다른 답을 골라 보세요." hidden></p>
+                        </div><p class="cd-alg-text cd-alg-conclusion"><span class="en-content">Officials need the approved process to move forward, while watchdogs seek scrutiny and residents need public services. The headlines do not settle what every allocation funds or how its effects will be checked, so trust can crack if explanations are missing.</span><span class="kr-content">당국은 승인된 절차를 진행해야 하고, 감시단체는 점검을 원하며, 주민에게는 공공 서비스가 필요합니다. 헤드라인은 각 배분의 용도나 효과를 확인하는 방법을 밝히지 않으므로 설명이 부족하면 신뢰가 흔들릴 수 있습니다.</span></p></div></li><li class="cd-alg-step cd-alg-branch cd-alg-gated" data-step="03"><span class="cd-alg-num">03</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">IF → THEN Path Search</span><span class="kr-content">IF → THEN 경로 탐색</span></h4>
+                        <div class="cd-gate" data-step="03">
+                            <div class="cd-gate-head">
+                                <span class="cd-gate-tag">🔒 <span class="en-content">STEP 03 · THINK FIRST</span><span class="kr-content">STEP 03 · 먼저 생각하기</span></span>
+                                <span class="cd-gate-hint"><span class="en-content">Unlock the conclusion</span><span class="kr-content">결론 잠금 해제</span></span>
+                            </div>
+                            <p class="cd-gate-q"><span class="en-content">IF officials push the approved budget forward quickly, THEN what happens to scrutiny in today's story?</span><span class="kr-content">IF 당국이 승인된 예산을 빠르게 진행하면, THEN 오늘 기사에서 점검(scrutiny)에는 어떤 일이 생길까요?</span></p>
+                            <div class="cd-gate-opts"><button type="button" class="cd-gate-opt" data-correct="1" data-index="0"><span class="cd-gate-key">A</span><span class="cd-gate-opt-text"><span class="en-content">The time left to examine each allocation gets shorter.</span><span class="kr-content">각 배분을 살펴볼 수 있는 시간이 줄어듭니다.</span></span></button><button type="button" class="cd-gate-opt" data-correct="0" data-index="1"><span class="cd-gate-key">B</span><span class="cd-gate-opt-text"><span class="en-content">Public funds stop being limited once the budget passes.</span><span class="kr-content">예산이 통과되면 공공 자금은 더 이상 한정되지 않습니다.</span></span></button><button type="button" class="cd-gate-opt" data-correct="0" data-index="2"><span class="cd-gate-key">C</span><span class="cd-gate-opt-text"><span class="en-content">Watchdogs gain more time to examine the choices.</span><span class="kr-content">감시단체가 선택을 살펴볼 시간을 더 얻습니다.</span></span></button></div>
+                            <p class="cd-gate-fb" data-ok-en="Correct — the conclusion is open now." data-ok-kr="정답입니다. 이제 결론이 열립니다." data-no-en="Not yet. Read the step's question again and try another option." data-no-kr="아직입니다. 이 단계의 질문을 다시 읽고 다른 답을 골라 보세요." hidden></p>
+                        </div><p class="cd-alg-text cd-alg-conclusion"><span class="en-content">IF officials prioritize speed, THEN the process may move forward sooner, but scrutiny of allocation may be harder to complete. IF they build in more scrutiny, THEN choices may be easier to examine, but scarcity of time could slow the process.</span><span class="kr-content">IF 당국이 신속성을 우선하면 THEN 절차가 더 빨리 진행될 수 있지만 allocation에 대한 scrutiny를 충분히 마치기 어려울 수 있습니다. IF 더 많은 점검 절차를 마련하면 THEN 결정을 살펴보기 쉬워질 수 있지만 시간 부족으로 진행이 늦어질 수 있습니다.</span></p></div></li><li class="cd-alg-step cd-alg-gated" data-step="04"><span class="cd-alg-num">04</span><div class="cd-alg-body"><h4 class="cd-alg-title"><span class="en-content">Build a New Axis · Decide</span><span class="kr-content">새로운 축 세우기 · 최종 결정</span></h4>
+                        <div class="cd-gate" data-step="04">
+                            <div class="cd-gate-head">
+                                <span class="cd-gate-tag">🔒 <span class="en-content">STEP 04 · THINK FIRST</span><span class="kr-content">STEP 04 · 먼저 생각하기</span></span>
+                                <span class="cd-gate-hint"><span class="en-content">Unlock the conclusion</span><span class="kr-content">결론 잠금 해제</span></span>
+                            </div>
+                            <p class="cd-gate-q"><span class="en-content">Which standard is a new value axis — a way to judge the decision — rather than a yes/no vote?</span><span class="kr-content">다음 중 ‘찬성/반대’가 아니라 결정을 판단하는 새로운 가치의 축에 가까운 기준은 무엇일까요?</span></p>
+                            <div class="cd-gate-opts"><button type="button" class="cd-gate-opt" data-correct="0" data-index="0"><span class="cd-gate-key">A</span><span class="cd-gate-opt-text"><span class="en-content">Speed alone: whoever finishes the budget fastest has decided best.</span><span class="kr-content">속도만: 예산을 가장 빨리 끝낸 쪽이 가장 잘 결정한 것입니다.</span></span></button><button type="button" class="cd-gate-opt" data-correct="1" data-index="1"><span class="cd-gate-key">B</span><span class="cd-gate-opt-text"><span class="en-content">Timely, explainable allocation: move forward while the choices and their reasons stay open to scrutiny.</span><span class="kr-content">신속하고 설명 가능한 배분: 절차를 진행하되 선택과 그 이유가 점검 가능하게 남아 있어야 합니다.</span></span></button><button type="button" class="cd-gate-opt" data-correct="0" data-index="2"><span class="cd-gate-key">C</span><span class="cd-gate-opt-text"><span class="en-content">Size alone: a bigger budget is always a better one.</span><span class="kr-content">규모만: 예산이 클수록 언제나 더 좋은 예산입니다.</span></span></button></div>
+                            <p class="cd-gate-fb" data-ok-en="Correct — the conclusion is open now." data-ok-kr="정답입니다. 이제 결론이 열립니다." data-no-en="Not yet. Read the step's question again and try another option." data-no-kr="아직입니다. 이 단계의 질문을 다시 읽고 다른 답을 골라 보세요." hidden></p>
+                        </div><p class="cd-alg-text cd-alg-conclusion"><span class="en-content">Choose a standard of timely, explainable allocation: move the process forward while making the choices and their reasons available for scrutiny. Judge success by whether residents can see how scarcity shaped the decision, not by speed alone.</span><span class="kr-content">신속하면서도 설명 가능한 배분을 기준으로 삼으세요. 절차를 진행하되 선택과 그 이유를 점검할 수 있게 해야 합니다. 속도만이 아니라 주민이 자원의 한계가 결정에 어떻게 반영됐는지 확인할 수 있는지를 기준으로 성과를 판단하세요.</span></p></div></li></ol>
                 </div>
                 <div class="tok-dilemma-task">
                     <span class="tok-dilemma-label"><span class="en-content">Your task</span><span class="kr-content">과제</span></span>
@@ -647,6 +755,36 @@
                 <div class="tok-dilemma-block">
                     <span class="tok-dilemma-label"><span class="en-content">Evaluation lens</span><span class="kr-content">평가 기준</span></span>
                     <div class="tok-dilemma-lens"><span class="tok-lens-chip"><span class="en-content"><b>Feasibility</b> — can the plan actually be carried out with the people, money and time available?</span><span class="kr-content"><b>실현 가능성</b> — 가용한 사람·예산·시간으로 실제 실행할 수 있는가</span></span><span class="tok-lens-chip"><span class="en-content"><b>Unintended consequences</b> — who bears the cost of this choice, and what could go wrong?</span><span class="kr-content"><b>의도하지 않은 결과</b> — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가</span></span><span class="tok-lens-chip"><span class="en-content"><b>Evidence and accountability</b> — how would we know it worked, and who answers if it fails?</span><span class="kr-content"><b>근거와 책임</b> — 성과를 어떻게 확인하며 실패하면 누가 책임지는가</span></span></div>
+                </div>
+                <div class="sm-block" id="steelman-block">
+                    <div class="sm-head">
+                        <div>
+                            <span class="sm-kicker">⚔️ <span class="en-content">STEP 04-B · STEELMAN COUNTER</span><span class="kr-content">STEP 04-B · 반대편 반격 방어전</span></span>
+                            <h4 class="sm-title"><span class="en-content">Steelman Counter · survive the sharpest attack</span><span class="kr-content">반대편 반격 방어전 · 가장 날카로운 반론을 견디기</span></h4>
+                            <p class="sm-lede"><span class="en-content">You have taken a side at step 04. Your opponent pushes back like this — how do you answer?</span><span class="kr-content">04단계에서 입장을 정했습니다. 상대가 이렇게 반격합니다 — 어떻게 막을래요?</span></p>
+                        </div>
+                        <span class="sm-badge"><span class="en-content">Pick a side first</span><span class="kr-content">먼저 입장을 고르세요</span></span>
+                    </div>
+                    <div class="sm-stances"><button type="button" class="sm-stance" data-stance="scrutiny_first" data-index="0"><span class="sm-stance-label"><span class="en-content">Protect scrutiny first</span><span class="kr-content">점검을 먼저 지킨다</span></span><span class="sm-stance-summary"><span class="en-content">Put a check the public can read in place before the next peso moves.</span><span class="kr-content">다음 페소가 움직이기 전에 시민이 읽을 수 있는 점검을 먼저 넣는다.</span></span></button><button type="button" class="sm-stance" data-stance="move_first" data-index="1"><span class="sm-stance-label"><span class="en-content">Move the decision forward first</span><span class="kr-content">결정을 먼저 진행한다</span></span><span class="sm-stance-summary"><span class="en-content">Release the approved funds now and publish the check as the money moves.</span><span class="kr-content">승인된 자금을 먼저 집행하고, 자금이 움직이는 동안 점검을 공개한다.</span></span></button></div>
+                    <div class="sm-body" hidden>
+                        <div class="sm-attack">
+                            <span class="sm-attack-tag">🥊 <span class="en-content">Their sharpest counter</span><span class="kr-content">상대의 가장 날카로운 반론</span></span>
+                            <p class="sm-attack-text" id="smAttackText"></p>
+                        </div>
+                        <div class="sm-frames-wrap">
+                            <span class="sm-frames-label"><span class="en-content">Choose a rebuttal frame (one or two) and fill the blanks</span><span class="kr-content">반박 프레임을 하나 또는 둘 골라 빈칸을 채우세요</span></span>
+                            <div class="sm-frames" id="smFrames"></div>
+                        </div>
+                        <label class="sm-input-wrap">
+                            <span class="sm-input-label"><span class="en-content">Your defence in one sentence</span><span class="kr-content">한 문장 방어 논리</span></span>
+                            <textarea class="sm-input" id="smInput" rows="2" placeholder="It is true that …, but … because …"></textarea>
+                        </label>
+                        <div class="sm-actions">
+                            <button type="button" class="lb-btn lb-btn-primary" id="smSave"><span class="en-content">Lock my defence</span><span class="kr-content">방어 논리 확정</span></button>
+                            <span class="sm-saved" id="smSaved" hidden></span>
+                        </div>
+                    </div>
+                    <p class="sm-empty" id="smEmpty"><span class="en-content">Pick the side you would defend at step 04. The attack appears right away.</span><span class="kr-content">04단계에서 지킬 입장을 고르면 곧바로 반격이 나타납니다.</span></p>
                 </div>
                 </article>
 
@@ -712,6 +850,42 @@
                         <span class="learn-icon">↗</span>
                         <span class="en-content">About the DET</span><span class="kr-content">DET 안내</span>
                     </a>
+                </div>
+            </article>
+            <article class="el-card" id="essay-lab">
+                <div class="el-head">
+                    <div>
+                        <span class="el-kicker">🧪 <span class="en-content">3-SENTENCE LAB · INSTANT RUBRIC</span><span class="kr-content">3문장 랩 · 즉시 루브릭</span></span>
+                        <h3 class="el-title"><span class="en-content">Three sentences, then an honest check</span><span class="kr-content">세 문장으로 쓰고, 바로 점검받기</span></h3>
+                    </div>
+                    <span class="el-word-chip"><span class="en-content">today’s word</span><span class="kr-content">오늘의 단어</span> · <b>allocation</b></span>
+                </div>
+                <p class="el-question"><span class="en-content">Do you agree or disagree that a public budget should be easy for ordinary people to examine? Use today's story about the approved 2027 budget and the word “allocation” to explain your view.</span><span class="kr-content">공공 예산은 일반 시민이 쉽게 살펴볼 수 있어야 한다는 의견에 동의하나요, 동의하지 않나요? 오늘 승인된 2027년 예산 기사와 ‘allocation’이라는 단어를 활용해 자신의 생각을 설명하세요.</span></p>
+                <div class="el-criteria">
+                    <span class="el-criterion"><b>1</b> <span class="en-content">Use today’s word</span><span class="kr-content">오늘의 단어 사용</span> <em>40</em></span>
+                    <span class="el-criterion"><b>2</b> <span class="en-content">Bring evidence or the counter-view</span><span class="kr-content">근거 또는 반론 고려</span> <em>35</em></span>
+                    <span class="el-criterion"><b>3</b> <span class="en-content">Link the sentences (3 sentences)</span><span class="kr-content">연결어 + 3문장</span> <em>25</em></span>
+                </div>
+                <textarea class="el-input" id="elEssay" rows="5" spellcheck="false" placeholder="Sentence 1 — my position. Sentence 2 — because … . Sentence 3 — however / therefore …"></textarea>
+                <div class="el-actions">
+                    <button type="button" class="lb-btn lb-btn-primary" id="elCheck"><span class="en-content">Check my 3 sentences</span><span class="kr-content">3문장 점검하기</span></button>
+                    <span class="el-meta" id="elMeta"><span class="en-content">0 words · 0 sentences</span><span class="kr-content">0단어 · 0문장</span></span>
+                </div>
+                <div class="el-result" id="elResult" hidden>
+                    <div class="el-score-row">
+                        <span class="el-score" id="elScore">0</span>
+                        <span class="el-grade" id="elGrade">–</span>
+                        <span class="el-score-note"><span class="en-content">100-point rubric</span><span class="kr-content">100점 루브릭</span></span>
+                    </div>
+                    <ul class="el-checks" id="elChecks"></ul>
+                    <p class="el-feedback" id="elFeedback"></p>
+                </div>
+                <div class="el-teacher" id="elTeacher" hidden>
+                    <div class="el-teacher-head">
+                        <span class="el-teacher-tag">📤 <span class="en-content">Teacher card · one-tap copy</span><span class="kr-content">선생님 제출 카드 · 원클릭 복사</span></span>
+                        <button type="button" class="lb-btn lb-btn-primary" id="elCopy"><span class="en-content">Copy card</span><span class="kr-content">카드 복사</span></button>
+                    </div>
+                    <pre class="el-teacher-body" id="elTeacherBody"></pre>
                 </div>
             </article>
         </section>
@@ -1184,5 +1358,7 @@
     <script src="js/main.js?v=20261215_v20"></script>
     <script src="js/academy-data.js?v=20261215_v20"></script>
     <script src="js/academy.js?v=20261215_v20"></script>
+    <script type="application/json" id="ican-learning-data">{"edition_date":"2026-12-15","think_gate":{"steps":[{"step":"01","kind":"choice","question_en":"Today's story runs on three linked words. Which one names the act of deciding how public money is divided among purposes?","question_kr":"오늘 난제는 세 개의 연결 어휘로 움직입니다. 공공 자금을 어떤 목적에 따라 나누는 ‘행위’를 가리키는 단어는 무엇일까요?","options":[{"en":"allocation","kr":"allocation","note_en":"distributing something for a purpose","note_kr":"목적에 따라 나누어 배정하는 일"},{"en":"scrutiny","kr":"scrutiny","note_en":"careful examination of a decision","note_kr":"결정을 면밀히 살펴보는 일"},{"en":"scarcity","kr":"scarcity","note_en":"a shortage of what is needed","note_kr":"필요한 것이 모자라는 상태"}],"answer":0,"explain_en":"Allocation is the word that turns “the budget” into real choices: who gets what, and for which purpose.","explain_kr":"allocation은 ‘예산’이라는 총액을 실제 선택으로 바꾸는 단어입니다. 누가 무엇을, 어떤 목적으로 받는지가 여기서 정해집니다.","open":false},{"step":"02","kind":"choice","question_en":"Where exactly does the current rule crack? Pick the sentence the headlines actually support.","question_kr":"지금 규칙이 금이 가는 지점은 어디일까요? 헤드라인이 실제로 뒷받침하는 문장을 고르세요.","options":[{"en":"The total was approved, so we already know every allocation was checked.","kr":"총액이 승인되었으므로 모든 배분이 이미 점검되었다는 것을 우리는 압니다.","note_en":"","note_kr":""},{"en":"Watchdogs left before the allocation could be examined, and no report shows how each peso will be checked.","kr":"배분을 살펴보기 전에 감시단체가 떠났고, 각 페소를 어떻게 점검할지 보여 주는 보고서는 없습니다.","note_en":"","note_kr":""},{"en":"The walkout stopped the whole budget process, so no money will move at all.","kr":"퇴장 때문에 예산 절차 전체가 멈췄으므로 자금은 전혀 집행되지 않을 것입니다.","note_en":"","note_kr":""}],"answer":1,"explain_en":"The crack is not the size of the budget — it is that the check stopped while the money keeps moving.","explain_kr":"금이 간 곳은 예산의 크기가 아니라, 자금은 계속 움직이는데 점검은 멈췄다는 점입니다.","open":false},{"step":"03","kind":"choice","question_en":"IF officials push the approved budget forward quickly, THEN what happens to scrutiny in today's story?","question_kr":"IF 당국이 승인된 예산을 빠르게 진행하면, THEN 오늘 기사에서 점검(scrutiny)에는 어떤 일이 생길까요?","options":[{"en":"The time left to examine each allocation gets shorter.","kr":"각 배분을 살펴볼 수 있는 시간이 줄어듭니다.","note_en":"","note_kr":""},{"en":"Public funds stop being limited once the budget passes.","kr":"예산이 통과되면 공공 자금은 더 이상 한정되지 않습니다.","note_en":"","note_kr":""},{"en":"Watchdogs gain more time to examine the choices.","kr":"감시단체가 선택을 살펴볼 시간을 더 얻습니다.","note_en":"","note_kr":""}],"answer":0,"explain_en":"Speed and scrutiny trade against each other: time spent on one is time taken from the other.","explain_kr":"속도와 점검은 서로 시간을 나눠 씁니다. 한쪽에 쓴 시간은 다른 쪽에서 빠져나갑니다.","open":false},{"step":"04","kind":"choice","question_en":"Which standard is a new value axis — a way to judge the decision — rather than a yes/no vote?","question_kr":"다음 중 ‘찬성/반대’가 아니라 결정을 판단하는 새로운 가치의 축에 가까운 기준은 무엇일까요?","options":[{"en":"Speed alone: whoever finishes the budget fastest has decided best.","kr":"속도만: 예산을 가장 빨리 끝낸 쪽이 가장 잘 결정한 것입니다.","note_en":"","note_kr":""},{"en":"Timely, explainable allocation: move forward while the choices and their reasons stay open to scrutiny.","kr":"신속하고 설명 가능한 배분: 절차를 진행하되 선택과 그 이유가 점검 가능하게 남아 있어야 합니다.","note_en":"","note_kr":""},{"en":"Size alone: a bigger budget is always a better one.","kr":"규모만: 예산이 클수록 언제나 더 좋은 예산입니다.","note_en":"","note_kr":""}],"answer":1,"explain_en":"The axis asks two things at once — did it move, and can residents see how scarcity shaped it?","explain_kr":"이 축은 두 가지를 동시에 묻습니다. 절차가 진행되었는가, 그리고 주민이 자원의 한계가 결정에 어떻게 반영됐는지 볼 수 있는가.","open":false}]},"steelman":{"headline_en":"Steelman Counter · survive the sharpest attack","headline_kr":"반대편 반격 방어전 · 가장 날카로운 반론을 견디기","prompt_en":"You have taken a side at step 04. Your opponent pushes back like this — how do you answer?","prompt_kr":"04단계에서 입장을 정했습니다. 상대가 이렇게 반격합니다 — 어떻게 막을래요?","stances":[{"id":"scrutiny_first","label_en":"Protect scrutiny first","label_kr":"점검을 먼저 지킨다","summary_en":"Put a check the public can read in place before the next peso moves.","summary_kr":"다음 페소가 움직이기 전에 시민이 읽을 수 있는 점검을 먼저 넣는다.","attack_en":"If you hold the process to build that check, the services the budget pays for wait — and the residents who wait longest are the ones with the least money to cover the gap.","attack_kr":"점검을 만들려고 절차를 붙잡으면 예산이 지불하는 서비스가 기다립니다. 그리고 가장 오래 기다리는 사람은 그 공백을 메울 돈이 가장 적은 주민입니다.","frames":[{"label_en":"Concede, then pivot","label_kr":"인정하고 전환","template_en":"It is true that a delay costs residents, but a delay can be ended by a deadline, while an untraceable allocation cannot be undone — because ______.","template_kr":"지연이 주민에게 비용이 된다는 점은 맞습니다. 그러나 지연은 기한을 정하면 끝낼 수 있고, 추적할 수 없는 배분은 되돌릴 수 없습니다. 왜냐하면 ______."},{"label_en":"Reframe the choice","label_kr":"선택의 틀 다시 잡기","template_en":"The real choice is not speed or scrutiny but ______, so I would ______ first.","template_kr":"진짜 선택은 속도냐 점검이냐가 아니라 ______이며, 그래서 나는 먼저 ______하겠습니다."},{"label_en":"Name the cost of giving in","label_kr":"양보의 비용 짚기","template_en":"Without a public check on each allocation, ______ will happen, and ______ pays for it most.","template_kr":"각 배분에 대한 공개 점검이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."}]},{"id":"move_first","label_en":"Move the decision forward first","label_kr":"결정을 먼저 진행한다","summary_en":"Release the approved funds now and publish the check as the money moves.","summary_kr":"승인된 자금을 먼저 집행하고, 자금이 움직이는 동안 점검을 공개한다.","attack_en":"By the time the report you promise appears, the money has already been spent — the watchdogs who walked out were the only people who could have caught the mistake before it happened.","attack_kr":"약속한 보고서가 나올 때면 자금은 이미 다 쓰인 뒤입니다. 실수가 벌어지기 전에 잡아낼 수 있었던 사람은 떠나간 감시단체뿐이었습니다.","frames":[{"label_en":"Concede, then pivot","label_kr":"인정하고 전환","template_en":"It is true that a late report cannot change a spent peso, but ______ would catch the next one, because ______.","template_kr":"늦은 보고서가 이미 쓴 페소를 바꾸지 못한다는 점은 맞습니다. 그러나 ______는 다음 페소를 잡아낼 수 있습니다. 왜냐하면 ______."},{"label_en":"Reframe the choice","label_kr":"선택의 틀 다시 잡기","template_en":"The real question is not whether we check, but ______, so ______ should come first.","template_kr":"진짜 질문은 점검하느냐가 아니라 ______이며, 그래서 ______가 먼저 와야 합니다."},{"label_en":"Name the cost of giving in","label_kr":"양보의 비용 짚기","template_en":"If the money moves before anyone can read the plan, ______ loses ______, and trust in the process goes with it.","template_kr":"누구도 계획을 읽기 전에 자금이 움직이면 ______는 ______를 잃고, 절차에 대한 신뢰도 함께 사라집니다."}]}]},"vocab_transfer":{"word":"allocation","stage1":{"sentence_en":"The two headlines put ______ and scrutiny side by side: public spending choices matter, and so does the ability to examine how those choices were made.","sentence_kr":"두 기사는 ______와 감시를 나란히 놓습니다. 공공 지출을 어디에 쓸지도 중요하지만, 그 선택이 어떻게 내려졌는지 살펴볼 수 있는지도 중요합니다.","answer":"allocation","accept":["allocation","allocations"],"explain_en":"Allocation is the distribution of something for a particular purpose — here, the money the bicam approved for 2027.","explain_kr":"allocation은 특정 목적을 위해 자원을 나누어 배정하는 일입니다. 여기서는 합동위원회가 승인한 2027년 예산이 그 대상입니다."},"stage2":{"prompt_en":"If you changed the allocation of your study hours or your monthly allowance tomorrow, what would you move — and what would you give up? One sentence.","prompt_kr":"내일 공부 시간이나 한 달 용돈의 allocation을 바꾼다면, 무엇을 옮기고 무엇을 포기하겠어요? 한 문장으로 쓰세요.","example_en":"I would change the allocation of my evening: forty minutes from scrolling to vocabulary, and I would give up one game round.","example_kr":"저녁의 allocation을 바꾸겠습니다. 스크롤에 쓰던 40분을 어휘 학습으로 옮기고, 게임 한 판을 포기하겠습니다."},"stage3":{"prompt_en":"Do you agree or disagree that a public budget should be easy for ordinary people to examine? Use today's 2027 budget story and “allocation” in three lines.","prompt_kr":"공공 예산은 일반 시민이 쉽게 살펴볼 수 있어야 한다는 의견에 동의하나요? 오늘 2027년 예산 기사와 ‘allocation’을 세 줄 안에 사용해 보세요.","skeleton":[{"label_en":"Position","label_kr":"입장","hint_en":"I agree / disagree that …","hint_kr":"나는 …에 동의한다 / 동의하지 않는다"},{"label_en":"Reason with today's word","label_kr":"오늘의 단어로 이유","hint_en":"… because the ______ of public money decides …","hint_kr":"… 왜냐하면 공적 자금의 ______이 …를 정하기 때문이다"},{"label_en":"Close","label_kr":"마무리","hint_en":"For this reason, …","hint_kr":"이런 이유로 …"}],"example_en":"I agree that a public budget should be easy to examine, because the allocation of public money decides which services reach people. However, an open document only helps if someone actually reads it, so the check has to be published. For this reason, I would keep both the budget and the check public."}},"rubric":{"word_forms":["allocation","allocations","allocationed","allocationing","the allocation","alloc","alloce","alloces","alloced","allocing"],"evidence_words":["budget","watchdog","scrutiny","public funds","transparency","services"],"linkers":["however","therefore","because","for example","although","as a result","on the other hand","while","so that"],"points":{"word":40,"evidence":35,"linker":25},"target_sentences":3,"sentence_range":[2,4]}}</script>
+    <script src="js/learning.js?v=20261215_v20"></script>
 </body>
 </html>

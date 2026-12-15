@@ -16,6 +16,39 @@ from datetime import datetime
 from pathlib import Path
 
 
+try:
+    from learning_block import (
+        normalize_learning,
+        learning_data_script,
+        gate_markup,
+        render_steelman,
+        render_vocab_transfer,
+        render_essay_lab,
+    )
+    LEARNING_BLOCKS = True
+except Exception as _lb_exc:  # the edition must build even if the new layer is missing
+    print(f"  WARNING: learning blocks unavailable ({_lb_exc})", file=sys.stderr)
+    LEARNING_BLOCKS = False
+
+    def normalize_learning(daily):
+        return {}
+
+    def learning_data_script(learning):
+        return ""
+
+    def gate_markup(gate):
+        return ""
+
+    def render_steelman(learning):
+        return ""
+
+    def render_vocab_transfer(learning):
+        return ""
+
+    def render_essay_lab(learning, daily):
+        return ""
+
+
 CACHE_DIR = Path("images/cache")
 EMERGENCY_IMAGE = "images/emergency-placeholder.svg"
 # data/image-manifest-<date>.json — article-matched local photos built by
@@ -942,7 +975,7 @@ def _build_travel_cards(weekly):
     return f'<div class="travel-grid">{cards}\n</div>'
 
 
-def build_practice_studio(daily):
+def build_practice_studio(daily, learning=None):
     """DET 1-minute essay practice — one prompt, one timed answer, one evidence link."""
     practice = daily.get("practice", {}) or {}
     word = (daily.get("word_of_day", {}) or {})
@@ -1010,12 +1043,17 @@ def build_practice_studio(daily):
                         <span class="en-content">About the DET</span><span class="kr-content">DET 안내</span>
                     </a>
                 </div>
-            </article>
+            </article>{render_essay_lab(learning, daily)}
         </section>'''
 
 
-def build_dilemma_card(layer):
-    """Complex problem-solving challenge: scenario, competing constraints, task, evaluation lens."""
+def build_dilemma_card(layer, learning=None):
+    """Complex problem-solving challenge: scenario, competing constraints, task, evaluation lens.
+
+    The four-step solving algorithm is wrapped in the Think-First Gate (each step's
+    conclusion stays shut until its checkpoint is answered) and the whole card ends
+    with the Steelman Counter, where the learner defends a chosen stance.
+    """
     dilemma = layer.get("complex_dilemma")
     if not isinstance(dilemma, dict):
         return ""
@@ -1191,31 +1229,51 @@ def build_dilemma_card(layer):
             out.append((step, title_en, title_kr or title_en, body_en, body_kr or body_en, if_not_then))
         return out[:4]
 
+    def gate_for(step):
+        for gate in ((learning or {}).get("think_gate") or {}).get("steps") or []:
+            if str(gate.get("step")) == str(step):
+                return gate
+        return None
+
     algo_html = ""
     a_steps = algo_steps()
     if a_steps:
         step_cards = []
+        gated_count = 0
         for s_step, s_title_en, s_title_kr, s_body_en, s_body_kr, branch in a_steps:
             cls = "cd-alg-step cd-alg-branch" if branch else "cd-alg-step"
+            gate = gate_for(s_step)
+            gate_html = gate_markup(gate)
+            if gate_html:
+                gated_count += 1
+                cls += " cd-alg-gated"
             step_cards.append(
-                f'<li class="{cls}">'
+                f'<li class="{cls}" data-step="{esc(s_step)}">'
                 f'<span class="cd-alg-num">{esc(s_step)}</span>'
                 f'<div class="cd-alg-body">'
                 f'<h4 class="cd-alg-title"><span class="en-content">{esc(s_title_en)}</span>'
                 f'<span class="kr-content">{esc(s_title_kr)}</span></h4>'
-                f'<p class="cd-alg-text"><span class="en-content">{esc(s_body_en)}</span>'
+                f'{gate_html}'
+                f'<p class="cd-alg-text cd-alg-conclusion"><span class="en-content">{esc(s_body_en)}</span>'
                 f'<span class="kr-content">{esc(s_body_kr)}</span></p>'
                 f'</div>'
                 f'</li>'
             )
+        teacher_toggle = (
+            '<button type="button" class="cd-alg-showall" data-open-all="1">'
+            '<span class="en-content">Show all (teacher)</span>'
+            '<span class="kr-content">전체 보기 (교사용)</span></button>'
+            if gated_count
+            else ""
+        )
         algo_html = f'''
-                <div class="cd-alg">
+                <div class="cd-alg" data-gate-count="{gated_count}">
                     <div class="cd-alg-head">
                         <div>
                             <span class="tok-dilemma-label"><span class="en-content">Solving algorithm · four steps from words to a decision</span><span class="kr-content">난제 해결 알고리즘 · 어휘에서 결정까지 네 단계</span></span>
                             <p class="cd-alg-lede"><span class="en-content">Do not jump to an answer. Walk the four steps in order and let the vocabulary carry the reasoning.</span><span class="kr-content">곧바로 답으로 뛰지 마세요. 네 단계를 차례로 걸으며, 어휘가 사고를 운반하게 하세요.</span></p>
                         </div>
-                        <span class="cd-alg-badge">01 → 04</span>
+                        <div class="cd-alg-head-side">{teacher_toggle}<span class="cd-alg-badge">01 → 04</span></div>
                     </div>
                     <ol class="cd-alg-track">{"".join(step_cards)}</ol>
                 </div>'''
@@ -1242,11 +1300,11 @@ def build_dilemma_card(layer):
                         <span class="en-content">{question_en}</span>
                         <span class="kr-content">{question_kr}</span>
                     </p>
-                </div>{lens_html}
+                </div>{lens_html}{render_steelman(learning)}
                 </article>'''
 
 
-def build_tok_lab(daily):
+def build_tok_lab(daily, learning=None):
     """TED-Ed × IB TOK lab: knowledge question, AOK/WOK, Think, Dig Deeper, essay extension."""
     layer = daily.get("knowledge_layer", {}) or {}
     question_en = layer.get("tok_question_en", "")
@@ -1279,7 +1337,7 @@ def build_tok_lab(daily):
     aok_kr = layer.get("aok_kr", "") or aok
     wok = layer.get("wok_en", "") or ""
     wok_kr = layer.get("wok_kr", "") or wok
-    dilemma_card = build_dilemma_card(layer)
+    dilemma_card = build_dilemma_card(layer, learning)
 
     return f'''
         <section id="tok-lab" class="tok-lab">
@@ -1588,8 +1646,11 @@ def build_html(daily, weekly):
     today_brief_html = build_today_brief(daily)
     learning_path_html = build_learning_path(daily)
     learning_track_html = build_learning_track(daily)
-    practice_studio_html = build_practice_studio(daily)
-    tok_lab_html = build_tok_lab(daily)
+    learning = normalize_learning(daily)
+    practice_studio_html = build_practice_studio(daily, learning)
+    tok_lab_html = build_tok_lab(daily, learning)
+    vocab_transfer_html = render_vocab_transfer(learning)
+    learning_json_html = learning_data_script(learning)
     super_teens_html = build_super_teens_banner()
     cache_check_html = "<!--CACHE_CHECK-->"
     cover_phrases = derive_key_phrases(cover, cover.get("subtitle_en", ""))
@@ -1654,7 +1715,7 @@ def build_html(daily, weekly):
                 <div class="word-grade">{word.get('grade', 'A+')}</div>{word_bridge}
             </div>
         </section>
-        {build_word_algorithm(word)}'''
+        {build_word_algorithm(word)}{vocab_transfer_html}'''
 
     html = f'''<!DOCTYPE html>
 <html lang="ko">
@@ -1667,6 +1728,7 @@ def build_html(daily, weekly):
     <meta name="description" content="필리핀 한인 커뮤니티를 위한 프리미엄 데일리 뉴스 · 맛집 · 여행 · 문화">
     <link rel="apple-touch-icon" href="images/main_article.png">
     <link rel="stylesheet" href="css/style.css?v={ver}">
+    <link rel="stylesheet" href="css/learning.css?v={ver}">
 </head>
 <body>
     <div class="cosmos-bg" aria-hidden="true">
@@ -1911,6 +1973,8 @@ def build_html(daily, weekly):
     <script src="js/main.js?v={ver}"></script>
     <script src="js/academy-data.js?v={ver}"></script>
     <script src="js/academy.js?v={ver}"></script>
+    {learning_json_html}
+    <script src="js/learning.js?v={ver}"></script>
 </body>
 </html>'''
     # The cache panel reports on every image of the page, so it is filled after the

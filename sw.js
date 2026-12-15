@@ -2,9 +2,11 @@ const CACHE_NAME = 'ican-heralds-2026-12-15';
 const STATIC_ASSETS = [
     './css/style.css',
     './css/food-hunter.css',
+    './css/learning.css',
     './js/main.js',
     './js/academy.js',
     './js/academy-data.js',
+    './js/learning.js',
     './manifest.json'
 ];
 
