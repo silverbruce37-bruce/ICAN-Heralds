@@ -581,7 +581,7 @@ def render_vocab_transfer(learning):
                     <span class="vt-stage">STAGE 1 · {spans("In the article", "기사 속")}</span>
                     <p class="vt-prompt">{spans(s1.get("sentence_en"), s1.get("sentence_kr"))}</p>
                     <div class="vt-row">
-                        <input type="text" class="vt-input" id="vtStage1" autocomplete="off" spellcheck="false" placeholder="{_attr(word)}">
+                        <input type="text" class="vt-input" id="vtStage1" autocomplete="off" spellcheck="false" placeholder="______">
                         <button type="button" class="lb-btn" id="vtStage1Check">{spans("Check", "확인")}</button>
                     </div>
                     <p class="vt-feedback" id="vtStage1Fb" hidden></p>
