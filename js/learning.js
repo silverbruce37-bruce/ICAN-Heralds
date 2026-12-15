@@ -584,6 +584,16 @@
             var vt = DATA.vocab_transfer || {};
             var r = essayState.result;
             if (!r) return;
+            // Always carry a word sentence: the learner's own line if written, else the essay
+            // sentence that already uses today's word.
+            var wordName = String(vt.word || '').toLowerCase();
+            var wordSentence = vocabState.stage2 || '';
+            if (!wordSentence && wordName) {
+                var sents = sentenceList(essayState.text);
+                for (var i = 0; i < sents.length; i++) {
+                    if (sents[i].toLowerCase().indexOf(wordName) !== -1) { wordSentence = sents[i]; break; }
+                }
+            }
             var lines = [];
             lines.push('ICAN HERALDS · 3-Sentence Lab');
             lines.push('Date: ' + (DATA.edition_date || ''));
@@ -601,7 +611,7 @@
                 if (steelmanState.defence) lines.push('[Defence] ' + steelmanState.defence);
             }
             if (vocabState.stage1ok && vocabState.stage1) lines.push('[Word in the article] ' + vocabState.stage1);
-            if (vocabState.stage2) lines.push('[Word in my life] ' + vocabState.stage2);
+            if (wordSentence) lines.push('[Word sentence] ' + wordSentence);
             if (vocabState.stage3ok) lines.push('[DET skeleton] ' + (vocabState.stage3 || []).filter(Boolean).join(' / '));
             lines.push('');
             lines.push('[Rubric] ' + r.total + '/100 · ' + r.grade + ' · ' + r.words + ' words · ' + r.sentences + ' sentences');
