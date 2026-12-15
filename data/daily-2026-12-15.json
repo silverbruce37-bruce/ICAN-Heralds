@@ -1,0 +1,252 @@
+{
+  "edition_date": "2026-12-15",
+  "header_date_line": "TUESDAY, DECEMBER 15, 2026 | PHILIPPINES | VOL. 227",
+  "dashboard": {
+    "php_krw_rate": "20.65",
+    "weather_en": "28°C Mainly Clear",
+    "weather_kr": "28°C 대체로 맑음",
+    "date": "2026.12.15",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:1",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 24°",
+    "weather_range_kr": "최고 32° / 최저 24°",
+    "weather_pop": 47,
+    "date_iso": "2026-12-15",
+    "updated_at_pht": "2026-12-15 08:21 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Bicam approves P7.2-trillion budget for 2027",
+    "headline_kr": "예산 합의기구, 2027년 7조2천억 페소 예산 승인",
+    "subtitle_en": "The bicameral conference committee approved the proposed national budget for 2027. The debate over how public money is allocated continues, with budget watchdogs walking out as the bicam increased what Rappler described as “soft pork.”",
+    "subtitle_kr": "상·하원 합동 예산위원회가 2027년 국가 예산안을 승인했습니다. 공적 자금의 배분을 둘러싼 논쟁은 이어지고 있으며, 라플러는 합동위원회가 이른바 ‘소프트 포크’를 늘리자 예산 감시단체들이 퇴장했다고 보도했습니다.",
+    "body_en": [
+      "GMA News reports that the bicameral conference committee approved a P7.2-trillion budget for 2027. Approval marks a step in the budget process, but the headline alone does not provide a breakdown of all spending or say how individual programs will affect residents.",
+      "A separate Rappler report says budget watchdogs walked out as the bicam increased “soft pork.” The two headlines put allocation and scrutiny side by side: public spending choices matter, and so does the ability to examine how those choices were made. The word allocation means the distribution of something for a particular purpose.",
+      "For Korean residents in the Philippines, the budget is part of the public framework around services and government priorities, though these headlines do not specify effects on Korean households. The useful question is not only where money goes, but how clearly the decisions can be explained and checked."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 상·하원 합동 예산위원회가 2027년 7조2천억 페소 규모의 예산안을 승인했습니다. 이는 예산 심의 과정의 한 단계입니다. 다만 헤드라인만으로는 전체 지출 내역이나 각 사업이 주민에게 미칠 영향을 알 수 없습니다.",
+      "라플러는 합동위원회가 ‘소프트 포크’를 늘리자 예산 감시단체들이 퇴장했다고 별도로 보도했습니다. 두 기사는 예산 배분과 감시를 함께 보여 줍니다. 공공 지출을 어디에 쓸지뿐 아니라 그 결정이 어떻게 내려졌는지 살펴볼 수 있는지도 중요합니다. allocation은 특정 목적을 위해 자원을 나누어 배정하는 일을 뜻합니다.",
+      "필리핀에 사는 한국인에게도 국가 예산은 공공 서비스와 정부의 우선순위가 정해지는 틀의 일부입니다. 하지만 이 헤드라인만으로 한국인 가구에 미칠 구체적인 영향을 단정할 수는 없습니다. 예산이 어디로 가는지와 함께, 그 결정이 얼마나 분명하게 설명되고 점검될 수 있는지를 살펴볼 필요가 있습니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012641/bicam-approves-p7-2-trillion-budget-for-2027/story/",
+    "image_seed": "cover-2026-12-15",
+    "image_query": "lawmakers reviewing budget documents",
+    "image_caption": "Photo: Illustrative image of lawmakers reviewing budget documents (AI-generated, December 15, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "NCRPO activates full alert status from December 15",
+    "headline_kr": "NCRPO, 12월 15일부터 최고 경계 태세 발령",
+    "lead_en": "GMA News reports that the Philippine National Police–National Capital Region Police Office activated full alert status effective December 15. Metro Manila residents, including Korean residents, should follow official local advisories; the headline does not specify additional restrictions or a particular threat.",
+    "lead_kr": "GMA 뉴스에 따르면 필리핀 경찰청 수도권경찰청(NCRPO)이 12월 15일부터 최고 경계 태세에 들어갔습니다. 한국인을 포함한 메트로 마닐라 주민은 당국의 공식 안내를 확인하는 것이 좋습니다. 헤드라인에는 추가 제한 조치나 구체적인 위협이 명시되지 않았습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/regions/1012643/pnp-ncrpo-activates-full-alert-status-effective-dec-15-2026/story/",
+    "image_seed": "feat-2026-12-15",
+    "image_query": "police officers city patrol",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Higher electricity rates loom next year",
+      "headline_kr": "내년 전기요금 인상 가능성",
+      "summary_en": "Philstar reports that higher electricity rates may be coming next year. The headline gives no rate or household impact, so residents should look for further official and provider updates.",
+      "summary_kr": "필스타는 내년에 전기요금이 오를 가능성이 있다고 보도했습니다. 헤드라인에는 인상 폭이나 가구별 영향이 제시되지 않았으므로, 주민은 당국과 전력 공급업체의 후속 안내를 확인해야 합니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/15/2576929/higher-electricity-rates-loom-next-year",
+      "image_seed": "news1-2026-12-15",
+      "image_query": "electric meter power lines",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Printed books prompt a rethink of digital learning",
+      "headline_kr": "인쇄 책의 재조명, 디지털 학습 재검토 촉구",
+      "summary_en": "Philstar reports that renewed interest in pens, paper and printed books is prompting a review of digital learning. The headline points to a discussion about learning tools, without specifying a policy change.",
+      "summary_kr": "필스타는 펜과 종이, 인쇄된 책의 재조명이 디지털 학습을 재검토하는 계기가 되고 있다고 보도했습니다. 헤드라인은 학습 도구에 관한 논의를 전하지만, 구체적인 정책 변경을 밝히지는 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/15/2576956/resurgence-pen-paper-printed-books-underscores-review-digital-learning",
+      "image_seed": "news2-2026-12-15",
+      "image_query": "printed books notebook pen",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Senate approves PH-Japan tax treaty",
+      "headline_kr": "필리핀 상원, 일본과의 이중과세 방지 조약 승인",
+      "summary_en": "GMA News reports that the Senate approved a treaty between the Philippines and Japan to avoid double taxation. The headline does not give details about its implementation or effects on individual taxpayers.",
+      "summary_kr": "GMA 뉴스는 필리핀 상원이 일본과의 이중과세 방지 조약을 승인했다고 보도했습니다. 헤드라인에는 시행 세부 사항이나 개인 납세자에게 미칠 영향이 담기지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012636/senate-approves-ph-japan-double-taxation-avoidance-treaty/story/",
+      "image_seed": "news3-2026-12-15",
+      "image_query": "Philippines Japan flags",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Three dead, two hurt in Baguio City fire",
+      "headline_kr": "바기오시 화재로 3명 사망, 2명 부상",
+      "summary_en": "GMA News reports that a fire in Baguio City left three people dead and two injured. The headline does not provide further details about the fire or its cause.",
+      "summary_kr": "GMA 뉴스는 바기오시에서 발생한 화재로 3명이 숨지고 2명이 다쳤다고 보도했습니다. 헤드라인에는 화재의 경위나 원인이 추가로 제시되지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/regions/1012648/3-dead-2-hurt-in-baguio-city-fire/story/",
+      "image_seed": "news4-2026-12-15",
+      "image_query": "firefighters responding city fire",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "allocation",
+    "pronunciation": "/ˌæləˈkeɪʃən/",
+    "type": "noun",
+    "definition_en": "The act of distributing something for a particular purpose.",
+    "definition_kr": "특정한 목적을 위해 자원을 나누어 배정하는 일.",
+    "example_en": "The budget allocation drew attention to how public money would be distributed.",
+    "example_kr": "예산 배분은 공공 자금이 어떻게 나뉘어 쓰일지에 관심을 모았다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A community needs a rule for sharing limited things, such as money, so people can see what each part is meant to do. Allocation names the act of distributing those resources for a purpose.",
+      "rule_kr": "01단계 — 공동체는 돈처럼 한정된 자원을 나누는 기준이 필요합니다. allocation은 자원을 어떤 목적에 맞게 배정하는 일을 가리킵니다.",
+      "reality_en": "Step 02 — A clear allocation can help people understand priorities and judge whether resources are being used as intended. That makes fairness something people can examine, not just a promise.",
+      "reality_kr": "02단계 — 배분 기준이 분명하면 사람들은 무엇을 우선하는지, 자원이 목적에 맞게 쓰이는지 살펴볼 수 있습니다. 공정성이 말에 그치지 않고 점검할 수 있는 기준이 됩니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty sandcastle if people cannot find out where resources went or why a choice was made. A plan written on paper is not enough if it cannot be checked.",
+      "sandcastle_kr": "03단계 — 자원이 어디로 갔는지, 왜 그런 선택을 했는지 알 수 없다면 배분 원칙은 모래성처럼 무너집니다. 문서에 계획이 적혀 있다는 것만으로는 충분하지 않습니다.",
+      "new_axis_en": "Step 04 — In today's budget story, ask whether an allocation is both useful and open to scrutiny. A strong choice should explain its purpose and leave room for people to check the result.",
+      "new_axis_kr": "04단계 — 오늘 예산 기사에서는 배분이 필요한 곳에 도움이 되는 동시에 감시와 점검도 가능한지 생각해 보세요. 좋은 결정은 목적을 설명하고 결과를 확인할 수 있게 해야 합니다.",
+      "kid_prompt_en": "Read today's budget story, choose one public need you think should be considered, and write a sentence explaining your allocation—what would you choose and why?",
+      "kid_prompt_kr": "오늘 예산 기사를 읽고 우선 고려해야 할 공공의 필요 하나를 골라 배분 방식을 설명하는 문장을 써 보세요. 무엇을 선택하고, 그 이유는 무엇인가요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that a public budget should be easy for ordinary people to examine? Use today's story about the approved 2027 budget and the word “allocation” to explain your view.",
+    "det_question_kr": "공공 예산은 일반 시민이 쉽게 살펴볼 수 있어야 한다는 의견에 동의하나요, 동의하지 않나요? 오늘 승인된 2027년 예산 기사와 ‘allocation’이라는 단어를 활용해 자신의 생각을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Explain your main reason. 3. Use one detail from today's budget coverage. 4. End with a clear conclusion.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 가장 중요한 이유를 설명합니다. 3. 오늘 예산 보도의 내용을 하나 활용합니다. 4. 분명한 결론으로 마무리합니다.",
+    "det_link_en": "Use the GMA News report on the approved 2027 budget and the Rappler report about budget watchdogs walking out as your evidence.",
+    "det_link_kr": "근거로 2027년 예산 승인에 관한 GMA 뉴스와 예산 감시단체의 퇴장을 보도한 라플러 기사를 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do the methods used to check a public decision affect what we can claim to know about its fairness?",
+    "tok_question_kr": "공공 결정을 점검하는 방법은 그 결정이 공정하다고 우리가 주장할 수 있는 범위에 어떤 영향을 미칠까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A public budget decision is easier to assess when its allocations and reasons can be examined.",
+    "claim_kr": "공공 예산의 배분과 결정 이유를 살펴볼 수 있을 때 그 결정은 더 쉽게 평가할 수 있다.",
+    "counterclaim_en": "Even accessible explanations may not settle whether a budget is fair, because people can reasonably disagree about which needs deserve priority.",
+    "counterclaim_kr": "설명이 공개되어도 어떤 필요를 우선해야 하는지에 대해서는 사람들이 합리적으로 다를 수 있으므로 예산의 공정성이 완전히 결론 나지 않을 수 있다.",
+    "teded_keyword": "public budget transparency",
+    "teded_why_en": "Look for a lesson explaining how access to public information can help people evaluate government decisions.",
+    "teded_why_kr": "공공 정보에 접근하는 일이 정부 결정을 평가하는 데 어떻게 도움이 되는지 설명하는 강의를 찾아보세요.",
+    "think_task_en": "Compare the budget approval headline with the report of watchdogs walking out: identify what each headline lets you know and what evidence you would still need before judging the decision.",
+    "think_task_kr": "예산 승인 헤드라인과 감시단체의 퇴장 보도를 비교하세요. 각 헤드라인으로 알 수 있는 점과 결정을 평가하기 전에 더 필요한 근거를 구분해 보세요.",
+    "dig_deeper_en": "Find the official bicameral conference committee budget document or another primary government record, then identify what it states about allocations and what it does not explain.",
+    "dig_deeper_kr": "상·하원 합동 예산위원회의 공식 예산 문서나 다른 정부 1차 자료를 찾아 배분에 관해 무엇을 밝히고 무엇을 설명하지 않는지 확인하세요.",
+    "essay_task_en": "In about 150 words, discuss whether public access to budget information is enough to support a claim of fairness. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing. Refer to today's budget approval and watchdog coverage while distinguishing what is reported from what remains unknown.",
+    "essay_task_kr": "공공 예산 정보에 접근할 수 있다는 사실만으로 공정성 주장을 뒷받침하기에 충분한지 약 150단어로 논하세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 언어를 활용하세요. 오늘 예산 승인과 감시단체 보도를 참고하되, 보도된 사실과 아직 알 수 없는 점을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The bicameral conference committee has approved the 2027 budget, while Rappler reports that budget watchdogs walked out as the bicam increased “soft pork.” Public officials must move the approved budget process forward, while watchdogs want decisions on public money to be open to scrutiny. Residents need public services, but these headlines do not tell them how every allocation will affect those services. Time, limited public funds and trust in the process cannot all be treated as unlimited.",
+      "scenario_kr": "상·하원 합동 예산위원회는 2027년 예산안을 승인했고, 라플러는 합동위원회가 ‘소프트 포크’를 늘리자 예산 감시단체들이 퇴장했다고 보도했습니다. 공공 당국은 승인된 예산 절차를 진행해야 하고, 감시단체는 공적 자금에 관한 결정이 점검 가능하기를 바랍니다. 주민에게는 공공 서비스가 필요하지만, 이 헤드라인만으로는 각 배분이 서비스에 어떤 영향을 미칠지 알 수 없습니다. 처리 시간과 한정된 공공 자금, 절차에 대한 신뢰를 모두 무한한 것으로 취급할 수는 없습니다.",
+      "constraints": [
+        {
+          "en": "Officials need to move the approved budget process forward, while watchdogs want more opportunity to examine how public money is allocated.",
+          "kr": "당국은 승인된 예산 절차를 진행해야 하지만, 감시단체는 공적 자금의 배분을 더 살펴볼 기회를 원합니다."
+        },
+        {
+          "en": "Public funds are limited, and the headlines do not provide a full account of every allocation or its effects.",
+          "kr": "공공 자금은 한정되어 있으며, 헤드라인에는 모든 배분과 그 영향에 대한 전체 내역이 없습니다."
+        },
+        {
+          "en": "If officials prioritize speed and public services, watchdogs may have less time to scrutinize choices; if scrutiny delays the process, residents may have to wait longer for decisions to move forward.",
+          "kr": "당국이 신속한 처리와 공공 서비스를 우선하면 감시단체의 점검 시간이 줄 수 있습니다. 반대로 점검으로 절차가 늦어지면 주민은 결정이 진행되기를 더 오래 기다려야 할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a concrete process for moving the approved budget forward while allowing meaningful scrutiny. Explain what you would sacrifice first and what you would protect first, and justify how your plan balances limited public funds, time and trust.",
+      "question_kr": "승인된 예산을 진행하면서도 실질적인 점검을 보장할 구체적인 절차를 설계하세요. 무엇을 먼저 포기하고 무엇을 우선 지킬지 설명하고, 한정된 공공 자금과 시간, 신뢰 사이의 균형을 어떻게 잡을지 근거를 들어 쓰세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "allocation",
+          "meaning_en": "distribution for a purpose",
+          "meaning_kr": "목적에 따른 배분",
+          "role_in_dilemma_en": "Allocation helps you identify how officials distribute limited public funds and which choices watchdogs want to examine.",
+          "role_in_dilemma_kr": "allocation은 당국이 한정된 공공 자금을 어떻게 나누는지, 감시단체가 어떤 선택을 살펴보려 하는지 보게 합니다."
+        },
+        {
+          "word": "scrutiny",
+          "meaning_en": "careful examination",
+          "meaning_kr": "면밀한 검토",
+          "role_in_dilemma_en": "Scrutiny names the watchdogs’ need to examine budget choices, which may compete with moving the process forward quickly.",
+          "role_in_dilemma_kr": "scrutiny는 감시단체가 예산 결정을 살펴보려는 필요를 가리키며, 이는 절차를 신속히 진행하려는 요구와 충돌할 수 있습니다."
+        },
+        {
+          "word": "scarcity",
+          "meaning_en": "a shortage of something needed",
+          "meaning_kr": "필요한 것의 부족",
+          "role_in_dilemma_en": "Scarcity draws attention to the limit on public funds and the trade-offs residents may face if some needs are prioritized over others.",
+          "role_in_dilemma_kr": "scarcity는 공공 자금의 한계와 일부 필요를 우선할 때 주민이 감수할 수 있는 선택의 대가를 드러냅니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use allocation for the distribution of limited funds, scrutiny for watchdogs’ examination of choices, and scarcity for the limits on resources. These words show the conflict between moving decisions forward and making them carefully reviewable.",
+          "body_kr": "allocation은 한정된 자금의 배분, scrutiny는 감시단체의 결정 검토, scarcity는 자원의 한계를 가리킵니다. 이 어휘는 결정을 진행하는 일과 충분히 점검할 수 있게 하는 일 사이의 갈등을 보여 줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Officials need the approved process to move forward, while watchdogs seek scrutiny and residents need public services. The headlines do not settle what every allocation funds or how its effects will be checked, so trust can crack if explanations are missing.",
+          "body_kr": "당국은 승인된 절차를 진행해야 하고, 감시단체는 점검을 원하며, 주민에게는 공공 서비스가 필요합니다. 헤드라인은 각 배분의 용도나 효과를 확인하는 방법을 밝히지 않으므로 설명이 부족하면 신뢰가 흔들릴 수 있습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF officials prioritize speed, THEN the process may move forward sooner, but scrutiny of allocation may be harder to complete. IF they build in more scrutiny, THEN choices may be easier to examine, but scarcity of time could slow the process.",
+          "body_kr": "IF 당국이 신속성을 우선하면 THEN 절차가 더 빨리 진행될 수 있지만 allocation에 대한 scrutiny를 충분히 마치기 어려울 수 있습니다. IF 더 많은 점검 절차를 마련하면 THEN 결정을 살펴보기 쉬워질 수 있지만 시간 부족으로 진행이 늦어질 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of timely, explainable allocation: move the process forward while making the choices and their reasons available for scrutiny. Judge success by whether residents can see how scarcity shaped the decision, not by speed alone.",
+          "body_kr": "신속하면서도 설명 가능한 배분을 기준으로 삼으세요. 절차를 진행하되 선택과 그 이유를 점검할 수 있게 해야 합니다. 속도만이 아니라 주민이 자원의 한계가 결정에 어떻게 반영됐는지 확인할 수 있는지를 기준으로 성과를 판단하세요."
+        }
+      ]
+    }
+  }
+}

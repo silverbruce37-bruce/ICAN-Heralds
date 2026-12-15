@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-15",
+    "vol": 227,
+    "cover_en": "Bicam approves P7.2-trillion budget for 2027",
+    "cover_kr": "예산 합의기구, 2027년 7조2천억 페소 예산 승인",
+    "headlines_en": [
+      "NCRPO activates full alert status from December 15",
+      "Higher electricity rates loom next year",
+      "Printed books prompt a rethink of digital learning",
+      "Senate approves PH-Japan tax treaty",
+      "Three dead, two hurt in Baguio City fire"
+    ],
+    "headlines_kr": [
+      "NCRPO, 12월 15일부터 최고 경계 태세 발령",
+      "내년 전기요금 인상 가능성",
+      "인쇄 책의 재조명, 디지털 학습 재검토 촉구",
+      "필리핀 상원, 일본과의 이중과세 방지 조약 승인",
+      "바기오시 화재로 3명 사망, 2명 부상"
+    ],
+    "tags": [
+      "Security",
+      "Economy",
+      "Safety",
+      "Cooperation",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-14",
     "vol": 226,
     "cover_en": "Bicam agrees to raise DOLE’s 2027 budget to P60.4 billion",

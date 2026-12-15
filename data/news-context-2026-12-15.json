@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:21:22.165588+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "3 dead, 2 hurt in Baguio City fire",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1012648/3-dead-2-hurt-in-baguio-city-fire/story/",
+      "summary": "Three people died while two others were injured in a fire that hit a residential area in Barangay Pinsao Pilot, Baguio City on Monday evening, the Baguio City Fire Station said Tuesday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T08:16:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Inside the Newsroom] How the ‘angry nerds’ help us cover the budget bicam",
+      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-watchdogs-covering-budget-bicam-2027/",
+      "summary": "Without the help of budget watchdogs, many of us in the media would have been drowning in numbers",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-15T08:00:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Laguna politician’s firm linked to P657-M housing project in his city",
+      "link": "https://www.rappler.com/newsbreak/investigative/laguna-politician-firm-links-housing-project-his-city/",
+      "summary": "Questions of conflict of interest arise because Altissima Enterprises, his construction company, remained involved in the project even after he became a congressman",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-15T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "[New Rx] Health ayuda or investment? The economic choices facing Philippine LGUs",
+      "link": "https://www.rappler.com/voices/thought-leaders/new-rx-health-aid-investment-local-governments-choices-philippines/",
+      "summary": "With shrinking donor funds, local governments should focus on long-term economic gains from healthcare system investments over temporary medical aid",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-15T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Budget watchdogs walk out as bicam increases ‘soft pork’",
+      "link": "https://www.rappler.com/philippines/budget-watchdogs-bicam-walkout/",
+      "summary": "People’s Budget Coalition co-convenor Ken Abante calls the bicam-approved allocation a 'bastardized version of the public health budget' that would perpetuate patronage politics",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-15T07:46:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "17-year-old pleads not guilty to murder of Chinese immigrant in New York, media reports",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012644/17-year-old-pleads-not-guilty-to-murder-of-chinese-immigrant-in-new-york-media-reports/story/",
+      "summary": "The 17-year-old boy charged with the murder of Chinese immigrant chef Jie Cai Liang on a New York City subway pleaded not guilty in a Brooklyn courtroom on Monday, US media reported, the latest development in a case that prompted national o",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T06:00:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP-NCRPO activates full alert status effective Dec. 15, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1012643/pnp-ncrpo-activates-full-alert-status-effective-dec-15-2026/story/",
+      "summary": "The PNP-National Capital Region Police Office (NCRPO) has activated its full alert status effective Tuesday, December 15, 2026, at 12:01 AM.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T04:59:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam approves P7.2-trillion budget for 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012641/bicam-approves-p7-2-trillion-budget-for-2027/story/",
+      "summary": "Senate and House contingents to the bicameral conference committee have approved the proposed P7.2-trillion national budget for next year after reconciling the disagreeing provisions.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T04:10:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Archbishop Uy to celebrate Misa de Gallo in Southern and Northern Cebu churches",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1012640/archbishop-uy-to-celebrate-misa-de-gallo-in-southern-and-northern-cebu-churches/story/",
+      "summary": "Cebu Archbishop Alberto “Abet” Uy will visit various parishes across the archdiocese to preside over the traditional nine-day Misa de Gallo dawn Masses, or votive Masses in honor of the Blessed Virgin Mary held in anticipation of Christmas.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T03:22:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "Japan court sentences 'dark part-time job' crime boss to death",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012639/japan-court-sentences-dark-part-time-job-crime-boss-to-death/story/",
+      "summary": "A Japanese court on Monday sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies that killed one person, calling his crimes \"extremely despicable.\"",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T02:19:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque was 'clean' of bruises in photos, Upsilon lawyer says",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012638/basti-roque-was-clean-of-bruises-in-photos-upsilon-lawyer-says/story/",
+      "summary": "Photos taken on December 1, a day before his death, showed that University of the Philippines (UP) Diliman student Nico Sebastian \"Basti\" Roque had no visible bruises or injuries, the lead counsel of the Upsilon Sigma Phi fraternity, said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T02:09:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Misis ng Pinoy na nasawi umano sa Ukraine, nanawagan ng tulong sa PH gov't para maiuwi ang mister niya",
+      "link": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1012637/asawa-ng-pinoy-na-nasawi-umano-sa-ukraine-labis-na-nag-aalala-sa-kalagayan-ng-mister/story/",
+      "summary": "Isang Pilipino ang iniulat na nagsisilbi sa armed forces ng Russia ang sinasabing nasawi sa pakikidigma sa Ukraine. Ang misis niya, labis na nag-aalala lalo na\"t Agosto pa nang huli siyang makatanggap ng mensahe mula sa mister.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T01:03:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate approves PH-Japan double taxation avoidance treaty",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012636/senate-approves-ph-japan-double-taxation-avoidance-treaty/story/",
+      "summary": "The Senate on Monday approved on third reading a resolution concurring in the ratification of the convention between the Philippines and Japan to avoid double taxation for citizens and residents of both nations.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T00:55:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012635/earthquake-in-northwest-china-kills-at-least-62-damages-thousands-of-houses/story/",
+      "summary": "A magnitude 5.8 earthquake killed at least 62 people, injured more than 100 others and damaged thousands of houses in northwest China on Monday, state media reported.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-15T00:12:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte's bank records, SALN among strongest impeachment evidence --law experts",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012633/sara-duterte-s-bank-records-saln-among-strongest-impeachment-evidence-law-experts/story/",
+      "summary": "The strongest evidence revealed during the impeachment trial against Vice President Sara Duterte was her signature submitted to the bank when she opened an account with her father, former President Rodrigo Duterte, alongside her declaration",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-15T00:02:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "CA upholds conviction of ex-PMA cadets in hazing case",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576901/ca-upholds-conviction-ex-pma-cadets-hazing-case",
+      "summary": "Suspects in the death by hazing of Darwin Dormitorio, a fourth-class cadet, have had their convictions affirmed by the Court of Appeals.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos urges Filipinos to get free medicines",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576908/marcos-urges-filipinos-get-free-medicines",
+      "summary": "President Marcos encouraged Filipinos yesterday to avail themselves of up to P20,000 per year in free medicines under the Philippine Health Insurance Corp. Guaranteed and Accessible Medications for Outpatient Treatment program.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate ethics panel dismisses complaint vs Escudero",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576913/senate-ethics-panel-dismisses-complaint-vs-escudero",
+      "summary": "The Senate ethics committee yesterday dismissed an ethics complaint against Sen. Francis Escudero after he submitted a document showing that the Commission on Elections had cleared him of an alleged election offense.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Impeachment court decision unappealable – Carpio",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576917/impeachment-court-decision-unappealable-carpio",
+      "summary": "Any decision by the senator-judges on Thursday in the impeachment trial of Vice President Sara Duterte is deemed final and can no longer be appealed, according to retired Supreme Court senior associate justice Antonio Carpio.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Metro Manila gun permits suspended until December 17",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576926/metro-manila-gun-permits-suspended-until-december-17",
+      "summary": "The Philippine National Police has suspended permits to carry firearms outside residences and banned the transport of firearms and explosives across Metro Manila until Dec. 17 ahead of the Senate’s scheduled verdict on Vice President Sara D",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Higher electricity rates loom next year",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576929/higher-electricity-rates-loom-next-year",
+      "summary": "Households and businesses may face higher electricity bills next year, as the prolonged Middle East crisis converges with El Niño, according to the Energy Regulatory Commission.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fuel prices retreat today",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576937/fuel-prices-retreat-today",
+      "summary": "The motoring public gets a break today, as fuel prices roll back across the board amid improving global oil supply conditions.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate probe on impeach bribery allegations pushed",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576948/senate-probe-impeach-bribery-allegations-pushed",
+      "summary": "Sen. Panfilo Lacson is pushing for an investigation on allegations that senator-judges were offered billions of pesos through allocations in the 2027 budget in exchange for votes to convict Vice President Sara Duterte.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Resurgence of pen, paper, printed books underscores review of digital learning",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576956/resurgence-pen-paper-printed-books-underscores-review-digital-learning",
+      "summary": "The Catholic Educational Association of the Philippines yesterday called for a re-evaluation of increasingly digitized education, citing research showing the cognitive benefits of handwriting and printed books over digital alternatives.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bato, Loren can vote if they appear – Sherwin",
+      "link": "https://www.philstar.com/headlines/2026/12/15/2576961/bato-loren-can-vote-if-they-appear-sherwin",
+      "summary": "Senators Ronald dela Rosa and Loren Legarda, both of whom are facing arrest warrants, can cast their votes on Vice President Sara Duterte’s impeachment trial if they appear on Dec. 17, according to Senate President Sherwin Gatchalian.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-15T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam realigns P11.4-B from DOH's Medical Assistance Program to boost Zero Balance Billing",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012632/bicam-realigns-p11-4-b-from-doh-s-medical-assistance-program-to-boost-zero-balance-billing/story/",
+      "summary": "Lawmakers in the bicameral conference committee agreed on Monday to realign P11.44 billion from the Department of Health\"s Medical Assistance Program (MAP) to expand the Zero Balance Billing Program in fiscal year 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T23:50:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "Agricultural damage due to El Niño nears P11B",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012630/agricultural-damage-due-to-el-ni-o-nears-p11b/story/",
+      "summary": "The ongoing El Niño phenomenon has caused P10.92 billion in damage and losses to the agricultural sector, according to the latest data from the Department of Agriculture (DA).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T23:03:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Israel’s new government launches inquiry into October 7 security lapses",
+      "link": "https://www.rappler.com/world/middle-east/israel-new-government-inquiry-october-7-security-lapses/",
+      "summary": "The commission will scrutinize the policies and decisions of Israel's political leadership and its military regarding Hamas and the Palestinian Authority",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T22:56:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "Gardiola surrenders after arrest warrant issued | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-14-2026/",
+      "summary": "Today’s headlines: Edwin Gardiola, national budget, dead sea turtles",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T22:13:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Top 3 Duterte ICC trial moments: December 7 to 10, 2026",
+      "link": "https://www.rappler.com/philippines/top-moments-duterte-icc-trial-december-7-10-2026/",
+      "summary": "Rappler's Jairo Bolledo breaks down three highlights so far from Rodrigo Duterte's trial from December 7 to 10, 2026",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T21:29:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte submits SALNs, bank records to counter impeachment allegations",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012619/sara-duterte-submits-salns-bank-records-to-counter-impeachment-allegations/story/",
+      "summary": "Vice President Sara Duterte on Monday formally submitted evidence to defend herself from allegations of unexplained wealth before the Senate impeachment court, including her wealth statements and bank records.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T21:23:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "LOOK BACK: Incumbent senators who also sat in Corona trial all convicted him",
+      "link": "https://www.rappler.com/philippines/look-back-sara-duterte-trial-senator-judges-voted-convict-corona/",
+      "summary": "These senator-judges voted 'guilty' in the Corona trial due to his failure to truthfully disclose his assets. Will this logic stand when they decide on Sara Duterte's case?",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T21:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Will Sara Duterte return to the Senate on impeachment verdict day?",
+      "link": "https://www.rappler.com/newsbreak/inside-track/sara-duterte-senate-appearance-impeachment-trial-verdict-day/",
+      "summary": "Over the past week, Vice President Sara Duterte has attended a celebrity wedding, birthday party, and an education official's wake",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T20:36:18+08:00",
+      "cite": true
+    },
+    {
+      "title": "Consunjis, Ramon Ang, Indonesian tycoon: 5 takeaways from Semirara coal auction",
+      "link": "https://www.rappler.com/business/consunji-ramon-ang-indonesia-semirara-coal-auction-update/",
+      "summary": "From the players to the court cases that could complicate things, here's what we know so far about the fight for the Semirara coal mine",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-14T19:50:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Maynilad, Manila Water customers face higher bills in January 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012610/maynilad-manila-water-customers-face-higher-bills-in-january-2027/story/",
+      "summary": "Customers of Maynilad Water Services, Inc. and Manila Water Company, Inc. will face higher water bills starting January 2027, depending mainly on consumption, the Metropolitan Waterworks and Sewerage System (MWSS) said Monday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T19:13:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Not our doomsday': Prosecution confident ahead of Dec. 17 Sara Duterte verdict",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012607/not-our-doomsday-prosecution-confident-ahead-of-dec-17-sara-duterte-verdict/story/",
+      "summary": "The December 17 verdict day for the impeachment trial of Vice President Sara Duterte won\"t be the prosecution\"s doomsday, House lead prosecutor Gerville Luistro of Batangas said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T18:59:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ethics panel junks complaint vs. Escudero over P30-M campaign donation",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012603/ethics-panel-junks-complaint-vs-escudero-over-p30-m-campaign-donation/story/",
+      "summary": "The Senate Ethics and Privileges committee on Monday dismissed the complaint filed against Senator Francis “Chiz” Escudero over the P30-million campaign donation he received in 2022 from contractor Lawrence Lubiano.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T18:20:42+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palay farmgate price rises 29.4% to P21.90/kg in Nov. 2026 -- PSA",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012599/palay-farmgate-price-rises-29-4-to-p21-90-kg-in-nov-2026-psa/story/",
+      "summary": "The average farmgate price of dry palay rose to P21.90 per kilogram in November 2026, up 29.4% from P16.92 per kilogram in the same month last year, according to the Philippine Statistics Authority (PSA).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T17:53:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate suspends Dec. 15-16 sessions ahead of Sara Duterte impeachment trial verdict",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012594/senate-suspends-dec-15-16-sessions-ahead-of-sara-duterte-impeachment-trial-verdict/story/",
+      "summary": "The Senate has suspended its sessions on December 15 and 16 to give senator-judges time to study the evidence and prepare their explanations of vote in the impeachment trial of Vice President Sara Duterte, Senate President Sherwin Gatchalia",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T17:08:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bam Aquino denies causing bicam delays due to school projects funding",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012592/bam-aquino-denies-causing-bicam-delays-due-to-school-projects-funding/story/",
+      "summary": "Senator Bam Aquino on Monday denied allegations that the bicameral conference committee deliberations on the proposed 2027 national budget is being delayed because of his supposed bid to take control over P8 billion worth of school building",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-14T17:00:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bicam hikes DSWD budget by nearly P8B, boosts crisis assistance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnlOSFdnaTFPZV9FYW54Qno5Z3FQOC0zSWpBRWM5dGZ2LVRrQVg5TTFXbGp2M3l6QTNHWWF1T2lNdE1vTHlsZFU0NEhObzlGd0tPbzZEbmJLYnhsbk0xcWEwaFdfMVlfMGFqeDVFOFh4S1M1dHhwNWREdnlIQTNudTN4aDhqSkRyOXpnbWRKdVBOMlc1T2Zpdw?oc=5",
+      "summary": "Bicam hikes DSWD budget by nearly P8B, boosts crisis assistance Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-15T00:08:55+00:00",
+      "cite": false
+    },
+    {
+      "title": "House launches budget transparency portal during bicam",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2hnc3ZNNERtdXMxbEpPbVpkVkI1M2RodHVLQ0lKMjBxSjlXOFotZ2pwRWltYVVGRHB2eDhCQ0hmTmExMTNhRHMxbDVFUkNKek5XY2JLMDVBeGxsaWhpbzZvc1EtdzBRa1U1ZTJIZkNUdG9yRmVwcWRhWDZHMGRiclhkUFAzMnpsVjhvUUl3?oc=5",
+      "summary": "House launches budget transparency portal during bicam Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-14T23:43:16+00:00",
+      "cite": false
+    },
+    {
+      "title": "NCRPO places Metro Manila on full alert ahead of VP verdict",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaHcyNGdaSy1EcnR5WXpVa2kzZ0w1V3Q5SC1fdXFIMTF0RzYwdHBpVGhJZVR5Tk9UQXFXcE53VnVDUXZwSldjTTJBdEZLTllFZ3dyajBwaldkYW90TnlmYXd0czhRT1lNY194bDJpelFlWE1iVmdtOVpDak1TUVVmVG9VSktMYjF6eEFfcmRqRTRkZ053aHBydDFKRkdpUdIBowFBVV95cUxPZDNrT1JBUzJWNkJFUnJhdVc2dTY2dGNLWi1OelQwTFJ0czNiTDZSakxRWlpiRVpxTWVrd1N1NWUwcGZqSUJpM3duTGxkYUdwUUVVTFRVNHFJTDhIY3RGNUJ1TXMxMS1uTjdnM01JeGlDeUtjUExTR005QTlPbnJldl9OamxRN0ZjNUNwclhOeUlKU1VEOVA3dWxnQXgyT2FUVnlF?oc=5",
+      "summary": "NCRPO places Metro Manila on full alert ahead of VP verdict Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-14T23:43:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Fair weather, localized thunderstorms forecast in most of PH",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUMzYVY2Y3BoT2JOTTlWbUFTS2ZYTWdvM3NTWENSMTVJMGxGcUNWSzR3UHpTeGdZSV9zXzhMY1RvdTlicjdURkJ2a2xLZnFVd2lYbjlJeUcxTkRfUnJhRXRsendVcjc2OUU5VjZTbGd5OWo5cWUwcXh2YWM5MEJCZkFWakY2ODBqQkItejZSc1dtZ2Fh?oc=5",
+      "summary": "Fair weather, localized thunderstorms forecast in most of PH Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-14T23:17:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Water bills in Metro Manila will rise on Jan. 1, 2027. Here is how much more you will pay",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMzZUMVR6Nk9ZWHhadEpiUlBPMU9OcTFySnpTeHBUVmpUOXF2XzZnX2pScnlxT2Y5THVkdkpROE15NVlWaVNtLUxkaEw5dnBLSTFHTEhFeU5WeEJlSU5PajBHOHoteGZaMFJoUDUySHBrUHdnSGp5R2hGWHRKejd3dVlQVQ?oc=5",
+      "summary": "Water bills in Metro Manila will rise on Jan. 1, 2027. Here is how much more you will pay astig.ph",
+      "source": "astig.ph",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-14T18:35:34+00:00",
+      "cite": false
+    }
+  ]
+}

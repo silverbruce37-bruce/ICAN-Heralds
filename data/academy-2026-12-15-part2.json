@@ -1,0 +1,503 @@
+{
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Learning with Different Tools",
+        "title_kr": "다양한 학습 도구",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "People learn using tools such as <span class=kw>printed books</span>, pens, paper, and digital devices. Each tool can offer a different way to read, write, or review information. Renewed interest in print has prompted discussion about digital learning, but the report does not say that a policy has changed. The key question is which tools help learners and in what situations.",
+        "text_kr": "사람들은 <span class=kw>인쇄된 책</span>, 펜, 종이, 디지털 기기 같은 도구를 사용해 배웁니다. 도구마다 읽고 쓰고 정보를 복습하는 방식이 다를 수 있습니다. 인쇄물에 대한 관심이 다시 커지면서 디지털 학습을 돌아보자는 논의가 나왔지만, 보도 내용만으로 정책이 바뀌었다고 볼 수는 없습니다. 어떤 도구가 어떤 상황에서 학습에 도움이 되는지가 핵심 질문입니다.",
+        "bilingual_en": "A learning tool is useful when it fits the learner and the task.",
+        "bilingual_kr": "학습 도구는 학습자와 과제에 잘 맞을 때 유용합니다.",
+        "speaking_en": "Name one learning task you prefer to do on paper and explain why.",
+        "speaking_kr": "종이로 하는 것을 더 좋아하는 학습 활동 한 가지를 말하고 이유를 설명해 봅시다.",
+        "writing_en": "Write two sentences comparing a printed page with a digital screen.",
+        "writing_kr": "인쇄된 종이와 디지털 화면을 비교하는 문장 두 개를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "printed book",
+            "kr": "인쇄된 책"
+          },
+          {
+            "en": "digital device",
+            "kr": "디지털 기기"
+          },
+          {
+            "en": "learning tool",
+            "kr": "학습 도구"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Digital learning can make it easy to access and share materials, while printed materials offer a physical page that learners can hold and mark. These are possible differences, not proof that one format always works better. Learning also depends on the subject, the activity, and the learner. The report signals a discussion about learning tools, rather than announcing a decision to replace digital learning.",
+        "text_kr": "디지털 학습은 자료를 쉽게 이용하고 공유하게 해 줄 수 있고, 인쇄물은 손에 들고 표시하며 읽을 수 있습니다. 이는 두 형식의 가능한 차이이지, 한쪽이 언제나 더 효과적이라는 증거는 아닙니다. 학습 효과는 과목과 활동, 학습자에 따라서도 달라질 수 있습니다. 보도는 학습 도구를 다시 논의한다고 전할 뿐, 디지털 학습을 없애기로 했다고 발표하지는 않습니다.",
+        "bilingual_en": "A discussion about a tool is not the same as a decision to abandon another tool.",
+        "bilingual_kr": "어떤 도구를 다시 논의하는 것과 다른 도구를 없애기로 결정하는 것은 다릅니다.",
+        "speaking_en": "Explain one situation in which a digital resource could be useful and one in which print could be useful.",
+        "speaking_kr": "디지털 자료가 유용할 수 있는 상황과 인쇄물이 유용할 수 있는 상황을 하나씩 설명해 봅시다.",
+        "writing_en": "Write a short comparison that names one possible strength of each format without claiming that one is always best.",
+        "writing_kr": "어느 한쪽이 항상 더 좋다고 단정하지 말고, 두 형식의 장점을 하나씩 비교해 써 봅시다.",
+        "vocab": [
+          {
+            "en": "access",
+            "kr": "이용"
+          },
+          {
+            "en": "format",
+            "kr": "형식"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say the renewed interest in print has prompted?",
+          "q_kr": "인쇄물에 대한 관심이 다시 커지면서 어떤 논의가 나왔나요?",
+          "opts": [
+            {
+              "en": "A review of digital learning",
+              "kr": "디지털 학습을 돌아보자는 논의",
+              "correct": true
+            },
+            {
+              "en": "A confirmed ban on digital devices",
+              "kr": "디지털 기기를 금지한다는 확정 발표",
+              "correct": false
+            },
+            {
+              "en": "A rule requiring every learner to use printed books",
+              "kr": "모든 학습자가 인쇄된 책을 써야 한다는 규정",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families and students living in the Philippines may use printed and digital materials for school, language learning, and communication with relatives. This article does not establish that their schools or learning routines will change. Families can consider practical questions such as which format is available, readable, and suitable for a particular task. Comparing experiences can help learners make thoughtful choices without treating one format as the only answer.",
+        "text_kr": "필리핀에 사는 한인 가정과 학생들은 학교 공부, 언어 학습, 가족과의 소통에 인쇄물과 디지털 자료를 모두 사용할 수 있습니다. 이 보도만으로 이들의 학교나 학습 방식이 바뀐다고 단정할 수는 없습니다. 가정에서는 어떤 형식을 쉽게 구할 수 있는지, 읽기 편한지, 과제에 잘 맞는지 살펴볼 수 있습니다. 서로의 경험을 비교하면 한 가지 형식만 정답으로 여기지 않고 더 신중하게 선택할 수 있습니다.",
+        "bilingual_en": "For Korean learners in the Philippines, the best choice can depend on the task, access, and personal needs.",
+        "bilingual_kr": "필리핀의 한인 학습자에게 알맞은 도구는 과제와 이용 환경, 개인의 필요에 따라 달라질 수 있습니다.",
+        "speaking_en": "Describe how a Korean student in the Philippines might choose between a printed and digital resource for one specific assignment.",
+        "speaking_kr": "필리핀에 사는 한인 학생이 특정 과제를 할 때 인쇄 자료와 디지털 자료 중 무엇을 고를지 상황을 들어 말해 봅시다.",
+        "writing_en": "Write a brief note to a classmate recommending a format for one study task and giving a reason.",
+        "writing_kr": "공부 과제 하나를 정해 친구에게 알맞은 자료 형식을 추천하고 이유를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "availability",
+            "kr": "이용 가능성"
+          },
+          {
+            "en": "personal needs",
+            "kr": "개인의 필요"
+          },
+          {
+            "en": "study routine",
+            "kr": "학습 습관"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "The discussion invites us to ask how schools should judge learning tools: by convenience, learner experience, learning outcomes, or a combination of these. Personal preference can be useful evidence about comfort, but it cannot by itself prove which format leads to better learning. A careful review would compare specific tasks and include different learners' needs. The article raises this question without reporting a final policy choice.",
+        "text_kr": "이번 논의는 학교가 학습 도구를 편리함, 학습자의 경험, 학습 결과 중 무엇으로 평가해야 하는지 생각하게 합니다. 개인의 선호는 사용하기 편한지를 보여 주는 단서가 될 수 있지만, 그것만으로 어느 형식이 더 잘 배우게 하는지 증명할 수는 없습니다. 신중한 검토라면 구체적인 과제를 비교하고 다양한 학습자의 필요도 살펴야 합니다. 이 보도는 이런 질문을 제기하지만 최종 정책을 전하지는 않습니다.",
+        "bilingual_en": "Good decisions about learning tools need more than nostalgia or novelty; they need evidence about learners and tasks.",
+        "bilingual_kr": "학습 도구를 잘 선택하려면 과거에 대한 향수나 새로움뿐 아니라 학습자와 과제에 관한 근거가 필요합니다.",
+        "speaking_en": "State whether schools should use both print and digital tools, and support your position with one reason and one piece of evidence you would want.",
+        "speaking_kr": "학교가 인쇄물과 디지털 도구를 함께 사용해야 하는지 입장을 말하고, 이유와 필요한 근거를 하나씩 제시해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how schools should compare printed and digital learning tools.",
+        "writing_kr": "학교가 인쇄 학습 도구와 디지털 학습 도구를 어떻게 비교해야 할지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should schools keep both printed and digital learning materials available, or prioritize one format?",
+        "debate_kr": "학교는 인쇄 자료와 디지털 자료를 모두 제공해야 할까요, 아니면 한 가지 형식을 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "learning outcome",
+            "kr": "학습 결과"
+          },
+          {
+            "en": "learner experience",
+            "kr": "학습자 경험"
+          },
+          {
+            "en": "evaluate",
+            "kr": "평가하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Which study task do you find easier on paper, and why?",
+      "What evidence could help compare printed and digital learning?",
+      "How might a learner's needs affect their choice of study tool?"
+    ],
+    "suggestions_kr": [
+      "어떤 공부는 종이로 할 때 더 쉽다고 느끼며, 그 이유는 무엇인가요?",
+      "인쇄 학습과 디지털 학습을 비교하려면 어떤 근거가 필요할까요?",
+      "학습자의 필요에 따라 공부 도구 선택은 어떻게 달라질 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a learning format helps students learn better rather than simply feel more familiar or convenient?",
+      "question_kr": "학습 형식이 익숙하거나 편리하게 느껴지는 것을 넘어 실제로 학습에 더 도움이 되는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that printed materials improve learning by considering a counter-example, such as a task where an accessible digital resource may work better.",
+      "task_kr": "인쇄물이 학습을 더 잘하게 한다는 주장을 검토해 봅시다. 접근하기 쉬운 디지털 자료가 더 효과적일 수 있는 과제를 반례로 들어 보세요."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Tax Treaty?",
+        "title_kr": "조세 조약이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>tax treaty</span> is an agreement between countries about how certain tax matters should be handled. The Philippines and Japan have a treaty intended to avoid <span class=kw>double taxation</span>, when the same income may be taxed in both countries. The Philippine Senate has approved the treaty, according to the report. The headline alone does not explain how it will be implemented or affect any particular taxpayer.",
+        "text_kr": "<span class=kw>조세 조약</span>은 나라 사이에 특정 세금 문제를 어떻게 다룰지 정하는 약속입니다. 필리핀과 일본의 조약은 같은 소득에 두 나라가 세금을 매길 수 있는 <span class=kw>이중 과세</span>를 피하는 것을 목적으로 합니다. 보도에 따르면 필리핀 상원은 이 조약을 승인했습니다. 다만 제목만으로는 조약이 어떻게 시행되거나 특정 납세자에게 어떤 영향을 줄지 알 수 없습니다.",
+        "bilingual_en": "A tax treaty sets rules between countries; its approval alone does not tell every taxpayer what to do.",
+        "bilingual_kr": "조세 조약은 나라 사이의 규칙을 정하지만, 승인 사실만으로 모든 납세자가 무엇을 해야 하는지는 알 수 없습니다.",
+        "speaking_en": "Explain in your own words what double taxation means.",
+        "speaking_kr": "이중 과세가 무엇인지 자기 말로 설명해 봅시다.",
+        "writing_en": "Write one sentence describing why two countries might make a tax treaty.",
+        "writing_kr": "두 나라가 조세 조약을 맺는 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "tax treaty",
+            "kr": "조세 조약"
+          },
+          {
+            "en": "double taxation",
+            "kr": "이중 과세"
+          },
+          {
+            "en": "taxpayer",
+            "kr": "납세자"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "When people or businesses have connections to more than one country, questions can arise about which country's tax rules apply to particular income. A treaty can provide agreed rules intended to reduce the risk of the same income being taxed twice. Senate approval is a reported step, but the article headline does not describe any remaining procedures, start date, or detailed rules. Those details matter before drawing conclusions about individual cases.",
+        "text_kr": "사람이나 기업이 두 나라 이상과 관련이 있으면 특정 소득에 어느 나라의 세금 규칙을 적용할지 문제가 생길 수 있습니다. 조약은 같은 소득에 세금이 두 번 부과될 위험을 줄이기 위한 합의된 규칙을 마련할 수 있습니다. 상원 승인은 보도된 절차 중 하나이지만, 제목에는 남은 절차나 시행 시점, 구체적인 규칙이 나오지 않습니다. 개인의 상황을 판단하려면 이런 세부 내용을 확인해야 합니다.",
+        "bilingual_en": "Approval is important, but the treaty's actual rules and timing are needed to understand its effects.",
+        "bilingual_kr": "승인은 중요하지만, 실제 영향을 알려면 조약의 구체적인 규칙과 시행 시점을 알아야 합니다.",
+        "speaking_en": "Describe why a person with income connected to two countries might need clear tax rules.",
+        "speaking_kr": "두 나라와 관련된 소득이 있는 사람에게 명확한 세금 규칙이 왜 필요할지 설명해 봅시다.",
+        "writing_en": "Write one question you would ask before claiming that the treaty changes an individual's taxes.",
+        "writing_kr": "이 조약이 개인의 세금을 바꾼다고 말하기 전에 확인할 질문을 하나 써 봅시다.",
+        "vocab": [
+          {
+            "en": "income",
+            "kr": "소득"
+          },
+          {
+            "en": "rule",
+            "kr": "규칙"
+          },
+          {
+            "en": "implementation",
+            "kr": "시행"
+          }
+        ],
+        "quiz": {
+          "q_en": "What purpose does the Philippines-Japan treaty have, according to the report?",
+          "q_kr": "보도에 따르면 필리핀-일본 조약의 목적은 무엇인가요?",
+          "opts": [
+            {
+              "en": "To avoid double taxation",
+              "kr": "이중 과세를 피하는 것",
+              "correct": true
+            },
+            {
+              "en": "To remove all taxes in both countries",
+              "kr": "두 나라의 모든 세금을 없애는 것",
+              "correct": false
+            },
+            {
+              "en": "To set one tax rate for every person",
+              "kr": "모든 사람에게 같은 세율을 정하는 것",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents and businesses in the Philippines may have questions about taxes if their work, income, or financial activities connect with more than one country. This Philippines-Japan treaty is specifically between the Philippines and Japan; it is not a treaty between Korea and the Philippines. The report does not say it changes the tax responsibilities of Korean community members. Anyone facing a real tax question would need to check the rules that apply to their own situation with an appropriate professional or official source.",
+        "text_kr": "필리핀에 사는 한인과 사업체는 일이나 소득, 금융 활동이 여러 나라와 관련될 때 세금에 대해 궁금한 점이 생길 수 있습니다. 이번 조약은 필리핀과 일본 사이의 조약이지, 한국과 필리핀 사이의 조약은 아닙니다. 보도는 이 조약이 필리핀 한인 사회 구성원의 세금 책임을 바꾼다고 말하지 않습니다. 실제 세금 문제가 있다면 자신의 상황에 적용되는 규칙을 전문가나 공식 자료를 통해 확인해야 합니다.",
+        "bilingual_en": "Koreans in the Philippines should not assume that a Philippines-Japan treaty applies to them.",
+        "bilingual_kr": "필리핀에 사는 한인은 필리핀-일본 조약이 자신에게 적용된다고 섣불리 생각해서는 안 됩니다.",
+        "speaking_en": "Explain why a Korean resident in the Philippines should check which countries a treaty covers before relying on it.",
+        "speaking_kr": "필리핀에 사는 한인이 조약을 참고하기 전에 적용 대상 국가를 확인해야 하는 이유를 설명해 봅시다.",
+        "writing_en": "Write a careful two-sentence note distinguishing what the report says from what a Korean resident would still need to verify.",
+        "writing_kr": "보도에서 확인되는 내용과 필리핀 거주 한인이 추가로 확인해야 할 점을 구분해 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "residency",
+            "kr": "거주 자격"
+          },
+          {
+            "en": "tax responsibility",
+            "kr": "세금 책임"
+          },
+          {
+            "en": "official source",
+            "kr": "공식 자료"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Tax treaties involve cooperation between governments, but the public needs clear information to understand what an agreement changes. A headline can report approval without explaining the rules, timing, or groups affected. This creates a useful distinction between knowing that a treaty was approved and knowing how it applies in practice. Readers should avoid turning a treaty's stated purpose into an unsupported promise about every taxpayer's outcome.",
+        "text_kr": "조세 조약은 정부 간 협력을 포함하지만, 시민이 조약의 변화를 이해하려면 알기 쉬운 정보가 필요합니다. 제목은 승인을 전하면서도 규칙과 시행 시점, 영향을 받는 집단은 설명하지 않을 수 있습니다. 따라서 조약이 승인되었다는 사실을 아는 것과 실제 적용 방식을 아는 것은 구분해야 합니다. 조약의 목적만으로 모든 납세자의 결과를 단정하지 않는 태도가 중요합니다.",
+        "bilingual_en": "Knowing that a treaty was approved is different from knowing exactly who benefits and how.",
+        "bilingual_kr": "조약이 승인되었다는 사실을 아는 것과 누가 어떻게 혜택을 받는지 아는 것은 다릅니다.",
+        "speaking_en": "State whether governments should publish plain-language explanations of tax treaties, and give one reason.",
+        "speaking_kr": "정부가 조세 조약을 쉬운 말로 설명해야 하는지 입장을 정하고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what information citizens need after a tax treaty is approved.",
+        "writing_kr": "조세 조약이 승인된 뒤 시민에게 어떤 정보가 필요한지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "After approving a tax treaty, should governments be required to explain its practical effects in plain language before it takes effect?",
+        "debate_kr": "조세 조약을 승인한 정부는 조약이 시행되기 전에 실제 영향을 쉬운 말로 설명해야 할까요?",
+        "vocab": [
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          },
+          {
+            "en": "practical effect",
+            "kr": "실제 영향"
+          },
+          {
+            "en": "agreement",
+            "kr": "합의"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why might the same income raise tax questions in two countries?",
+      "What information is missing before we can judge the treaty's effects on an individual?",
+      "Why should Korean residents in the Philippines check which countries a treaty covers?"
+    ],
+    "suggestions_kr": [
+      "같은 소득이 두 나라에서 세금 문제를 일으킬 수 있는 이유는 무엇인가요?",
+      "조약이 개인에게 미치는 영향을 판단하려면 어떤 정보가 더 필요할까요?",
+      "필리핀에 사는 한인이 조약의 적용 국가를 확인해야 하는 이유는 무엇인가요?"
+    ],
+    "tok": {
+      "question_en": "How do we know what a treaty changes when a report tells us it was approved but does not describe its rules or implementation?",
+      "question_kr": "보도에서 조약이 승인되었다는 사실만 알려 주고 규칙이나 시행 방식을 설명하지 않을 때, 조약의 변화를 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that treaty approval immediately changes every individual's tax bill against the counter-example that the report gives no implementation details or personal tax outcomes.",
+      "task_kr": "조약 승인으로 모든 개인의 세금이 즉시 바뀐다는 주장을 검토해 봅시다. 보도에 시행 세부 사항이나 개인별 세금 결과가 없다는 점을 반례로 살펴보세요."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding a Fire Report",
+        "title_kr": "화재 보도 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A fire can put lives and buildings at risk and may cause deaths or injuries. The report says a fire in Baguio City left three people dead and two injured. It does not provide further details about where the fire began or what caused it. We can recognize the seriousness of the reported outcome while being careful not to guess the cause.",
+        "text_kr": "화재는 사람의 생명과 건물에 위험을 일으켜 사망이나 부상으로 이어질 수 있습니다. 보도에 따르면 바기오시에서 발생한 화재로 세 명이 숨지고 두 명이 다쳤습니다. 화재가 어디서 시작됐는지, 원인이 무엇인지는 자세히 전해지지 않았습니다. 보도된 피해의 심각성을 이해하되 원인을 함부로 추측하지 않는 것이 중요합니다.",
+        "bilingual_en": "We know the reported toll, but the available report does not tell us the cause.",
+        "bilingual_kr": "보도된 인명 피해는 알지만, 현재 알려진 내용만으로는 원인을 알 수 없습니다.",
+        "speaking_en": "Summarize the reported deaths and injuries in one careful sentence.",
+        "speaking_kr": "사망자와 부상자 수를 정확히 담아 조심스러운 문장 하나로 요약해 봅시다.",
+        "writing_en": "Write one sentence stating what the report confirms and one thing it does not explain.",
+        "writing_kr": "보도에서 확인된 사실 한 가지와 설명되지 않은 점 한 가지를 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "fire",
+            "kr": "화재"
+          },
+          {
+            "en": "injury",
+            "kr": "부상"
+          },
+          {
+            "en": "cause",
+            "kr": "원인"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Reports of fires often develop as authorities and reporters gather more information. At this stage, the article gives the location and the number of people reported dead or injured, but not the fire's cause or other circumstances. Separating confirmed details from unknowns helps readers avoid spreading rumors. It also leaves room for later verified information to clarify what happened.",
+        "text_kr": "화재 보도는 관계 기관과 기자가 정보를 모으면서 내용이 더해지는 경우가 많습니다. 현재 보도에는 장소와 사망·부상 인원이 나와 있지만, 화재 원인이나 다른 상황은 설명되지 않았습니다. 확인된 사실과 모르는 점을 구분하면 소문을 퍼뜨리는 일을 피할 수 있습니다. 이후 검증된 정보가 나오면 사건의 경위를 더 정확히 이해할 수 있습니다.",
+        "bilingual_en": "Responsible readers distinguish confirmed facts from unanswered questions.",
+        "bilingual_kr": "책임감 있는 독자는 확인된 사실과 아직 답이 없는 질문을 구분합니다.",
+        "speaking_en": "Say one confirmed fact from the report and one question that remains unanswered.",
+        "speaking_kr": "보도에서 확인된 사실 한 가지와 아직 답이 나오지 않은 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write a two-column list of one known detail and one unknown detail about the fire.",
+        "writing_kr": "화재에 관해 알려진 점과 알려지지 않은 점을 하나씩 나누어 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          },
+          {
+            "en": "circumstance",
+            "kr": "상황"
+          },
+          {
+            "en": "rumor",
+            "kr": "소문"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which detail does the report provide?",
+          "q_kr": "보도에서 확인할 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "Three people died and two were injured",
+              "kr": "세 명이 숨지고 두 명이 다쳤다",
+              "correct": true
+            },
+            {
+              "en": "The exact cause of the fire",
+              "kr": "화재의 정확한 원인",
+              "correct": false
+            },
+            {
+              "en": "The exact place where the fire began",
+              "kr": "화재가 시작된 정확한 장소",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may want to follow verified local updates and know how to contact trusted local emergency services in their area. This report does not say that Korean residents were involved or that the fire affects a particular Korean community. Families can use the news as a reminder to discuss general fire-safety habits, such as knowing how to leave a building safely. Practical advice should come from reliable local guidance rather than guesses about this incident.",
+        "text_kr": "필리핀에 사는 한인은 검증된 지역 소식을 확인하고 자신이 사는 곳의 신뢰할 수 있는 긴급 연락처를 알아둘 수 있습니다. 이 보도는 한인 주민이 사건에 연루되었다거나 특정 한인 사회가 영향을 받았다고 말하지 않습니다. 가정에서는 이번 사건의 원인을 추측하기보다 건물에서 안전하게 대피하는 방법 같은 일반적인 화재 안전 습관을 이야기해 볼 수 있습니다. 실제 안전 지침은 이 사건에 대한 추측이 아니라 믿을 만한 지역 안내를 따라야 합니다.",
+        "bilingual_en": "For Koreans in the Philippines, useful action means checking reliable local guidance, not assuming the report describes their own community.",
+        "bilingual_kr": "필리핀의 한인에게 도움이 되는 행동은 보도가 자신의 공동체를 다룬다고 단정하는 것이 아니라 신뢰할 수 있는 지역 안내를 확인하는 것입니다.",
+        "speaking_en": "Suggest one general way a Korean family in the Philippines can prepare for a fire without guessing about this incident.",
+        "speaking_kr": "이번 화재의 원인을 추측하지 않으면서 필리핀의 한인 가정이 화재에 대비할 방법 한 가지를 제안해 봅시다.",
+        "writing_en": "Write a short safety reminder for a Korean classmate in the Philippines, using general advice rather than unverified claims about the fire.",
+        "writing_kr": "확인되지 않은 화재 정보를 넣지 말고, 필리핀에 사는 한인 친구에게 전할 짧은 안전 수칙을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "emergency service",
+            "kr": "긴급 구조 기관"
+          },
+          {
+            "en": "evacuate",
+            "kr": "대피하다"
+          },
+          {
+            "en": "reliable guidance",
+            "kr": "신뢰할 수 있는 안내"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A serious fire report can inform the public, but incomplete information creates a responsibility to communicate carefully. Readers may want explanations quickly, yet an unverified claim about a cause can unfairly blame people or mislead others. Good reporting distinguishes what is known from what remains under investigation. Public discussion can focus both on accurate updates and on general ways communities prepare for emergencies.",
+        "text_kr": "심각한 화재 보도는 시민에게 정보를 전하지만, 정보가 부족할 때는 신중하게 전달해야 할 책임도 생깁니다. 독자는 빠른 설명을 원할 수 있지만, 확인되지 않은 원인 주장은 누군가를 부당하게 탓하거나 사람들을 오해하게 할 수 있습니다. 좋은 보도는 확인된 내용과 아직 조사 중인 내용을 구분합니다. 시민은 정확한 후속 정보와 지역사회의 일반적인 재난 대비 방법을 함께 이야기할 수 있습니다.",
+        "bilingual_en": "In a developing emergency story, accuracy and restraint matter as much as speed.",
+        "bilingual_kr": "진행 중인 재난 보도에서는 빠른 전달만큼 정확성과 신중함도 중요합니다.",
+        "speaking_en": "State whether news outlets should wait for verified information before naming a possible fire cause, and explain your reason.",
+        "speaking_kr": "언론이 화재 원인을 보도하기 전에 검증된 정보를 기다려야 하는지 입장을 말하고 이유를 설명해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how news reports should handle unknown details after a fatal fire.",
+        "writing_kr": "사망자가 발생한 화재 보도에서 아직 확인되지 않은 내용을 언론이 어떻게 다뤄야 할지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When a fire causes deaths and injuries, should news outlets report possible causes quickly or wait until those causes are verified?",
+        "debate_kr": "화재로 사망자와 부상자가 발생했을 때 언론은 추정 원인을 빠르게 보도해야 할까요, 아니면 검증될 때까지 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "verification",
+            "kr": "검증"
+          },
+          {
+            "en": "responsibility",
+            "kr": "책임"
+          },
+          {
+            "en": "mislead",
+            "kr": "오해하게 하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What facts about the Baguio City fire does the report confirm?",
+      "Why is it risky to guess the cause of a fire before it is verified?",
+      "What general fire-safety information could families discuss?"
+    ],
+    "suggestions_kr": [
+      "바기오시 화재에 대해 보도에서 확인된 사실은 무엇인가요?",
+      "화재 원인이 검증되기 전에 추측하는 것은 왜 위험할까요?",
+      "가정에서 이야기해 볼 수 있는 일반적인 화재 안전 정보는 무엇인가요?"
+    ],
+    "tok": {
+      "question_en": "When a news report gives a death toll but not a cause, how can we distinguish what we know from what we only suspect?",
+      "question_kr": "뉴스가 사망자 수는 전하면서 원인은 밝히지 않을 때, 우리가 아는 것과 추측하는 것을 어떻게 구분할 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the fire was caused by a particular factor against the counter-example that the report gives no cause; identify what additional verified evidence would be needed.",
+      "task_kr": "화재가 특정 요인 때문에 발생했다는 주장을 검토해 봅시다. 보도에 원인이 나오지 않는다는 점을 반례로 삼고, 주장을 확인하려면 어떤 추가 근거가 필요한지 밝혀 보세요."
+    }
+  }
+}

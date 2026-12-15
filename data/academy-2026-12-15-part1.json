@@ -1,0 +1,503 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a National Budget?",
+        "title_kr": "국가 예산이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>national budget</span> is a plan for how a government expects to collect and spend public money. It can fund services and projects such as schools, roads, and health care. The proposed 2027 budget is reported to total P7.2 trillion. Lawmakers must decide how to divide that money among competing priorities.",
+        "text_kr": "<span class=kw>국가 예산</span>은 정부가 공공 재원을 얼마나 거두고 어디에 쓸지 세우는 계획입니다. 예산은 학교, 도로, 보건 서비스 같은 사업에 쓰일 수 있습니다. 보도에 따르면 2027년 예산안 규모는 7조 2천억 페소입니다. 국회의원들은 여러 필요와 우선순위 사이에서 재원을 나누어야 합니다.",
+        "bilingual_en": "A budget is not just a total amount; it is a set of choices about public priorities.",
+        "bilingual_kr": "예산은 단순한 총액이 아니라 공공의 우선순위를 정하는 선택입니다.",
+        "speaking_en": "Explain in one sentence what a national budget helps a government plan.",
+        "speaking_kr": "국가 예산이 정부의 어떤 계획에 도움이 되는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write down two public services that a national budget might support.",
+        "writing_kr": "국가 예산으로 지원할 수 있는 공공 서비스 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "national budget",
+            "kr": "국가 예산"
+          },
+          {
+            "en": "public money",
+            "kr": "공공 재원"
+          },
+          {
+            "en": "priority",
+            "kr": "우선순위"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "How Budget Decisions Are Made",
+        "title_kr": "예산은 어떻게 결정될까요?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The bicameral conference committee, often called the bicam, brings together representatives from the two chambers of the Philippine Congress to settle differences between their budget versions. Its approval is an important step, but the budget still follows the remaining official process before it becomes law. The article says the committee increased what Rappler described as “soft pork.” This phrase can refer to funds whose specific uses may be less clearly identified in advance, so transparency and oversight matter.",
+        "text_kr": "양원 합동위원회, 즉 비캄은 필리핀 의회의 두 원에서 나온 의원들이 예산안의 차이를 조정하는 자리입니다. 위원회의 승인은 중요한 단계이지만, 예산이 법률이 되려면 남은 공식 절차도 거쳐야 합니다. 기사에 따르면 위원회는 래플러가 ‘소프트 포크’라고 표현한 항목을 늘렸습니다. 이 말은 구체적인 사용처가 미리 뚜렷하게 정해지지 않은 재원을 가리킬 수 있어, 투명한 공개와 감시가 중요합니다.",
+        "bilingual_en": "Passing a budget proposal and making every spending choice transparent are related but different steps.",
+        "bilingual_kr": "예산안을 통과시키는 일과 모든 지출을 투명하게 공개하는 일은 서로 연결되지만 별개의 과제입니다.",
+        "speaking_en": "Describe why representatives from two chambers might need to negotiate a budget.",
+        "speaking_kr": "두 의회의 의원들이 예산을 놓고 협상해야 하는 이유를 말해 봅시다.",
+        "writing_en": "Write one question a budget watchdog could ask about less clearly specified funds.",
+        "writing_kr": "사용처가 명확하지 않은 재원에 대해 예산 감시 단체가 물을 질문 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "bicameral",
+            "kr": "양원제의"
+          },
+          {
+            "en": "oversight",
+            "kr": "감독·감시"
+          },
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          }
+        ],
+        "quiz": {
+          "q_en": "What is one role of the bicameral conference committee?",
+          "q_kr": "양원 합동위원회의 역할 중 하나는 무엇인가요?",
+          "opts": [
+            {
+              "en": "To settle differences between the two chambers' budget versions",
+              "kr": "두 의회의 예산안 사이의 차이를 조정한다",
+              "correct": true
+            },
+            {
+              "en": "To set electricity prices for every household",
+              "kr": "모든 가구의 전기 요금을 정한다",
+              "correct": false
+            },
+            {
+              "en": "To replace all public services",
+              "kr": "모든 공공 서비스를 대체한다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What It Means for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에는 어떤 의미가 있을까요?",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Public spending can affect the places where Korean residents live, work, and study, for example through transport, schools, health services, or local infrastructure. The article does not specify which projects will receive funding, so it would be premature to assume a particular benefit or change for the Korean community. Residents can follow official budget information and compare announced plans with later reports on actual spending.",
+        "text_kr": "공공 지출은 교통, 학교, 보건 서비스, 지역 기반 시설 등을 통해 필리핀에 사는 한인들의 생활과 일, 학업에 영향을 줄 수 있습니다. 하지만 기사에는 어떤 사업에 예산이 배정되는지 나와 있지 않으므로 한인 사회에 특정한 변화가 생길 것이라고 단정하기는 어렵습니다. 주민들은 공식 예산 정보를 확인하고, 발표된 계획이 실제 지출과 어떻게 이어지는지 살펴볼 수 있습니다.",
+        "bilingual_en": "A large national budget matters locally, but its local effects depend on where the money actually goes.",
+        "bilingual_kr": "국가 예산은 지역 생활과 관련이 있지만, 실제 영향은 돈이 어디에 쓰이는지에 달려 있습니다.",
+        "speaking_en": "Name one local service Korean residents may want to track and explain why.",
+        "speaking_kr": "필리핀 한인들이 관심을 갖고 살펴볼 지역 서비스를 하나 고르고 이유를 말해 봅시다.",
+        "writing_en": "Write two sources or updates Korean residents could check to follow public spending.",
+        "writing_kr": "한인 주민들이 공공 지출을 확인할 수 있는 정보 출처나 소식 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local infrastructure",
+            "kr": "지역 기반 시설"
+          },
+          {
+            "en": "allocation",
+            "kr": "배정"
+          },
+          {
+            "en": "actual spending",
+            "kr": "실제 지출"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate: Flexibility or Clear Limits?",
+        "title_kr": "토론: 재량권과 명확한 한계 중 무엇이 중요할까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Governments may value flexible funds because needs can change, but vague spending plans can make it harder for the public to see who benefits and how decisions are made. The debate over “soft pork” raises a question about balancing flexibility with accountability. A fair assessment needs evidence about the funds' rules, disclosures, and eventual use—not just a label or a large headline figure.",
+        "text_kr": "정부는 상황이 바뀔 때 대응할 수 있도록 재량이 있는 예산을 중요하게 여길 수 있습니다. 하지만 지출 계획이 모호하면 국민은 누가 혜택을 받고 결정이 어떻게 이뤄지는지 파악하기 어렵습니다. ‘소프트 포크’를 둘러싼 논쟁은 재량과 책임성을 어떻게 조화시킬지 묻습니다. 공정하게 판단하려면 표현이나 총액만 볼 것이 아니라 재원 사용 규칙, 공개 내용, 실제 사용처를 살펴야 합니다.",
+        "bilingual_en": "Good oversight asks not only how much is budgeted, but also who decides and what evidence is published.",
+        "bilingual_kr": "좋은 감시는 예산이 얼마인지뿐 아니라 누가 결정하고 어떤 근거를 공개하는지도 살핍니다.",
+        "speaking_en": "State whether flexible public funds should have stricter disclosure rules, and give one reason.",
+        "speaking_kr": "재량 예산에 더 엄격한 공개 규칙이 필요하다고 생각하는지, 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph weighing flexibility against public accountability.",
+        "writing_kr": "예산 운용의 유연성과 공공의 책임성을 비교하는 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should lawmakers prioritize flexible funds for changing needs, or clearly specified spending that is easier for the public to monitor?",
+        "debate_kr": "국회의원은 변하는 필요에 대응하는 재량 예산을 우선해야 할까요, 아니면 국민이 감시하기 쉬운 구체적인 지출 계획을 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          },
+          {
+            "en": "disclosure",
+            "kr": "공개"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "How does a national budget turn public priorities into spending plans?",
+      "What information would help you judge whether a budget is transparent?",
+      "How can citizens compare a spending plan with what the government actually spends?"
+    ],
+    "suggestions_kr": [
+      "국가 예산은 공공의 우선순위를 어떻게 지출 계획으로 바꿀까요?",
+      "예산의 투명성을 판단하려면 어떤 정보가 필요할까요?",
+      "시민들은 지출 계획과 정부의 실제 지출을 어떻게 비교할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a budget allocation serves the public interest when a headline total does not show where every peso will go?",
+      "question_kr": "기사의 총액만으로 모든 페소의 사용처를 알 수 없다면, 예산 배정이 공익에 도움이 되는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that a large budget benefits citizens by comparing it with a counter-example in which a large budget is poorly targeted; identify what evidence about allocations and outcomes would help decide.",
+      "task_kr": "큰 예산은 시민에게 도움이 된다는 주장을, 큰 예산이더라도 필요한 곳에 잘 배정되지 않은 반례와 비교해 봅시다. 판단에 필요한 배정 내역과 결과 자료가 무엇인지 찾아봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Does Full Alert Status Mean?",
+        "title_kr": "전면 경계 태세란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The NCRPO is the Philippine National Police office responsible for the National Capital Region, which includes Metro Manila. GMA News reports that it activated <span class=kw>full alert status</span> effective December 15. An alert status is an operational readiness measure for police. The headline does not state a specific threat or describe additional restrictions.",
+        "text_kr": "NCRPO는 메트로 마닐라가 포함된 수도권을 담당하는 필리핀 경찰 조직입니다. GMA 뉴스는 NCRPO가 12월 15일부터 <span class=kw>전면 경계 태세</span>를 가동했다고 보도했습니다. 경계 태세는 경찰의 대비 수준을 나타내는 운영 조치입니다. 기사 제목에는 구체적인 위협이나 추가 제한 조치가 나와 있지 않습니다.",
+        "bilingual_en": "An alert level signals readiness; by itself, it does not tell us that a specific danger has occurred.",
+        "bilingual_kr": "경계 태세는 대비 수준을 알리는 것이며, 그 자체로 특정 위험이 발생했다는 뜻은 아닙니다.",
+        "speaking_en": "Explain the difference between an alert measure and a confirmed specific threat.",
+        "speaking_kr": "경계 조치와 확인된 구체적 위협의 차이를 설명해 봅시다.",
+        "writing_en": "Write one careful sentence summarizing what the headline confirms and what it does not say.",
+        "writing_kr": "기사 제목이 확인해 주는 내용과 알려 주지 않는 내용을 구분해 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "alert status",
+            "kr": "경계 태세"
+          },
+          {
+            "en": "operational readiness",
+            "kr": "작전 대비 태세"
+          },
+          {
+            "en": "threat",
+            "kr": "위협"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Reading a Public Safety Advisory",
+        "title_kr": "안전 공지를 읽는 방법",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A police alert can mean that personnel are being prepared or that operations are being heightened, but the headline alone does not explain the details. People should look for official local advisories that state whether the public needs to take any action. It is useful to distinguish confirmed information from guesses or alarming messages shared without a reliable source.",
+        "text_kr": "경찰의 경계 태세는 인력이 대비하거나 활동 수준을 높이는 조치일 수 있지만, 기사 제목만으로 세부 내용을 알 수는 없습니다. 주민들은 시민이 취해야 할 조치가 있는지 밝힌 공식 지역 공지를 확인하는 것이 좋습니다. 확인된 정보와 신뢰할 만한 출처 없이 퍼지는 추측이나 불안감을 키우는 메시지를 구분해야 합니다.",
+        "bilingual_en": "For public safety, check what an official advisory actually says before deciding what to do.",
+        "bilingual_kr": "안전을 위해 무엇을 할지 결정하기 전에 공식 공지에 실제로 적힌 내용을 확인하세요.",
+        "speaking_en": "Name two details you would look for in an official local advisory.",
+        "speaking_kr": "공식 지역 공지에서 확인할 정보 두 가지를 말해 봅시다.",
+        "writing_en": "Write a short checklist for deciding whether a safety message is actionable.",
+        "writing_kr": "안전 관련 메시지에 따라 행동해야 할지 판단하는 짧은 확인 목록을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "advisory",
+            "kr": "공지·권고"
+          },
+          {
+            "en": "confirmed information",
+            "kr": "확인된 정보"
+          },
+          {
+            "en": "reliable source",
+            "kr": "신뢰할 수 있는 출처"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline specify about the alert?",
+          "q_kr": "기사 제목은 경계 태세에 대해 무엇을 구체적으로 알려 주나요?",
+          "opts": [
+            {
+              "en": "It names a particular threat and new restrictions",
+              "kr": "특정 위협과 새로운 제한 조치를 밝힌다",
+              "correct": false
+            },
+            {
+              "en": "It says full alert status took effect on December 15",
+              "kr": "전면 경계 태세가 12월 15일부터 시작됐다고 밝힌다",
+              "correct": true
+            },
+            {
+              "en": "It gives a complete list of public safety instructions",
+              "kr": "시민을 위한 안전 지침 전체를 제공한다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Practical Guidance for Koreans in Metro Manila",
+        "title_kr": "메트로 마닐라 한인 주민을 위한 실천 정보",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in Metro Manila can follow official NCRPO, local government, and other relevant public advisories. Keep a way to receive updates and check whether any announcement gives specific instructions about places, times, or services. Based on this headline alone, there is no stated new restriction or particular threat, so avoid assuming one or spreading unverified claims.",
+        "text_kr": "메트로 마닐라에 사는 한인 주민들은 NCRPO와 지방정부 등 관련 기관의 공식 공지를 확인할 수 있습니다. 소식을 받을 방법을 마련하고, 공지에 특정 장소나 시간, 서비스와 관련된 지침이 있는지 살펴보세요. 이 기사 제목만으로는 새로운 제한 조치나 특정 위협이 확인되지 않으므로, 이를 추측하거나 확인되지 않은 주장을 퍼뜨리지 않는 것이 좋습니다.",
+        "bilingual_en": "Stay informed through official local updates, but do not treat an alert headline as proof of a specific danger.",
+        "bilingual_kr": "공식 지역 소식을 확인하되, 경계 태세라는 제목만으로 특정 위험이 있다고 단정하지 마세요.",
+        "speaking_en": "Tell a classmate where a Korean resident could check for reliable local updates.",
+        "speaking_kr": "한인 주민이 신뢰할 만한 지역 소식을 어디서 확인할 수 있는지 친구에게 말해 봅시다.",
+        "writing_en": "Draft a calm two-sentence message advising residents to check official updates without spreading rumors.",
+        "writing_kr": "소문을 퍼뜨리지 말고 공식 소식을 확인하라고 안내하는 차분한 두 문장 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local government",
+            "kr": "지방정부"
+          },
+          {
+            "en": "public advisory",
+            "kr": "공공 안전 공지"
+          },
+          {
+            "en": "unverified claim",
+            "kr": "확인되지 않은 주장"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate: How Much Detail Should Alerts Give?",
+        "title_kr": "토론: 경계 공지는 얼마나 자세해야 할까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Public safety announcements need to help people prepare without creating unnecessary fear. A brief alert can be useful, but people may not know what, if anything, they should do when no practical details are provided. Authorities also need to consider whether sharing certain details could interfere with operations. The challenge is to communicate confirmed, useful guidance while avoiding speculation.",
+        "text_kr": "안전 공지는 사람들의 대비를 돕되 불필요한 공포를 만들지 않아야 합니다. 간단한 경계 발표도 의미가 있을 수 있지만, 실천할 정보가 없으면 주민들은 무엇을 해야 할지 알기 어려울 수 있습니다. 당국은 일부 세부 정보를 공개하는 것이 현장 활동에 영향을 줄 가능성도 고려해야 합니다. 확인된 정보를 바탕으로 유용한 지침을 전하면서 추측은 피하는 것이 과제입니다.",
+        "bilingual_en": "A responsible alert balances useful public guidance with accuracy and operational needs.",
+        "bilingual_kr": "책임 있는 경계 공지는 유용한 시민 안내와 정확성, 현장 운영상의 필요를 함께 고려합니다.",
+        "speaking_en": "State whether public alerts should always include practical instructions, and support your position.",
+        "speaking_kr": "공공 안전 공지에 실천 지침을 항상 포함해야 하는지, 근거를 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how authorities can inform residents without causing unnecessary alarm.",
+        "writing_kr": "당국이 불필요한 불안을 키우지 않으면서 주민에게 정보를 전하는 방법에 대한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When authorities raise an alert, should they always publish specific public instructions, or can a brief announcement be enough?",
+        "debate_kr": "당국이 경계 태세를 높일 때 구체적인 시민 지침을 반드시 공개해야 할까요, 아니면 간단한 발표만으로 충분할까요?",
+        "vocab": [
+          {
+            "en": "public guidance",
+            "kr": "시민 안내"
+          },
+          {
+            "en": "accuracy",
+            "kr": "정확성"
+          },
+          {
+            "en": "speculation",
+            "kr": "추측"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does an alert headline tell us, and what might it leave unknown?",
+      "How can residents check whether a safety message is official?",
+      "How should news organizations report an alert without implying an unstated threat?"
+    ],
+    "suggestions_kr": [
+      "경계 태세를 알리는 제목은 무엇을 알려 주고, 무엇은 알 수 없게 남겨 둘까요?",
+      "주민들은 안전 관련 메시지가 공식 발표인지 어떻게 확인할 수 있을까요?",
+      "언론은 기사에 나오지 않은 위협을 암시하지 않으면서 경계 소식을 어떻게 전해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "When a police office announces full alert status but does not name a threat, what evidence lets us distinguish increased readiness from a specific danger to the public?",
+      "question_kr": "경찰 조직이 전면 경계 태세를 발표했지만 위협을 밝히지 않았다면, 대비 수준의 강화와 시민을 향한 구체적 위험을 구분하려면 어떤 근거가 필요할까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that full alert status means a specific threat is present against a counter-example in which police raise readiness for general preparedness; list what further official evidence would clarify the case.",
+      "task_kr": "전면 경계 태세는 특정 위협이 있다는 뜻이라는 주장을, 경찰이 일반적인 대비를 위해 경계 수준을 높이는 반례와 비교해 봅시다. 상황을 분명히 할 추가 공식 정보가 무엇인지 적어 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Why Electricity Rates Can Change",
+        "title_kr": "전기 요금은 왜 달라질까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "An <span class=kw>electricity rate</span> is the price charged for using electricity. A household's bill depends on the rate and how much electricity it uses, among other possible charges. Philstar reports that rates may be higher next year, but the headline gives no new rate or household impact. Residents should wait for further information from official sources and their electricity provider.",
+        "text_kr": "<span class=kw>전기 요금</span>은 전기를 사용할 때 내는 가격입니다. 가정의 청구액은 요금과 사용량뿐 아니라 다른 비용 항목의 영향을 받을 수도 있습니다. 필스타는 내년에 요금이 오를 가능성이 있다고 보도했지만, 기사 제목에는 구체적인 요금이나 가구별 영향이 나오지 않습니다. 주민들은 공식 발표와 전력 공급업체의 추가 안내를 확인해야 합니다.",
+        "bilingual_en": "A possible rate increase is not the same as knowing exactly how much a particular household will pay.",
+        "bilingual_kr": "요금 인상 가능성이 있다는 사실만으로 특정 가구가 얼마를 더 내게 될지는 알 수 없습니다.",
+        "speaking_en": "Explain the difference between an electricity rate and a household's total bill.",
+        "speaking_kr": "전기 요금과 가정의 전체 청구액이 어떻게 다른지 설명해 봅시다.",
+        "writing_en": "Write one sentence stating what the headline says and one thing it does not tell us.",
+        "writing_kr": "기사 제목이 알려 주는 내용 한 가지와 알려 주지 않는 내용 한 가지를 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "electricity rate",
+            "kr": "전기 요금"
+          },
+          {
+            "en": "household bill",
+            "kr": "가정 전기 요금 청구액"
+          },
+          {
+            "en": "provider",
+            "kr": "공급업체"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "From a Possible Increase to Your Bill",
+        "title_kr": "요금 인상 가능성은 청구액에 어떻게 이어질까요?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A change in the rate can affect bills, but the result for each household depends on details such as its electricity use and the final charges that apply. This report's headline does not provide a confirmed new rate, the reason for a change, or a household-by-household estimate. Check updates from the relevant authorities and your provider before making a specific prediction. A careful reader separates a reported possibility from a confirmed amount.",
+        "text_kr": "요금이 바뀌면 청구액에 영향을 줄 수 있지만, 실제 부담은 전기 사용량과 적용되는 최종 비용 등에 따라 가정마다 다를 수 있습니다. 이 보도 제목에는 확정된 새 요금이나 변경 이유, 가구별 예상액이 나오지 않습니다. 구체적인 예상을 하기 전에 관련 당국과 전력 공급업체의 안내를 확인하세요. 신중한 독자는 보도된 가능성과 확정된 금액을 구분합니다.",
+        "bilingual_en": "To estimate a bill, you need more than a headline: you need a confirmed rate and relevant household information.",
+        "bilingual_kr": "청구액을 예상하려면 제목만으로는 부족하며, 확정된 요금과 해당 가구의 정보가 필요합니다.",
+        "speaking_en": "Name two pieces of information needed to estimate a household's electricity bill after a rate change.",
+        "speaking_kr": "요금이 바뀐 뒤 가정의 전기 요금을 예상하는 데 필요한 정보 두 가지를 말해 봅시다.",
+        "writing_en": "Write a question you would ask the provider before estimating next year's bill.",
+        "writing_kr": "내년 청구액을 예상하기 전에 공급업체에 물어볼 질문 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "estimate",
+            "kr": "추정하다"
+          },
+          {
+            "en": "confirmed rate",
+            "kr": "확정된 요금"
+          },
+          {
+            "en": "electricity use",
+            "kr": "전기 사용량"
+          }
+        ],
+        "quiz": {
+          "q_en": "What information does the headline provide about next year's electricity rates?",
+          "q_kr": "기사 제목은 내년 전기 요금에 대해 어떤 정보를 제공하나요?",
+          "opts": [
+            {
+              "en": "A possible increase, but no exact rate",
+              "kr": "인상 가능성은 언급하지만 정확한 요금은 제시하지 않는다",
+              "correct": true
+            },
+            {
+              "en": "The exact extra amount every household will pay",
+              "kr": "모든 가구가 추가로 낼 정확한 금액",
+              "correct": false
+            },
+            {
+              "en": "A confirmed schedule of all monthly bills",
+              "kr": "월별 청구액의 확정 일정",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What Korean Residents in the Philippines Can Do",
+        "title_kr": "필리핀 한인 주민이 할 수 있는 일",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines can check announcements from their electricity provider and relevant authorities for confirmed rate information. Reviewing past bills can help a household understand its usual electricity use, but it cannot reveal an unannounced future rate. Families can also discuss sensible ways to avoid wasting electricity without assuming a specific price increase or impact. For budgeting, wait for reliable details before calculating a new expected bill.",
+        "text_kr": "필리핀에 사는 한인 주민들은 전력 공급업체와 관련 당국의 공지에서 확정된 요금 정보를 확인할 수 있습니다. 이전 청구서를 살펴보면 가정의 평소 전기 사용량을 파악하는 데 도움이 되지만, 발표되지 않은 미래 요금까지 알 수는 없습니다. 가족끼리 전기를 낭비하지 않는 방법을 의논하되, 구체적인 인상 폭이나 영향을 미리 단정하지 마세요. 가계 예산을 세울 때는 신뢰할 만한 세부 정보가 나온 뒤 새 청구액을 계산하는 것이 좋습니다.",
+        "bilingual_en": "Korean households can prepare by tracking their use and checking provider updates, not by guessing an unreported rate.",
+        "bilingual_kr": "한인 가정은 발표되지 않은 요금을 추측하기보다 사용량을 확인하고 공급업체 안내를 살펴 대비할 수 있습니다.",
+        "speaking_en": "Suggest one practical way a Korean household could monitor electricity use while waiting for confirmed rates.",
+        "speaking_kr": "확정 요금을 기다리는 동안 한인 가정이 전기 사용량을 살펴볼 실천 방법 하나를 제안해 봅시다.",
+        "writing_en": "Write a short note to your family explaining what to check before updating the household electricity budget.",
+        "writing_kr": "가정의 전기 예산을 다시 세우기 전에 무엇을 확인해야 하는지 가족에게 전하는 짧은 메모를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "household budget",
+            "kr": "가계 예산"
+          },
+          {
+            "en": "monitor",
+            "kr": "살펴보다·점검하다"
+          },
+          {
+            "en": "reliable update",
+            "kr": "신뢰할 만한 최신 안내"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate: Who Should Carry the Cost of Higher Electricity?",
+        "title_kr": "토론: 전기 비용이 오르면 누가 부담해야 할까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Electricity is important for homes, schools, and businesses, so changes in rates can raise questions about affordability and the costs of supplying power. The headline does not explain why rates may rise or who could be most affected. Any policy discussion should first establish the reasons for a change and consider how different households are affected. Possible responses might involve using less electricity, assistance for some customers, or changes in how costs are shared, but the article does not say which response is planned.",
+        "text_kr": "전기는 가정과 학교, 사업장에서 중요하게 쓰이므로 요금 변화는 부담 가능성과 전력 공급 비용에 관한 질문을 낳을 수 있습니다. 기사 제목에는 요금이 오를 수 있는 이유나 가장 큰 영향을 받을 사람이 누구인지 설명되어 있지 않습니다. 정책을 논의하려면 먼저 인상 이유를 확인하고 가구마다 영향이 어떻게 다른지 살펴야 합니다. 전기 절약, 일부 이용자 지원, 비용 분담 방식 변경 등을 생각해 볼 수 있지만, 기사는 어떤 대책이 계획되어 있는지 밝히지 않았습니다.",
+        "bilingual_en": "A fair discussion of electricity rates needs evidence about both supply costs and the effect on different households.",
+        "bilingual_kr": "전기 요금을 공정하게 논의하려면 공급 비용과 가구별 영향을 모두 보여 주는 근거가 필요합니다.",
+        "speaking_en": "State which evidence you would want before deciding whether a rate increase is fair.",
+        "speaking_kr": "요금 인상이 공정한지 판단하기 전에 어떤 근거가 필요한지 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how decision-makers should balance electricity costs with household affordability.",
+        "writing_kr": "의사 결정자가 전력 공급 비용과 가계 부담을 어떻게 조화시켜야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "If electricity costs rise, should the priority be keeping household bills affordable, covering the costs of reliable power supply, or balancing both—and how?",
+        "debate_kr": "전기 공급 비용이 오를 때 가계 부담을 낮추는 일, 안정적인 전력 공급 비용을 마련하는 일, 또는 두 가지를 조화시키는 일 중 무엇을 우선해야 할까요? 어떻게 해야 할까요?",
+        "vocab": [
+          {
+            "en": "affordability",
+            "kr": "감당 가능성"
+          },
+          {
+            "en": "supply cost",
+            "kr": "공급 비용"
+          },
+          {
+            "en": "cost sharing",
+            "kr": "비용 분담"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What would you need to know before predicting how much a possible rate increase might affect a household?",
+      "How can families monitor electricity use without assuming an unconfirmed price change?",
+      "What evidence should decision-makers consider when balancing reliable power and affordable bills?"
+    ],
+    "suggestions_kr": [
+      "가능한 요금 인상이 한 가정에 미칠 영향을 예상하려면 무엇을 알아야 할까요?",
+      "가족들은 확정되지 않은 요금 변화를 단정하지 않으면서 전기 사용량을 어떻게 살펴볼 수 있을까요?",
+      "안정적인 전력 공급과 감당 가능한 청구액을 조화시키려면 의사 결정자들이 어떤 근거를 고려해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "When a report says electricity rates may rise but gives no amount, how should we decide what can reasonably be known about future household bills?",
+      "question_kr": "전기 요금이 오를 수 있다는 보도에 인상 폭이 제시되지 않았다면, 미래의 가정 전기 요금에 대해 무엇을 합리적으로 알 수 있는지 어떻게 판단해야 할까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that a possible rate increase will make every household's bill rise by the same amount against a counter-example: households use different quantities of electricity. Identify the data needed to assess the impact.",
+      "task_kr": "가능한 요금 인상은 모든 가구의 청구액을 같은 금액만큼 올릴 것이라는 주장을, 가구마다 전기 사용량이 다르다는 반례와 비교해 봅시다. 영향을 판단하는 데 필요한 자료를 찾아봅시다."
+    }
+  }
+}

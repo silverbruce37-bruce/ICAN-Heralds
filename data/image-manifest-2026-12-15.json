@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-15",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-15/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "lawmakers reviewing budget documents",
+   "prompt": "Subject: lawmakers reviewing budget documents. Story context: The bicameral conference committee approved the proposed national budget for 2027. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012641/bicam-approves-p7-2-trillion-budget-for-2027/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-14_144909_2026_12_14_14_49_46.jpg",
+   "bytes": 201469,
+   "width": 1440,
+   "height": 960,
+   "luma": 140.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-15T00:24:07Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-15/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "police officers city patrol",
+   "prompt": "Subject: police officers city patrol. Story context: GMA News reports that the Philippine National Police–National Capital Region Police Office activated full alert status effective December 15. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1012643/pnp-ncrpo-activates-full-alert-status-effective-dec-15-2026/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2024/07/viber_image_2024-07-19_13-54-32-738_2024_07_19_14_45_17.jpg",
+   "bytes": 167809,
+   "width": 1200,
+   "height": 800,
+   "luma": 148.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-15T00:24:08Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-15/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "electric meter power lines",
+   "prompt": "Subject: electric meter power lines. Story context: Philstar reports that higher electricity rates may be coming next year. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/15/2576929/higher-electricity-rates-loom-next-year",
+   "image_url": "https://media.philstar.com/photos/2026/12/15/10_2026-12-15_03-47-36.jpg",
+   "bytes": 119639,
+   "width": 960,
+   "height": 720,
+   "luma": 129.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-15T00:24:09Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-15/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "printed books notebook pen",
+   "prompt": "Subject: printed books notebook pen. Story context: Philstar reports that renewed interest in pens, paper and printed books is prompting a review of digital learning. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Generationbass.com",
+   "source_url": "https://www.philstar.com/headlines/2026/12/15/2576956/resurgence-pen-paper-printed-books-underscores-review-digital-learning",
+   "image_url": "https://live.staticflickr.com/4099/4827013488_60953318d3_b.jpg",
+   "bytes": 47577,
+   "width": 960,
+   "height": 720,
+   "luma": 154.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [11.4s]"
+    }
+   ],
+   "created_at": "2026-12-15T00:24:21Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-15/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Philippines Japan flags",
+   "prompt": "Subject: Philippines Japan flags. Story context: GMA News reports that the Senate approved a treaty between the Philippines and Japan to avoid double taxation. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Can Pac Swire",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012636/senate-approves-ph-japan-double-taxation-avoidance-treaty/story/",
+   "image_url": "https://live.staticflickr.com/65535/48123136492_5363285bf4_b.jpg",
+   "bytes": 128869,
+   "width": 960,
+   "height": 720,
+   "luma": 120.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [7.4s]"
+    }
+   ],
+   "created_at": "2026-12-15T00:24:18Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-15/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "firefighters responding city fire",
+   "prompt": "Subject: firefighters responding city fire. Story context: GMA News reports that a fire in Baguio City left three people dead and two injured. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1012648/3-dead-2-hurt-in-baguio-city-fire/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Baguio_fire_2026_12_15_08_04_25.jpg",
+   "bytes": 73481,
+   "width": 960,
+   "height": 720,
+   "luma": 62.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-15T00:24:19Z"
+  }
+ },
+ "generated_at": "2026-12-15T00:24:21Z"
+}
