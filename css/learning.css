@@ -175,6 +175,13 @@
 }
 
 /* ── 2. Steelman Counter ─────────────────────────────────────── */
+/* `hidden` must win over the layout display rules below (a stance panel
+   stays shut until the learner picks a side). */
+.sm-block [hidden],
+.el-card [hidden],
+.vt-sec [hidden],
+.cd-gate [hidden] { display: none !important; }
+
 .sm-block {
     margin-top: 22px;
     padding: 20px;

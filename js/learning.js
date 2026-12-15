@@ -607,7 +607,7 @@
             lines.push('');
             lines.push('[Rubric] ' + r.total + '/100 · ' + r.grade + ' · ' + r.words + ' words · ' + r.sentences + ' sentences');
             r.checks.forEach(function (c) {
-                var plain = c.title.replace(/<[^>]+>/g, '');
+                var plain = String(c.titleEn || c.titleKr || '').replace(/<[^>]+>/g, '');
                 lines.push('· ' + plain + ' ' + c.score);
             });
             teacherBody.textContent = lines.join('\n');
