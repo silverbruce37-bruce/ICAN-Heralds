@@ -1,0 +1,528 @@
+{
+  "edition_date": "2026-12-16",
+  "header_date_line": "WEDNESDAY, DECEMBER 16, 2026 | PHILIPPINES | VOL. 228",
+  "dashboard": {
+    "php_krw_rate": "20.65",
+    "weather_en": "26°C Mainly Clear",
+    "weather_kr": "26°C 대체로 맑음",
+    "date": "2026.12.16",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:1",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 26°",
+    "weather_range_kr": "최고 32° / 최저 26°",
+    "weather_pop": 31,
+    "date_iso": "2026-12-16",
+    "updated_at_pht": "2026-12-16 01:51 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Bicam restores P42.33 billion in ‘soft pork’ to 2027 budget",
+    "headline_kr": "예산조정위, 2027년 예산에 ‘소프트 포크’ 423억3천만 페소 복원",
+    "subtitle_en": "The budget bicameral committee restored the allocation, according to Philstar. The decision puts public scrutiny and accountability at the center of the budget debate.",
+    "subtitle_kr": "필스타에 따르면 예산 양원합동위원회가 해당 배정을 복원했습니다. 이번 결정으로 예산 논쟁에서 시민 감시와 책임성이 핵심 쟁점이 됐습니다.",
+    "body_en": [
+      "The bicameral committee restored P42.33 billion in what Philstar describes as “soft pork” in the 2027 budget. The headline does not specify which projects or recipients the allocation covers, so those details should not be assumed.",
+      "The decision comes amid criticism from budget watchdogs. A separate GMA News headline says a watchdog slammed the bicameral committee’s increase in “ayuda” allocations, while Philstar reported watchdogs walked out and criticized what they called the Senate’s “Judas” capitulation. Together, the reports show a dispute over budget choices and public confidence, not a settled account of how funds will be spent.",
+      "The House has formed an oversight panel for the P7.2-trillion budget, GMA News reported, saying its purpose is to ensure transparency. For Korean residents following public services and government spending in the Philippines, the practical question is whether decisions can be explained and checked. Accountability means more than announcing an allocation: people need a way to see what it is for and how it is monitored."
+    ],
+    "body_kr": [
+      "필스타는 예산 양원합동위원회가 2027년 예산에서 이른바 ‘소프트 포크’ 423억3천만 페소를 복원했다고 보도했습니다. 기사 제목에는 이 배정이 어떤 사업이나 수혜자를 위한 것인지 나오지 않으므로 세부 내용을 추측해서는 안 됩니다.",
+      "이번 결정은 예산 감시단체들의 비판 속에 나왔습니다. GMA 뉴스는 한 감시단체가 양원합동위원회의 ‘아유다’ 배정 증액을 비판했다고 전했고, 필스타는 감시단체들이 퇴장하며 상원의 이른바 ‘유다식’ 굴복을 비난했다고 보도했습니다. 두 보도는 예산 선택과 시민의 신뢰를 둘러싼 논쟁을 보여주지만, 실제 자금 집행 내용을 확정해 주지는 않습니다.",
+      "GMA 뉴스에 따르면 하원은 투명성 확보를 위해 7조2천억 페소 규모 예산을 감독할 위원회를 구성했습니다. 필리핀의 공공서비스와 정부 지출을 지켜보는 한국인 주민에게도 중요한 질문은 결정의 근거를 설명하고 확인할 수 있는지입니다. 책임성은 배정액을 발표하는 데서 끝나지 않습니다. 시민이 예산의 목적과 감독 과정을 살펴볼 수 있어야 합니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/16/2577192/bicam-restores-p4233-billion-soft-pork-2027-budget",
+    "image_seed": "cover-2026-12-16",
+    "image_query": "Philippine budget documents public oversight",
+    "image_caption": "Photo: Illustrative image of budget documents and public oversight (AI-generated, December 16, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "‘Buhok ni Lola’ firework being sold in Divisoria",
+    "headline_kr": "디비소리아에서 판매되는 ‘부혹 니 롤라’ 폭죽",
+    "lead_en": "GMA News reports that a firework called “Buhok ni Lola” is being sold in Divisoria, raising a safety concern for shoppers and nearby residents. The headline does not give details about its composition or official safety status; avoid handling unfamiliar fireworks and follow official guidance.",
+    "lead_kr": "GMA 뉴스는 디비소리아에서 ‘부혹 니 롤라’라는 폭죽이 판매되고 있다고 보도했습니다. 쇼핑객과 인근 주민은 안전에 유의해야 합니다. 기사 제목에는 제품 성분이나 공식 안전성 정보가 없으므로, 낯선 폭죽은 만지지 말고 관계 당국의 안내를 따르세요.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012765/watusi-2-0-buhok-ni-lola-firework-being-sold-in-divisoria/story/",
+    "image_seed": "feat-2026-12-16",
+    "image_query": "Divisoria fireworks market stall",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Marcos approves year-end incentives for government workers",
+      "headline_kr": "마르코스, 공무원 연말 인센티브 승인",
+      "summary_en": "Philstar reports that Marcos approved year-end incentives for government workers. The headline does not specify amounts or eligibility details.",
+      "summary_kr": "필스타는 마르코스 대통령이 공무원 연말 인센티브를 승인했다고 보도했습니다. 기사 제목에는 금액이나 지급 대상의 세부 기준이 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/16/2577157/marcos-oks-yearend-incentives-government-workers",
+      "image_seed": "news1-2026-12-16",
+      "image_query": "government employee yearend documents",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Simbang Gabi is more than remembering Christ’s birth",
+      "headline_kr": "심방 가비는 그리스도의 탄생을 기리는 것 이상",
+      "summary_en": "Philstar’s headline highlights a broader meaning of Simbang Gabi, the Filipino Christmas-season observance. The report’s headline does not specify further details.",
+      "summary_kr": "필스타는 필리핀의 성탄절 기간 전통인 심방 가비가 그리스도의 탄생을 기리는 것 이상의 의미를 지닌다고 전했습니다. 제목에는 구체적인 설명이 더 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/16/2577201/simbang-gabi-more-remembrance-christs-birth",
+      "image_seed": "news2-2026-12-16",
+      "image_query": "Filipino Simbang Gabi church",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "PICC described as a symbol of Filipino ingenuity",
+      "headline_kr": "PICC, 필리핀의 창의성을 상징한다고 평가",
+      "summary_en": "GMA News reports that Marcos called the Philippine International Convention Center a symbol of Filipino ingenuity. The headline provides no further details about the remarks.",
+      "summary_kr": "GMA 뉴스는 마르코스 대통령이 필리핀 국제컨벤션센터(PICC)를 필리핀의 창의성을 상징하는 건물이라고 말했다고 보도했습니다. 발언의 구체적인 내용은 제목에 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012733/marcos-picc-a-symbol-of-filipino-ingenuity/story/",
+      "image_seed": "news3-2026-12-16",
+      "image_query": "PICC convention center Manila",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Driver investigated after couple robbed following casino win",
+      "headline_kr": "카지노에서 이긴 뒤 강도 피해를 당한 부부…운전자 조사",
+      "summary_en": "GMA News reports that the PNP is investigating the driver who was with a couple robbed after winning at a casino. The headline does not say what investigators have established.",
+      "summary_kr": "GMA 뉴스에 따르면 PNP가 카지노에서 이긴 뒤 강도 피해를 당한 부부와 동행했던 운전자를 조사하고 있습니다. 수사로 확인된 내용은 기사 제목에 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/balitambayan/balita/1012764/driver-na-kasama-ng-mag-asawang-hinoldap-matapos-manalo-sa-casino-iniimbestigahan-ng-pnp/story/",
+      "image_seed": "news4-2026-12-16",
+      "image_query": "Manila police investigation vehicle",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The duty to explain decisions and accept responsibility for their results.",
+    "definition_kr": "결정의 이유를 설명하고 그 결과에 책임을 지는 의무.",
+    "example_en": "The oversight panel is intended to support accountability in the budget process.",
+    "example_kr": "감독위원회는 예산 과정의 책임성을 뒷받침하기 위한 것입니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "A community needs a clear rule: people who make shared decisions must explain them and answer for what follows. That lets others check the decision instead of simply trusting it.",
+      "rule_kr": "공동체에는 분명한 규칙이 필요합니다. 함께 쓰는 자원을 결정한 사람은 그 이유를 설명하고 결과에 책임져야 합니다. 그래야 사람들이 결정을 무조건 믿는 대신 확인할 수 있습니다.",
+      "reality_en": "That rule turns fairness and trust into something visible: a decision has a reason people can inspect, and someone answers for it.",
+      "reality_kr": "이 규칙은 공정성과 신뢰를 눈에 보이게 합니다. 사람들이 살펴볼 수 있는 결정 근거가 있고, 그 결정에 답할 사람이 생깁니다.",
+      "sandcastle_en": "If an allocation is announced but people cannot learn what it is for or how it is checked, accountability becomes an empty promise.",
+      "sandcastle_kr": "예산 배정은 발표됐는데 어디에 쓰이고 어떻게 점검되는지 알 수 없다면, 책임성은 빈말이 됩니다.",
+      "new_axis_en": "In today’s budget story, ask not only who gets an allocation but whether the public can follow its purpose and oversight.",
+      "new_axis_kr": "오늘 예산 기사에서는 누가 배정을 받는지만 볼 것이 아니라, 시민이 그 목적과 감독 과정을 따라가며 확인할 수 있는지도 살펴보세요.",
+      "kid_prompt_en": "Connect accountability to today’s budget story and write one sentence about what people should be able to check—what would you write?",
+      "kid_prompt_kr": "오늘 예산 기사와 accountability를 연결해 사람들이 무엇을 확인할 수 있어야 하는지 한 문장으로 써 보세요. 여러분은 어떻게 쓰겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that public budget decisions should be explained in a way ordinary people can check? Use today’s budget story and the word accountability to support your opinion.",
+    "det_question_kr": "공공예산 결정은 일반 시민도 확인할 수 있도록 설명되어야 한다는 의견에 동의하나요, 반대하나요? 오늘 예산 기사와 accountability라는 단어를 근거로 의견을 쓰세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use the budget story as an example. 4. End with a clear conclusion.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 예산 기사를 사례로 듭니다. 4. 분명한 결론으로 마무리합니다.",
+    "det_link_en": "Use the reported restoration of the allocation and the House oversight panel as evidence, while noting what the headlines do not explain.",
+    "det_link_kr": "배정액 복원 보도와 하원 감독위원회를 근거로 삼되, 기사 제목에 나오지 않은 세부 사항은 구분해서 쓰세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the availability of evidence shape what we can responsibly claim about a public budget decision?",
+    "tok_question_kr": "증거의 유무는 공공예산 결정에 관해 우리가 책임 있게 주장할 수 있는 범위를 어떻게 정할까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "The headlines support the claim that the bicameral committee restored the allocation and that watchdogs criticized budget decisions.",
+    "claim_kr": "기사 제목은 양원합동위원회가 배정액을 복원했고 감시단체들이 예산 결정을 비판했다는 주장을 뒷받침합니다.",
+    "counterclaim_en": "Headlines alone do not show the allocation’s specific uses or establish whether the oversight arrangements will make spending transparent.",
+    "counterclaim_kr": "기사 제목만으로는 배정액의 구체적인 용도나 감독 장치가 실제 지출을 투명하게 만들지 알 수 없습니다.",
+    "teded_keyword": "public budget oversight",
+    "teded_why_en": "Look for how public oversight can make decisions traceable and what evidence is needed to judge whether it works.",
+    "teded_why_kr": "시민 감독이 결정을 어떻게 추적할 수 있게 하는지, 제대로 작동하는지 판단하려면 어떤 증거가 필요한지 살펴보세요.",
+    "think_task_en": "Separate what the headlines establish from what they leave unknown, then explain why that difference matters when judging a budget decision.",
+    "think_task_kr": "기사 제목으로 확인할 수 있는 내용과 알 수 없는 내용을 나눈 뒤, 예산 결정을 평가할 때 그 차이가 왜 중요한지 설명하세요.",
+    "dig_deeper_en": "Find a primary source for the 2027 budget or the House oversight panel, and identify what it says about the allocation’s purpose and monitoring.",
+    "dig_deeper_kr": "2027년 예산안이나 하원 감독위원회에 관한 1차 자료를 찾아 배정 목적과 감독 방식이 어떻게 설명되어 있는지 확인하세요.",
+    "essay_task_en": "Write about 150 words on how evidence affects public trust in budget decisions. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing.",
+    "essay_task_kr": "증거가 예산 결정에 대한 시민의 신뢰에 어떤 영향을 주는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 언어를 활용하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The bicameral committee has restored an allocation described as “soft pork” in the 2027 budget, and budget watchdogs have criticized budget decisions. The House has formed an oversight panel to ensure transparency. People who support public assistance want budget choices to respond to public needs, while watchdogs want allocations to be open to scrutiny. Oversight also needs a workable scope: the headlines do not specify the allocation’s projects, recipients, or how the panel will monitor them. A plan that prioritizes fast decisions may leave less room for checking, while more checks may make decisions harder to complete quickly.",
+      "scenario_kr": "양원합동위원회는 2027년 예산에서 ‘소프트 포크’로 불리는 배정을 복원했고, 예산 감시단체들은 예산 결정을 비판했습니다. 하원은 투명성 확보를 위해 감독위원회를 구성했습니다. 공공지원의 필요를 중시하는 사람들은 예산이 시민의 필요에 대응하기를 바라지만, 감시단체들은 배정을 공개적으로 검토할 수 있기를 원합니다. 감독에는 현실적으로 정할 수 있는 범위도 필요합니다. 기사 제목에는 배정된 사업과 수혜자, 위원회의 감독 방식이 나와 있지 않습니다. 신속한 결정을 앞세우면 점검 시간이 줄 수 있고, 점검을 늘리면 결정을 빨리 마치기 어려울 수 있습니다.",
+      "constraints": [
+        {
+          "en": "Responding to public-assistance needs can conflict with watchdogs’ demand for allocations that can be scrutinized.",
+          "kr": "공공지원 수요에 대응하려는 목표는 배정을 면밀히 살펴볼 수 있어야 한다는 감시단체의 요구와 충돌할 수 있습니다."
+        },
+        {
+          "en": "The oversight panel must work without headline-level information about specific projects, recipients, or monitoring procedures.",
+          "kr": "감독위원회는 구체적인 사업과 수혜자, 점검 절차가 기사 제목에 제시되지 않은 상황에서 활동해야 합니다."
+        },
+        {
+          "en": "If checks are too narrow, the public may lack transparency; if they are too demanding, budget decisions may be harder to complete promptly.",
+          "kr": "점검이 너무 제한적이면 시민이 투명성을 확인하기 어렵고, 요구가 지나치게 많으면 예산 결정을 신속히 마치기 어려울 수 있습니다."
+        }
+      ],
+      "question_en": "Design a practical way to oversee the restored allocation while responding to public needs. Explain which trade-offs you would accept, what you would sacrifice, and what you would protect first.",
+      "question_kr": "복원된 배정을 감독하면서 공공의 필요에도 대응할 수 있는 현실적인 방안을 설계하세요. 어떤 상충 관계를 받아들일지, 무엇을 포기하고 무엇을 먼저 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Duty to explain decisions and accept responsibility",
+          "meaning_kr": "결정을 설명하고 결과에 책임지는 의무",
+          "role_in_dilemma_en": "It asks the committee and oversight panel to explain how the restored allocation is handled.",
+          "role_in_dilemma_kr": "복원된 배정을 어떻게 다루는지 위원회와 감독위원회가 설명해야 한다는 점을 보여줍니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "Openness that makes actions easier to understand",
+          "meaning_kr": "행동과 결정을 알기 쉽게 공개하는 것",
+          "role_in_dilemma_en": "It names watchdogs’ concern that the allocation should be open to public scrutiny.",
+          "role_in_dilemma_kr": "배정을 시민이 살펴볼 수 있어야 한다는 감시단체의 요구를 나타냅니다."
+        },
+        {
+          "word": "trade-off",
+          "meaning_en": "A choice that gives up one benefit to gain another",
+          "meaning_kr": "한 가지 이익을 얻기 위해 다른 이익을 포기하는 선택",
+          "role_in_dilemma_en": "It helps identify what the plan gives up when it favors speed, assistance, or closer checks.",
+          "role_in_dilemma_kr": "신속성이나 지원, 더 면밀한 점검을 우선할 때 무엇을 포기하는지 짚어줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use transparency for the public’s ability to inspect the allocation and accountability for officials’ duty to explain it. A trade-off appears when time spent checking competes with speed or responsiveness to public needs.",
+          "body_kr": "transparency는 시민이 배정을 살펴볼 수 있는 상태를, accountability는 담당자가 이를 설명할 의무를 가리킵니다. 점검에 드는 시간과 신속한 결정 또는 공공 수요 대응 사이에 trade-off가 생깁니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Public-assistance supporters want responsive choices, while watchdogs want scrutiny and the House says its panel is intended to ensure transparency. The headlines do not settle which projects or recipients are covered or how the panel will check spending, so accountability could crack if the process cannot be followed.",
+          "body_kr": "공공지원의 필요를 중시하는 쪽은 대응력 있는 결정을 원하고, 감시단체는 점검 가능성을 요구하며 하원은 위원회의 목적이 투명성 확보라고 밝혔습니다. 기사 제목에는 사업·수혜자와 점검 방식이 나오지 않아, 과정을 따라갈 수 없다면 accountability가 무너질 수 있습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the panel prioritizes broad public scrutiny, THEN transparency may improve, but decisions may take more checking time. IF it prioritizes speed, THEN responses may be quicker, but weaker scrutiny could make accountability harder to verify.",
+          "body_kr": "IF 위원회가 폭넓은 시민 점검을 우선하면 THEN transparency가 높아질 수 있지만 확인에 시간이 더 들 수 있습니다. IF 신속성을 우선하면 THEN 대응은 빨라질 수 있지만 점검이 약해져 accountability를 확인하기 어려울 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of traceable responsiveness: act on public needs, but make the allocation’s purpose and checks clear enough to review. Protect the ability to verify decisions first, and state openly where speed must give way to scrutiny.",
+          "body_kr": "추적 가능한 대응력을 기준으로 삼으세요. 공공의 필요에 대응하되, 배정 목적과 점검 과정을 살펴볼 수 있게 해야 합니다. 결정의 검증 가능성을 우선 지키고, 점검을 위해 신속성을 양보해야 하는 지점은 분명히 밝히세요."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-16",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which pair of duties best explains the vocabulary conflict in this budget dilemma?",
+          "question_kr": "이 예산 난제의 어휘상 갈등을 가장 잘 설명하는 두 의무는 무엇인가요?",
+          "options": [
+            {
+              "en": "Explain decisions and make them open to scrutiny",
+              "kr": "Explain decisions and make them open to scrutiny",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Announce a decision and avoid public questions",
+              "kr": "Announce a decision and avoid public questions",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Finish quickly and leave the process unclear",
+              "kr": "Finish quickly and leave the process unclear",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This identifies how accountability and transparency serve different but connected public duties.",
+          "explain_kr": "이 답은 accountability와 transparency가 서로 다르지만 연결된 공적 의무임을 보여줍니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What missing detail creates the main crack in judging the oversight plan?",
+          "question_kr": "감독 방안을 평가할 때 가장 큰 빈틈을 만드는 정보는 무엇인가요?",
+          "options": [
+            {
+              "en": "The headlines do not say what the allocation covers or how it will be checked",
+              "kr": "The headlines do not say what the allocation covers or how it will be checked",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines do not name a weather forecast",
+              "kr": "The headlines do not name a weather forecast",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines do not explain the history of every budget",
+              "kr": "The headlines do not explain the history of every budget",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The missing scope and monitoring details limit what a reader can responsibly conclude.",
+          "explain_kr": "배정 범위와 감독 방식이 빠져 있어 독자가 책임 있게 내릴 수 있는 판단에 한계가 있습니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which conditional branch captures a genuine trade-off in the story?",
+          "question_kr": "기사의 실제 상충 관계를 나타내는 조건 분기는 무엇인가요?",
+          "options": [
+            {
+              "en": "If scrutiny increases, transparency may improve, but decisions may take longer to check",
+              "kr": "If scrutiny increases, transparency may improve, but decisions may take longer to check",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If scrutiny increases, every budget detail is automatically proven correct",
+              "kr": "If scrutiny increases, every budget detail is automatically proven correct",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If decisions are fast, there is no need for accountability",
+              "kr": "If decisions are fast, there is no need for accountability",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "A real trade-off recognizes a possible benefit and a cost without claiming either is guaranteed.",
+          "explain_kr": "실제 상충 관계는 이익과 비용을 함께 보며 어느 쪽도 확실하다고 단정하지 않습니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard offers a useful basis for choosing without reducing the dilemma to yes or no?",
+          "question_kr": "난제를 찬반으로 단순화하지 않고 선택의 기준을 세우는 데 가장 알맞은 것은 무엇인가요?",
+          "options": [
+            {
+              "en": "Make decisions responsive while keeping their purpose and checks traceable",
+              "kr": "Make decisions responsive while keeping their purpose and checks traceable",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Always choose the fastest process",
+              "kr": "Always choose the fastest process",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Reject every allocation before examining it",
+              "kr": "Reject every allocation before examining it",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard balances responsiveness with the public’s ability to verify decisions.",
+          "explain_kr": "이 기준은 대응력과 시민의 결정 검증 가능성을 함께 고려합니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Prioritize broad scrutiny",
+          "label_kr": "폭넓은 점검을 우선",
+          "summary_en": "Make the allocation’s purpose and monitoring open to public review.",
+          "summary_kr": "배정의 목적과 감독 과정을 시민이 살펴볼 수 있게 합니다.",
+          "attack_en": "More checking can slow decisions meant to respond to public needs. People relying on those responses may bear the cost of delay.",
+          "attack_kr": "점검이 늘면 공공의 필요에 대응하려는 결정이 늦어질 수 있습니다. 그 대응을 기다리는 사람들이 지연의 부담을 질 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Prioritize timely responses",
+          "label_kr": "신속한 대응을 우선",
+          "summary_en": "Avoid letting checks make budget decisions harder to complete promptly.",
+          "summary_kr": "점검 때문에 예산 결정을 신속히 마치기 어려워지는 일을 줄입니다.",
+          "attack_en": "If scrutiny is too limited, the public may not be able to follow how the restored allocation is handled. Watchdogs and residents seeking transparency bear that loss.",
+          "attack_kr": "점검이 지나치게 제한되면 시민은 복원된 배정이 어떻게 처리되는지 따라가기 어려울 수 있습니다. 감시단체와 투명성을 바라는 주민들이 그 손실을 감당하게 됩니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "The budget process needs ______: people should be able to see what an allocation is for and how it is monitored.",
+        "sentence_kr": "예산 과정에는 ______이 필요합니다. 시민은 배정의 목적과 감독 방식을 살펴볼 수 있어야 합니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because it includes explaining a decision and accepting responsibility for its results.",
+        "explain_kr": "accountability는 결정을 설명하고 그 결과에 책임지는 뜻을 담고 있어 문장에 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "What is one part of your schoolwork or allowance that you could handle with more accountability?",
+        "prompt_kr": "학교 과제나 용돈에서 accountability를 더 잘 실천할 수 있는 부분은 무엇인가요?",
+        "example_en": "I can show how I used my allowance and take responsibility for my choices.",
+        "example_kr": "용돈을 어떻게 썼는지 보여주고 내 선택에 책임질 수 있어요."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that students should explain how they use shared class resources?",
+        "prompt_kr": "학생들이 학급 공동 물품을 어떻게 사용하는지 설명해야 한다는 의견에 동의하나요?",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability for …",
+            "hint_kr": "… 왜냐하면 …에 대한 accountability가 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that students should explain how they use shared class resources because accountability helps everyone understand and trust shared decisions. For this reason, students should give a clear account of their choices."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "bicameral committee",
+        "2027 budget",
+        "budget watchdogs",
+        "ayuda allocations",
+        "oversight panel",
+        "transparency"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  }
+}

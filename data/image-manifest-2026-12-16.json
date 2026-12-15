@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-16",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-16/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine budget documents public oversight",
+   "prompt": "Subject: Philippine budget documents public oversight. Story context: The budget bicameral committee restored the allocation, according to Philstar. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/16/2577192/bicam-restores-p4233-billion-soft-pork-2027-budget",
+   "image_url": "https://media.philstar.com/photos/2026/12/15/1_2026-12-15_22-43-59.jpg",
+   "bytes": 419785,
+   "width": 1440,
+   "height": 960,
+   "luma": 161.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-15T17:53:17Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-16/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Divisoria fireworks market stall",
+   "prompt": "Subject: Divisoria fireworks market stall. Story context: GMA News reports that a firework called “Buhok ni Lola” is being sold in Divisoria, raising a safety concern for shoppers and nearby residents. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1012765/watusi-2-0-buhok-ni-lola-firework-being-sold-in-divisoria/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_(1566)_2026_12_16_01_06_19.jpg",
+   "bytes": 73569,
+   "width": 1200,
+   "height": 800,
+   "luma": 87.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.9s]"
+    }
+   ],
+   "created_at": "2026-12-15T17:53:17Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-16/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "government employee yearend documents",
+   "prompt": "Subject: government employee yearend documents. Story context: Philstar reports that a government official approved year-end incentives for government workers. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "REM (rembcc)",
+   "source_url": "https://www.philstar.com/headlines/2026/12/16/2577157/marcos-oks-yearend-incentives-government-workers",
+   "image_url": "https://live.staticflickr.com/3422/3959192480_70f2509723_b.jpg",
+   "bytes": 139696,
+   "width": 960,
+   "height": 720,
+   "luma": 140.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [12.5s]"
+    }
+   ],
+   "created_at": "2026-12-15T17:53:32Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-16/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Filipino Simbang Gabi church",
+   "prompt": "Subject: Filipino Simbang Gabi church. Story context: Philstar’s headline highlights a broader meaning of Simbang Gabi, the Filipino Christmas-season observance. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/16/2577201/simbang-gabi-more-remembrance-christs-birth",
+   "image_url": "https://media.philstar.com/photos/2026/12/15/2_2026-12-15_22-55-11.jpg",
+   "bytes": 141887,
+   "width": 960,
+   "height": 720,
+   "luma": 103.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-15T17:53:19Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-16/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "PICC convention center Manila",
+   "prompt": "Subject: PICC convention center Manila. Story context: GMA News reports that a government official called the Philippine International Convention Center a symbol of Filipino ingenuity. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012733/marcos-picc-a-symbol-of-filipino-ingenuity/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/picc_2026_12_15_19_55_35.jpg",
+   "bytes": 50331,
+   "width": 960,
+   "height": 720,
+   "luma": 177.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-15T17:53:20Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-16/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Manila police investigation vehicle",
+   "prompt": "Subject: Manila police investigation vehicle. Story context: GMA News reports that the PNP is investigating the driver who was with a couple robbed after winning at a casino. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rebirth10",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/balita/1012764/driver-na-kasama-ng-mag-asawang-hinoldap-matapos-manalo-sa-casino-iniimbestigahan-ng-pnp/story/",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Niigata_Prefecture_police_investigation_vehicle_Crown_and_Mira.jpg",
+   "bytes": 159369,
+   "width": 960,
+   "height": 720,
+   "luma": 118.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.8s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [11.6s]"
+    }
+   ],
+   "created_at": "2026-12-15T17:53:33Z"
+  }
+ },
+ "generated_at": "2026-12-15T17:53:33Z"
+}
