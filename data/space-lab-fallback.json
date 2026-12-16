@@ -1,0 +1,16 @@
+{
+  "_schema": "ican-heralds/space-lab-fallback/v1",
+  "note": "Stable fallback used when the NASA APOD API and the APOD page are unreachable. Image: NASA APOD asset with a Wikimedia Commons celestial image as the second fallback.",
+  "apod": {
+    "date": "2026-12-16",
+    "title": "LBN 777: the Baby Eagle Nebula",
+    "explanation": "From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula. It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories.",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=1400&fit=clip",
+    "credit": "Nicola Bugin",
+    "page_url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+    "source": "NASA Astronomy Picture of the Day",
+    "media_type": "image",
+    "wikimedia_fallback": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg/1280px-Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg",
+    "wikimedia_credit": "NASA / ESA / Hubble Heritage Team (STScI/AURA) — public domain via Wikimedia Commons"
+  }
+}

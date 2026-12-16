@@ -49,6 +49,48 @@ except Exception as _lb_exc:  # the edition must build even if the new layer is 
         return ""
 
 
+try:
+    from ted_ed_block import (
+        normalize_ted_ed,
+        render_ted_ed_section,
+        ted_ed_data_script,
+    )
+    TED_ED_BLOCKS = True
+except Exception as _ted_exc:  # the edition must build even if the TED-Ed layer is missing
+    print(f"  WARNING: TED-Ed Daily block unavailable ({_ted_exc})", file=sys.stderr)
+    TED_ED_BLOCKS = False
+
+    def normalize_ted_ed(daily, data_dir="data"):
+        return None
+
+    def render_ted_ed_section(lesson):
+        return ""
+
+    def ted_ed_data_script(lesson):
+        return ""
+
+
+try:
+    from space_lab_block import (
+        normalize_space_lab,
+        render_space_lab_section,
+        space_lab_data_script,
+    )
+    SPACE_LAB_BLOCKS = True
+except Exception as _space_exc:  # the edition must build even if the Space Lab layer is missing
+    print(f"  WARNING: Space Lab block unavailable ({_space_exc})", file=sys.stderr)
+    SPACE_LAB_BLOCKS = False
+
+    def normalize_space_lab(daily, data_dir="data"):
+        return None
+
+    def render_space_lab_section(space_lab):
+        return ""
+
+    def space_lab_data_script(space_lab):
+        return ""
+
+
 CACHE_DIR = Path("images/cache")
 EMERGENCY_IMAGE = "images/emergency-placeholder.svg"
 # data/image-manifest-<date>.json — article-matched local photos built by
@@ -1627,7 +1669,7 @@ def build_html(daily, weekly):
     date_str = d.get("edition_date", datetime.now().strftime("%Y-%m-%d"))
     date_dot = date_str.replace("-", ".")
     # Append suffix to bust cached static assets after layout update.
-    ver = date_str.replace("-", "") + "_v23"
+    ver = date_str.replace("-", "") + "_v24"
 
     try:
         dt = datetime.strptime(date_str, "%Y-%m-%d")
@@ -1651,6 +1693,12 @@ def build_html(daily, weekly):
     tok_lab_html = build_tok_lab(daily, learning)
     vocab_transfer_html = render_vocab_transfer(learning)
     learning_json_html = learning_data_script(learning)
+    ted_ed_lesson = normalize_ted_ed(daily)
+    ted_ed_html = render_ted_ed_section(ted_ed_lesson)
+    ted_ed_json_html = ted_ed_data_script(ted_ed_lesson)
+    space_lab = normalize_space_lab(daily)
+    space_lab_html = render_space_lab_section(space_lab)
+    space_lab_json_html = space_lab_data_script(space_lab)
     super_teens_html = build_super_teens_banner()
     cache_check_html = "<!--CACHE_CHECK-->"
     cover_phrases = derive_key_phrases(cover, cover.get("subtitle_en", ""))
@@ -1778,6 +1826,8 @@ def build_html(daily, weekly):
                 <li><a href="#learning-path"><span class="en-content">Learning Flow</span><span class="kr-content">학습 흐름</span></a></li>
                 <li><a href="#practice-studio"><span class="en-content">Practice</span><span class="kr-content">1분 연습</span></a></li>
                 <li><a href="#tok-lab"><span class="en-content">TOK Lab</span><span class="kr-content">TOK 랩</span></a></li>
+                <li><a href="#space-lab"><span class="en-content">Space Lab</span><span class="kr-content">Space Lab</span></a></li>
+                <li><a href="#ted-ed-daily"><span class="en-content">TED-Ed Daily</span><span class="kr-content">TED-Ed Daily</span></a></li>
                 <li><a href="#academy"><span class="en-content">Academy</span><span class="kr-content">아카데미</span></a></li>
                 <li><a href="archive.html"><span class="en-content">Archive</span><span class="kr-content">지난 기사</span></a></li>
             </ul>
@@ -1906,11 +1956,13 @@ def build_html(daily, weekly):
             </div>
         </section>
 
+        {space_lab_html}
         {learning_path_html}
         {learning_track_html}
         {word_html}
         {tok_lab_html}
         {practice_studio_html}
+        {ted_ed_html}
         {super_teens_html}
         {food_html}
         {events_html}
@@ -1974,6 +2026,8 @@ def build_html(daily, weekly):
     <script src="js/academy-data.js?v={ver}"></script>
     <script src="js/academy.js?v={ver}"></script>
     {learning_json_html}
+    {ted_ed_json_html}
+    {space_lab_json_html}
     <script src="js/learning.js?v={ver}"></script>
 </body>
 </html>'''

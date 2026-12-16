@@ -1,0 +1,40 @@
+{
+  "_schema": "ican-heralds/ted-ed-daily/v1",
+  "date": "2026-12-17",
+  "source": "TED-Ed Daily <education@ted.com>",
+  "message_id": "1a27fa2295e060be",
+  "subject": "The science of snowflakes",
+  "title": "The science of snowflakes",
+  "speaker": "Maruša Bradač",
+  "summary": "One could say that snowflakes are simply frozen water — but if you compare a snowflake to an ice cube, you’ll notice a big difference. Why are all snowflakes six-sided? Why are none of them exactly the same? And how do we ski on them? Maruša Bradač sheds light on the secret life of snowflakes.",
+  "core_questions": [
+    "Why are all snowflakes six-sided?",
+    "Why are none of them exactly the same?",
+    "And how do we ski on them?"
+  ],
+  "youtube_url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
+  "youtube_id": "FwGH4gulLX4",
+  "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg",
+  "dig_deeper": [
+    {
+      "title": "Reasons for the seasons",
+      "url": "https://www.youtube.com/watch?v=DD_8Jm5pTLk",
+      "youtube_id": "DD_8Jm5pTLk",
+      "thumbnail": "https://img.youtube.com/vi/DD_8Jm5pTLk/maxresdefault.jpg"
+    },
+    {
+      "title": "Why avalanches are most deadly when they stop",
+      "url": "https://www.youtube.com/watch?v=6hCo4S_1Fhw",
+      "youtube_id": "6hCo4S_1Fhw",
+      "thumbnail": "https://img.youtube.com/vi/6hCo4S_1Fhw/maxresdefault.jpg"
+    },
+    {
+      "title": "How you survive the coldest place on Earth",
+      "url": "https://www.youtube.com/watch?v=e4Mj6wOURSg",
+      "youtube_id": "e4Mj6wOURSg",
+      "thumbnail": "https://img.youtube.com/vi/e4Mj6wOURSg/maxresdefault.jpg"
+    }
+  ],
+  "email_date": "Wed, 16 Dec 2026 11:14:20 -0500 (EST)",
+  "parsed_at": "2026-12-17T06:15:27+08:00"
+}

@@ -602,6 +602,45 @@ else
     echo "  scripts/learning-boost.py missing — inject-direct derives the blocks instead"
 fi
 
+# ─── Step 1.8: TED-Ed Daily · Layered Learning ────────
+# data/ted-ed-daily-<date>.json (or ted-ed-daily-latest.json) becomes
+# daily["ted_ed_daily_lesson"]. An optional LLM draft is tried first, then
+# scripts/ted-ed-layered.py fills every missing field from the curated overlay
+# and generic defaults so the four-layer workbook always renders.
+echo "[1.8/5] Building TED-Ed Daily layered lesson..."
+if [ -f scripts/ted-ed-layered.py ]; then
+    TEDED_PROMPT=$(python3 scripts/ted-ed-layered.py --date "$DATE" --prompt 2>/dev/null || true)
+    if [ -n "${TEDED_PROMPT:-}" ]; then
+        TEDED_JSON=$(call_claude "$TEDED_PROMPT" 6000 || true)
+        if [ -n "${TEDED_JSON:-}" ]; then
+            echo "$TEDED_JSON" > "data/ted-ed-lesson-llm-${DATE}.json"
+            echo "  TED-Ed LLM draft saved (data/ted-ed-lesson-llm-${DATE}.json)"
+        fi
+    fi
+    python3 scripts/ted-ed-layered.py --date "$DATE" --fill && echo "  TED-Ed lesson OK" || echo "  WARNING: ted-ed-layered found gaps — the page keeps the derived layers"
+else
+    echo "  scripts/ted-ed-layered.py missing — skipped"
+fi
+
+# ─── Step 1.9: Space Lab (NASA APOD + weekday theme) ───
+# Fetches today's NASA APOD (API -> APOD page -> static fallback), then fills
+# daily["space_lab"] with the 4-step space layer. Runs after the daily JSON exists.
+echo "[1.9/5] Building Space Lab (NASA APOD · weekday theme)..."
+if [ -f scripts/space-lab.py ]; then
+    python3 -c "import PIL" 2>/dev/null || pip install --quiet --disable-pip-version-check Pillow >/dev/null 2>&1 || true
+    SPACE_PROMPT=$(timeout 120 python3 scripts/space-lab.py --date "$DATE" --prompt 2>/dev/null || true)
+    if [ -n "${SPACE_PROMPT:-}" ]; then
+        SPACE_JSON=$(call_claude "$SPACE_PROMPT" 6000 || true)
+        if [ -n "${SPACE_JSON:-}" ]; then
+            echo "$SPACE_JSON" > "data/space-lab-llm-${DATE}.json"
+            echo "  Space Lab LLM draft saved (data/space-lab-llm-${DATE}.json)"
+        fi
+    fi
+    python3 scripts/space-lab.py --date "$DATE" --fill --llm-file "data/space-lab-llm-${DATE}.json" && echo "  Space Lab OK" || echo "  WARNING: space-lab found gaps — the page keeps the derived layers"
+else
+    echo "  scripts/space-lab.py missing — skipped"
+fi
+
 # ─── Step 2: Weekly Content (if needed) ─────────────
 WEEKLY_FILE="data/weekly-${CURRENT_WEEK}.json"
 
@@ -789,6 +828,12 @@ echo "[3/5] Building HTML from data..."
 python3 scripts/inject-direct.py
 if ! python3 scripts/learning-boost.py --check --date "$DATE" 2>&1 | sed 's/^/  /'; then
     echo "  WARNING: learning_boost check reported gaps — the page keeps the derived blocks"
+fi
+if [ -f scripts/ted-ed-layered.py ]; then
+    python3 scripts/ted-ed-layered.py --date "$DATE" --check 2>&1 | sed 's/^/  /' || echo "  WARNING: TED-Ed Daily check reported gaps"
+fi
+if [ -f scripts/space-lab.py ]; then
+    python3 scripts/space-lab.py --date "$DATE" --check 2>&1 | sed 's/^/  /' || echo "  WARNING: Space Lab check reported gaps"
 fi
 
 # ─── Step 4: Post-processing ────────────────────────

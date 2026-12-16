@@ -659,17 +659,271 @@
         if (done) done();
     }
 
+    /* ─────────────────────────────────────────────────────────────
+     * TED-Ed Daily · Layered Learning + Space Lab
+     * ───────────────────────────────────────────────────────────── */
+    function readJsonScript(id) {
+        try {
+            var node = document.getElementById(id);
+            if (!node) return null;
+            return JSON.parse(node.textContent || '{}');
+        } catch (e) { return null; }
+    }
+
+    function countSentences(text) {
+        var cleaned = String(text || '').trim();
+        if (!cleaned) return 0;
+        var parts = cleaned.match(/[^.!?]+[.!?]*/g) || [];
+        return parts.filter(function (p) { return /[A-Za-z]/.test(p); }).length;
+    }
+
+    function countWords(text) {
+        var m = String(text || '').match(/[A-Za-z'’\-]+/g);
+        return m ? m.length : 0;
+    }
+
+    function conceptHit(lowerText, keyword) {
+        var kw = String(keyword || '').toLowerCase().trim();
+        if (!kw) return false;
+        if (kw.length <= 4 && /^[a-z]+$/.test(kw)) {
+            try { return new RegExp('\\b' + kw + '\\b').test(lowerText); } catch (e) { return lowerText.indexOf(kw) !== -1; }
+        }
+        return lowerText.indexOf(kw) !== -1;
+    }
+
+    function evaluateOutput(text, concepts, opts) {
+        opts = opts || {};
+        var clean = String(text || '').trim();
+        var lower = clean.toLowerCase();
+        var sentences = countSentences(clean);
+        var words = countWords(clean);
+        var hits = 0;
+        var total = concepts.length;
+        var checked = concepts.map(function (c) {
+            var hit = false;
+            (c.keywords || []).forEach(function (kw) {
+                if (!hit && conceptHit(lower, kw)) hit = true;
+            });
+            if (hit) hits += 1;
+            return hit;
+        });
+        var minS = opts.min_sentences || 2;
+        var maxS = opts.max_sentences || 3;
+        var minW = opts.min_words || 10;
+        var need = opts.pass_at_least || 2;
+        var ok = clean.length > 0 && sentences >= minS && sentences <= maxS && words >= minW && hits >= need;
+        return { sentences: sentences, words: words, hits: hits, total: total, checked: checked, ok: ok, minS: minS, maxS: maxS, minW: minW, need: need };
+    }
+
+    function initTedEd() {
+        var sec = document.getElementById('ted-ed-daily');
+        if (!sec) return;
+
+        /* Layer 1 — open / close each step-by-step solution */
+        var openState = store.get('tedOpen', []);
+        if (!Array.isArray(openState)) openState = [];
+        Array.prototype.slice.call(sec.querySelectorAll('.ted-open-btn')).forEach(function (btn) {
+            var mech = btn.closest ? btn.closest('.ted-mech') : btn.parentNode.parentNode;
+            if (!mech) return;
+            var idx = btn.getAttribute('data-ted-open');
+            function setOpen(open) {
+                mech.classList.toggle('is-open', open);
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                var i = openState.indexOf(idx);
+                if (open && i === -1) openState.push(idx);
+                if (!open && i !== -1) openState.splice(i, 1);
+                store.set('tedOpen', openState);
+            }
+            if (openState.indexOf(idx) !== -1) setOpen(true);
+            btn.addEventListener('click', function () {
+                setOpen(!mech.classList.contains('is-open'));
+            });
+        });
+
+        /* Layer 4 — write, instant concept check, model answer */
+        var data = readJsonScript('ican-ted-ed-data') || {};
+        var l4 = data.layer4 || {};
+        var concepts = Array.isArray(l4.concepts) ? l4.concepts : [];
+        var input = document.getElementById('tedOutInput');
+        var checkBtn = document.getElementById('tedOutCheckBtn');
+        var modelBtn = document.getElementById('tedOutModelBtn');
+        var modelBox = document.getElementById('tedOutModel');
+        var fb = document.getElementById('tedOutFb');
+        var meta = document.getElementById('tedOutCount');
+        var checks = Array.prototype.slice.call(sec.querySelectorAll('.ted-out-check'));
+
+        function updateMeta() {
+            if (!input || !meta) return;
+            var txt = input.value || '';
+            meta.textContent = countWords(txt) + ' words · ' + countSentences(txt) + ' sentences';
+        }
+        function markConcepts(result) {
+            checks.forEach(function (li) {
+                var i = parseInt(li.getAttribute('data-index'), 10);
+                var ok = !!(result && result.checked && result.checked[i]);
+                li.classList.toggle('is-ok', ok);
+                var mark = li.querySelector('.ted-check-mark');
+                if (mark) mark.textContent = ok ? '✓' : '○';
+            });
+        }
+
+        if (input) {
+            var saved = store.get('tedOut', '');
+            if (saved) { input.value = saved; updateMeta(); }
+            input.addEventListener('input', function () {
+                store.set('tedOut', input.value);
+                updateMeta();
+            });
+        }
+        if (checkBtn) {
+            checkBtn.addEventListener('click', function () {
+                if (!input) return;
+                var r = evaluateOutput(input.value, concepts, l4);
+                markConcepts(r);
+                if (fb) {
+                    var msg;
+                    if (!String(input.value || '').trim()) {
+                        msg = sp('Write your answer first — two or three English sentences.', '먼저 영어 문장 2~3개로 답을 써 보세요.');
+                        fb.className = 'ted-out-feedback is-warn';
+                    } else if (r.ok) {
+                        msg = sp('Nice work — you used ' + r.hits + ' of ' + r.total + ' key concepts in ' + r.sentences + ' sentence(s). Now compare with the model answer.', '잘했어요 — 핵심 개념 ' + r.total + '개 중 ' + r.hits + '개를 ' + r.sentences + '문장에 담았습니다. 이제 모범 답안과 비교해 보세요.');
+                        fb.className = 'ted-out-feedback is-ok';
+                    } else {
+                        var tips = [];
+                        if (r.hits < r.need) tips.push(t('add ' + (r.need - r.hits) + ' more key concept(s)', '핵심 개념 ' + (r.need - r.hits) + '개 더 넣기'));
+                        if (r.sentences < r.minS) tips.push(t('write ' + r.minS + '–' + r.maxS + ' sentences', r.minS + '~' + r.maxS + '문장으로 쓰기'));
+                        if (r.sentences > r.maxS) tips.push(t('shorten to ' + r.maxS + ' sentences', r.maxS + '문장 이하로 줄이기'));
+                        if (r.words < r.minW) tips.push(t('use at least ' + r.minW + ' words', '최소 ' + r.minW + '단어 쓰기'));
+                        msg = sp('Almost — ' + r.hits + '/' + r.total + ' key concepts in ' + r.sentences + ' sentence(s). Try to: ' + tips.join('; ') + '.', '조금만 더 — 핵심 개념 ' + r.hits + '/' + r.total + '개, ' + r.sentences + '문장입니다. 이렇게 해 보세요: ' + tips.join(', ') + '.');
+                        fb.className = 'ted-out-feedback is-warn';
+                    }
+                    fb.innerHTML = msg;
+                    fb.hidden = false;
+                }
+            });
+        }
+        if (modelBtn && modelBox) {
+            modelBtn.addEventListener('click', function () {
+                modelBox.hidden = !modelBox.hidden;
+            });
+        }
+        updateMeta();
+
+        /* Layer 4 data is also exposed for tests */
+        if (window.ICANLearning) {
+            window.ICANLearning.tedConcepts = concepts;
+            window.ICANLearning.tedOptions = l4;
+        }
+    }
+
+    function initSpaceLab() {
+        var sec = document.getElementById('space-lab');
+        if (!sec) return;
+        var data = readJsonScript('ican-space-lab-data') || {};
+        var think = data.think || {};
+        var concepts = Array.isArray(think.concepts) ? think.concepts : [];
+        var input = document.getElementById('spaceOutInput');
+        var checkBtn = document.getElementById('spaceOutCheckBtn');
+        var modelBtn = document.getElementById('spaceOutModelBtn');
+        var modelBox = document.getElementById('spaceOutModel');
+        var fb = document.getElementById('spaceOutFb');
+        var meta = document.getElementById('spaceOutCount');
+        var checks = Array.prototype.slice.call(sec.querySelectorAll('.space-out-check'));
+
+        function updateMeta() {
+            if (!input || !meta) return;
+            var txt = input.value || '';
+            meta.textContent = countWords(txt) + ' words · ' + countSentences(txt) + ' sentences';
+        }
+        function markConcepts(result) {
+            checks.forEach(function (li) {
+                var i = parseInt(li.getAttribute('data-index'), 10);
+                var ok = !!(result && result.checked && result.checked[i]);
+                li.classList.toggle('is-ok', ok);
+                var mark = li.querySelector('.space-check-mark');
+                if (mark) mark.textContent = ok ? '✓' : '○';
+            });
+        }
+
+        if (input) {
+            var saved = store.get('spaceOut', '');
+            if (saved) { input.value = saved; updateMeta(); }
+            input.addEventListener('input', function () {
+                store.set('spaceOut', input.value);
+                updateMeta();
+            });
+        }
+        if (checkBtn) {
+            checkBtn.addEventListener('click', function () {
+                if (!input) return;
+                var r = evaluateOutput(input.value, concepts, think);
+                markConcepts(r);
+                if (fb) {
+                    var msg;
+                    if (!String(input.value || '').trim()) {
+                        msg = sp('Write your answer first — one or two English sentences.', '먼저 영어로 1~2문장 답을 써 보세요.');
+                        fb.className = 'space-out-feedback is-warn';
+                    } else if (r.ok) {
+                        msg = sp('Great — you included ' + r.hits + ' of ' + r.total + ' key ideas in ' + r.sentences + ' sentence(s). Compare with the model answer.', '좋아요 — 핵심 아이디어 ' + r.total + '개 중 ' + r.hits + '개를 ' + r.sentences + '문장에 담았습니다. 모범 답안과 비교해 보세요.');
+                        fb.className = 'space-out-feedback is-ok';
+                    } else {
+                        var tips = [];
+                        if (r.hits < r.need) tips.push(t('add ' + (r.need - r.hits) + ' more key idea(s)', '핵심 아이디어 ' + (r.need - r.hits) + '개 더 넣기'));
+                        if (r.sentences < r.minS) tips.push(t('write ' + r.minS + '–' + r.maxS + ' sentences', r.minS + '~' + r.maxS + '문장으로 쓰기'));
+                        if (r.sentences > r.maxS) tips.push(t('shorten to ' + r.maxS + ' sentences', r.maxS + '문장 이하로 줄이기'));
+                        if (r.words < r.minW) tips.push(t('use at least ' + r.minW + ' words', '최소 ' + r.minW + '단어 쓰기'));
+                        msg = sp('Almost — ' + r.hits + '/' + r.total + ' key ideas in ' + r.sentences + ' sentence(s). Try to: ' + tips.join('; ') + '.', '조금만 더 — 핵심 아이디어 ' + r.hits + '/' + r.total + '개, ' + r.sentences + '문장입니다. 이렇게 해 보세요: ' + tips.join(', ') + '.');
+                        fb.className = 'space-out-feedback is-warn';
+                    }
+                    fb.innerHTML = msg;
+                    fb.hidden = false;
+                }
+            });
+        }
+        if (modelBtn && modelBox) {
+            modelBtn.addEventListener('click', function () {
+                modelBox.hidden = !modelBox.hidden;
+            });
+        }
+        updateMeta();
+
+        /* weekend review quiz */
+        Array.prototype.slice.call(sec.querySelectorAll('.space-quiz-item')).forEach(function (item) {
+            var opts = Array.prototype.slice.call(item.querySelectorAll('.space-quiz-opt'));
+            opts.forEach(function (opt) {
+                opt.addEventListener('click', function () {
+                    var correct = opt.getAttribute('data-correct') === '1';
+                    opts.forEach(function (o) { o.classList.remove('is-right', 'is-wrong'); });
+                    opt.classList.add(correct ? 'is-right' : 'is-wrong');
+                    if (!correct) {
+                        opts.forEach(function (o) { if (o.getAttribute('data-correct') === '1') o.classList.add('is-right'); });
+                    }
+                    var ex = item.querySelector('.space-quiz-explain');
+                    if (ex) ex.hidden = false;
+                });
+            });
+        });
+
+        if (window.ICANLearning) {
+            window.ICANLearning.spaceConcepts = concepts;
+            window.ICANLearning.spaceOptions = think;
+        }
+    }
+
     function boot() {
         try { initGate(); } catch (e) { console.warn('gate', e); }
         try { initSteelman(); } catch (e) { console.warn('steelman', e); }
         try { initVocabTransfer(); } catch (e) { console.warn('vocab', e); }
         try { initEssayLab(); } catch (e) { console.warn('essay', e); }
+        try { initTedEd(); } catch (e) { console.warn('teded', e); }
+        try { initSpaceLab(); } catch (e) { console.warn('spacelab', e); }
     }
 
     /* Small read-only API: makes the rubric testable outside the page. */
-    window.ICANLearning = {
+    window.ICANLearning = window.ICANLearning || {
         score: function (text) { return computeRubric(text); },
-        data: DATA
+        data: DATA,
+        outputScore: evaluateOutput
     };
 
     if (document.readyState === 'loading') {

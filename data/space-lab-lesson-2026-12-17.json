@@ -1,0 +1,144 @@
+{
+  "_schema": "ican-heralds/space-lab-lesson/v1",
+  "date": "2026-12-17",
+  "apod": {
+    "title_kr": "LBN 777: 아기 독수리 성운"
+  },
+  "explanation_kr": "아기 독수리에서 아기 별까지! 오늘의 사진은 LBN 777, 일명 ‘아기 독수리 성운’을 보여 줍니다. 비교적 희미하지만 이 성운은 베벌리 린즈의 ‘밝은 성운 목록’에 올라 있습니다. 이 성운의 노란 갈색 빛은 구름 자체가 내는 것이 아닙니다. 별빛이 작은 먼지 알갱이에 흩어지면서 원래 어두운 우주의 한 지역이 ‘반사 성운’으로 빛나게 된 것입니다. 아기 독수리 성운이 차가운 먼지와 수소 분자 구름이 뭉쳐 아기 별을 만드는 ‘황소자리 분자운’에 자리한 것은 참 어울리는 일입니다. 이 성운은 ‘독수리 머리 성운(Vulture Head Nebula)’이라고도 불립니다. 하늘에서 익숙한 모양을 찾아내는 습관은 현대의 천체 사진술을 인류의 가장 오래된 하늘 이야기와 이어 줍니다. 예를 들어 오리온 성운은 마야 문명에서 ‘창조의 우주 불’로 보였고, 석탄자루 성운은 일부 원주민 문화에서 ‘하늘의 에뮤’의 머리가 됩니다. 여러분은 어떤 동물이 보이나요?",
+  "observe": {
+    "title_en": "Today’s space scene",
+    "title_kr": "오늘의 우주 장면",
+    "summary_en": "A faint yellow-brown cloud in Taurus, LBN 777 — the Baby Eagle Nebula — glows only because starlight bounces off its tiny dust grains. It sits inside the Taurus Molecular Cloud, a cold cloud of dust and molecular hydrogen where baby stars are forming.",
+    "summary_kr": "황소자리 방향의 희미한 노란 갈색 구름 LBN 777, ‘아기 독수리 성운’은 별빛이 작은 먼지 알갱이에 반사되어 빛납니다. 이 성운은 차가운 먼지와 수소 분자가 뭉쳐 아기 별이 태어나는 황소자리 분자운 속에 있습니다.",
+    "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+    "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+  },
+  "decode": {
+    "title_en": "Decode the principle",
+    "title_kr": "원리 해독",
+    "intro_en": "Three everyday pictures explain what your eyes are seeing: light bouncing off dust, a color that reveals the particle, and a cold cloud slowly collapsing under gravity.",
+    "intro_kr": "세 가지 일상 속 장면으로 사진에 담긴 것을 풀어 봅니다. 먼지에 부딪혀 튀는 빛, 입자의 크기를 알려 주는 색, 그리고 중력에 서서히 무너지는 차가운 구름입니다.",
+    "principles": [
+      {
+        "icon": "💡",
+        "tag_en": "Light & reflection",
+        "tag_kr": "빛·반사",
+        "title_en": "A mirror made of dust",
+        "title_kr": "먼지로 만든 거울",
+        "text_en": "The nebula is not a lamp. Light from nearby stars hits tiny dust grains and scatters back toward Earth, just as a white wall brightens when sunlight reaches it. Astronomers call a dust cloud that shines this way a reflection nebula.",
+        "text_kr": "이 성운은 스스로 빛을 내는 램프가 아닙니다. 가까운 별에서 온 빛이 작은 먼지 알갱이에 부딪혀 지구 쪽으로 흩어져 돌아옵니다. 햇빛이 닿으면 흰 벽이 환해지는 것과 같습니다. 이렇게 빛나는 먼지 구름을 천문학자들은 ‘반사 성운’이라고 부릅니다."
+      },
+      {
+        "icon": "🎨",
+        "tag_en": "Color & dust",
+        "tag_kr": "색과 먼지",
+        "title_en": "Why the glow is yellow-brown",
+        "title_kr": "빛깔이 노란 갈색인 이유",
+        "text_en": "Cosmic dust grains are tiny — many are smaller than a micrometre, about a hundredth of the width of a human hair. Such grains scatter starlight unevenly, giving the cloud its warm yellow-brown color and making it visible against darker background dust.",
+        "text_kr": "우주 먼지 알갱이는 아주 작아서, 사람 머리카락 굵기의 100분의 1 정도인 것도 많습니다. 이 작은 알갱이들은 별빛을 파장에 따라 다르게 흩어지게 하여, 구름이 따뜻한 노란 갈색 빛을 띠고 주변의 어두운 먼지와 구별되어 보이게 합니다."
+      },
+      {
+        "icon": "🧲",
+        "tag_en": "Gravity & star birth",
+        "tag_kr": "중력·별의 탄생",
+        "title_en": "A nursery for baby stars",
+        "title_kr": "아기 별들의 보육실",
+        "text_en": "LBN 777 lies inside the Taurus Molecular Cloud about 450 light-years from Earth. Where this cold cloud of dust and hydrogen gets dense enough, gravity pulls the material together until the core collapses and heats up — the first step toward a new star.",
+        "text_kr": "LBN 777은 지구에서 약 450광년 떨어진 황소자리 분자운 속에 있습니다. 이 차가운 먼지·수소 구름이 충분히 촘촘해지는 곳에서는 중력이 물질을 서로 끌어당겨 무너뜨리고 중심을 뜨겁게 만듭니다. 새 별이 태어나는 첫걸음입니다."
+      }
+    ]
+  },
+  "scale": {
+    "title_en": "Scale & Link",
+    "title_kr": "지구와 크기 연결",
+    "intro_en": "Put the Baby Eagle Nebula next to things you know: the speed of light, the distance to the Sun, and the width of a hair.",
+    "intro_kr": "아기 독수리 성운을 아는 것들과 나란히 놓아 봅시다. 빛의 속도, 태양까지의 거리, 그리고 머리카락의 굵기입니다.",
+    "facts": [
+      {
+        "label_en": "Distance from Earth",
+        "label_kr": "지구에서의 거리",
+        "value": "≈ 450 light-years",
+        "note_en": "The light we see from the Taurus Molecular Cloud left about 450 years ago — so tonight’s photo shows the nebula as it was 450 years in the past.",
+        "note_kr": "황소자리 분자운에서 오늘 우리가 보는 빛은 약 450년 전에 출발했습니다. 오늘 사진은 450년 전 그때의 모습입니다."
+      },
+      {
+        "label_en": "Light travel time",
+        "label_kr": "빛이 오는 시간",
+        "value": "450 years vs. 8 min 20 s",
+        "note_en": "Sunlight takes 8 minutes 20 seconds to reach Earth and moonlight about 1.3 seconds. The Baby Eagle’s light takes 450 years — about 28 million times longer than sunlight.",
+        "note_kr": "태양빛은 8분 20초, 달빛은 약 1.3초면 지구에 옵니다. 아기 독수리 성운의 빛은 450년이 걸립니다. 태양빛보다 약 2,850만 배 오래 걸리는 셈입니다."
+      },
+      {
+        "label_en": "Dust grain size",
+        "label_kr": "먼지 알갱이 크기",
+        "value": "≈ 0.1–1 μm",
+        "note_en": "About 100 times thinner than a human hair (roughly 70–100 μm). These tiny grains are what scatter the starlight you see in the photo.",
+        "note_kr": "사람 머리카락 굵기(약 70~100μm)의 약 100분의 1입니다. 사진 속 별빛을 흩어지게 만드는 것이 바로 이 작은 알갱이들입니다."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "reflection nebula",
+        "meaning_en": "a cloud of dust and gas that shines by reflecting light from nearby stars",
+        "meaning_kr": "가까운 별의 빛을 반사해 빛나는 먼지·가스 구름",
+        "example_en": "LBN 777 is a reflection nebula, so its glow comes from starlight, not from the cloud itself.",
+        "example_kr": "LBN 777은 반사 성운이라서, 구름 자체가 아니라 별빛 덕분에 빛납니다."
+      },
+      {
+        "word": "scatter",
+        "meaning_en": "to spread light or particles in many directions",
+        "meaning_kr": "빛이나 입자를 여러 방향으로 흩어지게 하다",
+        "example_en": "Tiny dust grains scatter starlight in every direction.",
+        "example_kr": "작은 먼지 알갱이가 별빛을 사방으로 흩어지게 합니다."
+      },
+      {
+        "word": "molecular cloud",
+        "meaning_en": "a cold, dense cloud of gas and dust where stars are born",
+        "meaning_kr": "별이 태어나는 차갑고 촘촘한 가스·먼지 구름",
+        "example_en": "The Baby Eagle Nebula is tucked inside a molecular cloud in Taurus.",
+        "example_kr": "아기 독수리 성운은 황소자리의 분자운 속에 들어 있습니다."
+      },
+      {
+        "word": "light-year",
+        "meaning_en": "the distance light travels in one year, about 9.46 trillion km",
+        "meaning_kr": "빛이 1년 동안 가는 거리, 약 9조 4,600억 km",
+        "example_en": "The Taurus Molecular Cloud is about 450 light-years from Earth.",
+        "example_kr": "황소자리 분자운은 지구에서 약 450광년 떨어져 있습니다."
+      }
+    ]
+  },
+  "think": {
+    "title_en": "Think & Write",
+    "title_kr": "우주 사고 질문",
+    "question_en": "Astronomers send telescopes such as Hubble into space to photograph nebulae like LBN 777. Why do you think they put telescopes in space instead of using only telescopes on the ground? Write 1–2 English sentences.",
+    "question_kr": "천문학자들은 LBN 777 같은 성운을 찍기 위해 허블 같은 망원경을 우주로 보냅니다. 왜 땅 위의 망원경만 쓰지 않고 우주에 망원경을 둘까요? 영어로 1~2문장으로 써 보세요.",
+    "hint_en": "Start with “Space telescopes can …” and give one reason with “because …”.",
+    "hint_kr": "‘Space telescopes can …’으로 시작하고 ‘because …’로 이유를 이어 보세요.",
+    "min_sentences": 1,
+    "max_sentences": 2,
+    "min_words": 8,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "atmosphere",
+        "label_en": "Earth’s atmosphere blocks or blurs light",
+        "label_kr": "지구 대기가 빛을 막거나 흐린다",
+        "keywords": ["atmosphere", "atmospheric", "blocks", "block", "absorbs", "absorb", "blurs", "blur", "distorts", "distort", "bends", "bend", "air"]
+      },
+      {
+        "id": "clear",
+        "label_en": "Clearer, sharper images from space",
+        "label_kr": "우주에서 더 선명한 영상",
+        "keywords": ["clear", "clearer", "sharp", "sharper", "detailed", "detail", "resolution", "high quality"]
+      },
+      {
+        "id": "wavelength",
+        "label_en": "Seeing infrared / ultraviolet light too",
+        "label_kr": "적외선·자외선까지 관측",
+        "keywords": ["infrared", "ultraviolet", "wavelength", "wavelengths", "invisible light", "x-ray", "gamma"]
+      }
+    ],
+    "model_en": "Astronomers put telescopes in space because Earth’s atmosphere absorbs and blurs much of the starlight before it reaches the ground. Above the atmosphere, a telescope gets much sharper images of nebulae like LBN 777 and can also catch ultraviolet and infrared light.",
+    "model_kr": "별빛이 땅에 닿기 전에 지구 대기가 많은 빛을 흡수하고 흐리게 만들기 때문에, 천문학자들은 망원경을 우주로 보냅니다. 대기권 위에서는 LBN 777 같은 성운을 훨씬 선명하게 찍을 수 있고, 자외선이나 적외선도 관측할 수 있습니다."
+  }
+}

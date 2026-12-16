@@ -524,5 +524,482 @@
         4
       ]
     }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-17",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "1a27fa2295e060be",
+    "title": "The science of snowflakes",
+    "title_kr": "눈송이의 과학",
+    "speaker": "Maruša Bradač",
+    "summary_en": "One could say that snowflakes are simply frozen water — but if you compare a snowflake to an ice cube, you’ll notice a big difference. Why are all snowflakes six-sided? Why are none of them exactly the same? And how do we ski on them? Maruša Bradač sheds light on the secret life of snowflakes.",
+    "summary_kr": "눈송이는 그냥 얼어붙은 물이라고 할 수도 있지만, 눈송이를 얼음 조각과 비교해 보면 큰 차이가 보입니다. 왜 눈송이는 모두 육각형일까요? 왜 똑같이 생긴 것은 하나도 없을까요? 또 우리는 어떻게 눈 위를 스키로 미끄러질 수 있을까요? 마루샤 브라다치가 눈송이의 비밀스러운 삶을 들여다봅니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
+    "youtube_id": "FwGH4gulLX4",
+    "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "Why are all snowflakes six-sided?",
+        "q_kr": "왜 모든 눈송이는 육각형일까?"
+      },
+      {
+        "q_en": "Why are none of them exactly the same?",
+        "q_kr": "왜 똑같이 생긴 눈송이는 하나도 없을까?"
+      },
+      {
+        "q_en": "And how do we ski on them?",
+        "q_kr": "그런데 우리는 어떻게 눈 위를 스키로 탈 수 있을까?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "For each question the mail asks, think first. Write or say your own guess, then press “Open the solution” to reveal the science one step at a time.",
+      "intro_kr": "메일이 던진 질문마다 먼저 스스로 생각해 보세요. 답을 말하거나 적어 본 뒤 ‘풀이 열기’를 눌러 과학 원리를 단계별로 확인합니다.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "Why are all snowflakes six-sided?",
+          "q_kr": "왜 모든 눈송이는 육각형일까?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "A tiny seed in a cold cloud",
+              "title_kr": "차가운 구름 속 작은 씨앗",
+              "text_en": "Inside a cold cloud, a speck of dust or pollen catches water vapour. The vapour freezes around it and becomes a tiny ice crystal — the seed of a snowflake.",
+              "text_kr": "차가운 구름 속에서 먼지나 꽃가루 같은 작은 입자에 수증기가 달라붙습니다. 수증기가 얼어붙어 아주 작은 얼음 결정이 되는데, 이것이 눈송이의 씨앗입니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Water molecules lock into hexagons",
+              "title_kr": "물 분자가 만드는 육각형",
+              "text_en": "A water molecule (H₂O) is bent, so when it freezes each molecule holds on to its neighbours through hydrogen bonds. Repeating that pattern builds a six-sided (hexagonal) ice lattice — the crystal’s hidden skeleton.",
+              "text_kr": "물 분자(H₂O)는 굽은 모양이라, 얼어붙을 때 수소 결합으로 이웃 분자들과 연결됩니다. 이 연결이 되풀이되면 육각형 얼음 격자가 만들어집니다. 이것이 눈송이 속에 숨은 뼈대입니다."
+            },
+            {
+              "step": "03",
+              "title_en": "The six corners grow fastest",
+              "title_kr": "여섯 모서리가 가장 빨리 자란다",
+              "text_en": "As the crystal falls through moist air, water vapour sticks fastest to the six corners that stick out the most. Those corners grow into six main arms at 60° angles — and the six-sided shape appears.",
+              "text_kr": "결정이 수증기가 있는 공기를 지나 떨어지면서, 가장 튀어나온 여섯 모서리에 수증기가 가장 빠르게 달라붙습니다. 그 모서리가 자라 60° 각도의 큰 가지 여섯 개가 되고, 육각형 모양이 드러납니다."
+            }
+          ],
+          "answer_en": "Snowflakes are six-sided because that is the natural crystal shape of ice: water molecules bond into a hexagonal lattice, and its six corners grow fastest as the crystal falls.",
+          "answer_kr": "눈송이가 육각형인 이유는 육각형이 얼음 결정의 자연스러운 구조이기 때문입니다. 물 분자가 육각 격자로 결합하고, 결정이 떨어지면서 그 여섯 모서리가 가장 빠르게 자랍니다."
+        },
+        {
+          "index": 1,
+          "q_en": "Why are none of them exactly the same?",
+          "q_kr": "왜 똑같이 생긴 눈송이는 하나도 없을까?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Same rule, same start",
+              "title_kr": "같은 규칙, 같은 출발",
+              "text_en": "Every snowflake follows the same rule: it starts from a tiny hexagonal ice crystal and grows as water vapour freezes onto it.",
+              "text_kr": "모든 눈송이는 같은 규칙을 따릅니다. 작은 육각형 얼음 결정에서 시작해, 수증기가 달라붙으며 자랍니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Each one travels its own path",
+              "title_kr": "각자 다른 길을 간다",
+              "text_en": "As each crystal falls and tumbles through the cloud, it passes through slightly different pockets of temperature, humidity and moving air. No two crystals share the exact same journey.",
+              "text_kr": "각 결정이 구름 속을 떨어지고 뒤집히며 지나가는 온도·습도·공기의 흐름은 조금씩 다릅니다. 똑같은 길을 가는 결정은 하나도 없습니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Little changes leave a permanent mark",
+              "title_kr": "작은 변화가 굳어 남는다",
+              "text_en": "How fast the arms branch depends on temperature and how much water vapour is nearby. A small change makes a different branch pattern, and once the crystal freezes, the pattern is locked in. Different paths, different patterns.",
+              "text_kr": "가지가 얼마나 빨리 갈라지는지는 온도와 주변 수증기의 양에 따라 달라집니다. 작은 변화가 다른 가지 모양을 만들고, 결정이 굳으면 그 모양은 그대로 굳어 버립니다. 서로 다른 길은 서로 다른 모양을 만듭니다."
+            }
+          ],
+          "answer_en": "All snowflakes follow the same growth rule, but no two fall through exactly the same changing conditions. Each small temperature and humidity change leaves its mark, so no two end up exactly alike.",
+          "answer_kr": "모든 눈송이는 같은 성장 규칙을 따르지만, 똑같은 조건을 똑같이 지나가는 눈송이는 없습니다. 온도와 습도의 작은 변화 하나하나가 자국을 남기기 때문에 완전히 같은 눈송이는 하나도 없습니다."
+        },
+        {
+          "index": 2,
+          "q_en": "And how do we ski on them?",
+          "q_kr": "그런데 우리는 어떻게 눈 위를 스키로 탈 수 있을까?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Snow is mostly trapped air",
+              "title_kr": "눈은 대부분 공기",
+              "text_en": "Fresh snow is not a solid block of ice. Tiny ice crystals pile up loosely and trap a lot of air between them, which is why snow feels soft and light.",
+              "text_kr": "갓 내린 눈은 단단한 얼음 덩어리가 아닙니다. 작은 얼음 결정이 느슨하게 쌓여 그 사이에 공기가 가득 들어 있기 때문에 눈은 폭신하고 가볍습니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Skis spread the weight",
+              "title_kr": "스키가 무게를 넓게 편다",
+              "text_en": "A ski is long and wide. It spreads a person’s weight over a large area, so the pressure on the snow is much smaller — that is why you stay on top instead of sinking.",
+              "text_kr": "스키는 길고 넓습니다. 사람의 무게를 넓은 면적에 나누어 펴기 때문에 눈에 가하는 압력이 훨씬 작아집니다. 그래서 눈 속에 빠지지 않고 위에 설 수 있습니다."
+            },
+            {
+              "step": "03",
+              "title_en": "A thin film of water makes the glide",
+              "title_kr": "얇은 물막이 미끄럼을 만든다",
+              "text_en": "As the ski presses and slides, friction and pressure make a very thin layer of water on the snow surface. The ski glides on that slippery film — the same reason ice is slippery and skates slide.",
+              "text_kr": "스키가 눌리고 미끄러지면서 마찰과 압력이 눈 표면에 아주 얇은 물막을 만듭니다. 스키는 그 미끄러운 막 위를 활주합니다. 얼음이 미끄럽고 스케이트가 나아가는 것도 같은 원리입니다."
+            }
+          ],
+          "answer_en": "We can ski on snow because snow is mostly trapped air that skis spread our weight across, and the pressure and friction on the surface make a thin film of water that lets the ski glide.",
+          "answer_kr": "눈은 대부분 공기로 차 있고 스키가 무게를 넓게 펴 주며, 눈 표면에 생기는 얇은 물막 덕분에 스키가 잘 미끄러지기 때문에 스키를 탈 수 있습니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Snowflakes do not stay inside one subject. Link today’s principle to chemistry, geometry, sport — and to today’s newspaper vocabulary and story.",
+      "intro_kr": "눈송이는 한 과목 안에만 머물지 않습니다. 오늘의 원리를 화학·기하·스포츠, 그리고 오늘 신문의 어휘와 기사까지 한 겹 넓혀 연결해 보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "Chemistry",
+          "tag_kr": "화학",
+          "title_en": "Why ice floats on water",
+          "title_kr": "얼음이 물 위에 뜨는 이유",
+          "text_en": "Hydrogen bonds hold water molecules in an open hexagonal pattern when they freeze, so ice takes up more space than liquid water and floats. That is why a lake freezes from the top down and fish can survive underneath. A snowflake is the same kind of ice — formed in the air instead of on a lake.",
+          "text_kr": "물 분자는 얼 때 수소 결합으로 열린 육각형 구조를 이루기 때문에, 얼음은 액체 물보다 부피가 커져 물 위에 뜹니다. 그래서 호수는 위에서부터 얼고 물고기는 그 아래에서 겨울을 날 수 있습니다. 눈송이도 같은 얼음이지만, 호수가 아니라 공기 속에서 만들어집니다."
+        },
+        {
+          "tag_en": "Geometry",
+          "tag_kr": "기하",
+          "title_en": "Why hexagons keep winning",
+          "title_kr": "육각형이 자꾸 이기는 이유",
+          "text_en": "When equal shapes must fit together without gaps, a hexagon uses the least edge to surround the most space — like honeycomb cells or columnar basalt. Snowflakes, honeycombs and lava columns all show the same six-sided answer to the packing problem.",
+          "text_kr": "같은 모양을 빈틈없이 이어 붙일 때 육각형은 가장 적은 둘레로 가장 넓은 공간을 감쌉니다. 벌집의 방이나 주상절리 기둥이 그 예입니다. 눈송이, 벌집, 용암 기둥은 모두 ‘빈틈없이 쌓기’라는 문제에 대한 같은 육각형 해답을 보여 줍니다."
+        },
+        {
+          "tag_en": "Sports science",
+          "tag_kr": "스포츠 과학",
+          "title_en": "Friction, pressure and slippery ice",
+          "title_kr": "마찰·압력과 미끄러운 얼음",
+          "text_en": "A figure skater, a sled and a ski all use the same trick: pressure and friction create a thin layer of water under the blade or runner. That is why ice feels slippery near 0 °C but much less so in deep cold.",
+          "text_kr": "피겨 스케이트, 썰매, 스키는 모두 같은 비밀을 씁니다. 압력과 마찰이 날이나 바닥 아래에 얇은 물막을 만들지요. 그래서 얼음은 0°C 가까이에서 미끄럽고, 아주 추울 때는 훨씬 덜 미끄럽습니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s word is “accountability” — The state of being responsible for what you do and expected to explain it. A snowflake shows how a simple natural rule can shape something complex. Ask yourself how the same idea appears in today’s cover story: Sara Duterte Impeachment Case Awaits Senate Vote",
+        "text_kr": "오늘의 단어는 ‘accountability’ — 자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태. 눈송이는 단순한 자연 규칙 하나가 얼마나 복잡한 모양을 만들 수 있는지 보여 줍니다. 같은 생각이 오늘의 커버 스토리에서는 어떻게 나타나는지 떠올려 보세요: 사라 두테르테 탄핵 사건, 상원 표결 앞둬",
+        "word": "accountability",
+        "word_def_en": "The state of being responsible for what you do and expected to explain it.",
+        "word_def_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+        "cover_en": "Sara Duterte Impeachment Case Awaits Senate Vote",
+        "cover_kr": "사라 두테르테 탄핵 사건, 상원 표결 앞둬",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "The mail’s Dig Deeper picks are chosen to widen today’s question. Watch one and carry its one-line question with you.",
+      "intro_kr": "메일의 Dig Deeper 세 편은 오늘의 질문을 더 넓혀 줍니다. 한 편을 골라 보며 아래 탐구 질문 하나를 함께 생각해 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "Reasons for the seasons",
+          "url": "https://www.youtube.com/watch?v=DD_8Jm5pTLk",
+          "youtube_id": "DD_8Jm5pTLk",
+          "thumbnail": "https://img.youtube.com/vi/DD_8Jm5pTLk/maxresdefault.jpg",
+          "question_en": "Why does Earth have seasons — and how does the planet’s tilt, not its distance from the Sun, decide where snow can fall?",
+          "question_kr": "지구에는 왜 계절이 있을까요? 해와의 거리가 아니라 지구의 기울기가 눈이 내리는 곳을 어떻게 정할까요?"
+        },
+        {
+          "index": 1,
+          "title": "Why avalanches are most deadly when they stop",
+          "url": "https://www.youtube.com/watch?v=6hCo4S_1Fhw",
+          "youtube_id": "6hCo4S_1Fhw",
+          "thumbnail": "https://img.youtube.com/vi/6hCo4S_1Fhw/maxresdefault.jpg",
+          "question_en": "Why do layers of snow suddenly lose their grip and roar down a mountain — and why are avalanches most deadly after they stop?",
+          "question_kr": "쌓인 눈층은 왜 갑자기 미끄러져 산을 무너뜨릴까요? 그리고 눈사태는 왜 멈춘 뒤에 더 위험할까요?"
+        },
+        {
+          "index": 2,
+          "title": "How you survive the coldest place on Earth",
+          "url": "https://www.youtube.com/watch?v=e4Mj6wOURSg",
+          "youtube_id": "e4Mj6wOURSg",
+          "thumbnail": "https://img.youtube.com/vi/e4Mj6wOURSg/maxresdefault.jpg",
+          "question_en": "Where is the coldest place on Earth, and what science lets people and animals survive its extreme cold?",
+          "question_kr": "지구에서 가장 추운 곳은 어디이며, 사람과 동물은 어떤 과학 덕분에 그 극한의 추위를 견딜까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Now connect Layer 1, 2 and 3 in your own English. Write two or three sentences, check your key concepts, then compare with the model answer.",
+      "intro_kr": "이제 Layer 1~3에서 배운 개념을 엮어 영어로 직접 써 보세요. 2~3문장을 쓰고 핵심 개념이 들어갔는지 바로 확인한 뒤 모범 답안과 비교합니다.",
+      "prompt_en": "In 2–3 English sentences, explain three things: why snowflakes are six-sided, why no two are exactly the same, and how we can ski on snow. Try to include at least two of the key concepts below.",
+      "prompt_kr": "영어 문장 2~3개로 세 가지를 설명해 보세요. 눈송이는 왜 육각형인지, 왜 똑같은 것이 없는지, 그리고 우리는 어떻게 눈 위에서 스키를 탈 수 있는지. 아래 핵심 개념 중 두 가지 이상을 꼭 넣어 보세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "hexagon",
+          "label_en": "Hexagonal crystal structure",
+          "label_kr": "육각 결정 구조",
+          "keywords": [
+            "hexagon",
+            "hexagonal",
+            "six-sided",
+            "six sided",
+            "six sides",
+            "6 sides",
+            "six arms",
+            "six corners"
+          ]
+        },
+        {
+          "id": "path",
+          "label_en": "Each flake’s own path through temperature and humidity",
+          "label_kr": "온도·습도가 다른 저마다의 경로",
+          "keywords": [
+            "path",
+            "paths",
+            "temperature",
+            "humidity",
+            "unique",
+            "identical",
+            "same conditions",
+            "different conditions"
+          ]
+        },
+        {
+          "id": "ski",
+          "label_en": "Skis spread the weight + a thin film of water",
+          "label_kr": "무게를 펴는 스키 + 얇은 물막",
+          "keywords": [
+            "weight",
+            "spread",
+            "pressure",
+            "thin film",
+            "thin layer",
+            "water",
+            "melt",
+            "friction",
+            "glide",
+            "glides",
+            "slide"
+          ]
+        }
+      ],
+      "model_en": "Snowflakes are six-sided because water molecules lock together into a hexagonal crystal lattice, so each crystal grows six arms. No two flakes are identical because every crystal travels a different path through temperature and humidity on its way down, and each small change leaves a different pattern. We can ski on snow because skis spread our weight, and pressure and friction make a thin film of water that lets the ski glide.",
+      "model_kr": "눈송이가 육각형인 이유는 물 분자가 육각 결정 격자로 결합해 결정이 여섯 개의 가지를 뻗기 때문입니다. 똑같은 눈송이가 없는 이유는 모든 결정이 떨어지는 동안 서로 다른 온도와 습도의 길을 지나며, 그 작은 변화 하나하나가 다른 무늬를 남기기 때문입니다. 눈 위에서 스키를 탈 수 있는 이유는 스키가 우리 몸무게를 넓게 펴 주고, 압력과 마찰이 만든 얇은 물막 위로 스키가 미끄러지기 때문입니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-17",
+    "theme": {
+      "id": "rockets_exploration",
+      "icon": "🚀",
+      "en": "Rockets · Space Exploration",
+      "kr": "로켓 · 우주탐사",
+      "weekday_index": 3,
+      "weekday_en": "Thursday",
+      "weekday_kr": "목요일"
+    },
+    "apod": {
+      "date": "2026-12-16",
+      "title": "LBN 777: the Baby Eagle Nebula",
+      "title_kr": "LBN 777: 아기 독수리 성운",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&h=2048&fit=clip",
+      "local_image": "images/editions/2026-12-17/space-lab-apod.jpg",
+      "credit": "Nicola Bugin",
+      "credit_line": "NASA APOD · 2026.12.16 · Credit & Copyright: Nicola Bugin",
+      "explanation_en": "From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula . It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud , a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars . The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula , for example, was seen by the Mayans as a cosmic fire of creation . The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see ?",
+      "explanation_kr": "From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula . It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud , a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars . The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula , for example, was seen by the Mayans as a cosmic fire of creation . The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see ?",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "A faint yellow-brown cloud in Taurus, LBN 777 — the Baby Eagle Nebula — glows only because starlight bounces off its tiny dust grains. It sits inside the Taurus Molecular Cloud, a cold cloud of dust and molecular hydrogen where baby stars are forming.",
+      "summary_kr": "황소자리 방향의 희미한 노란 갈색 구름 LBN 777, ‘아기 독수리 성운’은 별빛이 작은 먼지 알갱이에 반사되어 빛납니다. 이 성운은 차가운 먼지와 수소 분자가 뭉쳐 아기 별이 태어나는 황소자리 분자운 속에 있습니다.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Three everyday pictures explain what your eyes are seeing: light bouncing off dust, a color that reveals the particle, and a cold cloud slowly collapsing under gravity.",
+      "intro_kr": "세 가지 일상 속 장면으로 사진에 담긴 것을 풀어 봅니다. 먼지에 부딪혀 튀는 빛, 입자의 크기를 알려 주는 색, 그리고 중력에 서서히 무너지는 차가운 구름입니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light & reflection",
+          "tag_kr": "빛·반사",
+          "title_en": "A mirror made of dust",
+          "title_kr": "먼지로 만든 거울",
+          "text_en": "The nebula is not a lamp. Light from nearby stars hits tiny dust grains and scatters back toward Earth, just as a white wall brightens when sunlight reaches it. Astronomers call a dust cloud that shines this way a reflection nebula.",
+          "text_kr": "이 성운은 스스로 빛을 내는 램프가 아닙니다. 가까운 별에서 온 빛이 작은 먼지 알갱이에 부딪혀 지구 쪽으로 흩어져 돌아옵니다. 햇빛이 닿으면 흰 벽이 환해지는 것과 같습니다. 이렇게 빛나는 먼지 구름을 천문학자들은 ‘반사 성운’이라고 부릅니다."
+        },
+        {
+          "icon": "🎨",
+          "tag_en": "Color & dust",
+          "tag_kr": "색과 먼지",
+          "title_en": "Why the glow is yellow-brown",
+          "title_kr": "빛깔이 노란 갈색인 이유",
+          "text_en": "Cosmic dust grains are tiny — many are smaller than a micrometre, about a hundredth of the width of a human hair. Such grains scatter starlight unevenly, giving the cloud its warm yellow-brown color and making it visible against darker background dust.",
+          "text_kr": "우주 먼지 알갱이는 아주 작아서, 사람 머리카락 굵기의 100분의 1 정도인 것도 많습니다. 이 작은 알갱이들은 별빛을 파장에 따라 다르게 흩어지게 하여, 구름이 따뜻한 노란 갈색 빛을 띠고 주변의 어두운 먼지와 구별되어 보이게 합니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity & star birth",
+          "tag_kr": "중력·별의 탄생",
+          "title_en": "A nursery for baby stars",
+          "title_kr": "아기 별들의 보육실",
+          "text_en": "LBN 777 lies inside the Taurus Molecular Cloud about 450 light-years from Earth. Where this cold cloud of dust and hydrogen gets dense enough, gravity pulls the material together until the core collapses and heats up — the first step toward a new star.",
+          "text_kr": "LBN 777은 지구에서 약 450광년 떨어진 황소자리 분자운 속에 있습니다. 이 차가운 먼지·수소 구름이 충분히 촘촘해지는 곳에서는 중력이 물질을 서로 끌어당겨 무너뜨리고 중심을 뜨겁게 만듭니다. 새 별이 태어나는 첫걸음입니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Put the Baby Eagle Nebula next to things you know: the speed of light, the distance to the Sun, and the width of a hair.",
+      "intro_kr": "아기 독수리 성운을 아는 것들과 나란히 놓아 봅시다. 빛의 속도, 태양까지의 거리, 그리고 머리카락의 굵기입니다.",
+      "facts": [
+        {
+          "label_en": "Distance from Earth",
+          "label_kr": "지구에서의 거리",
+          "value": "≈ 450 light-years",
+          "note_en": "The light we see from the Taurus Molecular Cloud left about 450 years ago — so tonight’s photo shows the nebula as it was 450 years in the past.",
+          "note_kr": "황소자리 분자운에서 오늘 우리가 보는 빛은 약 450년 전에 출발했습니다. 오늘 사진은 450년 전 그때의 모습입니다."
+        },
+        {
+          "label_en": "Light travel time",
+          "label_kr": "빛이 오는 시간",
+          "value": "450 years vs. 8 min 20 s",
+          "note_en": "Sunlight takes 8 minutes 20 seconds to reach Earth and moonlight about 1.3 seconds. The Baby Eagle’s light takes 450 years — about 28 million times longer than sunlight.",
+          "note_kr": "태양빛은 8분 20초, 달빛은 약 1.3초면 지구에 옵니다. 아기 독수리 성운의 빛은 450년이 걸립니다. 태양빛보다 약 2,850만 배 오래 걸리는 셈입니다."
+        },
+        {
+          "label_en": "Dust grain size",
+          "label_kr": "먼지 알갱이 크기",
+          "value": "≈ 0.1–1 μm",
+          "note_en": "About 100 times thinner than a human hair (roughly 70–100 μm). These tiny grains are what scatter the starlight you see in the photo.",
+          "note_kr": "사람 머리카락 굵기(약 70~100μm)의 약 100분의 1입니다. 사진 속 별빛을 흩어지게 만드는 것이 바로 이 작은 알갱이들입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reflection nebula",
+          "meaning_en": "a cloud of dust and gas that shines by reflecting light from nearby stars",
+          "meaning_kr": "가까운 별의 빛을 반사해 빛나는 먼지·가스 구름",
+          "example_en": "LBN 777 is a reflection nebula, so its glow comes from starlight, not from the cloud itself.",
+          "example_kr": "LBN 777은 반사 성운이라서, 구름 자체가 아니라 별빛 덕분에 빛납니다."
+        },
+        {
+          "word": "scatter",
+          "meaning_en": "to spread light or particles in many directions",
+          "meaning_kr": "빛이나 입자를 여러 방향으로 흩어지게 하다",
+          "example_en": "Tiny dust grains scatter starlight in every direction.",
+          "example_kr": "작은 먼지 알갱이가 별빛을 사방으로 흩어지게 합니다."
+        },
+        {
+          "word": "molecular cloud",
+          "meaning_en": "a cold, dense cloud of gas and dust where stars are born",
+          "meaning_kr": "별이 태어나는 차갑고 촘촘한 가스·먼지 구름",
+          "example_en": "The Baby Eagle Nebula is tucked inside a molecular cloud in Taurus.",
+          "example_kr": "아기 독수리 성운은 황소자리의 분자운 속에 들어 있습니다."
+        },
+        {
+          "word": "light-year",
+          "meaning_en": "the distance light travels in one year, about 9.46 trillion km",
+          "meaning_kr": "빛이 1년 동안 가는 거리, 약 9조 4,600억 km",
+          "example_en": "The Taurus Molecular Cloud is about 450 light-years from Earth.",
+          "example_kr": "황소자리 분자운은 지구에서 약 450광년 떨어져 있습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "Astronomers send telescopes such as Hubble into space to photograph nebulae like LBN 777. Why do you think they put telescopes in space instead of using only telescopes on the ground? Write 1–2 English sentences.",
+      "question_kr": "천문학자들은 LBN 777 같은 성운을 찍기 위해 허블 같은 망원경을 우주로 보냅니다. 왜 땅 위의 망원경만 쓰지 않고 우주에 망원경을 둘까요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “Space telescopes can …” and give one reason with “because …”.",
+      "hint_kr": "‘Space telescopes can …’으로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "atmosphere",
+          "label_en": "Earth’s atmosphere blocks or blurs light",
+          "label_kr": "지구 대기가 빛을 막거나 흐린다",
+          "keywords": [
+            "atmosphere",
+            "atmospheric",
+            "blocks",
+            "block",
+            "absorbs",
+            "absorb",
+            "blurs",
+            "blur",
+            "distorts",
+            "distort",
+            "bends",
+            "bend",
+            "air"
+          ]
+        },
+        {
+          "id": "clear",
+          "label_en": "Clearer, sharper images from space",
+          "label_kr": "우주에서 더 선명한 영상",
+          "keywords": [
+            "clear",
+            "clearer",
+            "sharp",
+            "sharper",
+            "detailed",
+            "detail",
+            "resolution",
+            "high quality"
+          ]
+        },
+        {
+          "id": "wavelength",
+          "label_en": "Seeing infrared / ultraviolet light too",
+          "label_kr": "적외선·자외선까지 관측",
+          "keywords": [
+            "infrared",
+            "ultraviolet",
+            "wavelength",
+            "wavelengths",
+            "invisible light",
+            "x-ray",
+            "gamma"
+          ]
+        }
+      ],
+      "model_en": "Astronomers put telescopes in space because Earth’s atmosphere absorbs and blurs much of the starlight before it reaches the ground. Above the atmosphere, a telescope gets much sharper images of nebulae like LBN 777 and can also catch ultraviolet and infrared light.",
+      "model_kr": "별빛이 땅에 닿기 전에 지구 대기가 많은 빛을 흡수하고 흐리게 만들기 때문에, 천문학자들은 망원경을 우주로 보냅니다. 대기권 위에서는 LBN 777 같은 성운을 훨씬 선명하게 찍을 수 있고, 자외선이나 적외선도 관측할 수 있습니다."
+    },
+    "quiz": [],
+    "explanation_kr": "아기 독수리에서 아기 별까지! 오늘의 사진은 LBN 777, 일명 ‘아기 독수리 성운’을 보여 줍니다. 비교적 희미하지만 이 성운은 베벌리 린즈의 ‘밝은 성운 목록’에 올라 있습니다. 이 성운의 노란 갈색 빛은 구름 자체가 내는 것이 아닙니다. 별빛이 작은 먼지 알갱이에 흩어지면서 원래 어두운 우주의 한 지역이 ‘반사 성운’으로 빛나게 된 것입니다. 아기 독수리 성운이 차가운 먼지와 수소 분자 구름이 뭉쳐 아기 별을 만드는 ‘황소자리 분자운’에 자리한 것은 참 어울리는 일입니다. 이 성운은 ‘독수리 머리 성운(Vulture Head Nebula)’이라고도 불립니다. 하늘에서 익숙한 모양을 찾아내는 습관은 현대의 천체 사진술을 인류의 가장 오래된 하늘 이야기와 이어 줍니다. 예를 들어 오리온 성운은 마야 문명에서 ‘창조의 우주 불’로 보였고, 석탄자루 성운은 일부 원주민 문화에서 ‘하늘의 에뮤’의 머리가 됩니다. 여러분은 어떤 동물이 보이나요?"
   }
 }
