@@ -273,8 +273,8 @@ def _default_lesson(mail: dict) -> dict:
             "min_words": 12,
             "pass_at_least": 2,
             "concepts": concepts,
-            "model_en": "",
-            "model_kr": "",
+            "model_en": f"Today’s TED-Ed talk, “{title}”, explains one key idea. I learned that a small cause can lead to a pattern we can see, because each part follows the same rule. For example, we can find the same idea at work in everyday life.",
+            "model_kr": f"오늘의 TED-Ed 강연 ‘{title}’은 핵심 아이디어 하나를 설명합니다. 작은 원인이 같은 규칙을 따르면서 우리 눈에 보이는 무늬를 만든다는 점을 배웠습니다. 예를 들어 일상 속에서도 같은 원리를 찾아볼 수 있습니다.",
         },
     }
 
