@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:15:02.787579+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "UN Security Council fails to break deadlock over UN chief",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012897/un-security-council-fails-to-break-deadlock-over-un-chief/story/",
+      "summary": "The UN Security Council failed on Wednesday to agree a candidate to lead the UN, with the result of an 11th informal poll showing no agreement between major powers just two weeks before Secretary-General Antonio Guterres steps down after a ",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T05:48:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "France wants to enforce social media ban for under-15s from April 1",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012895/france-wants-to-enforce-social-media-ban-for-under-15s-from-april-1/story/",
+      "summary": "The French government wants a ban on social media for under-15s to take effect as early as April 1, the presidency said on Wednesday, pressing ahead with a flagship reform of President Emmanuel Macron before his term ends.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T04:47:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "Unsealed ICC emails shed light on behind-the-scenes rulings in Rodrigo Duterte trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012894/unsealed-icc-emails-shed-light-on-behind-the-scenes-rulings-in-rodrigo-duterte-trial/story/",
+      "summary": "Newly released records from the International Criminal Court (ICC) show that Trial Chamber III ruled on several procedural matters, issued judicial instructions before Rodrigo Duterte\"s trial began and instructed the Registry to file period",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T03:49:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "Nepal confirms 4,627 dead or missing from August flood",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012892/nepal-confirms-4-627-dead-or-missing-from-august-flood/story/",
+      "summary": "A catastrophic flood in Nepal in August killed or left missing 4,627 people, the national disaster authority said Wednesday, revising tolls for one of the worst natural disasters to hit the Himalayan nation.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T02:01:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC orders LandBank to stop issuance of $25M legal fees in Marinduque mining case",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012891/sc-orders-landbank-to-stop-issuance-of-25m-legal-fees-in-marinduque-mining-case/story/",
+      "summary": "The Supreme Court (SC) ordered the Land Bank of the Philippines to stop issuing payments to the law firm that represented the provincial government in the Marcopper mining incident.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T01:47:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "PRC announced December 2026 Radiologists licensure exam, X-Ray Technologists Computer-based licensure exam passers",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012890/prc-announced-december-2026-radiologists-licensure-exam-x-ray-technologists-computer-based-licensure-e/story/",
+      "summary": "The Professional Regulation Commission (PRC) announced that more than 3,300 passed the December 2026 Radiologists Licensure Examination while 13 out of 81 passed the December 2026 X-Ray Technologists Computer-based Licensure Examination.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T01:37:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Norway's parliament formally ousts head of Nobel Peace Prize body",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012889/norway-s-parliament-formally-ousts-head-of-nobel-peace-prize-body/story/",
+      "summary": "Donald Trump said the decision to deny Frydnes a new term proved the award was \"politically controlled\" and explained why he had not won it.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T01:20:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cuba says no talks happening with US even as Trump admin ramps up pressure",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1012885/cuba-says-no-talks-happening-with-us-even-as-trump-admin-ramps-up-pressure/story/",
+      "summary": "Cuba's top diplomat to the United States said on Wednesday the two countries were still not talking, even as the US has in recent weeks ramped up pressure on its Communist-run neighbor.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T01:10:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC: Indigenous justice system cannot override national laws",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012888/sc-indigenous-justice-system-cannot-override-national-laws/story/",
+      "summary": "The Supreme Court (SC) has reiterated that while indigenous peoples (IPs) have the right to use their own justice systems and customary laws, these cannot override national law and exempt them from criminal liability.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T00:54:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lalaki, binaril sa loob ng bahay ng mga salaring nanghingi ng maiinom na tubig",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1012887/lalaki-binaril-sa-loob-ng-bahay-ng-mga-salaring-nanghingi-ng-maiinom-na-tubig/story/",
+      "summary": "Dalawang lalaki ang nasawi sa magkahiwalay na insidente ng pamamaril sa bahay. Ang isang biktima, pinasok ng mga suspek na nagkunwaring makikiinom ng tubig.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T00:50:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution: Conviction carries both removal from post and lifetime ban from public office",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012882/prosecution-conviction-carries-both-removal-from-post-and-lifetime-ban-from-public-office/story/",
+      "summary": "The House prosecution team said Wednesday that removal from post and perpetual disqualification from public office are inseparable penalties for a public official convicted before the Senate impeachment court.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T00:21:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution: Tiangco tale of payoffs untrue, just noise",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012878/prosecution-tiangco-tale-of-payoffs-untrue-just-noise/story/",
+      "summary": "The House prosecution panel dismissed Navotas Rep. Tobias Tiangco\"s allegation that he received P5 million after he voted in favor of the impeachment of Vice President Sara Duterte.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T00:12:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos Jr. cites 22 overseas Pinoys, groups",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577327/marcos-jr-cites-22-overseas-pinoys-groups",
+      "summary": "President Marcos recognized 22 overseas Filipinos, organizations and foreign partners yesterday for their achievements in their respective fields and contributions to Filipino communities and national development.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC blocks law firm’s fee from $100 million in Marcopper case",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577329/sc-blocks-law-firms-fee-100-million-marcopper-case",
+      "summary": "A law firm handling an environmental case was blocked from collecting a portion of the $100-million settlement as attorney’s fees from the provincial government of Marinduque.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC OKs 2 witnesses’ recorded testimony vs Duterte",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577330/icc-oks-2-witnesses-recorded-testimony-vs-duterte",
+      "summary": "Trial judges of the International Criminal Court have allowed the introduction of the prior recorded testimonies of two witnesses who will be presented against former president Rodrigo Duterte.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "2 lawmakers allege House ‘bribery’ to impeach Sara",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577337/2-lawmakers-allege-house-bribery-impeach-sara",
+      "summary": "Two lawmakers have revealed that they received what may be construed as bribery when the House of Representatives voted to impeach Vice President Sara Duterte last May.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Imee: 2027 national budget a ‘political war chest’",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577343/imee-2027-national-budget-political-war-chest",
+      "summary": "Lawmakers have turned the P7.2-trillion 2027 national budget into a “political war chest” to reward political allies ahead of future elections, Sen. Imee Marcos said yesterday as she declared her intention to vote against its ratification.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Political divisions must not lead to hatred – Advincula",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577345/political-divisions-must-not-lead-hatred-advincula",
+      "summary": "Manila Archbishop Jose Cardinal Advincula yesterday expressed hope that political divisions would not lead to hatred among Filipinos, urging the faithful to stand by the truth and reject corruption.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "65.8% favor VP Sara’s conviction – poll",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577346/658-favor-vp-saras-conviction-poll",
+      "summary": "As the Senate impeachment court renders its judgment today, nearly two in three respondents favor the conviction of Vice President Sara Duterte, while an even larger majority say they will respect the verdict – whether it’s conviction or ac",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Each senator to get security convoy for today’s verdict",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577348/each-senator-get-security-convoy-todays-verdict",
+      "summary": "Tighter security measures are in place in Metro Manila today in anticipation of mass gatherings that may escalate into public unrest as the Senate impeachment court is set to issue its verdict on Vice President Sara Duterte.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Is permanent DQ automatic with conviction? Senators to decide",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577350/permanent-dq-automatic-conviction-senators-decide",
+      "summary": "The Senate impeachment court will decide whether removal from office and perpetual disqualification from holding public office will be voted on jointly or separately in the event that Vice President Sara Duterte is convicted today, Sen. Raf",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "CHR implements suspension order on chair, 3 others",
+      "link": "https://www.philstar.com/headlines/2026/12/17/2577351/chr-implements-suspension-order-chair-3-others",
+      "summary": "The Office of the Ombudsman has ordered the six-month preventive suspension of Commission on Human Rights (CHR) chairperson Richard Palpal-Latoc and three other officials over alleged irregularities in the reimbursement of expenses for a fu",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-17T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T23:15:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "Co: Payment allegation 'last-ditch effort' to sway impeachment vote",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012869/co-payment-allegation-last-ditch-effort-to-sway-impeachment-vote/story/",
+      "summary": "Several members of the House of Representatives on Wednesday denied Navotas Representative Toby Tiangco's allegation that they were given money after they voted to impeach Vice President Sara Duterte last May.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T23:14:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Supreme Court did not dismiss Sara Duterte’s impeachment trial",
+      "link": "https://www.rappler.com/newsbreak/fact-check/supreme-court-not-dismiss-sara-duterte-impeachment-trial/",
+      "summary": "The Senate has set the verdict vote for December 17",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T22:39:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Wednesday, Dec. 16, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012868/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-wednesday-dec-16-2026/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Wednesday, December 16, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T22:04:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution: Sara Duterte’s explanations in impeachment trial ‘ampaw’ | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-16-2026/",
+      "summary": "Today’s headlines: Sara Duterte impeachment, dead sea turtles",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte conviction is betrayal of people's will, says lead defense Sison",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012866/sara-duterte-conviction-is-betrayal-of-people-s-will-says-lead-defense-sison/story/",
+      "summary": "A conviction of Vice President Sara Duterte by the Senate impeachment court over allegations of amassing unexplained wealth would betray the will of the people, as there is no evidence to support the accusations, lead defense counsel Sheila",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T21:26:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC ruling paves way for Junjun Binay’s political comeback",
+      "link": "https://www.rappler.com/philippines/metro-manila/supreme-court-clears-junjun-binay-administrative-charges-makati-school-building/",
+      "summary": "The Supreme Court reverses the Court of Appeals ruling that found the former Makati mayor guilty of administrative charges stemming from the Makati Science High School building project",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T20:54:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Israeli PM Eisenkot vows crackdown as ‘racist’ anti-government protests turn violent",
+      "link": "https://www.rappler.com/world/middle-east/israel-eisenkot-crackdown-anti-government-protests/",
+      "summary": "'Last night's severe and racist incidents in Jerusalem cross a red line and have no place in Israeli society,' says Israeli Prime Minister Gadi Eisenkot",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T20:21:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sea turtles were ‘healthy and full’ before they washed up dead on Romblon shores",
+      "link": "https://www.rappler.com/philippines/luzon/marine-sea-turtles-healthy-before-washed-up-dead-romblon-shores/",
+      "summary": "Twelve sea turtle specimens are initially examined in Quezon City and on-site in Romblon",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T19:46:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "VP Sara seems to be at peace as impeachment verdict nears -- Poa",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012859/vp-sara-seems-to-be-at-peace-as-impeachment-verdict-nears-poa/story/",
+      "summary": "Vice President Sara Duterte appears to be “at peace” amid the looming decision of the Senate impeachment court on her case, according to defense spokesperson Michael Poa on Wednesday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T19:44:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Online banking services suffer December 15 outage",
+      "link": "https://www.rappler.com/technology/online-banking-services-outage-december-15-2026/",
+      "summary": "Payday banking woes hit BPI, BDO, UnionBank, and other major Philippine banks",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T19:30:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cavite flood control: 5 firms corner P14 billion — none finished projects on time",
+      "link": "https://www.rappler.com/philippines/luzon/contractors-corner-billions-cavite-flood-control-projects-delayed/",
+      "summary": "In the period 2016 to 2025, the five companies each secured an average of P2.8 billion in contracts. The rest of the contractors in the province got an average of only P74 million each.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T19:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte's impeachment case now submitted for voting --Escudero",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012858/sara-duterte-s-impeachment-case-now-submitted-for-voting-escudero/story/",
+      "summary": "The impeachment case of Vice President Sara Duterte is now deemed submitted for a vote of senator-judges on whether to convict or acquit her, presiding officer Francis “Chiz” Escudero said Wednesday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T19:28:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ayala to sell full stake in IMI to Indian firm for up to P9.23B",
+      "link": "https://www.rappler.com/business/ayala-imi-sell-stake-india-motherson/",
+      "summary": "IMI is set to follow Cirtek Electronics' transfer to foreign hands even as the Philippines pins its manufacturing ambitions on initiatives like Pax Silica",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T19:19:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Defense to impeachment court: Prosecution failed to prove claims vs Sara Duterte",
+      "link": "https://www.rappler.com/philippines/defense-closing-argument-sara-duterte-impeachment-trial/",
+      "summary": "Lead defense counsel Sheila Sison argues the prosecution failed to present evidence to prove unexplained wealth allegations vs Duterte",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-16T19:19:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "CHR: Operations to continue amid chair's suspension",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012844/operations-to-continue-amid-chair-s-suspension/story/",
+      "summary": "The Commission on Human Rights on Wednesday said that its operations will continue following the Ombudsman's suspension of its chairman and three other officials.d three other officials.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T18:35:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution asks senator-judges: Junk Sara Duterte's 'telenovela' defense, convict her",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012847/prosecution-asks-senator-judges-junk-sara-duterte-s-telenovela-defense/story/",
+      "summary": "The House prosecution panel on Wednesday asked the senator-judges to junk Vice President Sara Duterte\"s 'telenovela' defense and convict her of impeachable offenses of betrayal of public trust and culpable violation of the Constitution over",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T18:05:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "Defense counsel Sison says prosecution failed to prove case vs. Sara Duterte, urges acquittal",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012841/lead-defense-counsel-sison-says-prosecution-failed-to-prove-case-vs-sara-duterte/story/",
+      "summary": "Lead defense counsel Sheila Sison on Wednesday stood firm that Vice President Sara Duterte should be acquitted in her impeachment trial, saying the prosecution failed to prove its case.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-16T17:37:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "Commentary: ASEAN fanfare over, Philippines’ Marcos Jr needs to deliver economic gains at home",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmxOZF9NS05LWkJrNWNhdHREeUp0TE05cU8tU010QjNvRlY3NjZ6amlVUktIMkQ2bzNnaTdXQjNYYnJyd0JhUjhVcXlPbWpFMDJUYVhhRFM1R1BvdWZybkJHY0Z3WG5PRWpCeFFwaTFqY3EtOERaV2RMeHB2cWFfY3hJSWZKdjdyYXFwZWEwa29CdjFQSEZnbg?oc=5",
+      "summary": "Commentary: ASEAN fanfare over, Philippines’ Marcos Jr needs to deliver economic gains at home CNA",
+      "source": "CNA",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-16T22:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "VP’s fate top PH topic for online wagering",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRmVlcVI1TVdVUkk5Z0ZJdHBKNUpVRl9BWU5maWszTUVWclRTX2dkV1JscEZNd3hjcmZKREkzRHdLRWl4VHJSeUdGRjlXdHBORS1aWnU2ZmJtWjdTTUZtWVFIMGxjVVAzeGd1aDN2SzJKbzlXVUl4OGphNXRreEtleXZYbTUtZ9IBiwFBVV95cUxNc2xETzZDYUJJbUpjQU1OSGJBOUx2cHNzLTc0UER1SDQzMXFycDBzRXpYNFE1eDU3Z3BfMXBObzY5dlRiWlpTNUx1MjBYWmZ0LXlZYUJvcldyWkw0eEZEWlJXZUMzd1NRVTB5cGdVU0VVbEF2U0dtanlMa1V1b0tscUd0cUtjY01oV0J3?oc=5",
+      "summary": "VP’s fate top PH topic for online wagering Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-16T21:34:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Tracy Maureen Perez, Katarina Rodriguez join Miss World Philippines leadership",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQkdBU043SW40MFhqbDI3STZwX0RCamNSQ0ZZS0cteWxzcnhpM2xEWllZY0VoY01qaWhKVzJFS05oczQ2X1ZQeDJGTkM3c0VUOHdrN3kzc0xHUnQ3a1ByQVgwY0NHek9fcmRmT3FPa1loaHlaNmlXOHAwMm5YWENJclAtQ0xQdVBJRHJUX1RWb0FNTjhreFlkTEw4azMyYTJwZGVPdDBIUEVFZVVqbWFMTlo1RzUySXJQSFE5cHNyeTRDVmV2Mk1nVTJQWFRqREYyWHpLNEMtWGVqS2pkN3ZFbm9tV0k?oc=5",
+      "summary": "Tracy Maureen Perez, Katarina Rodriguez join Miss World Philippines leadership ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-16T11:37:25+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippine VP Duterte impeachment trial heads to Senate vote",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1d0Z0hGclpNTTdIWWVTRGtDRm5OeTlreWwxd2lUZnh3X1c3MHNvaDN5YUZaZGxkbWE3RlhSaG9Md25xT2ZuR2lRTG5SOU9TbzFQUHc0NnN6dEVSTnZQb2V3S3JtTFNuTEl1TG9Qd0hIeS1fQlpBSnR2YTVfNjJwS1k4QWhpQldNWjZuVl9tOXF0UU9lVXRSOXdPeUJMa21YeFZEeERQNHM4UVdTMVI5ZzUtcHZ3cTJ5OUlmVG5mMjA3Ykx5aTl0cjdzaG8?oc=5",
+      "summary": "Philippine VP Duterte impeachment trial heads to Senate vote Reuters",
+      "source": "Reuters",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-16T11:23:25+00:00",
+      "cite": false
+    },
+    {
+      "title": "Senate court to finalize conviction threshold before Dec. 17 vote",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQME82TVVUTVhvbU1ub0dhb0pfZElsSUtBOXh4T0lrT2RtSFRsVFp4MU5tZHdsdFhsQlFDWG5Od09BQ09FUEZSdVR4eC1qWGpISUxDTzZ3WkdVOEJlazJXaG4wbThRRk5lRTlVVkwwdmplOXFiOFFoc2NyUUVOQTBwbWNvc1R3Z1BIZ3lNdXlHMkFjaGRmdm1maGdKbw?oc=5",
+      "summary": "Senate court to finalize conviction threshold before Dec. 17 vote Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-16T11:13:47+00:00",
+      "cite": false
+    }
+  ]
+}

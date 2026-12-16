@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-17",
+    "vol": 229,
+    "cover_en": "Sara Duterte Impeachment Case Awaits Senate Vote",
+    "cover_kr": "사라 두테르테 탄핵 사건, 상원 표결 앞둬",
+    "headlines_en": [
+      "France Plans Social Media Ban for Children Under 15",
+      "Supreme Court Blocks Law Firm Fee in Marcopper Case",
+      "PRC Announces Radiologist and X-Ray Technologist Exam Results",
+      "Marcos Jr. Cites Overseas Filipinos and Groups",
+      "Sea Turtles Were Healthy Before Washing Ashore Dead"
+    ],
+    "headlines_kr": [
+      "프랑스, 15세 미만 소셜미디어 이용 금지 추진",
+      "대법원, 마르코퍼 사건 법률회사 수임료 지급 제동",
+      "PRC, 방사선과 전문의·엑스레이 기술자 시험 결과 발표",
+      "마르코스 대통령, 해외 필리핀인과 단체 언급",
+      "죽은 채 해안에 밀려온 바다거북, 발견 전 건강했던 것으로 알려져"
+    ],
+    "tags": [
+      "Security",
+      "Economy",
+      "Safety",
+      "Culture",
+      "Cooperation"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "vol": 228,
     "cover_en": "Bicam restores P42.33 billion in ‘soft pork’ to 2027 budget",

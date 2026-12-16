@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-17",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-17/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine Senate chamber voting",
+   "prompt": "Subject: Philippine Senate chamber voting. Story context: The case has been submitted for voting, and the prosecution says conviction would mean removal from office and a lifetime ban from public office. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012882/prosecution-conviction-carries-both-removal-from-post-and-lifetime-ban-from-public-office/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/diokno_and_luistro_2026_12_17_00_08_21.jpg",
+   "bytes": 54591,
+   "width": 1440,
+   "height": 960,
+   "luma": null,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.4s]"
+    }
+   ],
+   "created_at": "2026-12-16T22:17:38Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-17/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "teenager phone social media",
+   "prompt": "Subject: teenager phone social media. Story context: France wants to enforce a social media ban for children under 15 from April 1, GMA News reports. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1012895/france-wants-to-enforce-social-media-ban-for-under-15s-from-april-1/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2024/06/phone_2024_06_12_11_51_07.jpg",
+   "bytes": 27426,
+   "width": 1200,
+   "height": 800,
+   "luma": 157.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-16T22:17:36Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-17/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Supreme Court legal documents",
+   "prompt": "Subject: Supreme Court legal documents. Story context: Philstar reports that the Supreme Court blocked a law firm’s fee from the 100 million in the Marcopper case. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "ProgressOhio",
+   "source_url": "https://www.philstar.com/headlines/2026/12/17/2577329/sc-blocks-law-firms-fee-100-million-marcopper-case",
+   "image_url": "https://live.staticflickr.com/4065/4364873489_96a8868381_b.jpg",
+   "bytes": 82899,
+   "width": 960,
+   "height": 720,
+   "luma": 81.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-16T22:17:38Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-17/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "radiology exam medical professionals",
+   "prompt": "Subject: radiology exam medical professionals. Story context: GMA News reports that the Professional Regulation Commission announced the December 2026 radiologists’ licensure exam and computer-based X-Ray Technologists licensure exam passers. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "ILO in Asia and the Pacific",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012890/prc-announced-december-2026-radiologists-licensure-exam-x-ray-technologists-computer-based-licensure-e/story/",
+   "image_url": "https://live.staticflickr.com/8251/8455664308_944ecab6d6_b.jpg",
+   "bytes": 83039,
+   "width": 960,
+   "height": 720,
+   "luma": 110.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.4s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2026-12-16T22:17:41Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-17/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "overseas Filipinos community gathering",
+   "prompt": "Subject: overseas Filipinos community gathering. Story context: Philstar reports that a government official Ferdinand a government official Jr. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/17/2577327/marcos-jr-cites-22-overseas-pinoys-groups",
+   "image_url": "https://media.philstar.com/photos/2026/12/16/marcos_2026-12-16_23-12-07.jpg",
+   "bytes": 95452,
+   "width": 960,
+   "height": 720,
+   "luma": 96.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-16T22:17:40Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-17/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "sea turtle Romblon shoreline",
+   "prompt": "Subject: sea turtle Romblon shoreline. Story context: Rappler reports that sea turtles found dead on Romblon shores had been healthy and full before they washed ashore. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/philippines/luzon/marine-sea-turtles-healthy-before-washed-up-dead-romblon-shores/",
+   "image_url": "https://www.rappler.com/tachyon/2026/12/dead-sea-turtle-denr-mimaropa-romblon-december-14-2026.jpeg",
+   "bytes": 95879,
+   "width": 960,
+   "height": 720,
+   "luma": 119.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.5s]"
+    }
+   ],
+   "created_at": "2026-12-16T22:17:42Z"
+  }
+ },
+ "generated_at": "2026-12-16T22:17:42Z"
+}

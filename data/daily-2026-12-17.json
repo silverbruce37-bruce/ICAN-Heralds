@@ -1,0 +1,528 @@
+{
+  "edition_date": "2026-12-17",
+  "header_date_line": "THURSDAY, DECEMBER 17, 2026 | PHILIPPINES | VOL. 229",
+  "dashboard": {
+    "php_krw_rate": "20.95",
+    "weather_en": "25°C Mainly Clear",
+    "weather_kr": "25°C 대체로 맑음",
+    "date": "2026.12.17",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:1",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 33° / Low 25°",
+    "weather_range_kr": "최고 33° / 최저 25°",
+    "weather_pop": 84,
+    "date_iso": "2026-12-17",
+    "updated_at_pht": "2026-12-17 06:15 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Sara Duterte Impeachment Case Awaits Senate Vote",
+    "headline_kr": "사라 두테르테 탄핵 사건, 상원 표결 앞둬",
+    "subtitle_en": "The case has been submitted for voting, and the prosecution says conviction would mean removal from office and a lifetime ban from public office. Senators are also weighing whether permanent disqualification follows automatically.",
+    "subtitle_kr": "탄핵 사건은 표결에 회부됐으며, 검찰 측은 유죄 판결 시 직위에서 물러나고 공직에 평생 출마할 수 없게 된다고 주장했습니다. 영구 자격 박탈이 자동으로 따르는지도 상원의원들이 판단해야 합니다.",
+    "body_en": [
+      "The impeachment case against Vice President Sara Duterte has been submitted for voting, according to Senate President Vicente Sotto III, as reported by GMA News. The prosecution says a conviction would bring removal from office and a lifetime ban from public office. These are the prosecution’s stated consequences, not a report that the Senate has already reached a verdict.",
+      "A separate Philstar report says senators are to decide whether permanent disqualification is automatic with conviction. The distinction matters: the prosecution has described the consequences it believes follow a conviction, while the question of permanent disqualification is presented as an issue for the senator-judges to decide. The headlines do not provide the outcome of the vote.",
+      "For Korean residents in the Philippines, this is a reminder to follow consequential public decisions through attributed reporting rather than treating allegations or arguments as findings. Accountability means officials and decision-makers must answer for their actions; in this case, readers should distinguish the prosecution’s position from the Senate’s eventual decision."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 비센테 소토 3세 상원의장은 사라 두테르테 부통령에 대한 탄핵 사건이 표결에 회부됐다고 밝혔습니다. 검찰 측은 유죄 판결이 나면 직위에서 물러나고 공직에 평생 출마할 수 없게 된다고 주장합니다. 이는 검찰 측이 설명한 결과이며, 상원이 이미 결론을 내렸다는 뜻은 아닙니다.",
+      "필스타의 별도 보도에 따르면 상원의원들은 유죄 판결과 함께 영구 자격 박탈이 자동으로 적용되는지를 결정해야 합니다. 검찰 측이 유죄 판결의 결과라고 보는 내용과, 영구 자격 박탈이 자동인지 상원의원들이 판단해야 하는 쟁점은 구분해서 볼 필요가 있습니다. 제공된 제목들에는 표결 결과가 나오지 않았습니다.",
+      "필리핀에 거주하는 한국인에게도 이번 사안은 중요한 공적 결정과 관련한 보도를 확인할 때 주장과 확정된 판단을 구별해야 한다는 점을 보여줍니다. 책임성(accountability)은 공직자와 의사결정자가 자신의 행동에 대해 설명하고 답해야 한다는 뜻입니다. 독자는 검찰 측 입장과 상원의 최종 결정을 구분해 살펴야 합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012882/prosecution-conviction-carries-both-removal-from-post-and-lifetime-ban-from-public-office/story/",
+    "image_seed": "cover-2026-12-17",
+    "image_query": "Philippine Senate chamber voting",
+    "image_caption": "Photo: Illustrative image of the Philippine Senate chamber; AI-generated, December 17, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "France Plans Social Media Ban for Children Under 15",
+    "headline_kr": "프랑스, 15세 미만 소셜미디어 이용 금지 추진",
+    "lead_en": "France wants to enforce a social media ban for children under 15 from April 1, GMA News reports. The headline describes a plan; it does not establish that the restriction is already in force.",
+    "lead_kr": "GMA 뉴스에 따르면 프랑스는 15세 미만 아동의 소셜미디어 이용 금지를 4월 1일부터 시행하는 방안을 추진하고 있습니다. 보도 제목은 계획을 전한 것이며, 이미 금지 조치가 시행됐다는 뜻은 아닙니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1012895/france-wants-to-enforce-social-media-ban-for-under-15s-from-april-1/story/",
+    "image_seed": "feat-2026-12-17",
+    "image_query": "teenager phone social media",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Supreme Court Blocks Law Firm Fee in Marcopper Case",
+      "headline_kr": "대법원, 마르코퍼 사건 법률회사 수임료 지급 제동",
+      "summary_en": "Philstar reports that the Supreme Court blocked a law firm’s fee from the 100 million in the Marcopper case. The headline does not provide further details about the ruling.",
+      "summary_kr": "필스타는 대법원이 마르코퍼 사건에서 1억 페소 가운데 법률회사의 수임료 지급을 막았다고 보도했습니다. 제목만으로는 판결의 세부 내용을 알 수 없습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/17/2577329/sc-blocks-law-firms-fee-100-million-marcopper-case",
+      "image_seed": "news1-2026-12-17",
+      "image_query": "Supreme Court legal documents",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "PRC Announces Radiologist and X-Ray Technologist Exam Results",
+      "headline_kr": "PRC, 방사선과 전문의·엑스레이 기술자 시험 결과 발표",
+      "summary_en": "GMA News reports that the Professional Regulation Commission announced the December 2026 radiologists’ licensure exam and computer-based X-Ray Technologists licensure exam passers. The headline does not list the successful candidates.",
+      "summary_kr": "GMA 뉴스에 따르면 전문직 규제위원회(PRC)가 2026년 12월 방사선과 전문의 면허시험과 컴퓨터 기반 엑스레이 기술자 면허시험 합격자를 발표했습니다. 보도 제목에는 합격자 명단이 포함되지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012890/prc-announced-december-2026-radiologists-licensure-exam-x-ray-technologists-computer-based-licensure-e/story/",
+      "image_seed": "news2-2026-12-17",
+      "image_query": "radiology exam medical professionals",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Marcos Jr. Cites Overseas Filipinos and Groups",
+      "headline_kr": "마르코스 대통령, 해외 필리핀인과 단체 언급",
+      "summary_en": "Philstar reports that President Ferdinand Marcos Jr. cited 22 overseas Filipinos and groups. The headline does not explain the context or identify those mentioned.",
+      "summary_kr": "필스타는 페르디난드 마르코스 주니어 대통령이 해외 필리핀인 22명과 단체들을 언급했다고 보도했습니다. 제목에는 발언의 맥락이나 언급된 이들의 신원이 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/17/2577327/marcos-jr-cites-22-overseas-pinoys-groups",
+      "image_seed": "news3-2026-12-17",
+      "image_query": "overseas Filipinos community gathering",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Sea Turtles Were Healthy Before Washing Ashore Dead",
+      "headline_kr": "죽은 채 해안에 밀려온 바다거북, 발견 전 건강했던 것으로 알려져",
+      "summary_en": "Rappler reports that sea turtles found dead on Romblon shores had been healthy and full before they washed ashore. The headline does not state why they died.",
+      "summary_kr": "래플러는 롬블론 해안에 죽은 채 밀려온 바다거북들이 발견되기 전에는 건강하고 먹이를 충분히 먹은 상태였다고 보도했습니다. 제목에는 폐사 원인이 나오지 않았습니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/philippines/luzon/marine-sea-turtles-healthy-before-washed-up-dead-romblon-shores/",
+      "image_seed": "news4-2026-12-17",
+      "image_query": "sea turtle Romblon shoreline",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The state of being responsible for what you do and expected to explain it.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "Accountability requires decision-makers to explain how they reached a verdict.",
+    "example_kr": "책임성은 의사결정자가 판결에 이른 과정을 설명하도록 요구합니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A group needs a clear rule for who must answer when a decision affects others. That shared rule makes accountability possible.",
+      "rule_kr": "01단계 — 어떤 결정이 다른 사람에게 영향을 줄 때 누가 답해야 하는지 공동체가 분명한 규칙을 세워야 합니다. 그 규칙이 있어야 책임성을 따질 수 있습니다.",
+      "reality_en": "Step 02 — The value is trust: people can see that decision-makers must explain their choices. In this story, the prosecution has stated its position, while the senator-judges must decide the case.",
+      "reality_kr": "02단계 — 이 규칙이 키우는 가치는 신뢰입니다. 사람들은 의사결정자가 선택의 이유를 설명해야 한다는 점을 확인할 수 있습니다. 이번 사안에서는 검찰 측이 입장을 밝혔고, 상원의원들이 사건을 판단해야 합니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty promise if people treat an argument as a final finding, or if no one can tell who made a decision and why. The headlines distinguish the prosecution’s claim from what the Senate still has to decide.",
+      "sandcastle_kr": "03단계 — 주장을 확정된 판단으로 여기거나 누가 왜 결정했는지 알 수 없다면 이 규칙은 모래성처럼 무너집니다. 보도 제목들은 검찰 측 주장과 상원이 판단해야 할 사안을 구별합니다.",
+      "new_axis_en": "Step 04 — Today’s story calls for accountable process: judge the case carefully, make the decision-maker clear, and explain the reasoning without confusing claims with findings.",
+      "new_axis_kr": "04단계 — 오늘 보도가 생각하게 하는 새로운 기준은 책임 있는 절차입니다. 사건을 신중히 판단하고, 결정 주체를 분명히 하며, 주장을 확정된 사실과 혼동하지 않고 이유를 설명해야 합니다.",
+      "kid_prompt_en": "The prosecution has made an argument and senator-judges must decide; write one line about what accountability should look like here—what would you ask them to explain?",
+      "kid_prompt_kr": "검찰 측은 주장을 내놓았고 상원의원들은 판단해야 합니다. 이 사안에서 책임성이 어떤 모습이어야 할지 한 문장으로 쓰고, 무엇을 설명해 달라고 할지 생각해 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree that decision-makers should explain their reasoning before the public judges a major decision? Use today’s impeachment coverage and the word accountability to support your view.",
+    "det_question_kr": "중요한 결정을 내린 사람은 대중이 평가하기 전에 판단 이유를 설명해야 한다는 데 동의하나요? 오늘 탄핵 보도와 accountability라는 단어를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason using accountability. 3. Use a detail from today’s coverage. 4. Close by explaining why your standard matters.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. accountability를 활용해 이유를 듭니다. 3. 오늘 보도의 세부 내용을 근거로 씁니다. 4. 그 기준이 왜 중요한지 설명하며 마무리합니다.",
+    "det_link_en": "Use the cover story’s distinction between the prosecution’s stated consequences and the Senate’s pending decision as your evidence.",
+    "det_link_kr": "검찰 측이 밝힌 결과와 상원이 내려야 할 결정을 구분한 커버 스토리 내용을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we know when an attributed claim about a legal case is reliable enough to guide a public judgment?",
+    "tok_question_kr": "법적 사건에 관한 출처가 명시된 주장이 공적 판단의 근거로 삼기에 충분히 신뢰할 만한지는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A careful reader can distinguish the prosecution’s stated view of conviction’s consequences from the Senate’s decision, which the headlines say is still pending.",
+    "claim_kr": "신중한 독자는 유죄 판결의 결과에 관한 검찰 측 입장과, 아직 내려지지 않았다고 보도된 상원의 결정을 구별할 수 있습니다.",
+    "counterclaim_en": "A headline may omit the arguments and legal context needed to judge whether the prosecution’s interpretation is complete or persuasive.",
+    "counterclaim_kr": "헤드라인에는 검찰 측 해석이 충분한지, 설득력 있는지 판단하는 데 필요한 주장과 법적 맥락이 빠져 있을 수 있습니다.",
+    "teded_keyword": "impeachment accountability",
+    "teded_why_en": "Look for a lesson explaining how impeachment procedures assign responsibility and how evidence and public judgment differ.",
+    "teded_why_kr": "탄핵 절차가 책임을 어떻게 묻는지, 증거와 대중의 판단이 어떻게 다른지 설명하는 수업을 찾아보세요.",
+    "think_task_en": "Sort the cover story’s statements into three groups: what the prosecution claims, what the Senate must decide, and what the headlines do not tell you.",
+    "think_task_kr": "커버 스토리의 내용을 검찰 측 주장, 상원이 결정해야 할 사항, 헤드라인만으로는 알 수 없는 내용의 세 범주로 나눠 보세요.",
+    "dig_deeper_en": "Find the primary Senate or official record for the impeachment proceedings and compare its wording with the prosecution claim reported by GMA News; note what each source establishes and leaves open.",
+    "dig_deeper_kr": "탄핵 절차에 관한 상원 또는 공식 기록을 찾아 GMA 뉴스가 전한 검찰 측 주장과 표현을 비교하세요. 각 자료가 무엇을 확인해 주고 무엇을 미결로 남기는지 적어 보세요.",
+    "essay_task_en": "Write about 150 words on whether public trust in a legal decision depends more on evidence or on clear explanation. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing.",
+    "essay_task_kr": "법적 결정에 대한 대중의 신뢰가 증거와 명확한 설명 중 무엇에 더 크게 좌우되는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 언어를 활용하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The impeachment case has been submitted for voting, and the headlines say senators are to decide whether permanent disqualification is automatic with conviction. The prosecution says conviction carries removal from office and a lifetime ban from public office. The senator-judges need to reach a decision, while the public needs a clear account of what has been decided and what remains a legal question. They cannot provide an instant result, settle every point in advance, and preserve careful deliberation all at once.",
+      "scenario_kr": "탄핵 사건은 표결에 회부됐고, 보도에 따르면 상원의원들은 유죄 판결과 함께 영구 자격 박탈이 자동으로 적용되는지를 결정해야 합니다. 검찰 측은 유죄 판결 시 직위에서 물러나고 공직에 평생 출마할 수 없게 된다고 주장합니다. 상원의원들은 결정을 내려야 하고, 대중은 무엇이 결정됐으며 무엇이 여전히 법적 쟁점인지 명확한 설명을 필요로 합니다. 즉시 결과를 내놓고, 모든 쟁점을 미리 확정하며, 신중한 심리를 모두 동시에 보장할 수는 없습니다.",
+      "constraints": [
+        {
+          "en": "The public wants a clear account, but senator-judges must decide the case rather than simply repeat the prosecution’s position.",
+          "kr": "대중은 명확한 설명을 원하지만, 상원의원들은 검찰 측 입장을 되풀이하는 데 그치지 않고 사건을 판단해야 합니다."
+        },
+        {
+          "en": "The vote is due today, limiting the time available for deliberation and explanation.",
+          "kr": "표결은 오늘 예정돼 있어 숙고와 설명에 쓸 수 있는 시간이 제한됩니다."
+        },
+        {
+          "en": "If the decision is rushed to satisfy demands for speed, the public may receive less explanation of the distinction between a prosecution claim and a Senate finding.",
+          "kr": "속도에 대한 요구를 맞추려고 결정을 서두르면 검찰 측 주장과 상원의 판단이 어떻게 다른지 대중에게 충분히 설명하지 못할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a concrete process for the senator-judges to reach and explain their decision under today’s time pressure. Weigh the trade-offs, and state what you would sacrifice and what you would safeguard first.",
+      "question_kr": "오늘의 시간 압박 속에서 상원의원들이 결정을 내리고 설명할 구체적인 절차를 설계하세요. 상충하는 가치를 따져 보고, 무엇을 먼저 포기하고 무엇을 지킬지 근거와 함께 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out by the senator-judges with the time available before the vote?",
+          "kr": "실현 가능성 — 표결 전까지 상원의원들이 주어진 시간 안에 계획을 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost if speed reduces explanation or delay postpones a decision?",
+          "kr": "의도하지 않은 결과 — 속도 때문에 설명이 줄거나 지연으로 결정이 늦어지면 누가 그 부담을 지는가"
+        },
+        {
+          "en": "Evidence and accountability — how will readers know what was decided, and who must explain the reasoning?",
+          "kr": "근거와 책임 — 독자는 무엇이 결정됐는지 어떻게 알 수 있으며, 누가 판단 이유를 설명해야 하는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility for actions and a duty to explain them",
+          "meaning_kr": "행동에 대한 책임과 설명 의무",
+          "role_in_dilemma_en": "It asks the senator-judges to explain how their decision treats the prosecution’s claim and the question of permanent disqualification.",
+          "role_in_dilemma_kr": "상원의원들이 검찰 측 주장과 영구 자격 박탈 문제를 판단에서 어떻게 다뤘는지 설명하도록 요구합니다."
+        },
+        {
+          "word": "deliberation",
+          "meaning_en": "Careful consideration before making a decision",
+          "meaning_kr": "결정을 내리기 전의 신중한 숙고",
+          "role_in_dilemma_en": "It names the careful review that may be squeezed by the vote scheduled for today.",
+          "role_in_dilemma_kr": "오늘 예정된 표결 때문에 시간이 줄어들 수 있는 신중한 검토를 가리킵니다."
+        },
+        {
+          "word": "disqualification",
+          "meaning_en": "A state of being barred from a role or activity",
+          "meaning_kr": "직위나 활동에 참여할 자격을 잃은 상태",
+          "role_in_dilemma_en": "It identifies the specific consequence senators must address: whether permanent disqualification follows automatically with conviction.",
+          "role_in_dilemma_kr": "유죄 판결과 함께 영구 자격 박탈이 자동으로 따르는지라는 상원의원들의 구체적인 판단 쟁점을 나타냅니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability names the duty to explain; deliberation names careful review; disqualification names a consequence under debate. The conflict is between a timely decision and a decision whose reasoning can be examined.",
+          "body_kr": "accountability는 설명할 책임을, deliberation은 신중한 검토를, disqualification은 논쟁 중인 결과를 가리킵니다. 핵심 충돌은 신속한 결정과 그 이유를 검토할 수 있는 결정 사이에 있습니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "The senator-judges must decide while the public needs clarity about the prosecution’s claim and the unresolved disqualification question. The rule cracks if a rushed explanation makes a claim sound like a Senate finding.",
+          "body_kr": "상원의원들은 판단해야 하고, 대중은 검찰 측 주장과 아직 해결되지 않은 자격 박탈 쟁점을 분명히 알고 싶어 합니다. 서두른 설명이 검찰 측 주장을 상원의 확정 판단처럼 보이게 하면 절차의 신뢰가 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the senator-judges prioritize speed, THEN the vote can proceed on time, but the public may get less explanation of disqualification. IF they prioritize detailed deliberation and explanation, THEN accountability may improve, but the decision may take longer.",
+          "body_kr": "IF 상원의원들이 속도를 우선하면 THEN 예정대로 표결할 수 있지만 자격 박탈 문제에 관한 설명은 부족할 수 있습니다. IF 숙고와 상세한 설명을 우선하면 THEN 책임성은 높아질 수 있지만 결정이 늦어질 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Use accountable clarity as the standard: protect enough deliberation to distinguish claims from findings, then explain the decision and what it settles. Do not treat speed alone as proof of fairness.",
+          "body_kr": "책임 있는 명확성을 기준으로 삼으세요. 주장과 확정된 판단을 구별할 만큼의 숙고를 지키고, 결정과 그 결정이 확정하는 내용을 설명해야 합니다. 속도만으로 공정성을 판단하지 마세요."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-17",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which word names the decision-makers’ duty to explain their choice?",
+          "question_kr": "의사결정자가 선택을 설명해야 하는 의무를 가리키는 단어는 무엇인가요?",
+          "options": [
+            {
+              "en": "Accountability",
+              "kr": "Accountability",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Disqualification",
+              "kr": "Disqualification",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Deliberation",
+              "kr": "Deliberation",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This identifies the explanation duty that links a decision to public trust.",
+          "explain_kr": "이 단어는 결정을 대중의 신뢰와 연결하는 설명 의무를 나타냅니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the central crack in the process described by the headlines?",
+          "question_kr": "보도된 절차에서 신뢰가 흔들릴 수 있는 핵심 지점은 무엇인가요?",
+          "options": [
+            {
+              "en": "A prosecution claim could be mistaken for a Senate finding",
+              "kr": "A prosecution claim could be mistaken for a Senate finding",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines identify the final vote result",
+              "kr": "The headlines identify the final vote result",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The prosecution has withdrawn its position",
+              "kr": "The prosecution has withdrawn its position",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The headlines report a prosecution position and a pending Senate decision, so readers must keep them distinct.",
+          "explain_kr": "헤드라인은 검찰 측 입장과 상원이 내려야 할 결정을 각각 전하므로 둘을 구별해야 합니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch captures the real trade-off if senator-judges prioritize speed?",
+          "question_kr": "상원의원들이 속도를 우선할 때 실제로 맞닥뜨리는 상충 관계는 무엇인가요?",
+          "options": [
+            {
+              "en": "The vote may proceed on time, but explanation may be reduced",
+              "kr": "The vote may proceed on time, but explanation may be reduced",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The public gets more explanation and the vote is guaranteed sooner",
+              "kr": "The public gets more explanation and the vote is guaranteed sooner",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The prosecution’s claim automatically becomes a Senate finding",
+              "kr": "The prosecution’s claim automatically becomes a Senate finding",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "It shows what speed may buy and what it may cost without claiming an outcome.",
+          "explain_kr": "결과를 단정하지 않으면서 속도가 가져올 수 있는 이익과 비용을 함께 보여줍니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard best guides a decision without reducing the issue to yes or no?",
+          "question_kr": "문제를 찬반으로만 줄이지 않으면서 결정을 이끌 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Protect clear explanations and enough careful review",
+              "kr": "Protect clear explanations and enough careful review",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Choose whichever answer is fastest",
+              "kr": "Choose whichever answer is fastest",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Avoid explaining the reasoning",
+              "kr": "Avoid explaining the reasoning",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard balances a timely decision with accountable reasoning.",
+          "explain_kr": "이 기준은 시의적절한 결정과 책임 있는 설명의 균형을 잡습니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Protect time for careful deliberation",
+          "label_kr": "신중한 숙고를 위한 시간을 지킨다",
+          "summary_en": "Give senator-judges room to examine the case before deciding.",
+          "summary_kr": "상원의원들이 결정 전에 사건을 검토할 여지를 둡니다.",
+          "attack_en": "The vote is due today, and delay may leave the public without a timely decision; the public bears that cost.",
+          "attack_kr": "표결은 오늘 예정돼 있어 지연되면 대중은 시의적절한 결정을 받지 못할 수 있고, 그 부담을 대중이 집니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Prioritize a timely vote and clear public account",
+          "label_kr": "시의적절한 표결과 명확한 대국민 설명을 우선한다",
+          "summary_en": "Keep the scheduled vote moving and explain what the decision means.",
+          "summary_kr": "예정된 표결을 진행하고 결정의 의미를 설명합니다.",
+          "attack_en": "A rushed decision may leave the public unable to distinguish the prosecution’s claim from the Senate’s finding; the public bears the cost of that confusion.",
+          "attack_kr": "서두른 결정은 대중이 검찰 측 주장과 상원의 판단을 구별하지 못하게 할 수 있으며, 그 혼란의 부담은 대중이 집니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "______ means officials and decision-makers must answer for their actions; in this case, readers should distinguish the prosecution’s position from the Senate’s eventual decision.",
+        "sentence_kr": "______은 공직자와 의사결정자가 자신의 행동에 대해 설명하고 답해야 한다는 뜻입니다. 이 사안에서 독자는 검찰 측 입장과 상원의 최종 결정을 구분해야 합니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because the sentence defines a responsibility to answer for actions.",
+        "explain_kr": "문장에서 행동에 대해 답해야 하는 책임을 설명하므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "How could you show accountability when you borrow something from a family member?",
+        "prompt_kr": "가족에게 물건을 빌렸을 때 어떻게 accountability를 보여줄 수 있을까요?",
+        "example_en": "I show accountability by returning it when I promised and explaining honestly if I cannot.",
+        "example_kr": "약속한 때에 돌려주고, 그러지 못하면 솔직히 설명해 accountability를 보여줄 수 있어요."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should explain how they make important decisions?",
+        "prompt_kr": "사람들이 중요한 결정을 내리는 과정을 설명해야 한다는 데 동의하나요?",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because accountability for …",
+            "hint_kr": "… 왜냐하면 …에 대한 책임성이"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that people should explain important decisions because accountability helps others understand the reasons. For this reason, decision-makers should state what they decided and why."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "prosecution",
+        "conviction",
+        "senator-judges",
+        "removal from office",
+        "lifetime ban",
+        "permanent disqualification"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  }
+}
