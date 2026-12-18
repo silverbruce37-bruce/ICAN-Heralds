@@ -1,0 +1,38 @@
+{
+  "_schema": "ican-heralds/ted-ed-daily/v1",
+  "date": "2026-12-18",
+  "source": "TED-Ed Daily <education@ted.com>",
+  "message_id": "",
+  "subject": "Why is it so hard to solve world hunger?",
+  "title": "Why is it so hard to solve world hunger?",
+  "speaker": "Stephanie H. Smith",
+  "summary": "At the height of WWII, Bengal, then under British colonial rule, experienced a tragic paradox. Rice production was increasing, suggesting that there was more than enough food to go around. Yet in one year, more than 3 million people died due to starvation, malnourishment, and disease. So, how could this horrific tragedy have happened? Stephanie H. Smith digs into the economics of global hunger.",
+  "core_questions": [
+    "So, how could this horrific tragedy have happened?"
+  ],
+  "youtube_url": "https://www.youtube.com/watch?v=Jt-18xu2hGg",
+  "youtube_id": "Jt-18xu2hGg",
+  "thumbnail": "https://img.youtube.com/vi/Jt-18xu2hGg/maxresdefault.jpg",
+  "dig_deeper": [
+    {
+      "title": "What’s the best way to lift people out of poverty?",
+      "url": "https://www.youtube.com/watch?v=_gTgloPR0Aw",
+      "youtube_id": "_gTgloPR0Aw",
+      "thumbnail": "https://img.youtube.com/vi/_gTgloPR0Aw/maxresdefault.jpg"
+    },
+    {
+      "title": "Why is it so hard to escape poverty?",
+      "url": "https://www.youtube.com/watch?v=D9N7QaIOkG8",
+      "youtube_id": "D9N7QaIOkG8",
+      "thumbnail": "https://img.youtube.com/vi/D9N7QaIOkG8/maxresdefault.jpg"
+    },
+    {
+      "title": "Picture a perfect society. What does it look like?",
+      "url": "https://www.youtube.com/watch?v=wyHLLzmNje0",
+      "youtube_id": "wyHLLzmNje0",
+      "thumbnail": "https://img.youtube.com/vi/wyHLLzmNje0/maxresdefault.jpg"
+    }
+  ],
+  "email_date": "",
+  "parsed_at": "2026-12-18T08:18:01+08:00"
+}

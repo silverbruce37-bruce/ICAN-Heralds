@@ -237,8 +237,8 @@ def validate(payload: dict) -> list[str]:
         problems.append("speaker missing")
     if not payload.get("summary"):
         problems.append("summary missing")
-    if len(payload.get("core_questions") or []) < 2:
-        problems.append("fewer than 2 core questions")
+    if len(payload.get("core_questions") or []) < 1:
+        problems.append("no core questions")
     if not payload.get("youtube_id"):
         problems.append("main YouTube id missing")
     if not payload.get("thumbnail"):

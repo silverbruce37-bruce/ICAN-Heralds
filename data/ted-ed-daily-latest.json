@@ -1,40 +1,38 @@
 {
   "_schema": "ican-heralds/ted-ed-daily/v1",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "TED-Ed Daily <education@ted.com>",
-  "message_id": "1a27fa2295e060be",
-  "subject": "The science of snowflakes",
-  "title": "The science of snowflakes",
-  "speaker": "Maruša Bradač",
-  "summary": "One could say that snowflakes are simply frozen water — but if you compare a snowflake to an ice cube, you’ll notice a big difference. Why are all snowflakes six-sided? Why are none of them exactly the same? And how do we ski on them? Maruša Bradač sheds light on the secret life of snowflakes.",
+  "message_id": "",
+  "subject": "Why is it so hard to solve world hunger?",
+  "title": "Why is it so hard to solve world hunger?",
+  "speaker": "Stephanie H. Smith",
+  "summary": "At the height of WWII, Bengal, then under British colonial rule, experienced a tragic paradox. Rice production was increasing, suggesting that there was more than enough food to go around. Yet in one year, more than 3 million people died due to starvation, malnourishment, and disease. So, how could this horrific tragedy have happened? Stephanie H. Smith digs into the economics of global hunger.",
   "core_questions": [
-    "Why are all snowflakes six-sided?",
-    "Why are none of them exactly the same?",
-    "And how do we ski on them?"
+    "So, how could this horrific tragedy have happened?"
   ],
-  "youtube_url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
-  "youtube_id": "FwGH4gulLX4",
-  "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg",
+  "youtube_url": "https://www.youtube.com/watch?v=Jt-18xu2hGg",
+  "youtube_id": "Jt-18xu2hGg",
+  "thumbnail": "https://img.youtube.com/vi/Jt-18xu2hGg/maxresdefault.jpg",
   "dig_deeper": [
     {
-      "title": "Reasons for the seasons",
-      "url": "https://www.youtube.com/watch?v=DD_8Jm5pTLk",
-      "youtube_id": "DD_8Jm5pTLk",
-      "thumbnail": "https://img.youtube.com/vi/DD_8Jm5pTLk/maxresdefault.jpg"
+      "title": "What’s the best way to lift people out of poverty?",
+      "url": "https://www.youtube.com/watch?v=_gTgloPR0Aw",
+      "youtube_id": "_gTgloPR0Aw",
+      "thumbnail": "https://img.youtube.com/vi/_gTgloPR0Aw/maxresdefault.jpg"
     },
     {
-      "title": "Why avalanches are most deadly when they stop",
-      "url": "https://www.youtube.com/watch?v=6hCo4S_1Fhw",
-      "youtube_id": "6hCo4S_1Fhw",
-      "thumbnail": "https://img.youtube.com/vi/6hCo4S_1Fhw/maxresdefault.jpg"
+      "title": "Why is it so hard to escape poverty?",
+      "url": "https://www.youtube.com/watch?v=D9N7QaIOkG8",
+      "youtube_id": "D9N7QaIOkG8",
+      "thumbnail": "https://img.youtube.com/vi/D9N7QaIOkG8/maxresdefault.jpg"
     },
     {
-      "title": "How you survive the coldest place on Earth",
-      "url": "https://www.youtube.com/watch?v=e4Mj6wOURSg",
-      "youtube_id": "e4Mj6wOURSg",
-      "thumbnail": "https://img.youtube.com/vi/e4Mj6wOURSg/maxresdefault.jpg"
+      "title": "Picture a perfect society. What does it look like?",
+      "url": "https://www.youtube.com/watch?v=wyHLLzmNje0",
+      "youtube_id": "wyHLLzmNje0",
+      "thumbnail": "https://img.youtube.com/vi/wyHLLzmNje0/maxresdefault.jpg"
     }
   ],
-  "email_date": "Wed, 16 Dec 2026 11:14:20 -0500 (EST)",
-  "parsed_at": "2026-12-17T06:15:27+08:00"
+  "email_date": "",
+  "parsed_at": "2026-12-18T08:18:01+08:00"
 }
