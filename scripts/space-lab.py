@@ -24,8 +24,10 @@ from __future__ import annotations
 import argparse
 import html as html_lib
 import json
+import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -35,6 +37,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from space_lab_block import (  # noqa: E402
     _default_space_lab,
     _deep_merge,
+    assess_apod_rights,
     normalize_space_lab,
     space_lab_problems,
     theme_for_date,
@@ -63,7 +66,11 @@ def _http_get(url: str, timeout: int = 20) -> bytes:
 
 def _strip_tags(fragment: str) -> str:
     fragment = re.sub(r"<(script|style)\b.*?</\1>", " ", fragment or "", flags=re.S | re.I)
-    fragment = re.sub(r"<[^>]+>", " ", fragment)
+    # block-level tags separate text; inline tags (links, strong, em) do not
+    fragment = re.sub(
+        r"</?(?:p|div|br|li|ul|ol|tr|td|th|h[1-6]|table|section|figure|figcaption|blockquote)\b[^>]*>",
+        " ", fragment, flags=re.I)
+    fragment = re.sub(r"<[^>]+>", "", fragment)
     text = html_lib.unescape(fragment).replace("\u00a0", " ")
     text = re.sub(r"\s+", " ", text).strip()
     # inline links introduce a space before punctuation / closing quotes — tidy it
@@ -71,6 +78,13 @@ def _strip_tags(fragment: str) -> str:
     text = re.sub(r"\s+([”’])", r"\1", text)
     text = re.sub(r"([“‘])\s+", r"\1", text)
     return text
+
+
+def _meta_row(page: str, label_pattern: str) -> str:
+    """Read a <th>label</th><td>value</td> meta row from a NASA media page."""
+    pat = rf'<th[^>]*>\s*(?:{label_pattern})\s*:?\s*</th>\s*<td[^>]*>(.*?)</td>'
+    m = re.search(pat, page, re.S | re.I)
+    return _strip_tags(m.group(1)) if m else ""
 
 
 def _iso_from_long_date(text: str) -> str:
@@ -96,14 +110,19 @@ def fetch_apod_api(timeout: int = 12, attempts: int = 2) -> dict | None:
             media_type = _s(data.get("media_type")) or "image"
             if media_type != "image":
                 image_url = _s(data.get("thumbnail_url")) or image_url
-            credit = _s(data.get("copyright")).replace("\n", " ")
+            credit = re.sub(r"\s+", " ", _s(data.get("copyright")))
+            page_url = "https://apod.nasa.gov/apod/astropix.html"
+            apod_date = _s(data.get("date"))
+            if re.match(r"^\d{4}-\d{2}-\d{2}$", apod_date):
+                page_url = f"https://apod.nasa.gov/apod/ap{apod_date[2:4]}{apod_date[5:7]}{apod_date[8:10]}.html"
             return {
-                "date": _s(data.get("date")),
+                "date": apod_date,
                 "title": _s(data.get("title")),
                 "explanation": _s(data.get("explanation")),
                 "image_url": image_url,
+                "source_image_url": image_url,
                 "credit": credit,
-                "page_url": "https://apod.nasa.gov/apod/astropix.html",
+                "page_url": page_url,
                 "source": "NASA Astronomy Picture of the Day",
                 "media_type": media_type,
                 "fetched_via": "nasa-api",
@@ -142,6 +161,18 @@ def fetch_apod_page(timeout: int = 30) -> dict | None:
     m = re.search(r'<h2[^>]*class="[^"]*display-48[^"]*"[^>]*>(.*?)</h2>', page, re.S)
     if m:
         title = _strip_tags(m.group(1))
+    if not title:
+        m = re.search(r'property="og:title"\s+content="([^"]+)"', page, re.S)
+        if m:
+            og_title = html_lib.unescape(m.group(1)).strip()
+            m2 = re.match(r"^APOD:\s*\d{4}\s+\w+\s+\d+\s*-\s*(.+?)\s*-\s*NASA Science$", og_title)
+            title = m2.group(1).strip() if m2 else og_title
+    if not title:
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', page, re.S)
+        if m:
+            cand = _strip_tags(m.group(1))
+            if cand.lower() not in ("astronomy picture of the day", "apod"):
+                title = cand
 
     explanation = ""
     m = re.search(r'<p[^>]*class="[^"]*media-detail-hero__description[^"]*"[^>]*>(.*?)</p>', page, re.S)
@@ -150,15 +181,10 @@ def fetch_apod_page(timeout: int = 30) -> dict | None:
         explanation = re.sub(r"^\s*Explanation:\s*", "", explanation, flags=re.I)
         explanation = re.sub(r"\s*Tomorrow['’]s picture:.*$", "", explanation, flags=re.I | re.S).strip()
 
-    date_iso = ""
-    m = re.search(r'Date:\s*</th>\s*<td[^>]*>(.*?)</td>', page, re.S)
-    if m:
-        date_iso = _iso_from_long_date(_strip_tags(m.group(1)))
-
-    credit = ""
-    m = re.search(r'Credit\s*&amp;\s*Copyright:\s*</th>\s*<td[^>]*>(.*?)</td>', page, re.S)
-    if m:
-        credit = _strip_tags(m.group(1))
+    date_iso = _iso_from_long_date(_meta_row(page, r"Date"))
+    # The meta row is labelled “Credit & Copyright” (colon optional) for
+    # copyrighted APOD photos and “Credit” for NASA-produced ones.
+    credit = _meta_row(page, r"(?:Image\s+)?Credit(?:\s*(?:&amp;|&)\s*Copyright)?")
 
     if not title or not explanation:
         return None
@@ -167,6 +193,7 @@ def fetch_apod_page(timeout: int = 30) -> dict | None:
         "title": title,
         "explanation": explanation,
         "image_url": image_url,
+        "source_image_url": image_url,
         "credit": credit,
         "page_url": page_url or APOD_PAGE,
         "source": "NASA Astronomy Picture of the Day",
@@ -207,95 +234,304 @@ def load_static_fallback() -> dict:
     return dict(BUILTIN_FALLBACK)
 
 
-# ── local image (so the page never depends on a remote host) ────────────────
+# ── image rights & image generation ────────────────────────────────────────
+#
+# APOD photos belong to the astrophotographer named in the credit line unless
+# the credit clearly says they are NASA's own public-domain material.
+#
+#   reuse confirmed (NASA public domain) → download the NASA original (with credit)
+#   otherwise → NEVER save or hotlink the original. Generate a brand-new image
+#               by text-to-image from the scene description (never image-to-image
+#               or an edit of the original), and show it as an “AI reconstruction”
+#               next to the photographer credit and a link to the NASA page.
+#   generation failed → render only the “View original NASA photo” link.
 
-def download_local_image(image_url: str, date: str, wikimedia_url: str = "", wikimedia_credit: str = "") -> tuple[str, str]:
-    """Download the APOD image into images/editions/<date>/ and optionally shrink it.
-    Returns (local_path, credit_override)."""
-    if not image_url and not wikimedia_url:
-        return "", ""
-    out_dir = Path("images/editions") / (date or "latest")
-    out_dir.mkdir(parents=True, exist_ok=True)
-    candidates = [(image_url, ""), (wikimedia_url, wikimedia_credit)]
-    for url, credit in candidates:
-        if not url:
-            continue
+OPENAI_IMAGE_URL = "https://api.openai.com/v1/images/generations"
+OPENAI_MODELS = ["gpt-image-1-mini", "gpt-image-1", "dall-e-3"]
+IMAGE_USER_AGENT = "ICANHeralds-SpaceLab/2.0 (educational newsletter; +https://ican-heralds.vercel.app/)"
+
+
+def _log(msg: str) -> None:
+    print(f"  [space-lab] {msg}", file=sys.stderr, flush=True)
+
+
+def _download_original_image(image_url: str, final_path: Path) -> bool:
+    """Download a NASA original that is confirmed public domain."""
+    if not image_url:
+        return False
+    try:
+        req = urllib.request.Request(image_url, headers={"User-Agent": IMAGE_USER_AGENT, "Accept": "*/*"})
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            raw = resp.read()
+        if len(raw) < 2000:
+            return False
+        tmp = final_path.with_suffix(final_path.suffix + ".tmp")
+        tmp.write_bytes(raw)
         try:
-            head = url.split("?")[0].lower()
-            ext = ".jpg" if head.endswith((".jpg", ".jpeg")) else ".png" if head.endswith(".png") else ".jpg"
-            tmp = out_dir / ("space-lab-apod-raw" + ext)
-            raw = _http_get(url, timeout=60)
-            if len(raw) < 2000:
+            from PIL import Image  # type: ignore
+
+            img = Image.open(tmp)
+            if img.mode in ("RGBA", "LA", "P"):
+                bg = Image.new("RGB", img.size, (255, 255, 255))
+                img = img.convert("RGBA")
+                bg.paste(img, mask=img.split()[-1])
+                img = bg
+            else:
+                img = img.convert("RGB")
+            max_w = 1400
+            if img.width > max_w:
+                h = int(img.height * max_w / img.width)
+                img = img.resize((max_w, h), Image.LANCZOS)
+            img.save(final_path, "JPEG", quality=84, optimize=True)
+            tmp.unlink(missing_ok=True)
+        except Exception:
+            tmp.replace(final_path)
+        return final_path.exists() and final_path.stat().st_size > 2000
+    except Exception as exc:
+        _log(f"original download failed: {exc}")
+        return False
+
+
+def build_image_prompt(apod: dict, date: str = "") -> str:
+    """Text-only scene description for a brand-new image (never the original photo)."""
+    title = _s(apod.get("title"))
+    explanation = _s(apod.get("explanation") or apod.get("explanation_en"))
+    summary = " ".join(re.split(r"(?<=[.!?])\s+", explanation)[:3]).strip()
+    theme = theme_for_date(date) if date else {}
+    bits = [
+        "Create a brand-new, original high-resolution astrophotography-style image inspired by the astronomy topic below.",
+        f"Topic: {title}." if title else "",
+        f"Scene description: {summary}" if summary else "",
+        f"Theme: {theme.get('en')}." if theme.get("en") else "",
+        "Visual style: photorealistic deep-sky or night-sky astrophotography, natural colours, crisp fine detail, rich star field, wide landscape composition.",
+        "Important: make a completely new picture — do not reproduce any existing photograph or composition; include no text, letters, numbers, watermarks, logos, borders or signatures, and no people.",
+    ]
+    return " ".join(b for b in bits if b)
+
+
+def _http_post_json(url: str, payload: dict, headers: dict, timeout: int = 90) -> tuple[int, dict]:
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status, json.loads(resp.read().decode("utf-8", "replace"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", "ignore")
+        try:
+            return exc.code, json.loads(body)
+        except Exception:
+            return exc.code, {"raw": body[:400]}
+    except Exception as exc:
+        return 0, {"error": {"message": str(exc)}}
+
+
+def generate_similar_image(prompt: str, out_path: Path, timeout: int = 150) -> tuple[bool, dict]:
+    """Generate a NEW image by text-to-image (OpenAI Images API when configured)."""
+    import base64
+    import time
+
+    key = os.environ.get("OPENAI_API_KEY", "").strip()
+    if not key:
+        return False, {"reason": "no OPENAI_API_KEY"}
+    forced = os.environ.get("OPENAI_IMAGE_MODEL", "").strip()
+    models = ([forced] if forced else []) + [m for m in OPENAI_MODELS if m != forced]
+    deadline = time.time() + timeout
+    last = {"reason": "openai image generation failed"}
+    for model in models:
+        if time.time() > deadline:
+            last = {"reason": "deadline"}
+            break
+        payload = {"model": model, "prompt": prompt, "n": 1}
+        if model.startswith("dall-e"):
+            payload.update({"size": "1792x1024", "quality": "standard", "response_format": "url"})
+        else:
+            payload.update({
+                "size": "1536x1024",
+                "quality": os.environ.get("OPENAI_IMAGE_QUALITY", "medium"),
+                "output_format": "jpeg",
+                "background": "opaque",
+            })
+        code, body = _http_post_json(
+            OPENAI_IMAGE_URL, payload,
+            {"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        )
+        if code == 200 and isinstance(body, dict) and body.get("data"):
+            item = body["data"][0]
+            raw = None
+            try:
+                if item.get("b64_json"):
+                    raw = base64.b64decode(item["b64_json"])
+                elif item.get("url"):
+                    req = urllib.request.Request(item["url"], headers={"User-Agent": IMAGE_USER_AGENT})
+                    with urllib.request.urlopen(req, timeout=60) as resp:
+                        raw = resp.read()
+            except Exception as exc:
+                last = {"reason": f"{model} download: {exc}"}
                 continue
+            if not raw or len(raw) < 2000:
+                last = {"reason": f"{model}: empty response"}
+                continue
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = out_path.with_suffix(".tmp")
             tmp.write_bytes(raw)
             try:
                 from PIL import Image  # type: ignore
 
-                img = Image.open(tmp)
-                if img.mode in ("RGBA", "LA", "P"):
-                    bg = Image.new("RGB", img.size, (255, 255, 255))
-                    img = img.convert("RGBA")
-                    bg.paste(img, mask=img.split()[-1])
-                    img = bg
-                else:
-                    img = img.convert("RGB")
+                img = Image.open(tmp).convert("RGB")
                 max_w = 1400
                 if img.width > max_w:
                     h = int(img.height * max_w / img.width)
                     img = img.resize((max_w, h), Image.LANCZOS)
-                final = out_dir / "space-lab-apod.jpg"
-                img.save(final, "JPEG", quality=84, optimize=True)
+                img.save(out_path, "JPEG", quality=84, optimize=True)
                 tmp.unlink(missing_ok=True)
-                return str(final), credit
             except Exception:
-                # Pillow missing or conversion failed — keep the raw download
-                final = out_dir / ("space-lab-apod" + ext)
-                tmp.replace(final)
-                return str(final), credit
-        except Exception:
-            continue
-    return "", ""
+                tmp.replace(out_path)
+            return True, {"provider": "openai", "model": model}
+        msg = str((body.get("error") or {}).get("message", body))[:220] if isinstance(body, dict) else str(body)[:220]
+        last = {"reason": f"{model} HTTP {code}: {msg}"}
+        _log(f"openai {model} → HTTP {code}: {msg}")
+        if code in (401, 403):
+            break
+        if code == 429:
+            time.sleep(min(20, max(2, deadline - time.time())))
+    return False, last
+
+
+def save_apod_cache(date: str, apod: dict, update_latest: bool | None = None) -> None:
+    payload = {"fetched_at": datetime.now(MANILA).isoformat(timespec="seconds"), "apod": apod}
+    if date:
+        Path(f"data/space-lab-apod-{date}.json").write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if update_latest is None:
+        update_latest = (not date) or date == _latest_daily_date()
+    if update_latest:
+        Path("data/space-lab-apod-latest.json").write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def _apply_rights_fields(apod: dict) -> dict:
+    rights = assess_apod_rights(apod)
+    apod["license_status"] = rights["license_status"]
+    apod["license_basis"] = rights["license_basis"]
+    apod["reuse_confirmed"] = rights["reuse_confirmed"]
+    source = _s(apod.get("source_image_url")) or _s(apod.get("image_url"))
+    if source:
+        apod["source_image_url"] = source
+    if not rights["reuse_confirmed"]:
+        apod["image_url"] = ""
+    return apod
+
+
+def _merge_api_page(api: dict | None, page: dict | None) -> dict | None:
+    if not api:
+        return page
+    if not page:
+        return api
+    same = _s(api.get("title")).lower() == _s(page.get("title")).lower()
+    if same:
+        if page.get("page_url"):
+            api["page_url"] = page["page_url"]
+        if not api.get("credit"):
+            api["credit"] = page.get("credit") or ""
+        if not api.get("date"):
+            api["date"] = page.get("date") or ""
+        if not api.get("source_image_url"):
+            api["source_image_url"] = page.get("source_image_url") or ""
+    return api
 
 
 def fetch_apod(date: str = "", use_cache: bool = True, cache_date: str = "") -> dict:
-    """Fetch the APOD: cache → API → APOD page → static fallback. Saves the cache."""
+    """Fetch APOD metadata: cache → API + APOD page → static fallback. Saves the cache.
+    No photo is downloaded or generated here — see prepare_space_lab_image()."""
     cache_key = cache_date or date or datetime.now(MANILA).strftime("%Y-%m-%d")
     cache_path = Path(f"data/space-lab-apod-{cache_key}.json")
     if use_cache and cache_path.exists():
         try:
             saved = json.loads(cache_path.read_text(encoding="utf-8"))
             if isinstance(saved, dict) and (saved.get("apod") or {}).get("title"):
-                return saved.get("apod")
+                return _apply_rights_fields(saved.get("apod"))
         except Exception:
             pass
 
-    apod = None
-    for fn in (lambda: fetch_apod_api(), lambda: fetch_apod_page()):
-        try:
-            apod = fn()
-        except Exception:
-            apod = None
-        if apod and apod.get("title") and apod.get("explanation"):
-            break
-        apod = None
-    if not apod:
+    api = page = None
+    try:
+        api = fetch_apod_api()
+    except Exception:
+        api = None
+    try:
+        page = fetch_apod_page()
+    except Exception:
+        page = None
+    apod = _merge_api_page(api, page)
+    if not apod or not apod.get("title") or not apod.get("explanation"):
+        apod = page if (page and page.get("title") and page.get("explanation")) else api
+    if not apod or not apod.get("title"):
         apod = load_static_fallback()
 
-    # local copy of the photo (falls back to the Wikimedia celestial image)
-    local, credit_override = download_local_image(
-        apod.get("image_url") or "", date or cache_key,
-        apod.get("wikimedia_fallback") or "", apod.get("wikimedia_credit") or "")
-    if local:
-        apod["local_image"] = local
-        if credit_override:
-            apod["credit"] = apod.get("credit") or credit_override
-            apod["credit_line_image"] = credit_override
+    _apply_rights_fields(apod)
     apod.setdefault("fetched_at", datetime.now(MANILA).isoformat(timespec="seconds"))
+    save_apod_cache(cache_key, apod)
+    return apod
 
-    payload = {"fetched_at": datetime.now(MANILA).isoformat(timespec="seconds"), "apod": apod}
-    cache_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    Path("data/space-lab-apod-latest.json").write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+def prepare_space_lab_image(apod: dict, date: str, force: bool = False) -> dict:
+    """Decide and produce the photo slot for the edition.
+
+    * Reuse clearly confirmed (NASA public domain) → download the original, show credit.
+    * Otherwise → text-to-image a brand-new similar image (`space-lab-ai.jpg`).
+      The original NASA photo is never saved, copied or hotlinked.
+    * Generation unavailable/failed → link_only (a “View original NASA photo” link).
+    """
+    apod = _apply_rights_fields(apod)
+    edition = date or datetime.now(MANILA).strftime("%Y-%m-%d")
+    out_dir = Path("images/editions") / edition
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rel_ai = f"images/editions/{edition}/space-lab-ai.jpg"
+    rel_orig = f"images/editions/{edition}/space-lab-apod.jpg"
+
+    if apod.get("reuse_confirmed"):
+        src = _s(apod.get("source_image_url")) or _s(apod.get("image_url"))
+        if src and _download_original_image(src, out_dir / "space-lab-apod.jpg"):
+            apod.update({"image_mode": "licensed", "local_image": rel_orig,
+                         "image_url": src, "ai_generated": False})
+            return apod
+        _log(f"public-domain original unavailable for {edition} — building an AI reconstruction instead")
+
+    # Not confirmed to be reusable → remove any leftover original copy and never link it.
+    try:
+        (out_dir / "space-lab-apod.jpg").unlink(missing_ok=True)
+    except Exception:
+        pass
+    ai_path = Path(rel_ai)
+    if (not force and apod.get("image_mode") == "ai_reconstruction"
+            and _s(apod.get("local_image")) == rel_ai
+            and ai_path.exists() and ai_path.stat().st_size > 20000):
+        apod["image_url"] = ""
+        apod["ai_generated"] = True
+        return apod
+
+    prompt = build_image_prompt(apod, edition)
+    ok, info = generate_similar_image(prompt, ai_path, timeout=150)
+    if ok:
+        apod.update({
+            "image_mode": "ai_reconstruction",
+            "local_image": rel_ai,
+            "image_url": "",
+            "ai_generated": True,
+            "ai_prompt": prompt,
+            "ai_provider": _s(info.get("provider")),
+            "ai_model": _s(info.get("model")),
+            "ai_generated_at": datetime.now(MANILA).isoformat(timespec="seconds"),
+        })
+    else:
+        _log(f"AI reconstruction unavailable for {edition} ({info.get('reason', 'unknown')}) — link-only fallback")
+        apod.update({
+            "image_mode": "link_only",
+            "local_image": "",
+            "image_url": "",
+            "ai_generated": False,
+            "ai_error": _s(info.get("reason"))[:300],
+        })
     return apod
 
 
@@ -342,7 +578,8 @@ NASA APOD (Astronomy Picture of the Day)
 - APOD date: {apod.get('date')}
 - Credit: {apod.get('credit')}
 - Explanation (NASA original): {apod.get('explanation')}
-- Image: {apod.get('image_url')}
+- Source page: {apod.get('page_url')}
+- Note: the photo itself is not shown as-is (copyright). Ask students to picture the scene from this description, not a specific image.
 
 TODAY'S NEWSPAPER CONTEXT
 - Word of the day: {word.get('word')} — {word.get('definition_en')}
@@ -402,7 +639,9 @@ def main() -> int:
     ap.add_argument("--check", action="store_true", help="verify only")
     ap.add_argument("--prompt", action="store_true", help="print the LLM prompt")
     ap.add_argument("--print", action="store_true", help="print the space_lab JSON")
-    ap.add_argument("--fetch-only", action="store_true", help="only fetch the APOD and save the cache")
+    ap.add_argument("--fetch-only", action="store_true", help="only fetch the APOD metadata and save the cache")
+    ap.add_argument("--generate-image", action="store_true", help="(re)prepare the Space Lab photo slot (licensed original or AI reconstruction)")
+    ap.add_argument("--force-image", action="store_true", help="regenerate the AI reconstruction even when it already exists")
     ap.add_argument("--no-fetch", action="store_true", help="use the cached APOD only")
     ap.add_argument("--refetch", action="store_true", help="ignore the APOD cache")
     ap.add_argument("--llm-file", default="", help="merge this LLM JSON draft")
@@ -442,9 +681,19 @@ def main() -> int:
         print(f"  APOD saved for {date}: {cached_apod.get('title')} ({cached_apod.get('fetched_via')})")
         return 0
 
+    if args.generate_image:
+        cached_apod = prepare_space_lab_image(cached_apod, date, force=args.force_image)
+        save_apod_cache(date, cached_apod)
+        print(f"  Space Lab image for {date}: {cached_apod.get('image_mode')} · {cached_apod.get('local_image') or '(link only)'}")
+        return 0
+
     if args.prompt:
         print(build_prompt(date, cached_apod, daily))
         return 0
+
+    # --fill: decide and build the photo slot before rendering the lesson
+    cached_apod = prepare_space_lab_image(cached_apod, date, force=args.force_image)
+    save_apod_cache(date, cached_apod)
 
     theme = theme_for_date(date)
     base = _default_space_lab(date, cached_apod, theme)

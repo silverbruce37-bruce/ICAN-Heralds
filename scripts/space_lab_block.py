@@ -145,6 +145,98 @@ def _clean_explanation(raw: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+# ── image rights (NASA APOD) ─────────────────────────────────────────────────
+# APOD photos are copyrighted by the individual astrophotographer unless the
+# credit clearly says it is NASA's own public-domain material. We only reuse a
+# downloaded original when that is unambiguous; otherwise the daily pipeline
+# builds a text-to-image reconstruction (never editing the original) and links
+# to the NASA page so the photographer is credited.
+
+_NASA_PD_TOKENS = {
+    "nasa", "nasa hq", "jpl", "jpl-caltech", "caltech", "gsfc", "goddard",
+    "msfc", "marshall", "jsc", "johnson", "ksc", "kennedy", "ames",
+    "langley", "nasa/gsfc", "nasa/jpl-caltech", "nasa/jpl", "nasa "
+}
+
+
+def is_public_domain_credit(credit: str) -> bool:
+    """True only when the credit string clearly identifies NASA public-domain material."""
+    text = _s(credit)
+    if not text:
+        return False
+    norm = re.sub(r"\s+", " ", text).strip()
+    if re.search(r"\bpublic\s+domain\b", norm, re.I):
+        return not re.search(r"©|\(c\)|copyright", norm, re.I)
+    if re.search(r"©|\(c\)|copyright|all rights reserved", norm, re.I):
+        return False
+    stripped = re.sub(r"^(?:image\s+)?(?:credit|courtesy)\s*:?\s*", "", norm, flags=re.I)
+    stripped = re.sub(r"\s+via\s+.*$", "", stripped, flags=re.I)
+    parts = [p.strip(" .()").lower() for p in re.split(r"\s*(?:,|/|;|&|\band\b)\s*", stripped) if p.strip(" .()")]
+    if not parts:
+        return False
+    return all(part in _NASA_PD_TOKENS for part in parts)
+
+
+def assess_apod_rights(apod: dict | None) -> dict:
+    """Classify the APOD photo's reuse status from its credit / copyright line."""
+    apod = apod if _is_dict(apod) else {}
+    credit = _s(apod.get("credit"))
+    if not credit:
+        return {
+            "credit": "",
+            "license_status": "unconfirmed",
+            "reuse_confirmed": False,
+            "license_basis": "no photographer / permission statement found",
+        }
+    if is_public_domain_credit(credit):
+        return {
+            "credit": credit,
+            "license_status": "public_domain",
+            "reuse_confirmed": True,
+            "license_basis": "NASA public-domain credit",
+        }
+    return {
+        "credit": credit,
+        "license_status": "copyrighted",
+        "reuse_confirmed": False,
+        "license_basis": "individual copyright holder named",
+    }
+
+
+def resolve_image_mode(apod: dict | None) -> str:
+    """Decide how the photo slot may be rendered: licensed | ai_reconstruction | link_only."""
+    apod = apod if _is_dict(apod) else {}
+    rights = assess_apod_rights(apod)
+    local = _s(apod.get("local_image"))
+    mode = _s(apod.get("image_mode"))
+    # An original APOD copy may only be displayed when reuse is clearly confirmed.
+    if mode == "licensed" and not rights["reuse_confirmed"]:
+        mode = ""
+    if mode in ("", "licensed"):
+        if rights["reuse_confirmed"] and local and not local.endswith("-ai.jpg"):
+            return "licensed"
+        if apod.get("ai_generated") and local and local.endswith("-ai.jpg"):
+            return "ai_reconstruction"
+        return "link_only"
+    if mode == "ai_reconstruction":
+        if local and local.endswith("-ai.jpg"):
+            return "ai_reconstruction"
+        return "link_only"
+    return "link_only"
+
+
+def reference_credit_line(apod: dict | None) -> str:
+    apod = apod if _is_dict(apod) else {}
+    credit = _s(apod.get("credit"))
+    date_dot = _s(apod.get("date")).replace("-", ".")
+    bits = ["NASA APOD"]
+    if date_dot:
+        bits.append(date_dot)
+    if credit:
+        bits.append(credit)
+    return " · ".join(bits)
+
+
 # ── fallback (any day with only an APOD) ────────────────────────────────────
 
 def _theme_principles(theme_id: str) -> list[dict]:
@@ -294,6 +386,8 @@ def _default_space_lab(date: str, apod: dict, theme: dict) -> dict:
     date_dot = _s(apod.get("date")).replace("-", ".") or date.replace("-", ".")
     credit = _s(apod.get("credit"))
     credit_line = f"NASA APOD · {date_dot}" + (f" · Credit & Copyright: {credit}" if credit else "")
+    rights = assess_apod_rights(apod)
+    mode = resolve_image_mode(apod)
 
     return {
         "schema": "ican-heralds/space-lab/v1",
@@ -303,10 +397,22 @@ def _default_space_lab(date: str, apod: dict, theme: dict) -> dict:
             "date": _s(apod.get("date")),
             "title": title,
             "title_kr": title,
-            "image_url": _s(apod.get("image_url")),
-            "local_image": _s(apod.get("local_image")),
+            "image_url": _s(apod.get("image_url")) if mode == "licensed" else "",
+            "source_image_url": _s(apod.get("source_image_url")) or _s(apod.get("image_url")),
+            "local_image": _s(apod.get("local_image")) if mode in ("licensed", "ai_reconstruction") else "",
+            "image_mode": mode,
+            "ai_generated": mode == "ai_reconstruction",
+            "ai_prompt": _s(apod.get("ai_prompt")),
+            "ai_provider": _s(apod.get("ai_provider")),
+            "ai_model": _s(apod.get("ai_model")),
+            "ai_note_en": _s(apod.get("ai_note_en")) or "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+            "ai_note_kr": _s(apod.get("ai_note_kr")) or "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
             "credit": credit,
             "credit_line": credit_line,
+            "reference_credit": reference_credit_line({"credit": credit, "date": apod.get("date")}),
+            "license_status": rights["license_status"],
+            "license_basis": rights["license_basis"],
+            "reuse_confirmed": rights["reuse_confirmed"],
             "explanation_en": explanation,
             "explanation_kr": explanation,
             "page_url": _s(apod.get("page_url")) or "https://science.nasa.gov/apod/",
@@ -409,17 +515,9 @@ def normalize_space_lab(daily: dict | None, data_dir: str | Path = DATA_DIR) -> 
 
     # fill sections with defaults derived from the APOD in the data
     apod = base.get("apod") if _is_dict(base.get("apod")) else {}
-    defaults = _default_space_lab(date, {
-        "date": apod.get("date"),
-        "title": apod.get("title"),
-        "explanation": apod.get("explanation_en"),
-        "image_url": apod.get("image_url"),
-        "local_image": apod.get("local_image"),
-        "credit": apod.get("credit"),
-        "page_url": apod.get("page_url"),
-        "source": apod.get("source"),
-        "media_type": apod.get("media_type"),
-    }, theme)
+    apod_seed = dict(apod)
+    apod_seed["explanation"] = apod.get("explanation_en")
+    defaults = _default_space_lab(date, apod_seed, theme)
     base = _deep_merge(defaults, base)
 
     # make sure every section exists and is renderable
@@ -432,6 +530,25 @@ def normalize_space_lab(daily: dict | None, data_dir: str | Path = DATA_DIR) -> 
         date_dot = _s(apod.get("date")).replace("-", ".")
         credit = _s(apod.get("credit"))
         apod["credit_line"] = f"NASA APOD · {date_dot}" + (f" · Credit & Copyright: {credit}" if credit else "")
+
+    # Re-assess the photo rights on every pass and lock down what may be rendered.
+    rights = assess_apod_rights(apod)
+    mode = resolve_image_mode(apod)
+    apod["license_status"] = rights["license_status"]
+    apod["license_basis"] = rights["license_basis"]
+    apod["reuse_confirmed"] = rights["reuse_confirmed"]
+    apod["image_mode"] = mode
+    apod["ai_generated"] = mode == "ai_reconstruction"
+    if mode == "licensed":
+        apod["image_url"] = _s(apod.get("image_url")) or _s(apod.get("source_image_url"))
+    else:
+        apod["image_url"] = ""
+    if mode == "link_only":
+        apod["local_image"] = ""
+    if not _s(apod.get("reference_credit")):
+        apod["reference_credit"] = reference_credit_line(apod)
+    apod.setdefault("ai_note_en", "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.")
+    apod.setdefault("ai_note_kr", "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.")
     base["apod"] = apod
 
     for key, defaults_key in (("observe", "observe"), ("decode", "decode"), ("scale", "scale"), ("think", "think")):
@@ -454,8 +571,14 @@ def space_lab_problems(sl: dict | None) -> list[str]:
         problems.append("apod.title missing")
     if not _s(apod.get("explanation_en")):
         problems.append("apod.explanation missing")
-    if not (_s(apod.get("image_url")) or _s(apod.get("local_image"))):
-        problems.append("apod image missing")
+    mode = resolve_image_mode(apod)
+    if mode in ("licensed", "ai_reconstruction"):
+        if not _s(apod.get("local_image")):
+            problems.append("apod image missing")
+        if mode == "licensed" and not _s(apod.get("credit")):
+            problems.append("licensed image needs a credit name")
+    elif not _s(apod.get("page_url")):
+        problems.append("apod original link missing")
     if not _s((sl.get("observe") or {}).get("summary_en")):
         problems.append("observe summary missing")
     principles = [p for p in ((sl.get("decode") or {}).get("principles") or []) if _is_dict(p)]
@@ -546,6 +669,75 @@ def _render_quiz(quiz: list[dict]) -> str:
                 </div>'''
 
 
+def _render_space_photo(apod: dict, page_url: str) -> str:
+    """Photo slot honouring the APOD image rights.
+
+    licensed          → NASA public-domain original shown with its credit line
+    ai_reconstruction → a brand-new AI-generated image (text-to-image) shown with
+                        an “AI reconstruction” note, the original credit and a
+                        link to view the NASA original
+    link_only         → no <img> at all, only the “View original NASA photo” link
+    """
+    mode = resolve_image_mode(apod)
+    title = _s(apod.get("title")) or "NASA APOD"
+    credit = _s(apod.get("credit"))
+    ref_en = "Reference: " + reference_credit_line(apod)
+    ref_kr = "참고: " + reference_credit_line(apod)
+    orig_link = (
+        f'<a class="space-orig-link" href="{_attr(page_url)}" target="_blank" rel="noopener noreferrer">'
+        f'↗ <span class="en-content">View original NASA photo</span>'
+        f'<span class="kr-content">NASA 원본 사진 보기</span></a>'
+    )
+
+    if mode == "ai_reconstruction":
+        local = _s(apod.get("local_image"))
+        note_en = _s(apod.get("ai_note_en")) or "An AI-generated reference image inspired by today’s space scene — not the original NASA photo."
+        note_kr = _s(apod.get("ai_note_kr")) or "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다."
+        return f'''\n                    <div class="space-photo-wrap">
+                        <a class="space-photo" href="{_attr(page_url)}" target="_blank" rel="noopener noreferrer" aria-label="{_attr(title)} — NASA APOD original page">
+                            <img class="space-photo-img" src="{_attr(local)}" alt="AI-reconstructed reference image — {_attr(title)}" loading="lazy">
+                            <span class="space-photo-badge"><span class="en-content">AI reconstruction</span><span class="kr-content">AI 재구성 이미지</span></span>
+                            <span class="space-photo-zoom" aria-hidden="true">↗</span>
+                        </a>
+                        <p class="space-photo-note">
+                            <span class="en-content">{_esc(note_en)}</span>
+                            <span class="kr-content">{_esc(note_kr)}</span>
+                        </p>
+                        <div class="space-photo-meta">
+                            <span class="space-photo-ref"><span class="en-content">{_esc(ref_en)}</span><span class="kr-content">{_esc(ref_kr)}</span></span>
+                            {orig_link}
+                        </div>
+                    </div>'''
+
+    if mode == "licensed":
+        local = _s(apod.get("local_image"))
+        credit_line = _s(apod.get("credit_line"))
+        return f'''\n                    <div class="space-photo-wrap">
+                        <a class="space-photo" href="{_attr(page_url)}" target="_blank" rel="noopener noreferrer" aria-label="{_attr(title)} — NASA APOD">
+                            <img class="space-photo-img" src="{_attr(local)}" alt="{_attr(title)} — NASA Astronomy Picture of the Day" loading="lazy">
+                            <span class="space-photo-badge">NASA APOD</span>
+                            <span class="space-photo-zoom" aria-hidden="true">↗</span>
+                            <span class="space-photo-credit">{_esc(credit_line)}</span>
+                        </a>
+                        <div class="space-photo-meta">
+                            <span class="space-photo-ref"><span class="en-content">{_esc(ref_en)}</span><span class="kr-content">{_esc(ref_kr)}</span></span>
+                            {orig_link}
+                        </div>
+                    </div>'''
+
+    # link_only — never render the original photo or a thumbnail
+    sub_en = "Opens the NASA APOD page in a new tab" + (f" · Photo: {credit}" if credit else "")
+    sub_kr = "NASA APOD 원문 페이지가 새 탭에서 열립니다" + (f" · 촬영: {credit}" if credit else "")
+    return f'''\n                    <div class="space-photo-wrap">
+                        <a class="space-photo space-photo-linkonly" href="{_attr(page_url)}" target="_blank" rel="noopener noreferrer" aria-label="{_attr(title)} — view original NASA photo">
+                            <span class="space-photo-linkonly-icon" aria-hidden="true">🛰️</span>
+                            <span class="space-photo-linkonly-title"><span class="en-content">View original NASA photo</span><span class="kr-content">NASA 원본 사진 보기</span></span>
+                            <span class="space-photo-linkonly-sub"><span class="en-content">{_esc(sub_en)}</span><span class="kr-content">{_esc(sub_kr)}</span></span>
+                            <span class="space-photo-zoom" aria-hidden="true">↗</span>
+                        </a>
+                    </div>'''
+
+
 def render_space_lab_section(sl: dict | None) -> str:
     if not _is_dict(sl) or not sl:
         return ""
@@ -557,8 +749,8 @@ def render_space_lab_section(sl: dict | None) -> str:
     sc = sl.get("scale") or {}
     think = sl.get("think") or {}
 
-    img_src = _s(apod.get("local_image")) or _s(apod.get("image_url"))
     page_url = _s(apod.get("page_url")) or "https://science.nasa.gov/apod/"
+    photo_html = _render_space_photo(apod, page_url)
     checks = "".join(
         f'<li class="space-out-check" data-concept="{_attr(c.get("id")) or i}" data-index="{i}">'
         f'<span class="space-check-mark" aria-hidden="true">○</span>'
@@ -600,12 +792,7 @@ def render_space_lab_section(sl: dict | None) -> str:
                             <h3 class="space-step-title">{spans(obs.get("title_en") or "Today’s space scene", obs.get("title_kr") or "오늘의 우주 장면")}</h3>
                         </div>
                     </div>
-                    <a class="space-photo" href="{_attr(page_url)}" target="_blank" rel="noopener noreferrer" aria-label="{_attr(apod.get("title"))} — NASA APOD">
-                        <img class="space-photo-img" src="{_attr(img_src)}" alt="{_attr(apod.get("title"))} — NASA Astronomy Picture of the Day" loading="lazy">
-                        <span class="space-photo-badge">NASA APOD</span>
-                        <span class="space-photo-zoom" aria-hidden="true">↗</span>
-                        <span class="space-photo-credit">{_esc(apod.get("credit_line"))}</span>
-                    </a>
+                    {photo_html}
                     <h4 class="space-apod-title">{spans(apod.get("title"), apod.get("title_kr"))}</h4>
                     <p class="space-observe-summary">{spans(obs.get("summary_en"), obs.get("summary_kr"))}</p>
                     <details class="space-explain-details">

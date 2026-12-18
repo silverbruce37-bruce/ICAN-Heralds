@@ -1,16 +1,30 @@
 {
   "fetched_at": "2026-12-18T08:19:57+08:00",
   "apod": {
-    "date": "",
+    "date": "2026-12-17",
     "title": "Geminids Between Winter Walnut Trees",
     "explanation": "Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere 's winter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins, or you might look out for one of the next opportunities. Unusually for meteor showers, the Geminids are caused by dust grains from an asteroid, not by a comet. Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results. Gallery: Geminids Meteor Shower of 2026",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
-    "credit": "",
+    "image_url": "",
+    "credit": "Eder Galway",
     "page_url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
     "source": "NASA Astronomy Picture of the Day",
     "media_type": "image",
     "fetched_via": "apod-page",
-    "local_image": "images/editions/2026-12-18/space-lab-apod.jpg",
-    "fetched_at": "2026-12-18T08:19:57+08:00"
+    "local_image": "images/editions/2026-12-18/space-lab-ai.jpg",
+    "fetched_at": "2026-12-18T08:19:57+08:00",
+    "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&h=2048&fit=clip",
+    "license_status": "copyrighted",
+    "license_basis": "individual copyright holder named",
+    "reuse_confirmed": false,
+    "image_mode": "ai_reconstruction",
+    "ai_generated": true,
+    "ai_prompt": "Ultra-high-resolution astrophotography of a winter night sky above bare walnut tree silhouettes: dozens of bright Geminid meteors streaking outward from the constellation Gemini, radiant meteor shower, deep blue-black starry sky filled with pinpoint stars, frosty silhouetted branches framing the lower edge of the frame, subtle warm horizon glow, calm rural Spanish countryside at night. Cinematic wide-angle landscape photo, crisp detail, natural night-sky colors, no text, no letters, no watermark, no people, no logos.",
+    "ai_provider": "pickle-images-cli",
+    "ai_model": "",
+    "ai_generated_at": "2026-12-18T12:25:28+08:00",
+    "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+    "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+    "credit_line": "NASA APOD · 2026.12.17 · Credit & Copyright: Eder Galway",
+    "reference_credit": "NASA APOD · 2026.12.17 · Eder Galway"
   }
 }
