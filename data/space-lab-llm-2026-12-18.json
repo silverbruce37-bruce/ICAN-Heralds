@@ -1,0 +1,145 @@
+{
+  "apod": {
+    "title_kr": "겨울 호두나무 사이의 쌍둥이자리 유성우"
+  },
+  "explanation_kr": "별똥별을 보면 소원을 비나요? 올해 12월 13일 밤 쌍둥이자리 유성우가 절정에 이르렀을 때는 한 시간에 약 50번이나 소원을 빌 수 있었을 거예요. 이 합성 사진은 절정 하루 전, 스페인 토라뇨에서 촬영했습니다. 전체 노출 시간은 거의 3시간이며, 약 1,000장의 사진을 합쳐 만들었습니다. 북반구의 겨울이 다가오는 때라 앞쪽의 호두나무들은 잎이 모두 떨어진 모습입니다. 절정을 놓쳤더라도 오늘 밤 쌍둥이자리 방향에서 남은 유성을 볼 수 있을지 몰라요. 아니면 다음 기회를 기다려도 좋습니다. 보통의 유성우와 달리 쌍둥이자리 유성우는 혜성이 아니라 소행성에서 떨어져 나온 먼지 알갱이 때문에 생깁니다. 이 소행성의 이름은 3200 파에톤으로, 그리스 신화에서 태양의 전차를 하루 동안 몰고 싶어 했던 태양신의 아들 이름을 따왔어요. 그의 소원은 안타까운 결과로 이어졌습니다."
+  ,
+  "observe": {
+    "summary_en": "Bright Geminid meteors streak across the sky above bare winter walnut trees in Spain. The image combines nearly three hours of exposure across almost 1,000 frames.",
+    "summary_kr": "스페인의 잎이 떨어진 겨울 호두나무 위로 쌍둥이자리 유성들이 밝은 줄을 그으며 지나갑니다. 이 사진은 거의 3시간 동안 촬영한 약 1,000장의 사진을 합쳐 만들었습니다."
+  },
+  "decode": {
+    "intro_en": "This meteor-shower image helps us explore how small space rocks make light and how we look for clues about other worlds.",
+    "intro_kr": "이 유성우 사진을 통해 작은 우주 암석이 어떻게 빛을 내는지, 또 다른 세계의 단서를 어떻게 찾는지 살펴봐요.",
+    "principles": [
+      {
+        "icon": "💡",
+        "tag_en": "Light",
+        "tag_kr": "빛",
+        "title_en": "A streak of light",
+        "title_kr": "하늘에 그어진 빛의 줄",
+        "text_en": "A meteor is the streak of light made when a space particle heats the air as it rushes through Earth's atmosphere. It is a little like a match leaving a brief bright trail when you strike it.",
+        "text_kr": "유성은 우주 먼지 알갱이가 지구 대기를 빠르게 지나며 공기를 뜨겁게 만들어 생기는 빛의 줄이에요. 성냥을 그을 때 잠깐 밝은 자국이 남는 것과 조금 비슷하죠."
+      },
+      {
+        "icon": "🧭",
+        "tag_en": "Distance",
+        "tag_kr": "거리",
+        "title_en": "A sky-wide view",
+        "title_kr": "넓은 하늘을 담은 사진",
+        "text_en": "The meteors appear against the distant sky, while the trees are much closer to the camera. It is like looking at a faraway mountain above a nearby fence: both fit in one view, but they are at very different distances.",
+        "text_kr": "유성은 멀리 있는 하늘을 배경으로 보이고, 나무는 카메라에 훨씬 가까이 있어요. 가까운 울타리 너머로 먼 산을 보는 것처럼, 한 장면에 담겨도 둘 사이의 거리는 크게 다르답니다."
+      },
+      {
+        "icon": "🧲",
+        "tag_en": "Gravity",
+        "tag_kr": "중력",
+        "title_en": "Dust on a path",
+        "title_kr": "먼지가 따라가는 길",
+        "text_en": "Gravity helps keep objects such as asteroids moving along paths through space. Imagine rolling a tiny bead around a bowl: the bowl guides its path, just as gravity shapes the motion of objects in space.",
+        "text_kr": "중력은 소행성 같은 천체가 우주에서 길을 따라 움직이도록 영향을 줘요. 작은 구슬을 그릇 안에서 굴리면 그릇의 모양이 구슬의 길을 정해 주죠. 중력도 우주 천체의 움직임을 좌우한답니다."
+      }
+    ]
+  },
+  "scale": {
+    "intro_en": "A few numbers show how much time and many images went into this view of the Geminids.",
+    "intro_kr": "쌍둥이자리 유성우 사진에 담긴 시간과 사진 수를 숫자로 살펴봐요.",
+    "facts": [
+      {
+        "label_en": "Total exposure",
+        "label_kr": "전체 노출 시간",
+        "value": "nearly 3 hours",
+        "note_en": "That is about as long as three one-hour lessons spent collecting light for the image.",
+        "note_kr": "한 시간 수업을 세 번 이어 하는 것만큼 긴 시간 동안 빛을 모아 사진을 찍은 셈이에요."
+      },
+      {
+        "label_en": "Frames combined",
+        "label_kr": "합친 사진 수",
+        "value": "nearly 1,000 frames",
+        "note_en": "That is far more pictures than a 100-photo album—about ten times as many.",
+        "note_kr": "사진 100장이 든 앨범보다 훨씬 많고, 대략 열 배에 가까운 사진을 합친 거예요."
+      },
+      {
+        "label_en": "Peak rate",
+        "label_kr": "절정 때의 빈도",
+        "value": "about 50 meteors per hour",
+        "note_en": "That is close to one meteor each minute during the shower's peak.",
+        "note_kr": "유성우가 절정일 때는 거의 1분에 한 번꼴로 유성을 볼 수 있는 빈도예요."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "meteor",
+        "meaning_en": "A streak of light made as a space particle passes through an atmosphere.",
+        "meaning_kr": "우주 먼지 알갱이가 대기를 지나며 만드는 빛의 줄, 즉 유성.",
+        "example_en": "We watched a meteor streak across the sky.",
+        "example_kr": "우리는 유성이 하늘을 가로지르는 모습을 보았어요."
+      },
+      {
+        "word": "meteor shower",
+        "meaning_en": "A time when many meteors appear to come from one part of the sky.",
+        "meaning_kr": "하늘의 한 방향에서 많은 유성이 나타나는 현상, 즉 유성우.",
+        "example_en": "The Geminids are a meteor shower.",
+        "example_kr": "쌍둥이자리 유성우는 여러 유성이 나타나는 현상이에요."
+      },
+      {
+        "word": "asteroid",
+        "meaning_en": "A small rocky body that travels around the Sun.",
+        "meaning_kr": "태양 주위를 도는 작은 바위 천체, 즉 소행성.",
+        "example_en": "The Geminids are linked to asteroid 3200 Phaethon.",
+        "example_kr": "쌍둥이자리 유성우는 소행성 3200 파에톤과 관련이 있어요."
+      },
+      {
+        "word": "exposure",
+        "meaning_en": "The time a camera collects light for a photograph.",
+        "meaning_kr": "사진을 찍을 때 카메라가 빛을 모으는 시간, 즉 노출 시간.",
+        "example_en": "The image used nearly three hours of total exposure.",
+        "example_kr": "이 사진은 전체 노출 시간이 거의 3시간이에요."
+      }
+    ]
+  },
+  "think": {
+    "question_en": "How could studying asteroid dust help us think carefully about what counts as evidence for life on an exoplanet?",
+    "question_kr": "소행성 먼지를 연구하는 일은 외계행성에 생명체가 있다는 증거가 무엇인지 신중하게 생각하는 데 어떻게 도움이 될까요?",
+    "hint_en": "Studying space dust can teach us about...",
+    "hint_kr": "우주 먼지를 연구하면 ...에 대해 알 수 있어요.",
+    "min_sentences": 1,
+    "max_sentences": 2,
+    "min_words": 8,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "space_material",
+        "label_en": "Space materials",
+        "label_kr": "우주 물질",
+        "keywords": [
+          "dust",
+          "asteroid",
+          "rock"
+        ]
+      },
+      {
+        "id": "planet_clues",
+        "label_en": "Planet clues",
+        "label_kr": "행성의 단서",
+        "keywords": [
+          "planet",
+          "atmosphere",
+          "clue"
+        ]
+      },
+      {
+        "id": "life_evidence",
+        "label_en": "Evidence for life",
+        "label_kr": "생명체의 증거",
+        "keywords": [
+          "life",
+          "evidence",
+          "careful"
+        ]
+      }
+    ],
+    "model_en": "Studying asteroid dust helps us learn what space materials look like. For an exoplanet, we would need careful evidence, such as clues in its atmosphere, before claiming it has life.",
+    "model_kr": "소행성 먼지를 연구하면 우주 물질이 어떤 모습인지 알 수 있어요. 외계행성에 생명체가 있다고 말하려면 대기에서 찾은 단서처럼 신중하게 살펴본 증거가 필요해요."
+  }
+}

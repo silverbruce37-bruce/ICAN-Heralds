@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T08:18:39.520632+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "title": "NCRPO: Senate security back to normal after Sara Duterte impeachment verdict",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013034/ncrpo-senate-security-back-to-normal-after-sara-duterte-impeachment-verdict/story/",
+      "summary": "The situation around the Senate premises in Pasay City has returned to normal following the verdict on the impeachment case against former Vice President Sara Duterte, the National Capital Region Police Office (NCRPO) said Friday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T08:17:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Energy crisis, BARMM elections, and everything in between: Regions in 2026",
+      "link": "https://www.rappler.com/philippines/regions-wrap-2026/",
+      "summary": "As another year closes, let's look back at 2026's biggest stories from the regions",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Climate loss and damage fund approves 'historic' first payments",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013032/climate-loss-and-damage-fund-approves-historic-first-payments/story/",
+      "summary": "An international fund to help vulnerable countries cope with climate disasters announced its first payments of nearly $84 million Thursday in a move hailed as symbolic but far short of need.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T07:34:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "[READOUT] A bruising year for business, and the road ahead",
+      "link": "https://www.rappler.com/voices/newsletters/readout-philippine-economy-stock-market-problems-2026/",
+      "summary": "From pandemic-era stock market lows to stubbornly high inflation and power prices, here’s what businesses face heading into 2027",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T07:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution basks in Sara conviction win, but new challenges arise",
+      "link": "https://www.rappler.com/philippines/prosecution-basks-win-sara-duterte-conviction-impeachment-trial/",
+      "summary": "New obstacles include a Supreme Court question that Sara is expected to drag out, and finding a common candidate against other Duterte forces in 2028",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T07:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "US pastor funded lavish life with poor flock's cash -- prosecutors",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013029/us-pastor-funded-lavish-life-with-poor-flock-s-cash-prosecutors/story/",
+      "summary": "A pastor who allegedly forced his flock to live in poverty as they donated most of their money to his church spent $2 million on flashy cars and a luxury beachside rental property, US prosecutors said Thursday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T06:18:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "More people left US than entered for first time in 72 years -- Census Bureau",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/",
+      "summary": "More people left the United States than entered the country for the first time in 72 years, slowing the country's overall population growth rate, according to figures released by the US Census Bureau on Thursday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T05:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rodrigo Duterte 'worried' after Sara's impeachment conviction, says Kitty Duterte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013026/rodrigo-duterte-worried-after-sara-s-impeachment-conviction-says-kitty-duterte/story/",
+      "summary": "Former President Rodrigo Duterte was “worried” after learning of Sara Duterte\"s impeachment conviction, according to his daughter, Veronica “Kitty” Duterte.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T04:00:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Over 200 dead turtles discovered across 10 towns in Romblon province",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013025/over-200-dead-turtles-discovered-across-10-towns-in-romblon-province/story/",
+      "summary": "The number of reported dead turtles in ten municipalities of Romblon Province has reached 206, according to the statement released by Provincial Government of Romblon's Task Force Pawikan.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T02:17:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "US House votes to overturn Trump Epstein veto in extraordinary act of defiance",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013024/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance/story/",
+      "summary": "The US House of Representatives voted overwhelmingly to override Trump's veto of a bill to release more Epstein files, in an extraordinary sign of his diminished influence in Washington.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T01:16:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Dating Leyte congressman at chief presidential legal counsel na si Sergio Apostol, pumanaw na",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013022/dating-leyte-congressman-at-chief-presidential-legal-counsel-na-si-sergio-apostol-pumanaw-na/story/",
+      "summary": "Pumanaw na sa edad na 91 ang dating kongresista ng Leyte at minsan din naging chief presidential legal counsel na si Sergio Antonio Apostol.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T00:45:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "22 drivers caught using fake licenses, says LTO",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013021/22-drivers-caught-using-fake-licenses-says-lto/story/",
+      "summary": "The modus operandi of drivers using fake licenses was exposed after they were spotted by Land Transportation Office (LTO) personnel.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T00:25:10+08:00",
+      "cite": true
+    },
+    {
+      "title": "Brawl erupts in Kosovo parliament after lawmaker slaps colleague",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013018/brawl-erupts-in-kosovo-parliament-after-lawmaker-slaps-colleague/story/",
+      "summary": "Kosovo's former prime minister Ramush Haradinaj slapped a ruling party lawmaker in the face during a session of parliament, starting a brawl that prompted the speaker to call the police.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T00:16:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC rejects additional evidence vs Duterte",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577573/icc-rejects-additional-evidence-vs-duterte",
+      "summary": "Trial judges of the International Criminal Court have rejected the prosecution’s request to add 10 items to its list of evidence in the crimes against humanity case against former president Rodrigo Duterte.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PHLPost releases Christmas stamps",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577574/phlpost-releases-christmas-stamps",
+      "summary": "Christmas stamps featuring the Nativity of Jesus Christ have been released by the Philippine Postal Corp.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Political priorities shaped mother tongue-based education program’",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577575/political-priorities-shaped-mother-tongue-based-education-program",
+      "summary": "Political priorities shaped the implementation of the country’s mother tongue-based multilingual education program, a study by the University of the Philippines found.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Napoles found guilty of 38 counts of money laundering",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577576/napoles-found-guilty-38-counts-money-laundering",
+      "summary": "Businesswoman Janet Lim Napoles may face another batch of prison terms after she was found guilty of a total of 38 counts of money laundering before courts in the cities of Mandaluyong, Pasig and Manila, the Department of Justice reported.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos vows to sustain infra modernization",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577577/marcos-vows-sustain-infra-modernization",
+      "summary": "President Marcos yesterday vowed to sustain efforts to modernize the Philippines’ infrastructure and ensure an environment conducive to economic activity as he led the first vessel naming ceremony of the HD Hyundai Heavy Industries Philippi",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Government wanted Loren to vote for Sara’s conviction – Leviste",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577578/government-wanted-loren-vote-saras-conviction-leviste",
+      "summary": "If she were at yesterday’s voting on Sara Duterte’s impeachment case, senator on-leave Loren Legarda would have voted for her acquittal despite being coerced into doing the opposite by the Marcos administration, her son Rep. Leandro Leviste",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "NBI seeks Speaker’s help in impeachment ‘bribery’ probe",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577579/nbi-seeks-speakers-help-impeachment-bribery-probe",
+      "summary": "The National Bureau of Investigation will coordinate with Speaker Faustino Dy III on how to probe Navotas Rep. Toby Tiangco’s claim that he received P5 million in checks after voting to impeach then vice president Sara Duterte, amid questio",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Jinggoy bail request submitted for resolution",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577580/jinggoy-bail-request-submitted-resolution",
+      "summary": "The petition for bail of Sen. Jinggoy Estrada for his plunder case involving alleged flood control kickbacks has been submitted for resolution as the Sandiganbayan has admitted the prosecution’s evidence in the bail hearings.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH open to shift part of budget to PhilHealth",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577581/doh-open-shift-part-budget-philhealth",
+      "summary": "The Department of Health is open to shifting part of its budget to the Philippine Health Insurance Corp. to help fast-track the procurement of health commodities, particularly essential medicines.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "House Oks 39 of 61 LEDAC priority bills",
+      "link": "https://www.philstar.com/headlines/2026/12/18/2577582/house-oks-39-61-ledac-priority-bills",
+      "summary": "Thirty-nine of the 61 priority bills listed in the Legislative-Executive Development Advisory Council have been passed by the House of Representatives before Congress went on Christmas break.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-18T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte conviction a victory for accountability, lawmakers say",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013006/sara-duterte-conviction-a-victory-for-accountability-lawmakers-say/story/",
+      "summary": "Several members of the House of Representatives said the conviction of Vice President Sara Duterte by the Senate impeachment court is a victory for accountability, stressing that no public official is above the law regardless of position or",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-17T23:53:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Guilty verdict vs. VP Sara Duterte shows no official is above the law -- Catholic Church Leaders",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013013/guilty-verdict-vs-vp-sara-duterte-shows-no-official-is-above-the-law-catholic-church-leaders/story/",
+      "summary": "Catholic Church leaders said the guilty verdict handed down by senator-judges in the impeachment trial of Vice President Sara Duterte established that no government official is above the law and affirmed that the country\"s democratic instit",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T22:43:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP chief respects Senate's impeachment decision, vows neutrality and professionalism",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013012/pnp-chief-respects-senate-s-impeachment-decision-vows-neutrality-and-professionalism/story/",
+      "summary": "The head of the Philippine National Police (PNP) on Thursday said the organization respects the decision of the Senate impeachment court, emphasizing that it remained committed to being neutral and professional.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T22:38:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Prosecution to Sara Duterte: Thank you for service, but accountability not over",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013005/prosecution-to-sara-duterte-thank-you-for-service-but-accountability-not-over/story/",
+      "summary": "“Well, we thank her first for her service,” Ridon told reporters. “But this is over. The impeachment court has decided. She is no longer the Vice President.”",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T22:20:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos says Constitution prevailed after Sara Duterte impeachment trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013009/marcos-says-constitution-prevailed-after-sara-duterte-impeachment-trial/story/",
+      "summary": "President Ferdinand \"Bongbong\" Marcos, Jr., said the Constitution and the country's institutions triumphed and prevailed after the Senate impeachment court found Vice President Sara Duterte guilty on charges of having unexplained wealth and",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T22:11:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Thursday, December 17, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013008/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-thursday-december-17-2026/story/",
+      "summary": "There were no winners of either of the major lotto draws on December 17, 2026, the Philippine Charity Sweepstakes Office (PCSO) announced Thursday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T22:07:20+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos bares quality he's looking for in next VP after Sara Duterte convicted",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013007/marcos-bares-quality-he-s-looking-for-in-next-vp-after-sara-duterte-convicted/story/",
+      "summary": "President Ferdinand \"Bongbong\" Marcos, Jr., on Thursday disclosed his top criteria in choosing Vice President Sara Duterte's replacement after the Senate impeachment court found her guilty of having unexplained wealth and stripped her of he",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T22:02:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte ousted as vice president | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-17-2026/",
+      "summary": "Today’s headlines: Sara Duterte, DPWH contracts, dead sea turtles| The wRap | December 17, 2026",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-17T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Who are the names being floated as next possible VP?",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013001/who-are-the-names-being-floated-as-next-possible-vp/story/",
+      "summary": "Sara Duterte is now convicted by the Senate impeachment court. Who will replace her as vice president, potentially serving until 2028?",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T21:42:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "PH Army sees no need for loyalty check, no demoralization amid calls to meddle in politics",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012968/ph-army-sees-no-need-for-loyalty-check-no-demoralization-amid-calls-to-meddle-in-politics/story/",
+      "summary": "The Philippine Army on Thursday assured the public that its personnel remain professional and focused on their respective missions amid recent calls for the military to participate in the political arena.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T21:29:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Bookmark this page for Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial at the Senate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-17T20:57:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "Leyte family firms bag almost ₱16 billion in DPWH contracts",
+      "link": "https://www.rappler.com/philippines/visayas/leyte-contractor-family-firms-billions-dpwh-contracts/",
+      "summary": "Three entities linked to the politically-connected Villahermosa-Ogario family in Leyte land in the province’s list of top contractors. From 2016 to 2025, these companies cornered an average of P1.6 billion in DPWH projects every year in Ley",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-17T20:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte camp urges calm, respect as impeachment court votes to convict",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1012998/sara-duterte-camp-urges-calm-respect-as-impeachment-court-votes-to-convict/story/",
+      "summary": "Defense counsel Michael Poa said on Thursday that they respect the decision of the Senate impeachment court to convict Vice President Sara Duterte on charges of unexplained wealth.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-17T20:19:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Vantage Point] Sara Duterte’s conviction a victory for the Filipino public",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-sara-duterte-conviction-victory-for-filipino-public/",
+      "summary": "The President should expect the same level of scrutiny he would demand of a rival to be applied to his own choice for the new Vice President",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-17T20:14:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Revilla, Advincula districts get bulk of Cavite flood contracts under Romualdez speakership",
+      "link": "https://www.rappler.com/philippines/luzon/revilla-advincula-districts-bulk-cavite-flood-control-contracts/",
+      "summary": "The five most populated districts got the highest flood control allocations. These include the districts of Roy Loyola and the now-expelled Kiko Barzaga.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-17T19:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "TIMELINE: Sara Duterte’s impeachment trial",
+      "link": "https://www.rappler.com/philippines/timeline-sara-duterte-impeachment-trial/",
+      "summary": "Here are the key moments of the months-long impeachment trial of Sara Duterte",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-17T19:20:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Business group: Sara Duterte’s conviction ‘significant step forward for country’",
+      "link": "https://www.rappler.com/business/list-business-group-statements-sara-duterte-conviction/",
+      "summary": "'This development presents an important opportunity to restore public confidence in our institutions and reinforce a culture of good governance,' the Makati Business Club says about the Vice President's conviction",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-17T18:32:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fair weather expected across PH on Friday",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sZmNmNUdRd0NxTjU4QUEtUlhpOXhjUElkSWVGbjF1cDVvSktlejZ3RHJMMS1mN3pFOXpUdHZTSlBHR1E5Rng4dWJ6dkRVcUNTdnp4OEpYNUFHWDR2Znc3RWZaWnhkSDZJb1JWdUFGcmdSZHNlakJvM0czemk?oc=5",
+      "summary": "Fair weather expected across PH on Friday Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-17T23:27:07+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippines and Vietnam move closer on defence, but not in step",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd19Ba1c1MDJoZTFNay01MmZHQ0p2YTdZNVpVWlZ5Z0hBQXc4OUZRNDhwTmM0YlJrRU5qUG9zd2k3WUp4WGdLZ28yNUFZeER4RGZtWTY4cmFfQWRBcVE4WWUyWlg1eWlFa29KdERoV1BMajM3Y3pRZzUxdzdPUmx2UWFKWnh1N0htdm16TjFUZjZOX2NfNV92amJKUG0xY3lxa2RPcXBKZUp2NUpf?oc=5",
+      "summary": "Philippines and Vietnam move closer on defence, but not in step Lowy Institute",
+      "source": "Lowy Institute",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-17T23:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "How pageants redefine Filipino migrant lives in Korea",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFZPcXp0UWhqSmtGbk9BV0JLYmpFMVFVUXY3MUxVLWFNOGE3VkMzZmpDTldGWHI1WERKTlgzMkxrY1RKQkZCMERjOVlGcy1aVWQyMGJ2MHNUWVlIRklFNTJibUZBZXFvcXJhZFhfMF8zV0xxcmVXSS14ZTREQkFQb3hUV2JCR3FHOUc5ZlNaN05LOEF2ZDZ2TGs1ZGVabEd5NmdwSEdVeUIzOHZWaEZUdDJUTkdORXQ1RlHSAb8BQVVfeXFMTUI5alZPcmRGNi1MMElsc2M4bm0xSWNzNU5vWE1EQVpwcWJxMlJGVnpsQXBrM2ttU3NGV2RvSVZKcllFOTNsMjBKTlVUNXRzRmRUR084WVUtakdoYzFuSng3R0xSb0F6WktmOUF5MEQzTEthLS1ySy1hMDJ6bFhFSkQtN1JxZkJxSjBiaG56cDIzTGN5TWRKOVpKSFNTOHZuNjhieEsxbU9uaEVEckVxQXhwaEdtREpmMzlnbVdacVE?oc=5",
+      "summary": "How pageants redefine Filipino migrant lives in Korea The Korea Times",
+      "source": "The Korea Times",
+      "feed": "Google News · Korean community PH",
+      "published": "2026-12-17T22:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Police Refer Bang Yong-cheol to Prosecutors for Perjury in Ssangbangwool North Korea Remittance Case",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamszRXhkMGM1ZzJiYkxZTkw5bUJEMEdhV29Yc29TOFd1UFlBbWpObXRWOXE1YTdUZnR2VWRrVC1mVVpPQV9UUmdYellreV9XZ2ZJaW9qOTVRc0sxUVNpRU9KTDhRLW41Zy1KMnVyUUt5czRueGFQbjNZdFZ3cFJpNkdKSWJFZkRz?oc=5",
+      "summary": "Police Refer Bang Yong-cheol to Prosecutors for Perjury in Ssangbangwool North Korea Remittance Case 조선일보",
+      "source": "조선일보",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-17T21:32:21+00:00",
+      "cite": false
+    },
+    {
+      "title": "Isolated rains expected over Metro Manila, rest of PH due to easterlies",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTXE4cDdZLWJwUGxERlpyNlpOTkJid0VkWkowQng2R01mUm1lSGE1THFMeGZOTEVfUE1jbGp0dlpSVXN2ZWlFSmdoZl83RFpxaGxvWThod19Td0IxRlJkR3daQVNsZGEyOEpyTm9ENGktQzVxclVaTV9CeTJxRkszMkZMeWVuMTRfMFE2ajlIRU9fLXZuZE9PWEdPNWhJTnd2YXozZ2VLM2VLV1g0V2ZaRzBpRi16Q20tTXJwSUhJQkpTNWRScktwWDFWcjRGUdIB0wFBVV95cUxOTTU1S1BPM09aMjczS21idTdCVFVDS0ZyOTAtb2t0NHptOFJ2eG1nZ3c3SnZCblU1NVdjQnBlbGNkaG1JdVY0T1d6ejdVOHVtOTFibTgzWmdDMjhpTHowa09abk05dllmS1ZnOVhINzNfVUVyeVpDcTJTUVI4VTVHeUZWUG5pQk5HbVhlZUVOdi13OEJzSnZyZWs0SHI4UTBUSW1WUjI0T0lpMU8tTlp1aUhDMEsxcGpWaWVWR3ZlbzBNOVhvZUJNZEowdUhmSU9qR2pZ?oc=5",
+      "summary": "Isolated rains expected over Metro Manila, rest of PH due to easterlies GMA Network",
+      "source": "GMA Network",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-17T20:40:04+00:00",
+      "cite": false
+    }
+  ]
+}

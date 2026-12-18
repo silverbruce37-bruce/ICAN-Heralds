@@ -1,0 +1,197 @@
+{
+ "version": 1,
+ "date": "2026-12-18",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-18/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Philippine Senate building security",
+   "prompt": "Subject: Philippine Senate building security. Story context: The Senate’s verdict has reshaped the country’s political landscape. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Polyrus",
+   "source_url": "https://www.rappler.com/video/daily-wrap/december-17-2026/",
+   "image_url": "https://live.staticflickr.com/7427/16336826537_15bd4062ab_b.jpg",
+   "bytes": 178943,
+   "width": 1440,
+   "height": 960,
+   "luma": 119.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [2.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (page fetch: HTTP Error 403: Forbidden) [0.9s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.4s]"
+    }
+   ],
+   "created_at": "2026-12-18T00:22:35Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-18/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Senate entrance security officers",
+   "prompt": "Subject: Senate entrance security officers. Story context: NCRPO says security at the Senate has returned to normal following the impeachment verdict against a government official. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013034/ncrpo-senate-security-back-to-normal-after-sara-duterte-impeachment-verdict/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/prayer_vigil_pro-sara_2026_12_16_01_31_04.jpg",
+   "bytes": 121657,
+   "width": 1200,
+   "height": 800,
+   "luma": 93.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [2.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-18T00:22:33Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-18/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Manila business district offices",
+   "prompt": "Subject: Manila business district offices. Story context: Rappler’s year-end business readout looks at a difficult year for business and the road ahead. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Judgefloro",
+   "source_url": "https://www.rappler.com/voices/newsletters/readout-philippine-economy-stock-market-problems-2026/",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/9862City_Proper_San_Fernando%2C_La_Union_61.jpg",
+   "bytes": 168770,
+   "width": 960,
+   "height": 720,
+   "luma": 112.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (page fetch: HTTP Error 403: Forbidden) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.2s]"
+    }
+   ],
+   "created_at": "2026-12-18T00:22:36Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-18/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Christmas stamps postal envelope",
+   "prompt": "Subject: Christmas stamps postal envelope. Story context: Philippine Postal Corporation has released Christmas stamps, according to Philstar. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/18/2577574/phlpost-releases-christmas-stamps",
+   "image_url": "https://media.philstar.com/photos/2026/12/17/14_2026-12-17_22-18-13.jpg",
+   "bytes": 85129,
+   "width": 960,
+   "height": 720,
+   "luma": 128.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-18T00:22:35Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-18/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Philippines Vietnam flags meeting",
+   "prompt": "Subject: Philippines Vietnam flags meeting. Story context: A Lowy Institute headline says the Philippines and Vietnam are moving closer on defence, though not in step. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "#PACOM",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/4041/4503118017_cc7b275d9e_b.jpg",
+   "bytes": 80880,
+   "width": 960,
+   "height": 720,
+   "luma": 126.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2026-12-18T00:22:37Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-18/news4.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Romblon coast sea turtle",
+   "prompt": "Subject: Romblon coast sea turtle. Story context: GMA News reports that more than 200 dead turtles were discovered across 10 towns in Romblon province. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013025/over-200-dead-turtles-discovered-across-10-towns-in-romblon-province/story/",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/2026_Romblon_sea_turtle_mass_mortality_specimen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "bytes": 95064,
+   "width": 960,
+   "height": 720,
+   "luma": 120.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.2s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-18T00:22:39Z"
+  }
+ },
+ "generated_at": "2026-12-18T00:22:39Z"
+}

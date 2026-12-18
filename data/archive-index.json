@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-18",
+    "vol": 230,
+    "cover_en": "Sara Duterte Ousted After Impeachment Conviction",
+    "cover_kr": "탄핵 유죄 판결로 부통령직에서 물러난 사라 두테르테",
+    "headlines_en": [
+      "NCRPO Says Senate Security Has Returned to Normal",
+      "Rappler Reviews a Bruising Year for Philippine Business",
+      "PHLPost Releases Christmas Stamps",
+      "Philippines and Vietnam Move Closer on Defence",
+      "More Than 200 Dead Turtles Found Across Romblon"
+    ],
+    "headlines_kr": [
+      "NCRPO, 상원 경비 정상화 발표",
+      "라플러, 필리핀 기업의 힘겨웠던 한 해와 향후 과제 조명",
+      "필리핀 우정공사, 크리스마스 우표 발행",
+      "필리핀과 베트남, 국방 협력에 한 걸음 더 가까워져",
+      "롬블론주 10개 마을에서 죽은 바다거북 200여 마리 발견"
+    ],
+    "tags": [
+      "Security",
+      "Cooperation",
+      "Safety",
+      "Economy",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "vol": 229,
     "cover_en": "Sara Duterte Impeachment Case Awaits Senate Vote",

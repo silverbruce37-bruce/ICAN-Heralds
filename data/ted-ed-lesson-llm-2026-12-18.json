@@ -1,0 +1,143 @@
+{
+  "title_kr": "세계 기아를 해결하기가 왜 이렇게 어려울까?",
+  "summary_kr": "제2차 세계대전이 한창이던 때, 당시 영국의 식민 지배를 받던 벵골에서는 비극적인 역설이 벌어졌습니다. 쌀 생산량은 늘고 있어 먹을 것이 충분해 보였지만, 단 한 해에 300만 명이 넘는 사람들이 굶주림과 영양실조, 질병으로 목숨을 잃었습니다. 이렇게 끔찍한 일이 어떻게 일어날 수 있었을까요? 스테파니 H. 스미스가 세계 기아의 경제적 원인을 살펴봅니다.",
+  "question_kr": [
+    "이렇게 끔찍한 비극은 어떻게 일어날 수 있었을까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow the steps from the wider situation to the way it affected people's lives.",
+    "intro_kr": "큰 사회적 상황이 사람들의 삶에 어떤 영향을 주었는지 단계별로 따라가 보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "More rice did not mean equal access",
+            "title_kr": "쌀이 늘어도 모두가 살 수 있는 것은 아니었어요",
+            "text_en": "Rice production was increasing, but that alone did not ensure that every person could obtain food. People also needed enough money or other means to get it.",
+            "text_kr": "쌀 생산량은 늘었지만, 그것만으로 모든 사람이 먹을 것을 얻을 수 있는 건 아니었습니다. 사람들에게는 식량을 구할 돈이나 다른 수단도 필요했습니다."
+          },
+          {
+            "step": "02",
+            "title_en": "War strained people's ability to buy food",
+            "title_kr": "전쟁은 식량을 살 형편을 더 어렵게 했어요",
+            "text_en": "Wartime economic pressures and rising food prices made it harder for many people to afford rice. Food could exist in the region while becoming out of reach for households with too little income.",
+            "text_kr": "전쟁 중 경제적 압박과 식량 가격 상승은 많은 사람이 쌀을 살 수 있는 형편을 더 어렵게 만들었습니다. 지역에 식량이 있어도 소득이 부족한 가정에는 손에 넣기 어려운 것이 될 수 있었습니다."
+          },
+          {
+            "step": "03",
+            "title_en": "Hunger led to cascading harm",
+            "title_kr": "굶주림은 여러 피해를 불러왔어요",
+            "text_en": "When people could not get enough food, malnutrition weakened their bodies and disease added to the danger. The visible result was mass suffering and death, even as rice production was increasing.",
+            "text_kr": "사람들이 충분한 식량을 구하지 못하면 영양실조로 몸이 약해지고 질병의 위험도 커집니다. 쌀 생산량이 늘고 있었는데도 많은 사람이 고통받고 목숨을 잃는 결과로 이어졌습니다."
+          }
+        ],
+        "answer_en": "This tragedy happened because rising rice production did not guarantee that people could afford or obtain food, leaving many vulnerable to hunger, malnutrition, and disease.",
+        "answer_kr": "이 비극은 쌀 생산량이 늘어도 사람들이 식량을 살 형편이 되거나 실제로 구할 수 있다는 보장은 없었고, 그 결과 많은 사람이 굶주림과 영양실조, 질병에 취약해졌기 때문에 일어났습니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "Explore how access to resources matters in subjects beyond economics.",
+    "intro_kr": "자원을 실제로 이용할 수 있는지가 경제학 밖의 여러 과목에서도 왜 중요한지 살펴보세요.",
+    "crosslinks": [
+      {
+        "tag_en": "biology",
+        "tag_kr": "생물",
+        "title_en": "Food and the body",
+        "title_kr": "음식과 우리 몸",
+        "text_en": "The body needs nutrients and energy from food to function. When people cannot get enough, malnutrition can weaken the body and make illness more dangerous.",
+        "text_kr": "우리 몸은 제대로 기능하기 위해 음식에서 영양소와 에너지를 얻어야 합니다. 충분히 먹지 못하면 영양실조로 몸이 약해지고 질병이 더 위험해질 수 있습니다."
+      },
+      {
+        "tag_en": "economics",
+        "tag_kr": "경제",
+        "title_en": "Having goods is not the same as being able to buy them",
+        "title_kr": "물건이 있어도 살 수 있는 것은 아니에요",
+        "text_en": "A shop may have food in stock, yet a family without enough income may not be able to buy it. This is why access and purchasing power matter alongside the amount produced.",
+        "text_kr": "가게에 식량이 있어도 소득이 부족한 가정은 그것을 사지 못할 수 있습니다. 그래서 생산량뿐 아니라 식량에 접근할 수 있는지, 살 수 있는 형편인지도 중요합니다."
+      },
+      {
+        "tag_en": "civics",
+        "tag_kr": "시민 교육",
+        "title_en": "Accountability and public decisions",
+        "title_kr": "책임 있는 공공 결정",
+        "text_en": "During a crisis, public decisions can affect who receives help and essential supplies. Accountability means decision-makers are responsible for their actions and expected to explain them.",
+        "text_kr": "위기 상황에서 공공기관의 결정은 누가 도움과 필수 물자를 받는지에 영향을 줄 수 있습니다. 책임성(accountability)이란 결정권자가 자신의 행동에 책임을 지고 그 이유를 설명해야 한다는 뜻입니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Use each question to guide your thinking as you watch the related talk.",
+    "intro_kr": "관련 영상을 보며 각 질문을 중심으로 생각을 넓혀 보세요.",
+    "items": [
+      {
+        "question_en": "What kinds of support can help people build a lasting path out of poverty?",
+        "question_kr": "사람들이 가난에서 벗어날 수 있도록 돕는 지속적인 지원에는 어떤 것이 있을까요?"
+      },
+      {
+        "question_en": "What barriers can make it difficult for someone to escape poverty?",
+        "question_kr": "사람들이 가난에서 벗어나기 어렵게 만드는 장벽에는 어떤 것들이 있을까요?"
+      },
+      {
+        "question_en": "What would a fair society look like, and how might it share resources?",
+        "question_kr": "공정한 사회는 어떤 모습일까요? 그런 사회는 자원을 어떻게 나눌 수 있을까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Connect the food-access mechanism to a wider concept and a responsible response.",
+    "intro_kr": "식량 접근의 원리를 더 넓은 개념 및 책임 있는 대응과 연결해 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining why more food does not always end hunger, and connect access to food security and accountability.",
+    "prompt_kr": "식량이 늘어도 기아가 항상 사라지는 것은 아닌 이유를 설명하고, 식량 접근을 식량 안보와 책임성에 연결해 영어로 2~3문장을 쓰세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "access",
+        "label_en": "Access to food",
+        "label_kr": "식량 접근",
+        "keywords": [
+          "access",
+          "availability",
+          "affordability",
+          "distribution"
+        ]
+      },
+      {
+        "id": "security",
+        "label_en": "Food security",
+        "label_kr": "식량 안보",
+        "keywords": [
+          "food security",
+          "nutrition",
+          "hunger",
+          "supply"
+        ]
+      },
+      {
+        "id": "accountability",
+        "label_en": "Accountability",
+        "label_kr": "책임성",
+        "keywords": [
+          "accountability",
+          "responsibility",
+          "decisions",
+          "explain"
+        ]
+      }
+    ],
+    "model_en": "More rice does not end hunger if people cannot afford it or access its distribution. Food security depends on reliable access to nutritious food, and accountability asks decision-makers to explain how they respond to need.",
+    "model_kr": "사람들이 쌀을 살 형편이 안 되거나 유통되는 식량에 접근하지 못한다면 쌀이 늘어도 기아는 사라지지 않습니다. 식량 안보에는 영양 있는 식량을 안정적으로 얻을 수 있는지가 중요하며, 책임성은 결정권자가 필요한 사람들을 위해 어떤 대응을 했는지 설명하도록 합니다."
+  }
+}
