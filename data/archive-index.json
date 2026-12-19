@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-19",
+    "vol": 231,
+    "cover_en": "Church leaders call for accountability and unity after Sara’s ouster",
+    "cover_kr": "사라 축출 뒤 교회 지도자들, 책임과 단결 촉구",
+    "headlines_en": [
+      "Southeast Asians say they were duped into Russia’s war",
+      "Fuel prices expected to fall next week",
+      "Korean Air starts daily Clark–Incheon flights",
+      "South Korea honors Philippine rescuers",
+      "OVP ends free bus ride service"
+    ],
+    "headlines_kr": [
+      "동남아시아인들, 러시아 전쟁에 속아 끌려갔다고 주장",
+      "다음 주 경유·휘발유 가격 하락 전망",
+      "대한항공, 클라크–인천 매일 운항 시작",
+      "한국, 필리핀 구조대원들에게 표창",
+      "부통령실 무료 버스 운행 종료"
+    ],
+    "tags": [
+      "Culture",
+      "Security",
+      "Economy",
+      "Cooperation",
+      "Safety"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "vol": 230,
     "cover_en": "Sara Duterte Ousted After Impeachment Conviction",

@@ -1,0 +1,193 @@
+{
+ "version": 1,
+ "date": "2026-12-19",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-19/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "church leaders public accountability discussion",
+   "prompt": "Subject: church leaders public accountability discussion. Story context: Church leaders have urged accountability and unity following a government official a government official’s ouster. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Archives New Zealand from New Zealand",
+   "source_url": "https://www.philstar.com/headlines/2026/12/19/2577788/church-leaders-urge-accountability-unity-after-saras-ouster",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Muldoon%27s_wedding_%2813112137433%29.jpg",
+   "bytes": 201725,
+   "width": 1440,
+   "height": 960,
+   "luma": 103.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.9s]"
+    }
+   ],
+   "created_at": "2026-12-19T00:23:42Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-19/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "job offer warning overseas recruitment",
+   "prompt": "Subject: job offer warning overseas recruitment. Story context: GMA News reports that Southeast Asians were duped into Russia’s fight after being offered jobs. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1013114/offered-a-job-not-a-war-southeast-asians-duped-into-russia-s-fight/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/926158913_2243869149494133_8444921411295742453_n_2026_12_01_16_26_49.jpg",
+   "bytes": 75561,
+   "width": 1200,
+   "height": 800,
+   "luma": 92.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.5s]"
+    }
+   ],
+   "created_at": "2026-12-19T00:23:42Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-19/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "gas station fuel pump",
+   "prompt": "Subject: gas station fuel pump. Story context: Philstar reports that diesel and gasoline prices are going down next week. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/19/2577811/diesel-gasoline-prices-going-down-next-week",
+   "image_url": "https://media.philstar.com/photos/2026/12/18/5_2026-12-18_22-23-41.jpg",
+   "bytes": 85125,
+   "width": 960,
+   "height": 720,
+   "luma": 119.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-19T00:23:43Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-19/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "airplane Clark Incheon route",
+   "prompt": "Subject: airplane Clark Incheon route. Story context: The Philippine News Agency reports that Korean Air has launched daily Clark–Incheon services. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "opa guy",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/2940/33851770396_6faee4ba03_b.jpg",
+   "bytes": 93119,
+   "width": 960,
+   "height": 720,
+   "luma": 111.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.1s]"
+    }
+   ],
+   "created_at": "2026-12-19T00:23:45Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-19/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "coast guard rescue recognition",
+   "prompt": "Subject: coast guard rescue recognition. Story context: Inquirer.net reports that South Korea honored the Philippine Coast Guard and responders for rescuing a missing mother and son. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Ian E. Abbott",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/5753/21521063194_5804de2e99_b.jpg",
+   "bytes": 121302,
+   "width": 960,
+   "height": 720,
+   "luma": 129.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2026-12-19T00:23:45Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-19/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "commuters bus stop Philippines",
+   "prompt": "Subject: commuters bus stop Philippines. Story context: GMA News says the Office of a government official will cease its free bus ride service starting December 19, 2026. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013105/ovp-to-cease-free-bus-ride-service-starting-dec-19-2026/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/libreng_sakay_bus_2026_12_19_00_10_11.jpg",
+   "bytes": 87159,
+   "width": 960,
+   "height": 720,
+   "luma": 96.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-19T00:23:45Z"
+  }
+ },
+ "generated_at": "2026-12-19T00:23:45Z"
+}

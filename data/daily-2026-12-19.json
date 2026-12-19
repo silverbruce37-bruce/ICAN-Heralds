@@ -1,0 +1,976 @@
+{
+  "edition_date": "2026-12-19",
+  "header_date_line": "SATURDAY, DECEMBER 19, 2026 | PHILIPPINES | VOL. 231",
+  "dashboard": {
+    "php_krw_rate": "20.93",
+    "weather_en": "28°C Clear",
+    "weather_kr": "28°C 맑음",
+    "date": "2026.12.19",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 26°",
+    "weather_range_kr": "최고 34° / 최저 26°",
+    "weather_pop": 37,
+    "date_iso": "2026-12-19",
+    "updated_at_pht": "2026-12-19 08:20 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Church leaders call for accountability and unity after Sara’s ouster",
+    "headline_kr": "사라 축출 뒤 교회 지도자들, 책임과 단결 촉구",
+    "subtitle_en": "Church leaders have urged accountability and unity following Vice President Sara Duterte’s ouster. A separate business group has called on government to restore public trust and pursue reforms.",
+    "subtitle_kr": "사라 두테르테 부통령 축출 이후 교회 지도자들이 책임과 단결을 촉구했습니다. 별도로 한 경제단체는 정부에 국민 신뢰 회복과 개혁 추진을 요구했습니다.",
+    "body_en": [
+      "Church leaders urged accountability and unity after Sara Duterte’s ouster, according to Philstar. The headline reports their appeal but does not specify the measures they proposed.",
+      "The Management Association of the Philippines separately called on government to restore public trust and pursue reforms. Together, the two headlines place accountability, unity and confidence in public institutions in the day’s news; they do not establish how government will respond.",
+      "For Korean residents following Philippine public affairs, these calls are relevant because they concern confidence in government and the direction of reform. Accountability means explaining decisions and accepting responsibility; unity does not require people to agree, but it can depend on having a fair way to address disagreement."
+    ],
+    "body_kr": [
+      "필스타에 따르면 교회 지도자들은 사라 두테르테 부통령 축출 이후 책임과 단결을 촉구했습니다. 다만 기사 제목만으로는 지도자들이 어떤 조치를 제안했는지 알 수 없습니다.",
+      "필리핀 경영자협회(MAP)도 정부에 국민 신뢰를 회복하고 개혁을 추진하라고 요구했습니다. 두 보도는 책임, 단결, 공공기관에 대한 신뢰를 함께 조명하지만 정부가 어떻게 대응할지는 밝히지 않습니다.",
+      "필리핀의 공공 현안을 지켜보는 한국인 주민에게도 정부 신뢰와 개혁 방향은 중요한 주제입니다. 책임은 결정의 이유를 설명하고 그 결과를 감당하는 것을 뜻합니다. 단결이 의견의 일치를 뜻하는 것은 아니지만, 이견을 공정하게 다룰 방법은 필요합니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/19/2577788/church-leaders-urge-accountability-unity-after-saras-ouster",
+    "image_seed": "cover-2026-12-19",
+    "image_query": "church leaders public accountability discussion",
+    "image_caption": "Illustration: A public discussion about accountability and unity. (AI-generated, December 19, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Southeast Asians say they were duped into Russia’s war",
+    "headline_kr": "동남아시아인들, 러시아 전쟁에 속아 끌려갔다고 주장",
+    "lead_en": "GMA News reports that Southeast Asians were duped into Russia’s fight after being offered jobs. The headline does not identify the people involved or give further details, so readers should avoid assuming more than the report states.",
+    "lead_kr": "GMA 뉴스는 일자리를 제안받은 동남아시아인들이 러시아의 전쟁에 속아 끌려갔다고 보도했습니다. 제목에는 당사자나 구체적인 경위가 나오지 않으므로, 보도에 없는 내용을 단정하지 않는 것이 중요합니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1013114/offered-a-job-not-a-war-southeast-asians-duped-into-russia-s-fight/story/",
+    "image_seed": "feat-2026-12-19",
+    "image_query": "job offer warning overseas recruitment",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Fuel prices expected to fall next week",
+      "headline_kr": "다음 주 경유·휘발유 가격 하락 전망",
+      "summary_en": "Philstar reports that diesel and gasoline prices are going down next week. The headline gives no price changes, so motorists should check current pump prices before budgeting.",
+      "summary_kr": "필스타는 다음 주 경유와 휘발유 가격이 내릴 예정이라고 보도했습니다. 구체적인 인하 폭은 제목에 나오지 않으므로 운전자는 예산을 세우기 전에 실제 판매 가격을 확인해야 합니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/19/2577811/diesel-gasoline-prices-going-down-next-week",
+      "image_seed": "news1-2026-12-19",
+      "image_query": "gas station fuel pump",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Korean Air starts daily Clark–Incheon flights",
+      "headline_kr": "대한항공, 클라크–인천 매일 운항 시작",
+      "summary_en": "The Philippine News Agency reports that Korean Air has launched daily Clark–Incheon services. The headline offers no schedule or fare details.",
+      "summary_kr": "필리핀통신(PNA)은 대한항공이 클라크–인천 노선의 매일 운항을 시작했다고 보도했습니다. 운항 시간과 요금은 제목에 나와 있지 않습니다.",
+      "image_seed": "news2-2026-12-19",
+      "image_query": "airplane Clark Incheon route",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "South Korea honors Philippine rescuers",
+      "headline_kr": "한국, 필리핀 구조대원들에게 표창",
+      "summary_en": "Inquirer.net reports that South Korea honored the Philippine Coast Guard and responders for rescuing a missing mother and son. The headline does not provide further details about the rescue.",
+      "summary_kr": "인콰이어러넷은 실종된 어머니와 아들을 구조한 필리핀 해안경비대와 대응 인력에게 한국이 표창했다고 보도했습니다. 구조 과정에 대한 자세한 내용은 제목에 담기지 않았습니다.",
+      "image_seed": "news3-2026-12-19",
+      "image_query": "coast guard rescue recognition",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "OVP ends free bus ride service",
+      "headline_kr": "부통령실 무료 버스 운행 종료",
+      "summary_en": "GMA News says the Office of the Vice President will cease its free bus ride service starting December 19, 2026. Riders who used the service may need to check other transport options.",
+      "summary_kr": "GMA 뉴스에 따르면 부통령실은 2026년 12월 19일부터 무료 버스 운행을 중단합니다. 이 서비스를 이용하던 승객은 다른 교통수단을 확인할 필요가 있습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013105/ovp-to-cease-free-bus-ride-service-starting-dec-19-2026/story/",
+      "image_seed": "news4-2026-12-19",
+      "image_query": "commuters bus stop Philippines",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "əˌkaʊntəˈbɪləti",
+    "type": "noun",
+    "definition_en": "The state of being responsible for decisions and required to explain them.",
+    "definition_kr": "자신의 결정에 책임을 지고 그 이유를 설명해야 하는 상태",
+    "example_en": "The leaders called for accountability after the ouster.",
+    "example_kr": "지도자들은 축출 이후 책임 있는 설명을 촉구했다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "A group needs a clear rule for who must explain a decision and answer for its effects. Accountability names that duty.",
+      "rule_kr": "공동체에는 누가 결정을 설명하고 그 결과에 책임질지 정하는 기준이 필요합니다. accountability는 그 책임을 가리킵니다.",
+      "reality_en": "That rule can build trust when people can see who made a decision and hear its reasons. In today’s story, church leaders called for accountability after Sara Duterte’s ouster.",
+      "reality_kr": "누가 결정했는지 알고 이유를 들을 수 있으면 신뢰가 쌓일 수 있습니다. 오늘 기사에서 교회 지도자들은 사라 두테르테 부통령 축출 뒤 책임을 촉구했습니다.",
+      "sandcastle_en": "The rule becomes an empty promise if people are asked to trust leaders but cannot find out who decided what or ask for an explanation.",
+      "sandcastle_kr": "누가 무엇을 결정했는지 알 수 없고 설명을 요구할 수도 없는데 지도자만 믿으라고 한다면, 책임이라는 기준은 모래성처럼 무너집니다.",
+      "new_axis_en": "Today’s calls for both accountability and unity suggest a useful test: seek clear explanations while making room for people who disagree.",
+      "new_axis_kr": "오늘 책임과 단결을 함께 촉구한 목소리는 새로운 기준을 생각하게 합니다. 분명한 설명을 요구하면서도 서로 다른 의견이 나올 자리를 마련하는 것입니다.",
+      "kid_prompt_en": "Connect accountability to today’s story and write one line about what a leader should explain; what would your line say?",
+      "kid_prompt_kr": "오늘 기사와 accountability를 연결해 지도자가 무엇을 설명해야 하는지 한 문장으로 써 보세요. 어떤 문장을 쓰겠어요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree that accountability should come before unity after a public official is removed from office? Use today’s story and the word accountability to explain your view.",
+    "det_question_kr": "공직자가 자리에서 물러난 뒤 단결보다 책임을 먼저 요구해야 한다는 데 동의하나요? 오늘 기사와 accountability라는 단어를 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use today’s story as evidence. 4. Close with a practical standard.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 오늘 기사를 근거로 듭니다. 4. 실천 가능한 기준으로 마무리합니다.",
+    "det_link_en": "Use the cover story’s report that church leaders called for accountability and unity after Sara Duterte’s ouster.",
+    "det_link_kr": "사라 두테르테 부통령 축출 뒤 교회 지도자들이 책임과 단결을 촉구했다는 커버 스토리를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do public appeals for accountability shape what people can know about the reasons behind a political decision?",
+    "tok_question_kr": "책임을 요구하는 공개적인 목소리는 정치적 결정의 이유에 대해 사람들이 알 수 있는 것을 어떻게 바꿀까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A public call for accountability can make explanations and responsibility important questions for citizens to ask.",
+    "claim_kr": "책임을 요구하는 공개적인 목소리는 시민이 설명과 책임을 중요한 질문으로 삼게 할 수 있습니다.",
+    "counterclaim_en": "A call for accountability does not by itself establish what happened, provide evidence, or determine whether a particular response is fair.",
+    "counterclaim_kr": "책임을 요구하는 목소리만으로는 실제로 무슨 일이 있었는지 입증할 수 없고, 증거를 제공하거나 특정 대응의 공정성을 판단해 주지도 않습니다.",
+    "teded_keyword": "public accountability",
+    "teded_why_en": "Look for a lesson explaining how people can ask institutions to explain decisions and answer for their effects.",
+    "teded_why_kr": "기관이 결정을 설명하고 그 결과에 책임지도록 사람들이 어떤 방식으로 요구할 수 있는지 살펴보세요.",
+    "think_task_en": "The headlines report calls for accountability and unity. Separate what the headlines establish from what remains unknown, then explain how you would seek reliable evidence before judging a response.",
+    "think_task_kr": "기사 제목은 책임과 단결을 요구하는 목소리를 전합니다. 제목으로 확인할 수 있는 사실과 아직 알 수 없는 점을 나누고, 대응을 판단하기 전에 신뢰할 만한 근거를 어떻게 찾을지 설명하세요.",
+    "dig_deeper_en": "Find a primary statement from the church leaders or the Management Association of the Philippines; identify its exact request and compare it with the headline.",
+    "dig_deeper_kr": "교회 지도자들이나 필리핀 경영자협회의 원문 발표를 찾아 구체적인 요구를 확인하고 기사 제목과 비교하세요.",
+    "essay_task_en": "In about 150 words, assess what public calls for accountability can and cannot help citizens know after a political decision. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing.",
+    "essay_task_kr": "정치적 결정 뒤 책임을 요구하는 목소리가 시민의 앎에 무엇을 보태고 무엇은 보태지 못하는지 약 150단어로 평가하세요. 지식 영역은 인간과학과 윤리, 인식 방법은 언어와 이성을 활용하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "Church leaders have urged accountability and unity after Sara Duterte’s ouster. The Management Association of the Philippines has separately urged government to restore public trust and pursue reforms. Citizens need clear explanations to judge public decisions, while leaders and institutions also face calls to maintain unity and carry out reforms. These needs can pull in different directions when time and public attention are limited: focusing on explanations may compete with efforts to move forward, while calling for unity without answers may weaken trust.",
+      "scenario_kr": "사라 두테르테 부통령 축출 뒤 교회 지도자들은 책임과 단결을 촉구했습니다. 필리핀 경영자협회는 별도로 정부에 국민 신뢰 회복과 개혁 추진을 요구했습니다. 시민은 공적 결정을 판단하기 위해 분명한 설명을 원하고, 지도자와 기관은 단결을 유지하며 개혁을 추진하라는 요구도 받습니다. 시간과 시민의 관심이 한정돼 있다면 두 요구는 충돌할 수 있습니다. 설명에 집중하면 앞으로 나아가려는 노력이 늦어질 수 있고, 설명 없이 단결만 강조하면 신뢰가 약해질 수 있습니다.",
+      "constraints": [
+        {
+          "en": "Citizens’ need for explanations can conflict with leaders’ desire to emphasize unity and move forward.",
+          "kr": "시민의 설명 요구는 단결과 전진을 강조하려는 지도자의 필요와 충돌할 수 있습니다."
+        },
+        {
+          "en": "Public attention and decision-makers’ time are limited, so not every demand can be addressed at once.",
+          "kr": "시민의 관심과 결정권자의 시간은 한정돼 있어 모든 요구를 한꺼번에 다룰 수 없습니다."
+        },
+        {
+          "en": "If leaders prioritize unity without clear explanations, citizens may bear the cost through weaker trust.",
+          "kr": "지도자가 분명한 설명 없이 단결을 앞세우면 신뢰 약화의 부담을 시민이 질 수 있습니다."
+        }
+      ],
+      "question_en": "Design a practical plan for responding to the calls for accountability, unity and reform. Explain which demand you would address first, what you would delay or sacrifice, and what you would protect, given limited time and public attention.",
+      "question_kr": "책임·단결·개혁 요구에 대응할 실천 계획을 설계하세요. 시간과 시민의 관심이 한정된 상황에서 어떤 요구를 먼저 다루고 무엇을 미루거나 포기하며 무엇을 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility to explain decisions",
+          "meaning_kr": "결정을 설명할 책임",
+          "role_in_dilemma_en": "It identifies the citizens’ demand that leaders explain decisions and answer for them.",
+          "role_in_dilemma_kr": "지도자가 결정을 설명하고 책임져야 한다는 시민의 요구를 보여 줍니다."
+        },
+        {
+          "word": "trust",
+          "meaning_en": "Belief in someone’s reliability",
+          "meaning_kr": "누군가를 믿을 수 있다는 생각",
+          "role_in_dilemma_en": "It names what may be lost if unity is urged without the explanations citizens need.",
+          "role_in_dilemma_kr": "시민이 필요로 하는 설명 없이 단결만 요구할 때 약해질 수 있는 것을 가리킵니다."
+        },
+        {
+          "word": "reform",
+          "meaning_en": "A change intended to improve a system",
+          "meaning_kr": "제도를 개선하기 위한 변화",
+          "role_in_dilemma_en": "It names the government’s stated task that may compete for time and attention with explaining decisions.",
+          "role_in_dilemma_kr": "결정에 대한 설명과 시간·관심을 놓고 경쟁할 수 있는 정부의 과제를 가리킵니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability names the duty to explain decisions; trust names the confidence that can be lost; reform names the work of changing a system. The problem is how to pursue all three when attention is limited.",
+          "body_kr": "accountability는 결정을 설명할 의무, trust는 잃을 수 있는 신뢰, reform은 제도를 바꾸는 일을 가리킵니다. 관심이 한정된 상황에서 이 세 가지를 어떻게 함께 추구할지가 문제입니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Citizens need explanations, while leaders face calls for unity and reform. The headlines do not say what explanations or reforms will follow, so a unity appeal without a clear account could leave the trust problem unresolved.",
+          "body_kr": "시민은 설명을 원하고 지도자들은 단결과 개혁 요구를 받습니다. 기사 제목은 어떤 설명이나 개혁이 뒤따를지 밝히지 않으므로, 명확한 설명 없는 단결 호소는 신뢰 문제를 해결하지 못할 수 있습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF leaders explain decisions first, THEN accountability may support trust, but reform work may wait. IF they prioritize reform and unity first, THEN action may move ahead, but citizens may bear the cost of unanswered questions.",
+          "body_kr": "IF 지도자가 먼저 결정을 설명하면 THEN accountability가 trust를 뒷받침할 수 있지만 개혁은 늦어질 수 있습니다. IF 개혁과 단결을 먼저 앞세우면 THEN 추진은 빨라질 수 있지만 답을 듣지 못한 시민이 그 비용을 질 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of accountable progress: move reforms forward while setting a clear way to explain decisions and address unanswered questions. Judge the plan by whether it protects trust as well as momentum.",
+          "body_kr": "책임 있는 진전을 기준으로 삼으세요. 개혁을 추진하되 결정을 설명하고 남은 질문을 다룰 분명한 방법을 마련합니다. 추진력뿐 아니라 신뢰도 지키는 계획인지 살펴보세요."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-19",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which pair of needs creates the central tension in this scenario?",
+          "question_kr": "이 상황에서 중심적인 긴장을 만드는 두 요구는 무엇인가요?",
+          "options": [
+            {
+              "en": "Explaining decisions and maintaining unity while pursuing reform",
+              "kr": "Explaining decisions and maintaining unity while pursuing reform",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Choosing a bus route and setting fuel prices",
+              "kr": "Choosing a bus route and setting fuel prices",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Comparing flight schedules and rescue equipment",
+              "kr": "Comparing flight schedules and rescue equipment",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This identifies the competing public needs named in the headlines rather than unrelated stories.",
+          "explain_kr": "이 선택지는 다른 기사와 혼동하지 않고 제목에 나온 상충하는 공적 요구를 짚습니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What gap could make an appeal for unity fail to restore trust?",
+          "question_kr": "어떤 빈틈 때문에 단결 호소가 신뢰를 회복하지 못할 수 있나요?",
+          "options": [
+            {
+              "en": "Citizens may still lack clear explanations about decisions",
+              "kr": "Citizens may still lack clear explanations about decisions",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines list every planned reform in detail",
+              "kr": "The headlines list every planned reform in detail",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Citizens have already agreed on every response",
+              "kr": "Citizens have already agreed on every response",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The headlines call for accountability but do not specify what explanations will be given.",
+          "explain_kr": "기사 제목은 책임을 요구하지만 어떤 설명이 나올지는 밝히지 않습니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch captures a real trade-off in the scenario?",
+          "question_kr": "어느 선택지가 이 상황의 실제 상충 관계를 설명하나요?",
+          "options": [
+            {
+              "en": "Explain first to support trust, while accepting that reform work may wait",
+              "kr": "Explain first to support trust, while accepting that reform work may wait",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Promise every group unlimited time and attention",
+              "kr": "Promise every group unlimited time and attention",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Assume that a call for unity answers all questions",
+              "kr": "Assume that a call for unity answers all questions",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This branch recognizes both the possible gain in trust and the cost of delay.",
+          "explain_kr": "이 선택지는 신뢰를 얻을 가능성과 지연이라는 비용을 함께 봅니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard judges progress without reducing the choice to a simple yes or no?",
+          "question_kr": "단순한 찬반이 아니라 진전을 평가하는 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Whether reform moves forward with clear explanations that protect trust",
+              "kr": "Whether reform moves forward with clear explanations that protect trust",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Whether one side wins every disagreement",
+              "kr": "Whether one side wins every disagreement",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Whether all difficult questions are postponed",
+              "kr": "Whether all difficult questions are postponed",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This tests whether a plan can balance accountable explanations with meaningful progress.",
+          "explain_kr": "이 기준은 책임 있는 설명과 실질적인 진전을 함께 이루는 계획인지 살핍니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Explain decisions before emphasizing unity",
+          "label_kr": "단결을 강조하기 전에 결정을 설명한다",
+          "summary_en": "Make clear explanations the first public priority.",
+          "summary_kr": "분명한 설명을 공적 대응의 첫 우선순위로 둡니다.",
+          "attack_en": "Making explanations the first priority could delay reform; citizens who want practical changes may bear that cost.",
+          "attack_kr": "설명을 먼저 다루면 개혁이 늦어질 수 있으며, 실질적인 변화를 바라는 시민이 그 비용을 질 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Move reforms forward while explaining decisions",
+          "label_kr": "결정을 설명하면서 개혁도 추진한다",
+          "summary_en": "Protect momentum by pairing explanations with reform work.",
+          "summary_kr": "설명과 개혁을 함께 진행해 추진력을 지킵니다.",
+          "attack_en": "Trying to address both at once may leave explanations too thin; citizens seeking accountability could pay through continued uncertainty.",
+          "attack_kr": "두 일을 동시에 다루면 설명이 충분하지 않을 수 있으며, 책임을 요구하는 시민이 계속되는 불확실성의 부담을 질 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "Church leaders called for ______ after Sara Duterte’s ouster.",
+        "sentence_kr": "교회 지도자들은 사라 두테르테 부통령 축출 뒤 ______을 촉구했습니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because the story reports a call for responsibility after the ouster.",
+        "explain_kr": "기사에서 축출 뒤 책임을 요구했다고 전하므로 accountability가 문장에 어울립니다."
+      },
+      "stage2": {
+        "prompt_en": "When would you want accountability in your own schoolwork or daily routine?",
+        "prompt_kr": "학교 과제나 일상에서 언제 accountability가 필요하다고 생각하나요?",
+        "example_en": "I show accountability by explaining why I missed a deadline and making a plan to finish my work.",
+        "example_kr": "나는 마감일을 놓친 이유를 설명하고 과제를 끝낼 계획을 세워 책임을 다합니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that students should explain their choices when a group project goes wrong? Use accountability in your answer.",
+        "prompt_kr": "모둠 과제가 잘못됐을 때 학생들이 자신의 선택을 설명해야 한다는 데 동의하나요? 답변에 accountability를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability of …",
+            "hint_kr": "… 왜냐하면 …의 책임이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that students should explain their choices because accountability helps a group understand what went wrong. For this reason, each member should describe their part and help make a better plan."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "church leaders",
+        "Sara Duterte",
+        "ouster",
+        "unity",
+        "public trust",
+        "reforms"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-19",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "How we can detect pretty much anything",
+    "title_kr": "거의 모든 것을 어떻게 찾아낼 수 있을까",
+    "speaker": "Hélène Morlon and Anna Papadopoulou",
+    "summary_en": "Scientists have been staking out a forest in Montana for an animal that’s notoriously tricky to find. Camera traps haven’t offered definitive evidence, and experts can’t identify its tracks with certainty. But within the past decades, researchers have developed methods that can detect even the most elusive species. So how does it work? Hélène Morlon & Anna Papadopoulou dig into DNA metabarcoding.",
+    "summary_kr": "과학자들은 몬태나의 숲에서 좀처럼 발견하기 어려운 동물을 찾아 나섰습니다. 카메라 트랩으로는 확실한 증거를 얻지 못했고, 전문가들도 발자국만으로는 어떤 동물인지 자신 있게 알아내기 어려웠습니다. 하지만 지난 수십 년 사이 연구자들은 가장 찾기 힘든 종도 감지할 수 있는 방법을 개발했습니다. 어떻게 가능할까요? 엘렌 모르롱과 안나 파파도풀루가 DNA 메타바코딩을 살펴봅니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=bdwU_ZPk1cY",
+    "youtube_id": "bdwU_ZPk1cY",
+    "thumbnail": "https://img.youtube.com/vi/bdwU_ZPk1cY/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So how does it work?",
+        "q_kr": "그 방법은 어떻게 작동할까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow the clues from traces left in the environment to a possible species identification.",
+      "intro_kr": "환경에 남은 흔적이 어떤 종을 알아내는 단서가 되는지 차례로 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So how does it work?",
+          "q_kr": "그 방법은 어떻게 작동할까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Collect traces",
+              "title_kr": "흔적을 모아요",
+              "text_en": "Animals leave tiny traces of DNA in places such as soil or water. Researchers collect a sample from the environment where they are looking for species.",
+              "text_kr": "동물은 흙이나 물 같은 곳에 아주 작은 DNA 흔적을 남깁니다. 연구자들은 종을 찾고 싶은 환경에서 표본을 모읍니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Read DNA barcodes",
+              "title_kr": "DNA 바코드를 읽어요",
+              "text_en": "Researchers extract DNA from the sample and use lab methods to read selected barcode regions. These are short DNA sections that can help distinguish species.",
+              "text_kr": "연구자들은 표본에서 DNA를 추출하고 실험실 방법으로 특정 바코드 구간을 읽습니다. 바코드 구간은 종을 구별하는 데 도움이 되는 짧은 DNA 부분입니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Compare the clues",
+              "title_kr": "단서를 비교해요",
+              "text_en": "The DNA sequences are compared with reference sequences in databases. A close match can provide evidence that a species left DNA in the sampled place.",
+              "text_kr": "이 DNA 염기서열을 데이터베이스의 기준 염기서열과 비교합니다. 잘 맞는 서열이 있으면 해당 종이 표본을 채취한 장소에 DNA를 남겼다는 증거가 될 수 있습니다."
+            }
+          ],
+          "answer_en": "It works by identifying DNA traces collected from the environment, reading selected barcode regions, and comparing their sequences with reference data.",
+          "answer_kr": "이 방법은 환경에서 모은 DNA 흔적의 특정 바코드 구간을 읽고 그 염기서열을 기준 자료와 비교해 종을 알아냅니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Explore how DNA clues connect to ideas from other subjects and everyday life.",
+      "intro_kr": "DNA 단서가 다른 과목의 개념이나 일상 속 원리와 어떻게 이어지는지 살펴보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "chemistry",
+          "tag_kr": "화학",
+          "title_en": "Separating a mixture",
+          "title_kr": "혼합물에서 성분 찾기",
+          "text_en": "A soil or water sample can contain DNA from many organisms, like a mixture contains many substances. Lab steps help researchers isolate and examine DNA, but the sample still needs careful handling to avoid contamination.",
+          "text_kr": "흙이나 물 표본에는 여러 생물의 DNA가 섞여 있을 수 있습니다. 혼합물에서 성분을 살펴보듯 실험실에서 DNA를 추출해 분석하지만, 오염을 막도록 표본을 조심히 다뤄야 합니다."
+        },
+        {
+          "tag_en": "computer science",
+          "tag_kr": "컴퓨터 과학",
+          "title_en": "Matching patterns in a database",
+          "title_kr": "데이터베이스에서 패턴 찾기",
+          "text_en": "A DNA sequence can be compared with reference sequences stored in a database. Like a search tool matching a pattern, the comparison can suggest an identity, but its result depends on the quality of the reference data.",
+          "text_kr": "DNA 염기서열은 데이터베이스에 저장된 기준 서열과 비교할 수 있습니다. 검색 도구가 패턴을 찾듯 비교 결과가 생물의 정체를 알려줄 수 있지만, 그 결과는 기준 자료의 품질에 달려 있습니다."
+        },
+        {
+          "tag_en": "ecology",
+          "tag_kr": "생태학",
+          "title_en": "Reading signs of life",
+          "title_kr": "생명의 흔적 읽기",
+          "text_en": "Ecologists can use environmental DNA to learn which organisms may have left traces in a place. A DNA match is evidence of a trace, but by itself it does not prove exactly when the organism was there or whether it is still there.",
+          "text_kr": "생태학자들은 환경 DNA를 이용해 어떤 생물이 그곳에 흔적을 남겼을지 알아볼 수 있습니다. DNA가 일치하면 흔적의 증거가 되지만, 그것만으로 생물이 언제 그곳에 있었는지 또는 지금도 있는지를 확정할 수는 없습니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The state of being responsible for decisions and required to explain them. Connect it with today’s cover story: Church leaders call for accountability and unity after Sara’s ouster",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 자신의 결정에 책임을 지고 그 이유를 설명해야 하는 상태 오늘의 커버 스토리와 연결해 보세요: 사라 축출 뒤 교회 지도자들, 책임과 단결 촉구",
+        "word": "accountability",
+        "word_def_en": "The state of being responsible for decisions and required to explain them.",
+        "word_def_kr": "자신의 결정에 책임을 지고 그 이유를 설명해야 하는 상태",
+        "cover_en": "Church leaders call for accountability and unity after Sara’s ouster",
+        "cover_kr": "사라 축출 뒤 교회 지도자들, 책임과 단결 촉구",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use these questions to connect DNA detection with storage, scientific history, and ancestry.",
+      "intro_kr": "DNA 감지를 데이터 저장, 과학의 역사, 조상 찾기와 연결해 생각해 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "Is DNA the future of data storage?",
+          "url": "https://www.youtube.com/watch?v=r8qWc9X4f6k",
+          "youtube_id": "r8qWc9X4f6k",
+          "thumbnail": "https://img.youtube.com/vi/r8qWc9X4f6k/maxresdefault.jpg",
+          "question_en": "How could DNA be used to store digital information, and what challenges might that create?",
+          "question_kr": "DNA를 디지털 정보 저장에 어떻게 활용할 수 있으며, 어떤 어려움이 생길 수 있을까요?"
+        },
+        {
+          "index": 1,
+          "title": "Rosalind Franklin: DNA's unsung hero",
+          "url": "https://www.youtube.com/watch?v=BIP0lYrdirI",
+          "youtube_id": "BIP0lYrdirI",
+          "thumbnail": "https://img.youtube.com/vi/BIP0lYrdirI/maxresdefault.jpg",
+          "question_en": "What did Rosalind Franklin contribute to understanding DNA, and why was her work overlooked?",
+          "question_kr": "로절린드 프랭클린은 DNA를 이해하는 데 어떤 기여를 했으며, 왜 그의 연구는 제대로 인정받지 못했을까요?"
+        },
+        {
+          "index": 2,
+          "title": "What can DNA tests really tell us about our ancestry?",
+          "url": "https://www.youtube.com/watch?v=YiydsMxOdM8",
+          "youtube_id": "YiydsMxOdM8",
+          "thumbnail": "https://img.youtube.com/vi/YiydsMxOdM8/maxresdefault.jpg",
+          "question_en": "What can DNA tests reveal about a person's ancestry, and what can they not tell us for certain?",
+          "question_kr": "DNA 검사는 한 사람의 조상에 대해 무엇을 알려줄 수 있고, 무엇을 확실히 알려주지는 못할까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine the detection process with a cross-link and a careful limit on what the evidence means.",
+      "intro_kr": "탐지 과정과 다른 과목의 연결점을 설명하고, 증거가 의미하는 바의 한계도 함께 써 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how DNA metabarcoding can help detect a species, connecting it to one other subject and noting one limit of the evidence.",
+      "prompt_kr": "DNA 메타바코딩이 종을 찾는 데 어떻게 도움이 되는지 영어 2~3문장으로 쓰세요. 다른 과목 하나와 연결하고, 증거의 한계도 하나 언급하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "metabarcoding",
+          "label_en": "DNA metabarcoding",
+          "label_kr": "DNA 메타바코딩",
+          "keywords": [
+            "dna metabarcoding",
+            "environmental dna",
+            "species detection"
+          ]
+        },
+        {
+          "id": "sequence",
+          "label_en": "DNA sequence",
+          "label_kr": "DNA 염기서열",
+          "keywords": [
+            "sequence",
+            "barcode",
+            "reference data"
+          ]
+        },
+        {
+          "id": "evidence",
+          "label_en": "Evidence and limits",
+          "label_kr": "증거와 한계",
+          "keywords": [
+            "evidence",
+            "trace",
+            "contamination",
+            "does not prove"
+          ]
+        }
+      ],
+      "model_en": "DNA metabarcoding compares environmental DNA sequences with reference data to help detect species. Like a database search, it depends on good reference information, and a match shows a DNA trace—not exactly when the organism was there.",
+      "model_kr": "DNA 메타바코딩은 환경 DNA의 염기서열을 기준 자료와 비교해 종을 찾는 데 도움을 줍니다. 데이터베이스 검색처럼 좋은 기준 자료가 필요하며, 일치 결과는 DNA 흔적을 보여줄 뿐 그 생물이 정확히 언제 그곳에 있었는지는 알려주지 않습니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-19",
+    "theme": {
+      "id": "space_quiz",
+      "icon": "🧠",
+      "en": "Space Quiz Review",
+      "kr": "우주 퀴즈 복습",
+      "weekday_index": 5,
+      "weekday_en": "Saturday",
+      "weekday_kr": "토요일"
+    },
+    "apod": {
+      "date": "2026-12-18",
+      "title": "Candidate GRB Lens Pair",
+      "title_kr": "Candidate GRB Lens Pair",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&h=1800&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "NASA, Fermi Mission, Swift Mission; h/t: D. Palmer",
+      "credit_line": "NASA APOD · 2026.12.18 · Credit & Copyright: NASA, Fermi Mission, Swift Mission; h/t: D. Palmer",
+      "reference_credit": "NASA APOD · 2026.12.18 · NASA, Fermi Mission, Swift Mission; h/t: D. Palmer",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRBs -- again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato -- who found the pair using SI -- is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
+      "explanation_kr": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRBs -- again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato -- who found the pair using SI -- is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected.",
+      "summary_kr": "Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "orbit",
+          "meaning_en": "the curved path of an object around a planet or star",
+          "meaning_kr": "천체가 행성이나 별 주위를 도는 굽은 길",
+          "example_en": "Astronomers used the idea of “orbit” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘orbit’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "star",
+          "meaning_en": "a huge ball of hot gas that makes its own light",
+          "meaning_kr": "스스로 빛을 내는 거대한 뜨거운 가스 덩어리",
+          "example_en": "Astronomers used the idea of “star” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘star’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “Candidate GRB Lens Pair”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘Candidate GRB Lens Pair’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of Candidate GRB Lens Pair because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": [
+      {
+        "q_en": "How long does light from the Sun take to reach Earth?",
+        "q_kr": "태양의 빛이 지구에 도착하기까지 얼마나 걸릴까요?",
+        "options": [
+          {
+            "en": "About 8 minutes",
+            "kr": "약 8분"
+          },
+          {
+            "en": "About 8 seconds",
+            "kr": "약 8초"
+          },
+          {
+            "en": "About 8 hours",
+            "kr": "약 8시간"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Sunlight crosses about 150 million km at 300,000 km/s — roughly 8 minutes.",
+        "explain_kr": "햇빛은 약 1억 5천만 km를 초속 30만 km로 날아와 약 8분이 걸립니다."
+      },
+      {
+        "q_en": "Why does ice float on liquid water?",
+        "q_kr": "얼음은 왜 액체 물 위에 뜰까요?",
+        "options": [
+          {
+            "en": "Ice is less dense than liquid water",
+            "kr": "얼음이 액체 물보다 밀도가 작기 때문에"
+          },
+          {
+            "en": "Ice is colder, so it becomes lighter",
+            "kr": "얼음은 차가워서 가벼워지므로"
+          },
+          {
+            "en": "Water pushes ice upward by magnetism",
+            "kr": "물이 자력으로 얼음을 밀어 올리므로"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Hydrogen bonds hold ice in an open hexagonal structure, so the same mass takes more space and floats.",
+        "explain_kr": "수소 결합이 얼음을 열린 육각 구조로 잡아 주어 같은 질량이 더 큰 부피를 차지해 뜹니다."
+      },
+      {
+        "q_en": "What force keeps planets in orbit around the Sun?",
+        "q_kr": "행성이 태양 주위를 도는 것을 붙잡아 주는 힘은 무엇일까요?",
+        "options": [
+          {
+            "en": "Gravity",
+            "kr": "중력"
+          },
+          {
+            "en": "Friction",
+            "kr": "마찰력"
+          },
+          {
+            "en": "Magnetism",
+            "kr": "자력"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "The Sun’s gravity continuously pulls the planets inward, bending their straight-line motion into orbits.",
+        "explain_kr": "태양의 중력이 행성을 계속 안쪽으로 당겨, 직진하던 운동이 궤도로 휘어집니다."
+      }
+    ]
+  }
+}

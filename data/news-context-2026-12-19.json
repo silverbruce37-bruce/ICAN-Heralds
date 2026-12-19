@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T08:19:18.808340+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013114/offered-a-job-not-a-war-southeast-asians-duped-into-russia-s-fight/story/",
+      "summary": "Vergel Mabini thought that he had struck the jackpot. The 46-year-old was working as a barber in Dubai last month when he got an offer to do construction in Russia. The salary was so lucrative that he told his wife to go ahead and fix the l",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T07:07:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013111/uk-pm-burnham-wants-consensus-on-new-senate-after-rare-intervention-by-king/story/",
+      "summary": "LONDON - British Prime Minister Andy Burnham said on Friday he planned to work together with King Charles and political parties to implement his idea for a new elected Senate, after Buckingham Palace took the unusual step of commenting on t",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T04:45:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013110/hundreds-attend-funeral-for-chinese-immigrant-killed-on-new-york-subway/story/",
+      "summary": "NEW YORK - Hundreds of mourners, including New York City Mayor Zohran Mamdani, New York Governor Kathy Hochul, gathered on Friday for the funeral of Jie Cai \"Jacky\" Liang, a Chinese immigrant who was fatally beaten by teenagers on a subway ",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T04:45:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Upsilon lawyer questions direction of CIDG probe into Basti Roque's death",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013106/upsilon-lawyer-questions-direction-of-cidg-probe-into-basti-roque-s-death/story/",
+      "summary": "The legal counsel of the Upsilon Sigma Phi fraternity on Friday questioned the direction of the Criminal Investigation and Detection Group\"s (CIDG) investigation into the death of University of the Philippines Diliman student Nico Sebastian",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T01:49:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "OVP to cease free bus ride service starting Dec. 19, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013105/ovp-to-cease-free-bus-ride-service-starting-dec-19-2026/story/",
+      "summary": "The Office of the Vice President (OVP) will permanently discontinue its Libreng Sakay Bus operations starting December 19, 2026, the agency announced.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T00:11:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Church leaders urge accountability, unity after Sara’s ouster",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577788/church-leaders-urge-accountability-unity-after-saras-ouster",
+      "summary": "Caritas Philippines called for accountability without political bias following the ouster of vice president Sara Duterte, urging Filipinos to pray for the downfall of corruption, dishonesty, injustice and impunity rather than individuals.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "MAP to government: Restore public trust, pursue reforms",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577790/map-government-restore-public-trust-pursue-reforms",
+      "summary": "Business group Management Association of the Philippines (MAP) yesterday urged the government to restore public confidence and pursue institutional reforms following the impeachment court’s decision to remove Sara Duterte as vice president.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Comelec sets September 20-26 for COC filing, nominations",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577792/comelec-sets-september-20-26-coc-filing-nominations",
+      "summary": "The Commission on Elections (Comelec) has set Sept. 20 to 26, 2027 as the period for the filing of certificates of candidacy (COCs) and certificates of nomination and acceptance of nomination for candidates in the May 8, 2028 general electi",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "New PAF chief vows to defend Philippine sovereignty",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577797/new-paf-chief-vows-defend-philippine-sovereignty",
+      "summary": "Newly installed Philippine Air Force (PAF) chief Maj. Gen. Alvin Hate vowed to continue defending the country’s sovereign rights amid China’s continuing aggressive and deceptive activities in the West Philippine Sea.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate impeachment court formally notifies Duterte, Malacañang, House",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577800/senate-impeachment-court-formally-notifies-duterte-malacaang-house",
+      "summary": "The Senate impeachment court yesterday formally served the notice of judgment on former vice president Sara Duterte through her lawyers.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Criminal cases vs VP Sara move forward’",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577803/criminal-cases-vs-vp-sara-move-forward",
+      "summary": "The criminal cases against ousted vice president Sara Duterte will now move forward after her conviction by the Senate impeachment court, unless the Supreme Court (SC) rules otherwise, Justice Secretary Fredderick Vida said.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace: No VP shortlist yet",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577806/palace-no-vp-shortlist-yet",
+      "summary": "Malacañang has yet to release a shortlist of candidates who may replace former vice president Sara Duterte following her conviction and removal from office by the Senate impeachment court.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Diesel, gasoline prices going down next week",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577811/diesel-gasoline-prices-going-down-next-week",
+      "summary": "Motorists should expect lower diesel and gasoline prices next week as global oil prices decline due to expectations of ample supply and weaker demand.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "CIDG intensifies manhunt for Cusi",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577813/cidg-intensifies-manhunt-cusi",
+      "summary": "After he failed to surrender on Monday as promised, the Criminal Investigation and Detection Group (CIDG) has intensified its manhunt for former energy secretary Alfonso Cusi.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan denies bail for Jinggoy",
+      "link": "https://www.philstar.com/headlines/2026/12/19/2577816/sandiganbayan-denies-bail-jinggoy",
+      "summary": "Suspended Sen. Jinggoy Estrada will spend Christmas in jail after the Sandiganbayan Fifth Division denied his request for bail over a P573-million plunder case.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-19T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC revises hearing schedule for Rodrigo Duterte's trial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013104/icc-revises-hearing-schedule-for-rodrigo-duterte-s-trial/story/",
+      "summary": "PRAGUE, Czech Republic -- A revised hearing schedule for former President Rodrigo Duterte\"s trial before the International Criminal Court (ICC) for alleged crimes against humanity will take effect when hearings resume on January 12, 2027.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T23:48:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Comelec sets Sept. 20-26, 2027 filing period for 2028 election bets",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013103/comelec-sets-sept-20-26-2027-filing-period-for-2028-election-bets/story/",
+      "summary": "The Commission on Elections (Comelec) has set September 20 to 26, 2027, as the filing period for certificates of candidacy for the May 2028 national and local elections.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T23:13:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Here is Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T22:53:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013102/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan/story/",
+      "summary": "A magnitude 7.1 earthquake struck Japan's Hokkaido region on Friday, the US Geological Survey said. The earthquake was at a depth of 79.7 km (49 miles), the agency added.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T22:50:31+08:00",
+      "cite": true
+    },
+    {
+      "title": "Makabayan Bloc eyes impeachment complaint vs. Marcos in 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013085/makabayan-bloc-eyes-impeachment-complaint/story/",
+      "summary": "The Makabayan Bloc in the House of Representatives on Friday bared plans of allied groups to file another impeachment complaint against President Bongbong Marcos in 2027.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T22:46:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "DSWD files complaints against motorist over PWD parking space violation",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013101/dswd-files-complaints-against-motorist-over-pwd-parking-space-violation/story/",
+      "summary": "The Department of Social Welfare and Development (DSWD) has filed complaints against a motorist who parked in a space reserved for persons with disabilities (PWD).",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-18T22:41:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Jinggoy Estrada to file motion for reconsideration after bail denial",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013099/jinggoy-estrada-to-file-motion-for-reconsideration-after-bail-denial/story/",
+      "summary": "Senator Jinggoy Estrada on Friday said that he will file a motion for reconsideration after the Sandiganbayan denied his bail petition.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T22:08:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte accepts conviction verdict | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-18-2026/",
+      "summary": "Today’s headlines: Sara Duterte, TikTok, Carlos Yulo",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
+      "link": "https://www.rappler.com/newsbreak/fact-check/conviction-votes-sara-duterte-impeachment-legal/",
+      "summary": "On September 23, the impeachment court lowered the conviction voting threshold to at least 14 votes",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T20:16:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "Who are Eduardo Saguil and Rabboni Arjonillo, DBP’s new top executives?",
+      "link": "https://www.rappler.com/business/who-eduardo-saguil-rabboni-arjonillo-development-bank-philippines-chairman-president-ceo/",
+      "summary": "The new chairman and CEO take over the state-owned bank at a challenging time, as the Development Bank of the Philippines grapples with its level of bad loans amid a sluggish Philippine economy",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T20:13:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "What happens to Sara Duterte’s other cases?",
+      "link": "https://www.rappler.com/philippines/things-to-know-sara-duterte-cases/",
+      "summary": "Ousted vice president Sara Duterte, who is out on bail in her grave threats case, faces other criminal complaints",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T19:59:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Small chance' for SC to reverse conviction threshold ruling --Tongol",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013091/small-chance-for-sc-to-reverse-conviction-threshold-ruling-tongol/story/",
+      "summary": "Former spokesperson for the Senate impeachment court, lawyer Reginald Tongol, expressed belief that the Supreme Court (SC) is unlikely to reverse its December 9 decision junking the petitions that challenged the Senate impeachment court\"s r",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T19:51:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan denies Jinggoy Estrada’s bail petition in plunder case",
+      "link": "https://www.rappler.com/philippines/sandiganbayan-denies-jinggoy-estrada-bail-petition-plunder-case/",
+      "summary": "The anti-graft court, however, grants the bail requests of Jinggoy Estrada's co-accused",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T19:47:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "66% of Filipinos expect a happy Christmas --SWS",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013090/66-of-filipinos-expect-a-happy-istmas-sws/story/",
+      "summary": "The Social Weather Stations (SWS) said that 66% of adult Filipinos expect a merry Christmas in 2026.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T19:30:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "DepEd distributes 2,641 MacBook laptops to Muntinlupa teachers, school staff",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013089/deped-distributes-2-641-macbook-laptops-to-muntinlupa-teachers-school-staff/story/",
+      "summary": "The Department of Education (DepEd) on Friday distributed 2,641 MacBook Neo laptops to public school teachers and personnel in Muntinlupa City.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T19:01:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Inside the Newsroom] What it cost to bring Rodrigo Duterte to The Hague",
+      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-rodrigo-duterte-hague-cost/",
+      "summary": "Your support will help us keep asking – asking the hard questions, asking for accountability",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T19:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Five nations first to receive payments from UN loss and damage fund",
+      "link": "https://www.rappler.com/world/global-affairs/nations-first-receive-payments-un-loss-damage-fund/",
+      "summary": "This is the first time the fund for loss and damage will be distributed since the mechanism was created in 2022",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T18:31:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rappler Talk: Ambassador Malaya on PH-Dutch ties amid Duterte’s ICC trial",
+      "link": "https://www.rappler.com/philippines/interview-ambassador-ed-malaya-netherlands-ties-rodrigo-duterte-icc-trial/",
+      "summary": "In this episode, justice reporter Jairo Bolledo speaks with Ambassador Ed Malaya to discuss the two countries’ diplomatic ties and then some",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T18:05:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Rappler Investigates] Sara convicted, can’t run in ‘28, what next?",
+      "link": "https://www.rappler.com/voices/newsletters/investigates-sara-duterte-convicted-what-next/",
+      "summary": "Next question: Who will be appointed vice president? We await the next move of the Palace.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-18T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte on Pia Cayetano's 'guilty' vote: I didn't watch voting",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013084/sara-duterte-on-pia-cayetano-s-guilty-vote-i-didn-t-watch-voting/story/",
+      "summary": "“Hindi ako nanood. Hindi ako nanood nung... Reading ng kanilang judgement ng mga senator-judges, so ang tiningnan ko nalang is yung final vote, which turns out na 15, four and one,” Duterte said when asked about Cayetano.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T17:53:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte to next VP: 'Good luck'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013082/sara-duterte-to-next-vp-good-luck/story/",
+      "summary": "Fresh from her conviction and subsequent removal from her post, former vice president Sara Duterte wished her successor good luck.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T17:38:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos urges new PAF chief Hate to strengthen Air Force readiness",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013080/marcos-urges-new-paf-chief-hate-to-strengthen-air-force-readiness/story/",
+      "summary": "President Ferdinand “Bongbong” Marcos Jr. on Friday called on new Philippine Air Force (PAF) commanding general Major General Alvin Hate to guide the service to become more responsive to the country\"s evolving security challenges.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T17:28:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan denies Jinggoy Estrada's bail petition in P573-M plunder case",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013075/sandiganbayan-denies-jinggoy-estrada-s-bail-petition-in-p573-m-plunder-case/story/",
+      "summary": "The Sandiganbayan has denied Senator Jinggoy Estrada's petition for bail in the P573 million plunder case over his alleged links to a flood control kickback scheme.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T16:55:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "MAP: Sara Duterte verdict a milestone for good governance",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013073/map-sara-duterte-verdict-a-milestone-for-good-governance/story/",
+      "summary": "The Management Association of the Philippines (MAP), an influential group of business leaders and top executives, has described the Senate impeachment court\"s conviction of ousted Vice President Sara Duterte as a milestone in the country's ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-18T16:29:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Korean Air launches daily Clark-Incheon services",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0RZcWxUb0FCRFNyUDM3UlB3TWlPajRrejNXWlY2TVB2a2g2d2JBMXo3SlBFMElnRWtmV1dTMi1ydzNqNkpKN0NpQkpVTGRDU1p5bUdmLWJsU1d4TEZnVHNRUTQ1M1RNMFp6NEg4NjFEd0xndVpzUV9UYlZybjVQVWR4azl0QQ?oc=5",
+      "summary": "Korean Air launches daily Clark-Incheon services Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-18T19:36:24+00:00",
+      "cite": false
+    },
+    {
+      "title": "Metro Manila Film Fest through the years",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81ODViam5Ba3BDdkJ6cDh6Ym1UTFpPOEtodGZONl9YUXc5STRjOC1NUzFIcG5LS3NsR0s5LUN1QlZkWGtUZWV0NkRvU241UjFSMld1aVlpMVRSLVBJQWZrZkE0LTdkUEJheGhXTE85aTd5eHlvYlZKRGZUdUpTSEE?oc=5",
+      "summary": "Metro Manila Film Fest through the years Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-18T18:09:23+00:00",
+      "cite": false
+    },
+    {
+      "title": "Metro Manila trade fairs raise P2-billion in sales",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBcnh4NE1QSGJfVmFOTVhFZ3Z0bzJfM2ZTRHZnNkszbm9SblNETU0ya0dtSHpwbjF4VWQ5RkphNW54TVpiTDJtOXYya2lwQU1D?oc=5",
+      "summary": "Metro Manila trade fairs raise P2-billion in sales Manila Standard",
+      "source": "Manila Standard",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-18T13:31:08+00:00",
+      "cite": false
+    },
+    {
+      "title": "South Korea honors PCG, responders for rescuing missing mother, son",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHBoQTd1YS04RThoM0NMLWJqdVk2bkRka1RqYnRkZm0tR3hsSXlkYlJqelBZSC1GeGR4OW9nel9TZkZzakRCam1GVG93d1NDZ2pOYW9GdHNMb3NVczlJT3pRRE96YTdZZ1l4Sld3Y1VsM2QxV1dXQ0lPSTA3WUJDdDVBanRseGhQaXl0V3pRTHJnaGdNZGVBcmhsUUJkcEtqaU1UR1NZcThBd9IBrwFBVV95cUxPYmdLOEZiUlFMeFRhclNOV1lyQnZsaWN3bHJlWFdPVmNwcmF5Z2w4QTJvaWhDZ1Z2aWRxU2MwVHZMTktuaHZKN2lYTm1ISjZZdVlOc0EtRTN3RS1vUHF6cTVwdmUxUy1FMkotZHNEVFdqdnc2QUJRMEZ4UzlmV0U2UjFMdmdKajlhaHJSR2w5X1NMckdsdGRhOFFfemxoVFdwWkZWRlhvd1Bia3BxYVRn?oc=5",
+      "summary": "South Korea honors PCG, responders for rescuing missing mother, son Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-18T12:59:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "CIDG serves another arrest warrant vs. Gardiola, co-accused",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSERFNWo4djdGZzNrMjIyQmljSXl2Q1d4NGRhbGo5RjQ5MUQ1bnlaWlg2dGYwSTY2NE1TQzRjM3A0UHJybUxoYUdjVHlfT0QxRDhVdTcwRnFrTGQtcWwzQ0dMUDlQaHM1VzhUSW1tSWV1ekc1MFllVkx1QmtlOFhJZVVaaTdhc3dteWp5QURDZXY5Zw?oc=5",
+      "summary": "CIDG serves another arrest warrant vs. Gardiola, co-accused Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-18T12:30:12+00:00",
+      "cite": false
+    },
+    {
+      "title": "Korean Air launches daily Clark-Seoul flights",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSlhDSVZ3elhDd1dKd3FjWHhZN19pN3ZGSWE1a09xbTJqRmo1cU1tX2RwWTk0R2V0anhkc0RpTnAxN05HZzJMTWh1YzF1THBnbjZUN0FSd3FISTNMdzBtVl84aXpFQnVZYkp1RGwtMjdnWk9icTl3WXBzR29vaXhpZEF0MmhWbC1ITnVVT2FYcHR1OEFTbkNNMXV1YlFHdS1P?oc=5",
+      "summary": "Korean Air launches daily Clark-Seoul flights ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-18T11:24:29+00:00",
+      "cite": false
+    }
+  ]
+}
