@@ -1,0 +1,38 @@
+{
+  "_schema": "ican-heralds/ted-ed-daily/v1",
+  "date": "2026-12-19",
+  "source": "TED-Ed Daily <education@ted.com>",
+  "message_id": "",
+  "subject": "How we can detect pretty much anything",
+  "title": "How we can detect pretty much anything",
+  "speaker": "Hélène Morlon and Anna Papadopoulou",
+  "summary": "Scientists have been staking out a forest in Montana for an animal that’s notoriously tricky to find. Camera traps haven’t offered definitive evidence, and experts can’t identify its tracks with certainty. But within the past decades, researchers have developed methods that can detect even the most elusive species. So how does it work? Hélène Morlon & Anna Papadopoulou dig into DNA metabarcoding.",
+  "core_questions": [
+    "So how does it work?"
+  ],
+  "youtube_url": "https://www.youtube.com/watch?v=bdwU_ZPk1cY",
+  "youtube_id": "bdwU_ZPk1cY",
+  "thumbnail": "https://img.youtube.com/vi/bdwU_ZPk1cY/maxresdefault.jpg",
+  "dig_deeper": [
+    {
+      "title": "Is DNA the future of data storage?",
+      "url": "https://www.youtube.com/watch?v=r8qWc9X4f6k",
+      "youtube_id": "r8qWc9X4f6k",
+      "thumbnail": "https://img.youtube.com/vi/r8qWc9X4f6k/maxresdefault.jpg"
+    },
+    {
+      "title": "Rosalind Franklin: DNA's unsung hero",
+      "url": "https://www.youtube.com/watch?v=BIP0lYrdirI",
+      "youtube_id": "BIP0lYrdirI",
+      "thumbnail": "https://img.youtube.com/vi/BIP0lYrdirI/maxresdefault.jpg"
+    },
+    {
+      "title": "What can DNA tests really tell us about our ancestry?",
+      "url": "https://www.youtube.com/watch?v=YiydsMxOdM8",
+      "youtube_id": "YiydsMxOdM8",
+      "thumbnail": "https://img.youtube.com/vi/YiydsMxOdM8/maxresdefault.jpg"
+    }
+  ],
+  "email_date": "",
+  "parsed_at": "2026-12-19T08:18:49+08:00"
+}

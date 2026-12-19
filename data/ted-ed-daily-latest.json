@@ -1,38 +1,38 @@
 {
   "_schema": "ican-heralds/ted-ed-daily/v1",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "source": "TED-Ed Daily <education@ted.com>",
   "message_id": "",
-  "subject": "Why is it so hard to solve world hunger?",
-  "title": "Why is it so hard to solve world hunger?",
-  "speaker": "Stephanie H. Smith",
-  "summary": "At the height of WWII, Bengal, then under British colonial rule, experienced a tragic paradox. Rice production was increasing, suggesting that there was more than enough food to go around. Yet in one year, more than 3 million people died due to starvation, malnourishment, and disease. So, how could this horrific tragedy have happened? Stephanie H. Smith digs into the economics of global hunger.",
+  "subject": "How we can detect pretty much anything",
+  "title": "How we can detect pretty much anything",
+  "speaker": "Hélène Morlon and Anna Papadopoulou",
+  "summary": "Scientists have been staking out a forest in Montana for an animal that’s notoriously tricky to find. Camera traps haven’t offered definitive evidence, and experts can’t identify its tracks with certainty. But within the past decades, researchers have developed methods that can detect even the most elusive species. So how does it work? Hélène Morlon & Anna Papadopoulou dig into DNA metabarcoding.",
   "core_questions": [
-    "So, how could this horrific tragedy have happened?"
+    "So how does it work?"
   ],
-  "youtube_url": "https://www.youtube.com/watch?v=Jt-18xu2hGg",
-  "youtube_id": "Jt-18xu2hGg",
-  "thumbnail": "https://img.youtube.com/vi/Jt-18xu2hGg/maxresdefault.jpg",
+  "youtube_url": "https://www.youtube.com/watch?v=bdwU_ZPk1cY",
+  "youtube_id": "bdwU_ZPk1cY",
+  "thumbnail": "https://img.youtube.com/vi/bdwU_ZPk1cY/maxresdefault.jpg",
   "dig_deeper": [
     {
-      "title": "What’s the best way to lift people out of poverty?",
-      "url": "https://www.youtube.com/watch?v=_gTgloPR0Aw",
-      "youtube_id": "_gTgloPR0Aw",
-      "thumbnail": "https://img.youtube.com/vi/_gTgloPR0Aw/maxresdefault.jpg"
+      "title": "Is DNA the future of data storage?",
+      "url": "https://www.youtube.com/watch?v=r8qWc9X4f6k",
+      "youtube_id": "r8qWc9X4f6k",
+      "thumbnail": "https://img.youtube.com/vi/r8qWc9X4f6k/maxresdefault.jpg"
     },
     {
-      "title": "Why is it so hard to escape poverty?",
-      "url": "https://www.youtube.com/watch?v=D9N7QaIOkG8",
-      "youtube_id": "D9N7QaIOkG8",
-      "thumbnail": "https://img.youtube.com/vi/D9N7QaIOkG8/maxresdefault.jpg"
+      "title": "Rosalind Franklin: DNA's unsung hero",
+      "url": "https://www.youtube.com/watch?v=BIP0lYrdirI",
+      "youtube_id": "BIP0lYrdirI",
+      "thumbnail": "https://img.youtube.com/vi/BIP0lYrdirI/maxresdefault.jpg"
     },
     {
-      "title": "Picture a perfect society. What does it look like?",
-      "url": "https://www.youtube.com/watch?v=wyHLLzmNje0",
-      "youtube_id": "wyHLLzmNje0",
-      "thumbnail": "https://img.youtube.com/vi/wyHLLzmNje0/maxresdefault.jpg"
+      "title": "What can DNA tests really tell us about our ancestry?",
+      "url": "https://www.youtube.com/watch?v=YiydsMxOdM8",
+      "youtube_id": "YiydsMxOdM8",
+      "thumbnail": "https://img.youtube.com/vi/YiydsMxOdM8/maxresdefault.jpg"
     }
   ],
   "email_date": "",
-  "parsed_at": "2026-12-18T08:18:01+08:00"
+  "parsed_at": "2026-12-19T08:18:49+08:00"
 }
