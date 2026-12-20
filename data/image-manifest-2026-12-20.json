@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-20",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-20/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "airport holiday farewells family reunion",
+   "prompt": "Subject: airport holiday farewells family reunion. Story context: GMA News reports emotional farewells and joyful reunions at the airport as the Christmas rush continues. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013171/emotional-farewells-joyful-reunions-mark-istmas-rush-at-naia/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-20_025256_2026_12_20_02_53_55.jpg",
+   "bytes": 87296,
+   "width": 1440,
+   "height": 960,
+   "luma": 100.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [4.6s]"
+    }
+   ],
+   "created_at": "2026-12-20T00:21:10Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-20/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "holiday traffic highway cars",
+   "prompt": "Subject: holiday traffic highway cars. Story context: GMA News reports that traffic slowed on NLEX amid the holiday rush and that multiple road crashes were reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013170/nlex-traffic-slows-amid-holiday-rush-multiple-road-crashes-reported/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-20_021712_2026_12_20_02_17_39.jpg",
+   "bytes": 73896,
+   "width": 1200,
+   "height": 800,
+   "luma": 134.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.6s]"
+    }
+   ],
+   "created_at": "2026-12-20T00:21:07Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-20/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "practical Christmas gifts money",
+   "prompt": "Subject: practical Christmas gifts money. Story context: GMA News reports that money and practical gifts top Filipinos' Christmas wish lists. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013168/money-practical-gifts-top-istmas-wish-lists-of-filipinos/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-20_004421_2026_12_20_00_48_16.jpg",
+   "bytes": 85291,
+   "width": 960,
+   "height": 720,
+   "luma": 106.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-20T00:21:08Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-20/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Filipino music artist tribute",
+   "prompt": "Subject: Filipino music artist tribute. Story context: Rappler reports the death of National Artist for Music Fides Cuyugan-Asensio at 97. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Ramon FVelasquez",
+   "source_url": "https://www.rappler.com/people/obituary/national-artist-fides-cuyugan-asensio-dies/",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/OnofreCorpuzEulogiesUPDilimanjf_03.JPG",
+   "bytes": 101067,
+   "width": 960,
+   "height": 720,
+   "luma": 78.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [2.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-20T00:21:12Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-20/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippines Japan defense meeting",
+   "prompt": "Subject: Philippines Japan defense meeting. Story context: Philstar reports that the Department of National Defense welcomed a boost in Philippines-Japan defense ties. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/20/2577996/dnd-welcomes-boost-philippines-japan-defense-ties",
+   "image_url": "https://media.philstar.com/photos/2026/12/19/12_2026-12-19_22-01-56.jpg",
+   "bytes": 59932,
+   "width": 960,
+   "height": 720,
+   "luma": 104.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.3s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-20T00:21:10Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-20/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "warehouse fire emergency response",
+   "prompt": "Subject: warehouse fire emergency response. Story context: GMA News reports a fire at a warehouse in Taguig City. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Direct_Relief",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013176/fire-hits-warehouse-in-taguig-city/story/",
+   "image_url": "https://live.staticflickr.com/7261/7468626496_310826ce8e_b.jpg",
+   "bytes": 82870,
+   "width": 960,
+   "height": 720,
+   "luma": 168.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.7s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-20T00:21:13Z"
+  }
+ },
+ "generated_at": "2026-12-20T00:21:13Z"
+}

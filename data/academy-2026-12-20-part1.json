@@ -1,0 +1,503 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Why Airports Feel Emotional",
+        "title_kr": "공항에서 감정이 커지는 이유",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "At an airport, some people are saying goodbye while others are welcoming loved ones. These moments can bring <span class=kw>farewells</span> and <span class=kw>reunions</span> close together. During Christmas, many people travel to spend time with family. That is why an airport can feel both joyful and sad.",
+        "text_kr": "공항에서는 누군가가 작별 인사를 하고, 다른 누군가는 사랑하는 사람을 맞이합니다. 그래서 공항에는 <span class=kw>작별</span>과 <span class=kw>재회</span>가 함께 나타날 수 있습니다. 크리스마스에는 가족과 시간을 보내려고 여행하는 사람이 많습니다. 공항이 기쁘면서도 뭉클한 장소처럼 느껴지는 이유입니다.",
+        "bilingual_en": "One busy airport can hold many families’ different emotions at once.",
+        "bilingual_kr": "붐비는 공항 한곳에 여러 가족의 서로 다른 감정이 함께 모입니다.",
+        "speaking_en": "Name one emotion someone might feel during an airport farewell.",
+        "speaking_kr": "공항에서 작별 인사를 할 때 느낄 수 있는 감정 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence about why a reunion might make someone happy.",
+        "writing_kr": "재회가 누군가를 기쁘게 할 수 있는 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "farewell",
+            "kr": "작별"
+          },
+          {
+            "en": "reunion",
+            "kr": "재회"
+          },
+          {
+            "en": "emotion",
+            "kr": "감정"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Holiday Travel and Family Priorities",
+        "title_kr": "연휴 여행과 가족의 우선순위",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The article describes emotional goodbyes and joyful reunions as the Christmas travel rush continues at the airport. A <span class=kw>travel rush</span> means many people are traveling around the same time. Families may have different reasons for traveling: one person may be leaving, while another is arriving to see relatives. The scenes show that a holiday can mean different things to different people.",
+        "text_kr": "기사에는 크리스마스 공항 혼잡이 이어지는 가운데 뭉클한 작별과 기쁜 재회가 담겨 있습니다. <span class=kw>여행 성수기</span>는 많은 사람이 비슷한 시기에 이동하는 때를 뜻합니다. 어떤 사람은 떠나고, 다른 사람은 친척을 만나러 도착하는 등 가족마다 여행의 이유가 다를 수 있습니다. 같은 연휴도 사람마다 다르게 경험할 수 있습니다.",
+        "bilingual_en": "A holiday is one date on the calendar, but it can mean different things to different travelers.",
+        "bilingual_kr": "달력 속 같은 연휴도 여행자마다 다른 의미를 가질 수 있습니다.",
+        "speaking_en": "Describe two different reasons a family might travel at Christmas.",
+        "speaking_kr": "가족이 크리스마스에 여행할 수 있는 서로 다른 이유 두 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences comparing a farewell and a reunion at an airport.",
+        "writing_kr": "공항에서의 작별과 재회를 비교하는 문장 두 개를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "travel rush",
+            "kr": "여행 성수기"
+          },
+          {
+            "en": "priority",
+            "kr": "우선순위"
+          },
+          {
+            "en": "relative",
+            "kr": "친척"
+          }
+        ],
+        "quiz": {
+          "q_en": "What contrast does the article describe at the airport?",
+          "q_kr": "기사는 공항에서 어떤 대조적인 모습을 묘사하나요?",
+          "opts": [
+            {
+              "en": "Farewells and reunions",
+              "kr": "작별과 재회",
+              "correct": true
+            },
+            {
+              "en": "Snowstorms and beach parties",
+              "kr": "눈보라와 해변 파티",
+              "correct": false
+            },
+            {
+              "en": "Sports games and concerts",
+              "kr": "스포츠 경기와 음악회",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Planning a Holiday Trip from the Korean Community in the Philippines",
+        "title_kr": "필리핀 한인 사회의 연휴 여행 계획",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean families living in the Philippines, a holiday trip may involve visiting relatives, welcoming visitors, or staying with family locally. The airport scenes are a reminder that travelers may have different plans and feelings, even during the same busy season. Checking flight details and agreeing on meeting plans can help families stay organized. The article describes airport scenes; it does not say which travelers are Korean.",
+        "text_kr": "필리핀에 사는 한인 가족은 연휴에 친척을 만나러 가거나, 방문객을 맞이하거나, 필리핀에서 가족과 시간을 보낼 수 있습니다. 공항 풍경은 같은 성수기에도 사람마다 계획과 감정이 다를 수 있음을 보여 줍니다. 항공편 정보를 확인하고 만날 장소를 미리 정하면 가족이 더 차분하게 움직일 수 있습니다. 기사에는 공항의 여러 장면이 나오지만, 여행자가 한인이라고 밝히지는 않습니다.",
+        "bilingual_en": "Good planning can help families manage the practical and emotional sides of meeting or parting.",
+        "bilingual_kr": "계획을 잘 세우면 가족의 만남과 작별에 따르는 실무와 감정을 함께 챙길 수 있습니다.",
+        "speaking_en": "Suggest one useful step a Korean family in the Philippines could take before meeting relatives at an airport.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 공항에서 친척을 만나기 전에 할 수 있는 준비 한 가지를 제안해 봅시다.",
+        "writing_en": "Write a short checklist item that would help a family meet at an airport.",
+        "writing_kr": "가족이 공항에서 만나는 데 도움이 될 준비 항목 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "flight details",
+            "kr": "항공편 정보"
+          },
+          {
+            "en": "meeting plan",
+            "kr": "만남 계획"
+          },
+          {
+            "en": "visitor",
+            "kr": "방문객"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "What Can Airport Scenes Tell Us?",
+        "title_kr": "공항 풍경은 무엇을 알려 줄까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Emotional scenes can help a news report show why travel matters to people. But a few scenes do not tell us how every traveler feels or what all families prioritize. To understand the wider picture, we would need more evidence, such as interviews with different travelers. The report offers a human snapshot, not a complete survey of holiday travel.",
+        "text_kr": "감정이 담긴 장면은 여행이 사람들에게 왜 중요한지 보여 주는 데 도움이 됩니다. 하지만 몇 장면만으로 모든 여행자의 감정이나 가족의 우선순위를 알 수는 없습니다. 더 넓은 상황을 이해하려면 다양한 여행자와의 인터뷰 같은 추가 근거가 필요합니다. 이 보도는 연휴 여행 전체를 조사한 결과라기보다 사람들의 모습을 담은 한 장면입니다.",
+        "bilingual_en": "A moving scene can be meaningful evidence, but it cannot represent everyone by itself.",
+        "bilingual_kr": "감동적인 장면도 의미 있는 근거지만, 그 자체로 모두를 대표하지는 않습니다.",
+        "speaking_en": "State whether airport scenes alone are enough to describe what all holiday travelers feel, and give a reason.",
+        "speaking_kr": "공항 장면만으로 모든 연휴 여행자의 감정을 설명할 수 있는지 입장을 정하고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what extra evidence would help explain holiday travelers’ priorities.",
+        "writing_kr": "연휴 여행자의 우선순위를 더 잘 이해하려면 어떤 근거가 필요한지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should news reports use emotional airport scenes to explain holiday travel, or should they focus more on data from many travelers?",
+        "debate_kr": "뉴스는 연휴 여행을 설명할 때 공항의 감정적인 장면을 활용해야 할까요, 아니면 많은 여행자의 자료를 더 중시해야 할까요?",
+        "vocab": [
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "represent",
+            "kr": "대표하다"
+          },
+          {
+            "en": "snapshot",
+            "kr": "한 장면, 단면"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why might the same holiday feel different to two families?",
+      "What could make an airport reunion less stressful?",
+      "Can one emotional scene represent a whole group of travelers?"
+    ],
+    "suggestions_kr": [
+      "같은 연휴가 두 가족에게 다르게 느껴지는 이유는 무엇일까요?",
+      "공항에서의 만남을 덜 정신없게 하려면 무엇이 필요할까요?",
+      "감정적인 장면 하나가 여행자 전체를 대표할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether emotional airport scenes reflect the experience of many holiday travelers or only a few individuals?",
+      "question_kr": "공항의 감정적인 장면이 많은 연휴 여행자의 경험을 보여 주는지, 몇몇 개인의 경험만 보여 주는지 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that holiday travelers have different priorities against a counter-example: imagine two families with the same travel purpose. What further evidence would help assess the claim?",
+      "task_kr": "연휴 여행자마다 우선순위가 다르다는 주장을 여행 목적이 같은 두 가족이라는 반례와 비교해 봅시다. 그 주장을 판단하려면 어떤 근거가 더 필요할까요?"
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Why Traffic Slows",
+        "title_kr": "교통이 느려지는 이유",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The article reports that traffic slowed on NLEX during the holiday rush and that multiple crashes were reported. When many people travel at once, roads can become busier. A <span class=kw>crash</span> can also disrupt traffic, although the headline does not say what caused any crash. Travelers may need extra time and flexible plans.",
+        "text_kr": "기사에 따르면 연휴 여행이 몰리면서 NLEX의 교통이 느려졌고, 여러 건의 사고가 보고됐습니다. 많은 사람이 한꺼번에 이동하면 도로가 더 붐빌 수 있습니다. <span class=kw>교통사고</span>도 흐름을 방해할 수 있지만, 제목에는 사고 원인이 나와 있지 않습니다. 여행자는 시간을 더 넉넉히 잡고 계획을 유연하게 세울 수 있습니다.",
+        "bilingual_en": "A busy road can make travel time uncertain, so a flexible plan matters.",
+        "bilingual_kr": "도로가 붐비면 이동 시간을 예측하기 어려워 유연한 계획이 중요합니다.",
+        "speaking_en": "Name one way a traveler could prepare for a slower road journey.",
+        "speaking_kr": "도로 이동이 늦어질 수 있을 때 여행자가 할 수 있는 준비 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence explaining why travelers may need extra time.",
+        "writing_kr": "여행자에게 여유 시간이 필요한 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "traffic",
+            "kr": "교통"
+          },
+          {
+            "en": "crash",
+            "kr": "교통사고"
+          },
+          {
+            "en": "flexible",
+            "kr": "유연한"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Holiday Congestion and Road Safety",
+        "title_kr": "연휴 교통 혼잡과 도로 안전",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "NLEX traffic slowed as holiday travel increased, and the report mentions multiple crashes. Busy periods can make journey times harder to predict, so a plan that allows for delays may be useful. The headline does not identify crash locations or causes, so it would be inaccurate to guess what happened. <span class=kw>Reported</span> means the crashes were mentioned in the news; it does not explain their details.",
+        "text_kr": "연휴 여행이 늘면서 NLEX의 교통이 느려졌고, 보도에는 여러 건의 사고가 언급됐습니다. 이동 시간이 예상보다 길어질 수 있는 시기에는 지연을 감안한 계획이 도움이 됩니다. 제목에는 사고 장소나 원인이 나오지 않으므로 무슨 일이 있었는지 추측해서는 안 됩니다. <span class=kw>보도된</span> 사고라는 말은 뉴스에 언급됐다는 뜻이지, 자세한 내용까지 알려 준다는 뜻은 아닙니다.",
+        "bilingual_en": "Knowing that crashes were reported is not the same as knowing where or why they happened.",
+        "bilingual_kr": "사고가 보도됐다는 사실만으로 사고 장소나 원인까지 알 수 있는 것은 아닙니다.",
+        "speaking_en": "Explain one difference between a reported fact and a guess about a crash.",
+        "speaking_kr": "사고에 대해 보도된 사실과 추측이 어떻게 다른지 한 가지 설명해 봅시다.",
+        "writing_en": "Write two sentences: one supported by the headline and one question the headline leaves unanswered.",
+        "writing_kr": "제목으로 확인할 수 있는 내용 한 문장과, 아직 답을 알 수 없는 질문 한 문장을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "congestion",
+            "kr": "교통 혼잡"
+          },
+          {
+            "en": "delay",
+            "kr": "지연"
+          },
+          {
+            "en": "cause",
+            "kr": "원인"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline say about the causes of the reported crashes?",
+          "q_kr": "제목은 보도된 사고의 원인에 대해 무엇이라고 하나요?",
+          "opts": [
+            {
+              "en": "It does not specify them",
+              "kr": "원인을 구체적으로 밝히지 않는다",
+              "correct": true
+            },
+            {
+              "en": "They were all caused by rain",
+              "kr": "모두 비 때문에 일어났다",
+              "correct": false
+            },
+            {
+              "en": "They were all caused by road repairs",
+              "kr": "모두 도로 공사 때문에 일어났다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Planning Road Trips for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 도로 여행 준비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines who drive or arrange holiday trips may want to allow extra time when roads are busy. Checking current route and travel information before leaving can help families adjust their plans. It is also sensible to agree on a backup plan in case a journey takes longer than expected. The report warns of holiday traffic and reported crashes, but gives no specific crash locations or causes.",
+        "text_kr": "필리핀에 사는 한인 가운데 직접 운전하거나 연휴 여행을 준비하는 사람은 도로가 붐빌 때 이동 시간을 넉넉히 잡는 편이 좋습니다. 출발 전에 최신 경로와 교통 정보를 확인하면 계획을 조정하는 데 도움이 됩니다. 예상보다 오래 걸릴 경우를 대비해 대안을 정해 두는 것도 현명합니다. 기사에는 연휴 교통 혼잡과 사고 보도가 나오지만, 구체적인 사고 장소나 원인은 제시되지 않습니다.",
+        "bilingual_en": "For families on the road, preparation means leaving room for the unexpected.",
+        "bilingual_kr": "도로를 이용하는 가족에게 준비란 예상 밖의 상황을 위한 여유를 두는 것입니다.",
+        "speaking_en": "Give a Korean family in the Philippines one practical tip for planning a holiday drive.",
+        "speaking_kr": "필리핀에 사는 한인 가족에게 연휴 운전 계획을 위한 실용적인 조언 한 가지를 해 봅시다.",
+        "writing_en": "Write a short backup plan for a family whose road journey takes longer than expected.",
+        "writing_kr": "도로 이동이 예상보다 길어질 때를 위한 가족의 대안을 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "route",
+            "kr": "경로"
+          },
+          {
+            "en": "backup plan",
+            "kr": "대안 계획"
+          },
+          {
+            "en": "travel information",
+            "kr": "교통 정보"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Planning for Risk Without Guessing",
+        "title_kr": "추측 없이 위험에 대비하기",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A report of crashes is a reason to pay attention, but it does not prove what caused them or how risky every NLEX journey is. Good decisions separate what is known from what remains uncertain. Travelers can take sensible precautions, such as allowing extra time, without spreading unsupported explanations. More details about locations, conditions, and causes would help people judge the situation more precisely.",
+        "text_kr": "사고 보도는 주의를 기울일 이유가 되지만, 사고 원인이나 NLEX의 모든 이동이 얼마나 위험한지를 증명하지는 않습니다. 현명한 판단을 하려면 확인된 사실과 아직 모르는 내용을 구분해야 합니다. 근거 없는 설명을 퍼뜨리지 않으면서도 이동 시간을 넉넉히 잡는 등 합리적인 예방 조치를 할 수 있습니다. 장소와 당시 상황, 원인에 대한 정보가 더 있으면 상황을 더 정확히 판단할 수 있습니다.",
+        "bilingual_en": "Uncertainty is not a reason to ignore risk—or to invent an explanation.",
+        "bilingual_kr": "불확실하다고 위험을 무시해서도, 원인을 지어내서도 안 됩니다.",
+        "speaking_en": "State one precaution travelers can take and one claim they should avoid making without evidence.",
+        "speaking_kr": "여행자가 취할 수 있는 예방 조치 한 가지와 근거 없이 해서는 안 되는 주장 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how news about crashes should influence holiday travel plans.",
+        "writing_kr": "사고 보도가 연휴 여행 계획에 어떤 영향을 주어야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When a holiday traffic report mentions crashes but gives few details, should travelers change their plans, or simply allow more time and seek further information?",
+        "debate_kr": "연휴 교통 보도에 사고가 언급됐지만 자세한 내용이 적다면, 여행자는 계획을 바꿔야 할까요, 아니면 시간을 더 잡고 추가 정보를 확인해야 할까요?",
+        "vocab": [
+          {
+            "en": "precaution",
+            "kr": "예방 조치"
+          },
+          {
+            "en": "uncertainty",
+            "kr": "불확실성"
+          },
+          {
+            "en": "unsupported",
+            "kr": "근거가 뒷받침되지 않는"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why might holiday traffic be difficult to predict?",
+      "What can a traveler do if a road journey takes longer than planned?",
+      "Which details would help explain the reported crashes?"
+    ],
+    "suggestions_kr": [
+      "연휴 교통 상황은 왜 예측하기 어려울까요?",
+      "도로 이동이 계획보다 길어지면 여행자는 어떻게 할 수 있을까요?",
+      "보도된 사고를 설명하려면 어떤 정보가 더 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "When a report says crashes occurred but gives no causes, how should we distinguish what we know from what we infer?",
+      "question_kr": "보도에 사고가 났다고 나왔지만 원인이 제시되지 않았다면, 우리가 아는 것과 추론하는 것을 어떻게 구분해야 할까요?",
+      "aok_en": "Human Sciences, Natural Sciences",
+      "aok_kr": "인간과학, 자연과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that holiday congestion caused the reported crashes against a counter-example: a crash could have another cause. Identify what information would be needed to check the claim.",
+      "task_kr": "연휴 교통 혼잡이 보도된 사고의 원인이라는 주장을 다른 원인으로 발생한 사고라는 반례와 비교해 봅시다. 주장을 확인하려면 어떤 정보가 필요한지 정리해 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Useful Gifts and Wish Lists",
+        "title_kr": "실용적인 선물과 크리스마스 소원 목록",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A wish list is a list of things someone hopes to receive. The article reports that money and practical items lead Filipinos’ Christmas wish lists. A <span class=kw>practical gift</span> is something useful in everyday life. People can have different ideas about what makes a good present.",
+        "text_kr": "소원 목록은 받고 싶은 것을 적은 목록입니다. 기사에 따르면 필리핀 사람들의 크리스마스 소원 목록에는 돈과 실용적인 물건이 많이 꼽혔습니다. <span class=kw>실용적인 선물</span>은 일상생활에 도움이 되는 선물입니다. 좋은 선물이 무엇인지는 사람마다 다를 수 있습니다.",
+        "bilingual_en": "A useful gift can be meaningful even if it is not fancy.",
+        "bilingual_kr": "화려하지 않아도 쓸모 있는 선물은 의미가 있을 수 있습니다.",
+        "speaking_en": "Name one practical gift and explain what it could be used for.",
+        "speaking_kr": "실용적인 선물 한 가지를 들고 어디에 쓸 수 있는지 설명해 봅시다.",
+        "writing_en": "Write one sentence about a useful gift you would choose.",
+        "writing_kr": "내가 고르고 싶은 실용적인 선물에 대해 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "wish list",
+            "kr": "소원 목록"
+          },
+          {
+            "en": "practical",
+            "kr": "실용적인"
+          },
+          {
+            "en": "present",
+            "kr": "선물"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Useful Gifts Matter",
+        "title_kr": "실용적인 선물이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The headline says money and practical items top Filipinos’ Christmas wish lists. This points to a preference for gifts with everyday value, but it does not tell us why people chose them. It also does not provide survey details, such as who was asked or how many people responded. A wish-list preference is not automatically the same as what every person wants.",
+        "text_kr": "제목에 따르면 필리핀 사람들의 크리스마스 소원 목록에서 돈과 실용적인 물건이 상위에 올랐습니다. 이는 일상에서 쓸모 있는 선물을 선호한다는 점을 보여 주지만, 사람들이 그런 선물을 고른 이유까지 알려 주지는 않습니다. 누구에게 물었는지, 몇 명이 응답했는지 같은 조사 정보도 제시되지 않았습니다. 소원 목록의 경향이 모든 사람의 바람과 꼭 같지는 않습니다.",
+        "bilingual_en": "A reported preference can show a pattern without describing every individual.",
+        "bilingual_kr": "보도된 선호도는 경향을 보여 줄 수 있지만 모든 개인을 설명하지는 않습니다.",
+        "speaking_en": "Explain why a headline about many people’s preferences may not describe every person.",
+        "speaking_kr": "많은 사람의 선호를 다룬 제목이 모든 사람을 설명하지 못하는 이유를 말해 봅시다.",
+        "writing_en": "Write one question you would ask to learn how the wish-list information was collected.",
+        "writing_kr": "소원 목록 정보가 어떻게 수집됐는지 알아보기 위해 묻고 싶은 질문 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "preference",
+            "kr": "선호"
+          },
+          {
+            "en": "survey",
+            "kr": "설문 조사"
+          },
+          {
+            "en": "respondent",
+            "kr": "응답자"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline report about Filipino Christmas wish lists?",
+          "q_kr": "제목은 필리핀 사람들의 크리스마스 소원 목록에 대해 무엇을 보도하나요?",
+          "opts": [
+            {
+              "en": "Money and practical items lead the list",
+              "kr": "돈과 실용적인 물건이 목록의 상위에 있다",
+              "correct": true
+            },
+            {
+              "en": "Every person wants the same toy",
+              "kr": "모든 사람이 같은 장난감을 원한다",
+              "correct": false
+            },
+            {
+              "en": "People do not want gifts",
+              "kr": "사람들은 선물을 원하지 않는다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Gift Choices in the Korean Community in the Philippines",
+        "title_kr": "필리핀 한인 사회의 선물 선택",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may celebrate Christmas in different ways and have different gift traditions. The reported Filipino wish-list trend can prompt them to think about what relatives or friends actually find useful, rather than assuming everyone wants the same thing. Asking someone about their needs or setting a budget together can help make gift-giving thoughtful. The article does not report the preferences of Korean residents specifically.",
+        "text_kr": "필리핀에 사는 한인 가족은 각기 다른 방식으로 크리스마스를 기념하고 선물 문화를 이어 갈 수 있습니다. 필리핀 사람들의 소원 목록에 관한 보도는 친척이나 친구가 실제로 무엇을 필요로 하는지 생각해 보게 합니다. 모두가 같은 선물을 원한다고 단정하기보다 필요한 것을 묻거나 예산을 함께 정하면 더 세심하게 선물을 고를 수 있습니다. 이 기사는 한인 거주자의 선호를 따로 조사해 보도한 것은 아닙니다.",
+        "bilingual_en": "A thoughtful gift starts with the person receiving it, not an assumption about a whole group.",
+        "bilingual_kr": "세심한 선물은 집단 전체에 대한 추측이 아니라 받는 사람에 대한 관심에서 시작됩니다.",
+        "speaking_en": "Suggest a polite way a Korean teenager in the Philippines could ask a friend what kind of gift would be useful.",
+        "speaking_kr": "필리핀에 사는 한인 청소년이 친구에게 어떤 선물이 필요한지 예의 있게 물어보는 말을 제안해 봅시다.",
+        "writing_en": "Write a short gift plan for a friend, including one practical choice and why it suits them.",
+        "writing_kr": "친구에게 줄 실용적인 선물 한 가지와 그 친구에게 어울리는 이유를 담아 짧은 계획을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "tradition",
+            "kr": "전통"
+          },
+          {
+            "en": "budget",
+            "kr": "예산"
+          },
+          {
+            "en": "thoughtful",
+            "kr": "세심한"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Is a Practical Gift the Best Gift?",
+        "title_kr": "실용적인 선물이 가장 좋은 선물일까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A preference for money and useful items may suggest that recipients value flexibility or everyday usefulness. But a gift can also carry emotional meaning, express creativity, or connect to a shared memory. The headline gives a broad preference without survey details, so it cannot settle what makes the best gift for every person. A good choice may depend on both the recipient’s needs and the relationship between giver and receiver.",
+        "text_kr": "돈과 실용적인 물건을 선호한다는 보도는 받는 사람이 선택의 자유나 일상에서의 쓸모를 중요하게 여길 수 있음을 보여 줍니다. 하지만 선물은 감정을 전하거나 창의성을 표현하고, 함께한 기억을 떠올리게 할 수도 있습니다. 제목에는 조사 세부 정보가 없으므로 모든 사람에게 어떤 선물이 가장 좋은지 단정할 수 없습니다. 좋은 선물은 받는 사람의 필요와 주는 사람과의 관계를 함께 고려해 정할 수 있습니다.",
+        "bilingual_en": "The best gift may balance usefulness with personal meaning.",
+        "bilingual_kr": "가장 좋은 선물은 실용성과 개인적인 의미를 함께 담을 수 있습니다.",
+        "speaking_en": "State whether usefulness or personal meaning matters more in a gift, and support your view with an example.",
+        "speaking_kr": "선물에서 실용성과 개인적인 의미 중 무엇이 더 중요한지 정하고 예를 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on whether money is a better gift than a carefully chosen object.",
+        "writing_kr": "돈이 정성껏 고른 물건보다 더 좋은 선물인지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "For Christmas gifts, should people prioritize what recipients can use, or the personal meaning behind a gift?",
+        "debate_kr": "크리스마스 선물을 고를 때 받는 사람이 쓸모 있게 사용할 것을 우선해야 할까요, 아니면 선물에 담긴 개인적인 의미를 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "flexibility",
+            "kr": "선택의 자유"
+          },
+          {
+            "en": "personal meaning",
+            "kr": "개인적인 의미"
+          },
+          {
+            "en": "recipient",
+            "kr": "받는 사람"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why might someone prefer money to a surprise gift?",
+      "What makes a practical gift thoughtful?",
+      "How could a survey learn what different people want?"
+    ],
+    "suggestions_kr": [
+      "누군가 깜짝 선물보다 돈을 더 좋아하는 이유는 무엇일까요?",
+      "실용적인 선물을 세심한 선물로 만드는 것은 무엇일까요?",
+      "설문 조사는 사람마다 원하는 것이 다른지 어떻게 알아볼 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether a reported wish-list trend reflects what people truly want, especially when survey details are not given?",
+      "question_kr": "조사 세부 정보가 제시되지 않았을 때, 보도된 소원 목록의 경향이 사람들이 실제로 원하는 것을 반영하는지 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that people prefer practical gifts against a counter-example: someone may value a sentimental gift more. What survey question or evidence could help compare these preferences?",
+      "task_kr": "사람들이 실용적인 선물을 선호한다는 주장을 감성적인 선물을 더 소중히 여기는 사람이라는 반례와 비교해 봅시다. 두 선호를 비교하려면 어떤 설문 문항이나 근거가 필요할까요?"
+    }
+  }
+}

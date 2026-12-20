@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-12-20T08:19:28+08:00",
+  "apod": {
+    "date": "2026-12-19",
+    "title": "Pinhole Panorama Solargraph",
+    "explanation": "The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21.",
+    "image_url": "",
+    "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+    "credit": "Anna Milovanova",
+    "page_url": "https://science.nasa.gov/image-article/apod-2019-december-21-solstice-to-solstice-solargraph-timelapse/",
+    "source": "NASA Astronomy Picture of the Day",
+    "media_type": "image",
+    "fetched_via": "apod-page",
+    "license_status": "copyrighted",
+    "license_basis": "individual copyright holder named",
+    "reuse_confirmed": false,
+    "fetched_at": "2026-12-20T08:18:07+08:00",
+    "image_mode": "link_only",
+    "local_image": "",
+    "ai_generated": false,
+    "ai_error": "dall-e-3 HTTP 400: Unknown parameter: 'response_format'."
+  }
+}

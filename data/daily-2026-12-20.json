@@ -1,0 +1,982 @@
+{
+  "edition_date": "2026-12-20",
+  "header_date_line": "SUNDAY, DECEMBER 20, 2026 | PHILIPPINES | VOL. 232",
+  "dashboard": {
+    "php_krw_rate": "20.91",
+    "weather_en": "28°C Clear",
+    "weather_kr": "28°C 맑음",
+    "date": "2026.12.20",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 26°",
+    "weather_range_kr": "최고 34° / 최저 26°",
+    "weather_pop": 7,
+    "date_iso": "2026-12-20",
+    "updated_at_pht": "2026-12-20 08:17 PHT"
+  },
+  "cover_story": {
+    "headline_en": "NAIA Christmas rush brings farewells and reunions",
+    "headline_kr": "크리스마스 여행객으로 붐비는 NAIA, 이별과 재회가 교차",
+    "subtitle_en": "GMA News reports emotional farewells and joyful reunions at the airport as the Christmas rush continues. The scenes show how holiday travel gives different families different priorities.",
+    "subtitle_kr": "GMA 뉴스는 크리스마스 여행객이 몰리는 가운데 공항에서 이별의 아쉬움과 재회의 기쁨이 교차했다고 전했습니다. 명절 이동은 가족마다 서로 다른 우선순위를 드러냅니다.",
+    "body_en": [
+      "Emotional farewells and joyful reunions marked the Christmas rush at Ninoy Aquino International Airport, according to GMA News. The headline offers a glimpse of two sides of holiday travel: some people are leaving loved ones, while others are welcoming them.",
+      "Other reports in today's headlines describe travelers flocking to bus terminals, heavy traffic on NLEX amid the holiday rush, and more than 26,000 outbound sea passengers logged early on December 19. Together, these reports point to busy travel across different parts of the country, without suggesting that every traveler faces the same circumstances.",
+      "For Korean residents in the Philippines, the airport scenes are a timely reminder to make travel plans with family needs in mind and to agree on a clear priority: a smooth departure, a warm reunion, or time together before parting. The headline does not give airport procedures or travel advice, but it shows why patience and consideration matter when many people are moving for the holidays."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 크리스마스 이동이 이어지는 니노이 아키노 국제공항(NAIA)에서는 이별의 아쉬움과 반가운 재회가 함께 나타났습니다. 이 장면은 명절 여행의 두 모습을 보여줍니다. 누군가는 사랑하는 사람을 두고 떠나고, 누군가는 그들을 맞이합니다.",
+      "오늘 다른 보도에서는 버스터미널에 여행객이 몰리고, 연휴 이동으로 NLEX 교통이 느려졌으며, 12월 19일 이른 시간에 출항한 해상 승객이 2만 6천 명을 넘었다고 전했습니다. 여러 교통수단에서 이동이 활발하다는 점을 보여주지만, 모든 여행객의 사정이 같다는 뜻은 아닙니다.",
+      "필리핀에 거주하는 한국인에게 공항의 풍경은 가족의 필요를 고려해 여행 계획을 세우고, 무엇을 우선할지 미리 의논하라는 신호가 될 수 있습니다. 원활한 출발인지, 반가운 재회인지, 떠나기 전 함께 보내는 시간인지 우선순위는 가족마다 다를 수 있습니다. 기사에는 공항 이용 절차나 구체적인 여행 안내가 담기지 않았지만, 연말 이동이 많은 때일수록 인내와 배려가 중요하다는 점을 보여줍니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013171/emotional-farewells-joyful-reunions-mark-istmas-rush-at-naia/story/",
+    "image_seed": "cover-2026-12-20",
+    "image_query": "airport holiday farewells family reunion",
+    "image_caption": "Photo: AI-generated illustration of holiday farewells and reunions at an airport; based on GMA News, December 20, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "NLEX traffic slows as holiday rush brings reported crashes",
+    "headline_kr": "연말 이동으로 NLEX 정체, 여러 교통사고도 보고돼",
+    "lead_en": "GMA News reports that traffic slowed on NLEX amid the holiday rush and that multiple road crashes were reported. Travelers, including Korean residents driving or arranging trips, may want to allow flexibility in their plans; the headline does not specify locations or causes.",
+    "lead_kr": "GMA 뉴스는 연말 이동이 몰리면서 NLEX 교통이 느려졌고 여러 도로 교통사고가 보고됐다고 전했습니다. 직접 운전하거나 이동을 준비하는 한국인도 일정에 여유를 둘 필요가 있지만, 기사 제목에는 사고 지점이나 원인이 구체적으로 나오지 않았습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013170/nlex-traffic-slows-amid-holiday-rush-multiple-road-crashes-reported/story/",
+    "image_seed": "feat-2026-12-20",
+    "image_query": "holiday traffic highway cars",
+    "desk": "Safety Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Money and practical items lead Filipino Christmas wish lists",
+      "headline_kr": "필리핀인의 크리스마스 선물 희망 목록, 현금과 실용품이 상위",
+      "summary_en": "GMA News reports that money and practical gifts top Filipinos' Christmas wish lists. The headline points to a preference for useful presents, without specifying survey details.",
+      "summary_kr": "GMA 뉴스는 필리핀인의 크리스마스 선물 희망 목록에서 현금과 실용적인 선물이 상위에 올랐다고 전했습니다. 제목에는 조사 세부 내용은 담기지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013168/money-practical-gifts-top-istmas-wish-lists-of-filipinos/story/",
+      "image_seed": "news1-2026-12-20",
+      "image_query": "practical Christmas gifts money",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "National Artist Fides Cuyugan-Asensio dies at 97",
+      "headline_kr": "국가 예술가 피데스 쿠유간-아센시오, 97세로 별세",
+      "summary_en": "Rappler reports the death of National Artist for Music Fides Cuyugan-Asensio at 97. The headline identifies her as a major figure in Philippine music.",
+      "summary_kr": "래플러는 음악 분야 국가 예술가 피데스 쿠유간-아센시오가 97세로 별세했다고 보도했습니다. 제목은 그녀를 필리핀 음악계의 주요 인물로 소개합니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/people/obituary/national-artist-fides-cuyugan-asensio-dies/",
+      "image_seed": "news2-2026-12-20",
+      "image_query": "Filipino music artist tribute",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "DND welcomes closer Philippines-Japan defense ties",
+      "headline_kr": "국방부, 필리핀·일본 국방 협력 강화 환영",
+      "summary_en": "Philstar reports that the Department of National Defense welcomed a boost in Philippines-Japan defense ties. The headline signals closer cooperation between the two countries.",
+      "summary_kr": "필스타는 국방부가 필리핀과 일본의 국방 관계 강화를 환영했다고 보도했습니다. 제목은 양국 간 협력 확대를 전합니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/20/2577996/dnd-welcomes-boost-philippines-japan-defense-ties",
+      "image_seed": "news3-2026-12-20",
+      "image_query": "Philippines Japan defense meeting",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Warehouse fire reported in Taguig City",
+      "headline_kr": "타기그시 창고에서 화재 발생",
+      "summary_en": "GMA News reports a fire at a warehouse in Taguig City. The headline provides no further details on the cause, damage or injuries.",
+      "summary_kr": "GMA 뉴스는 타기그시의 한 창고에서 화재가 발생했다고 보도했습니다. 제목에는 원인과 피해, 부상자에 관한 추가 정보가 없습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013176/fire-hits-warehouse-in-taguig-city/story/",
+      "image_seed": "news4-2026-12-20",
+      "image_query": "warehouse fire emergency response",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "priority",
+    "pronunciation": "pry-OR-uh-tee",
+    "type": "noun",
+    "definition_en": "Something that is more important than other things and is dealt with first.",
+    "definition_kr": "다른 일보다 더 중요하게 여겨 먼저 처리하는 것.",
+    "example_en": "For one family, a safe departure may be the priority; for another, a joyful reunion may be.",
+    "example_kr": "어떤 가족에게는 안전한 출발이, 다른 가족에게는 반가운 재회가 우선순위일 수 있습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — When people have several needs but cannot do everything first, they need a shared way to decide what comes first. A priority names the thing they choose to handle before the others.",
+      "rule_kr": "01단계 — 여러 필요를 한꺼번에 해결할 수 없을 때, 무엇을 먼저 할지 정하는 기준이 필요합니다. 우선순위는 다른 일보다 먼저 챙기기로 한 일을 가리킵니다.",
+      "reality_en": "Step 02 — The value is clarity: people can see what the group is trying to protect first. At the airport, families may have different priorities around leaving or welcoming loved ones.",
+      "reality_kr": "02단계 — 우선순위가 분명하면 무엇을 먼저 지키려는지 알 수 있습니다. 공항에서는 가족마다 떠나는 일과 사랑하는 사람을 맞이하는 일의 우선순위가 다를 수 있습니다.",
+      "sandcastle_en": "Step 03 — A priority becomes an empty label if people never say whose needs it serves or reconsider it when circumstances change. A plan that ignores one group's needs can break down.",
+      "sandcastle_kr": "03단계 — 누구의 필요를 위한 우선순위인지 설명하지 않거나 상황이 바뀌어도 다시 살피지 않으면, 그 말은 빈 껍데기가 됩니다. 한쪽의 필요를 외면한 계획은 무너질 수 있습니다.",
+      "new_axis_en": "Step 04 — For holiday travel, add consideration: make the priority clear while recognizing that other families may be leaving or reuniting too.",
+      "new_axis_kr": "04단계 — 연말 이동에서는 배려를 더해야 합니다. 무엇을 우선하는지 분명히 하면서도 다른 가족에게도 이별과 재회가 있음을 살펴야 합니다.",
+      "kid_prompt_en": "Today's airport story shows both farewells and reunions; what would be your family's priority, and why?",
+      "kid_prompt_kr": "오늘 공항 기사에는 이별과 재회가 모두 나옵니다. 우리 가족의 우선순위는 무엇일지, 그 이유는 무엇인지 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Some families are saying goodbye at NAIA while others are reuniting. Which should a family make its priority when planning a holiday airport visit, and why? Use an example.",
+    "det_question_kr": "NAIA에서 어떤 가족은 작별하고 다른 가족은 재회하고 있습니다. 연휴에 공항을 찾을 때 가족은 무엇을 우선순위로 삼아야 할까요? 이유와 예를 들어 설명하세요.",
+    "det_structure_en": "1. State your choice. 2. Give a reason. 3. Use the airport story as an example. 4. Close by explaining why your priority helps.",
+    "det_structure_kr": "1. 선택을 밝힙니다. 2. 이유를 제시합니다. 3. 공항 기사로 예를 듭니다. 4. 그 우선순위가 왜 도움이 되는지 마무리합니다.",
+    "det_link_en": "Use the cover story's contrast between farewells and reunions as your evidence.",
+    "det_link_kr": "커버 스토리에 나온 이별과 재회의 대비를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do the words journalists choose shape what readers know about a shared public experience?",
+    "tok_question_kr": "기자가 선택한 단어는 사람들이 함께 겪는 일을 독자가 이해하는 방식에 어떤 영향을 줄까요?",
+    "aok_en": "Human Sciences · The Arts",
+    "aok_kr": "인간과학 · 예술",
+    "wok_en": "Language · Emotion",
+    "wok_kr": "언어 · 감정",
+    "claim_en": "By naming both farewells and reunions, the report presents holiday airport travel as an experience with different emotional meanings.",
+    "claim_kr": "보도에서 이별과 재회를 함께 언급함으로써 연휴 공항 이동이 서로 다른 감정을 담은 경험임을 보여줍니다.",
+    "counterclaim_en": "A headline cannot tell us how common either experience is or what each traveler personally feels.",
+    "counterclaim_kr": "헤드라인만으로는 각 경험이 얼마나 흔한지, 여행객 한 사람 한 사람이 무엇을 느끼는지 알 수 없습니다.",
+    "teded_keyword": "news framing",
+    "teded_why_en": "Look for how a lesson explains the way selection and wording can guide an audience's understanding.",
+    "teded_why_kr": "정보의 선택과 표현이 독자의 이해를 어떻게 이끌 수 있는지 설명하는 내용을 찾아보세요.",
+    "think_task_en": "Compare the words “farewells” and “reunions”: what feelings do they invite, and what does the headline leave unknown?",
+    "think_task_kr": "‘이별’과 ‘재회’라는 단어를 비교해 보세요. 어떤 감정을 떠올리게 하며, 헤드라인만으로는 무엇을 알 수 없나요?",
+    "dig_deeper_en": "Read the full GMA News report and identify the exact details it gives about the airport scenes; separate those details from what you infer.",
+    "dig_deeper_kr": "GMA 뉴스 원문을 읽고 공항 풍경에 관해 실제로 제시한 세부 내용을 찾으세요. 기사에 있는 사실과 자신의 추론을 구분하세요.",
+    "essay_task_en": "In about 150 words, discuss how language and emotion shape what readers know about the airport story. Use Human Sciences and The Arts as your Areas of Knowledge, and Language and Emotion as your Ways of Knowing.",
+    "essay_task_kr": "약 150단어로 언어와 감정이 공항 기사에 대한 독자의 지식에 어떤 영향을 주는지 논하세요. 지식 영역으로 인간과학과 예술을, 인식 방법으로 언어와 감정을 활용하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "At NAIA during the Christmas rush, some families are saying goodbye while others are welcoming loved ones. Travelers leaving want their farewells, and arriving travelers and families want their reunions to matter too. Airport staff must serve people in both situations, although the headline does not describe the airport's procedures or available capacity. The groups cannot all receive unlimited time and attention at once, so they must decide how to share them.",
+      "scenario_kr": "크리스마스 이동이 이어지는 NAIA에서는 어떤 가족은 작별하고 다른 가족은 사랑하는 사람을 맞이합니다. 떠나는 여행객은 작별의 시간을 원하고, 도착한 여행객과 가족도 재회의 순간을 소중히 여기고 싶어 합니다. 공항 직원은 두 상황의 이용객을 모두 응대해야 하지만, 헤드라인에는 공항 절차나 수용 여력이 나오지 않습니다. 모두가 시간과 관심을 원하는 만큼 동시에 받을 수는 없으므로 이를 어떻게 나눌지 정해야 합니다.",
+      "constraints": [
+        {
+          "en": "Departing families want meaningful farewells, while arriving families want welcoming reunions.",
+          "kr": "떠나는 가족은 의미 있는 작별을 원하고, 도착한 가족은 반가운 재회를 원합니다."
+        },
+        {
+          "en": "The available time and attention at a busy airport cannot be unlimited.",
+          "kr": "붐비는 공항에서 쓸 수 있는 시간과 관심에는 한계가 있습니다."
+        },
+        {
+          "en": "If one group receives more time and attention, the other group may have less of both.",
+          "kr": "한쪽이 더 많은 시간과 관심을 받으면 다른 쪽은 그만큼 덜 받을 수 있습니다."
+        }
+      ],
+      "question_en": "Design a way to share time and attention between departing and arriving families and the staff serving them. Explain the trade-offs, what you would sacrifice, and what you would protect first.",
+      "question_kr": "떠나는 가족과 도착하는 가족, 그리고 두 집단을 응대하는 직원 사이에 시간과 관심을 나누는 방안을 설계하세요. 어떤 상충 관계가 있는지, 무엇을 포기하고 무엇을 먼저 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "priority",
+          "meaning_en": "Something treated as more important than other things.",
+          "meaning_kr": "다른 것보다 더 중요하게 여기는 것.",
+          "role_in_dilemma_en": "Priority helps families and staff identify whose time or needs are handled first.",
+          "role_in_dilemma_kr": "우선순위는 가족과 직원이 누구의 시간이나 필요를 먼저 다룰지 정하도록 돕습니다."
+        },
+        {
+          "word": "consideration",
+          "meaning_en": "Careful thought about someone else's needs or feelings.",
+          "meaning_kr": "다른 사람의 필요나 감정을 헤아리는 일.",
+          "role_in_dilemma_en": "Consideration makes the plan account for both those saying goodbye and those welcoming loved ones.",
+          "role_in_dilemma_kr": "배려는 작별하는 사람과 사랑하는 이를 맞이하는 사람을 모두 계획에 반영하게 합니다."
+        },
+        {
+          "word": "capacity",
+          "meaning_en": "The ability or amount that can be handled.",
+          "meaning_kr": "감당하거나 처리할 수 있는 능력 또는 규모.",
+          "role_in_dilemma_en": "Capacity names the limit on the time and attention available to families and staff.",
+          "role_in_dilemma_kr": "수용 능력은 가족과 직원에게 제공할 수 있는 시간과 관심의 한계를 나타냅니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Priority names what is handled first; consideration asks whose needs are recognized; capacity marks what can be handled. Together, they show why sharing time and attention is difficult.",
+          "body_kr": "우선순위는 무엇을 먼저 다룰지, 배려는 누구의 필요를 살필지, 수용 능력은 무엇을 감당할 수 있는지를 나타냅니다. 이 세 단어는 시간과 관심을 나누기 어려운 이유를 보여줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Departing families, arriving families and airport staff have different needs, while time and attention are limited. The headline does not say how airport procedures or capacity resolve that conflict.",
+          "body_kr": "떠나는 가족, 도착하는 가족, 공항 직원은 서로 다른 필요가 있지만 시간과 관심은 한정됩니다. 헤드라인만으로는 공항 절차나 수용 능력이 이 갈등을 어떻게 해결하는지 알 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF priority goes to departing families, THEN their farewells receive more attention, but arriving families may receive less; IF consideration is shared across both groups, THEN both are recognized, but each may receive less individual time.",
+          "body_kr": "IF 떠나는 가족을 우선하면 THEN 작별에 더 많은 관심을 줄 수 있지만 도착한 가족은 덜 받을 수 있습니다. IF 두 집단에 배려를 나누면 THEN 양쪽을 살필 수 있지만 각 가족이 받는 개별 시간은 줄어들 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of fair, clearly explained attention rather than simply favoring departures or reunions. Protect consideration for both groups while adapting the plan to actual capacity.",
+          "body_kr": "출발이나 재회 중 한쪽만 고르는 대신 공정하고 설명 가능한 관심 배분을 기준으로 삼으세요. 실제 수용 능력에 맞춰 계획을 조정하면서 두 집단 모두에 대한 배려를 지키세요."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-20",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which set of words best describes the different jobs needed to solve the airport dilemma?",
+          "question_kr": "공항 난제를 풀 때 필요한 서로 다른 역할을 가장 잘 나타내는 단어 묶음은 무엇인가요?",
+          "options": [
+            {
+              "en": "Priority, consideration, and capacity",
+              "kr": "Priority, consideration, and capacity",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Farewell, reunion, and headline",
+              "kr": "Farewell, reunion, and headline",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Airport, Christmas, and travel",
+              "kr": "Airport, Christmas, and travel",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This shows that solving the dilemma requires deciding what comes first, whose needs count, and what can be handled.",
+          "explain_kr": "난제를 풀려면 무엇을 먼저 할지, 누구의 필요를 살필지, 무엇을 감당할 수 있는지 따져야 한다는 점을 보여줍니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What makes the current approach hard to judge from the headline alone?",
+          "question_kr": "헤드라인만으로 현재 대응을 판단하기 어려운 이유는 무엇인가요?",
+          "options": [
+            {
+              "en": "It does not describe procedures or available capacity",
+              "kr": "It does not describe procedures or available capacity",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "It does not say which country celebrates Christmas",
+              "kr": "It does not say which country celebrates Christmas",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "It gives the exact time each family spends at the airport",
+              "kr": "It gives the exact time each family spends at the airport",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The report headline names the scenes but leaves the airport's process and capacity unknown.",
+          "explain_kr": "보도 제목은 현장을 전하지만 공항의 절차와 수용 능력은 알려주지 않습니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch captures the genuine trade-off in the dilemma?",
+          "question_kr": "난제의 실제 상충 관계를 나타내는 선택지는 무엇인가요?",
+          "options": [
+            {
+              "en": "More attention for departures may leave less for reunions; sharing it can mean less time for each family",
+              "kr": "More attention for departures may leave less for reunions; sharing it can mean less time for each family",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Giving every family unlimited attention removes every trade-off",
+              "kr": "Giving every family unlimited attention removes every trade-off",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Ignoring both groups guarantees a joyful reunion",
+              "kr": "Ignoring both groups guarantees a joyful reunion",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This recognizes that any choice over limited attention affects the other group.",
+          "explain_kr": "한정된 관심을 어떻게 배분하든 다른 집단에 영향을 준다는 점을 짚습니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard is a new value axis rather than a simple side-taking choice?",
+          "question_kr": "한쪽을 단순히 고르는 대신 새로운 가치 기준을 세운 것은 무엇인가요?",
+          "options": [
+            {
+              "en": "Fair, clearly explained attention adjusted to capacity",
+              "kr": "Fair, clearly explained attention adjusted to capacity",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Always favor departures, whatever the circumstances",
+              "kr": "Always favor departures, whatever the circumstances",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Always favor reunions, whatever the circumstances",
+              "kr": "Always favor reunions, whatever the circumstances",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This sets a standard of fairness and explanation that can account for both groups and real limits.",
+          "explain_kr": "양쪽 집단과 현실적인 한계를 함께 고려할 수 있는 공정성과 설명 가능성의 기준입니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Protect time for departing families",
+          "label_kr": "떠나는 가족의 시간을 먼저 지킨다",
+          "summary_en": "Give priority to farewells before travelers leave.",
+          "summary_kr": "여행객이 떠나기 전에 작별할 시간을 우선합니다.",
+          "attack_en": "Arriving families also want joyful reunions; if departures receive more attention, those families may bear the cost.",
+          "attack_kr": "도착한 가족도 반가운 재회를 원합니다. 출발에 더 많은 관심을 주면 그 가족들이 비용을 치를 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Share attention across both groups",
+          "label_kr": "두 집단에 관심을 나눈다",
+          "summary_en": "Recognize farewells and reunions in the way attention is shared.",
+          "summary_kr": "관심을 나눌 때 작별과 재회를 모두 살핍니다.",
+          "attack_en": "Sharing attention may leave each family with less time, so departing travelers and their loved ones may feel their farewell is rushed.",
+          "attack_kr": "관심을 나누면 가족마다 받는 시간이 줄어 작별하는 여행객과 가족이 충분히 인사하지 못한다고 느낄 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "priority",
+      "stage1": {
+        "sentence_en": "The airport scenes show how holiday travel gives different families different ______.",
+        "sentence_kr": "공항 풍경은 연휴 이동에서 가족마다 서로 다른 ______가 있음을 보여줍니다.",
+        "answer": "priority",
+        "accept": [
+          "priority",
+          "priorities"
+        ],
+        "explain_en": "Priority fits because the sentence describes what different families consider most important.",
+        "explain_kr": "가족마다 가장 중요하게 여기는 것이 다르다는 문장이므로 priority가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "What is one priority you would set for your study time today?",
+        "prompt_kr": "오늘 공부 시간에서 무엇을 하나 우선순위로 정하겠나요?",
+        "example_en": "My priority is finishing my English reading before I play.",
+        "example_kr": "내 우선순위는 놀기 전에 영어 읽기를 끝내는 것이다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should decide their priorities before a busy family trip? Explain why.",
+        "prompt_kr": "바쁜 가족 여행을 앞두고 사람들은 우선순위를 정해야 한다는 데 동의하나요? 이유를 설명하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the priority of …",
+            "hint_kr": "… 왜냐하면 …의 우선순위가 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that families should decide their priority before a busy trip because it helps them plan around what matters most. For this reason, everyone can understand the plan."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "priority",
+        "prioritys",
+        "priorityed",
+        "prioritying",
+        "the priority",
+        "prior",
+        "priore",
+        "priores",
+        "priored",
+        "prioring"
+      ],
+      "evidence_words": [
+        "NAIA",
+        "Christmas rush",
+        "farewells",
+        "reunions",
+        "travelers",
+        "airport"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-19",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "How we can detect pretty much anything",
+    "title_kr": "거의 모든 것을 찾아내는 방법",
+    "speaker": "Hélène Morlon and Anna Papadopoulou",
+    "summary_en": "Scientists have been staking out a forest in Montana for an animal that’s notoriously tricky to find. Camera traps haven’t offered definitive evidence, and experts can’t identify its tracks with certainty. But within the past decades, researchers have developed methods that can detect even the most elusive species. So how does it work? Hélène Morlon & Anna Papadopoulou dig into DNA metabarcoding.",
+    "summary_kr": "과학자들은 찾기 어렵기로 악명 높은 동물을 찾아 몬태나주의 한 숲을 조사하고 있습니다. 카메라 함정으로는 확실한 증거를 얻지 못했고, 전문가들도 발자국만으로 그 동물인지 확신할 수 없습니다. 하지만 지난 수십 년 사이 연구자들은 가장 찾기 힘든 종도 발견할 수 있는 방법을 개발했습니다. 그 방법은 어떻게 작동할까요? 엘렌 모르롱과 안나 파파도풀루가 DNA 메타바코딩을 살펴봅니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=bdwU_ZPk1cY",
+    "youtube_id": "bdwU_ZPk1cY",
+    "thumbnail": "https://img.youtube.com/vi/bdwU_ZPk1cY/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So how does it work?",
+        "q_kr": "그 방법은 어떻게 작동할까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow each step from traces left behind to evidence scientists can read.",
+      "intro_kr": "생물이 남긴 흔적이 과학자가 읽을 수 있는 증거가 되기까지의 과정을 따라가 보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So how does it work?",
+          "q_kr": "그 방법은 어떻게 작동할까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Living things leave traces",
+              "title_kr": "생물은 흔적을 남겨요",
+              "text_en": "Animals shed tiny bits of DNA in hair, skin, or waste. These traces can remain in the environment even when the animal itself is hard to see.",
+              "text_kr": "동물은 털이나 피부 조각, 배설물 등에 작은 DNA 흔적을 남깁니다. 동물을 직접 보기 어려워도 이런 흔적은 주변 환경에서 발견될 수 있어요."
+            },
+            {
+              "step": "02",
+              "title_en": "Collect and read DNA barcodes",
+              "title_kr": "DNA 바코드를 모아 읽어요",
+              "text_en": "Researchers collect a sample, such as soil or water, and examine selected DNA regions. These regions act like barcodes that can help distinguish species.",
+              "text_kr": "연구자들은 흙이나 물 같은 시료를 모아 DNA의 특정 부분을 살펴봅니다. 이 부분은 종을 구별하는 데 도움이 되는 바코드처럼 쓰입니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Compare the clues",
+              "title_kr": "DNA 단서를 대조해요",
+              "text_en": "A sample may contain DNA from many species, so researchers compare the sequences with reference data. Matching sequences can reveal which organisms left traces in that place.",
+              "text_kr": "한 시료에는 여러 종의 DNA가 섞여 있을 수 있어 연구자들은 DNA 배열을 참고 자료와 대조합니다. 배열이 맞으면 그곳에 어떤 생물이 흔적을 남겼는지 알아낼 수 있습니다."
+            }
+          ],
+          "answer_en": "DNA metabarcoding works by collecting environmental traces, reading selected DNA barcodes, and matching them to reference data to identify species.",
+          "answer_kr": "DNA 메타바코딩은 환경에 남은 흔적을 모으고, 특정 DNA 바코드를 읽어 참고 자료와 대조함으로써 어떤 종이 있었는지 알아내는 방법입니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "See how reading tiny traces connects DNA detection to other subjects and everyday tools.",
+      "intro_kr": "아주 작은 흔적을 읽는 원리가 DNA 탐지뿐 아니라 다른 과목과 일상 속 도구에도 어떻게 이어지는지 살펴보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "chemistry",
+          "tag_kr": "화학",
+          "title_en": "A sample is a mixture",
+          "title_kr": "시료는 여러 물질의 혼합물",
+          "text_en": "A scoop of soil can contain material from many organisms, much like a mixture contains different ingredients. Scientists use lab methods to separate or analyze parts of that mixture and look for DNA clues.",
+          "text_kr": "한 줌의 흙에는 여러 생물에서 나온 물질이 들어 있을 수 있어요. 혼합물 속 여러 성분을 살펴보듯, 과학자들은 실험 방법으로 시료를 분석해 DNA 단서를 찾습니다."
+        },
+        {
+          "tag_en": "computer science",
+          "tag_kr": "컴퓨터 과학",
+          "title_en": "Matching a sequence to a database",
+          "title_kr": "DNA 배열을 자료와 대조하기",
+          "text_en": "DNA sequences can be compared with reference data, in a way that resembles searching for a match in a large digital library. A match is useful evidence, but the result depends on the quality of the sample and the reference information.",
+          "text_kr": "DNA 배열은 큰 디지털 도서관에서 알맞은 항목을 찾듯 참고 자료와 대조할 수 있어요. 일치 결과는 유용한 증거지만, 시료와 참고 자료의 질에 따라 결과가 달라질 수 있습니다."
+        },
+        {
+          "tag_en": "ecology",
+          "tag_kr": "생태학",
+          "title_en": "Finding life without seeing it",
+          "title_kr": "직접 보지 않고 생물을 찾기",
+          "text_en": "Ecologists can use environmental DNA to look for signs of organisms that are difficult to observe directly. These clues can help researchers study which species may be present in a habitat.",
+          "text_kr": "생태학자들은 환경 DNA를 이용해 직접 관찰하기 어려운 생물의 흔적을 찾을 수 있어요. 이런 단서는 어떤 종이 서식지에 있을 가능성이 있는지 연구하는 데 도움을 줍니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: priority",
+        "title_kr": "오늘의 단어: priority",
+        "text_en": "Today’s paper word is “priority” — Something that is more important than other things and is dealt with first. Connect it with today’s cover story: NAIA Christmas rush brings farewells and reunions",
+        "text_kr": "오늘의 신문 단어는 ‘priority’ — 다른 일보다 더 중요하게 여겨 먼저 처리하는 것. 오늘의 커버 스토리와 연결해 보세요: 크리스마스 여행객으로 붐비는 NAIA, 이별과 재회가 교차",
+        "word": "priority",
+        "word_def_en": "Something that is more important than other things and is dealt with first.",
+        "word_def_kr": "다른 일보다 더 중요하게 여겨 먼저 처리하는 것.",
+        "cover_en": "NAIA Christmas rush brings farewells and reunions",
+        "cover_kr": "크리스마스 여행객으로 붐비는 NAIA, 이별과 재회가 교차",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use each video to ask a new question about DNA, information, and evidence.",
+      "intro_kr": "각 영상을 보며 DNA와 정보, 증거에 관한 새로운 질문을 떠올려 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "Is DNA the future of data storage?",
+          "url": "https://www.youtube.com/watch?v=r8qWc9X4f6k",
+          "youtube_id": "r8qWc9X4f6k",
+          "thumbnail": "https://img.youtube.com/vi/r8qWc9X4f6k/maxresdefault.jpg",
+          "question_en": "How could DNA be used to store digital information, and what challenges might that create?",
+          "question_kr": "DNA를 디지털 정보를 저장하는 데 어떻게 활용할 수 있으며, 어떤 어려움이 생길 수 있을까요?"
+        },
+        {
+          "index": 1,
+          "title": "Rosalind Franklin: DNA's unsung hero",
+          "url": "https://www.youtube.com/watch?v=BIP0lYrdirI",
+          "youtube_id": "BIP0lYrdirI",
+          "thumbnail": "https://img.youtube.com/vi/BIP0lYrdirI/maxresdefault.jpg",
+          "question_en": "How did Rosalind Franklin's work help scientists understand DNA's structure?",
+          "question_kr": "로절린드 프랭클린의 연구는 과학자들이 DNA의 구조를 이해하는 데 어떻게 도움이 되었을까요?"
+        },
+        {
+          "index": 2,
+          "title": "What can DNA tests really tell us about our ancestry?",
+          "url": "https://www.youtube.com/watch?v=YiydsMxOdM8",
+          "youtube_id": "YiydsMxOdM8",
+          "thumbnail": "https://img.youtube.com/vi/YiydsMxOdM8/maxresdefault.jpg",
+          "question_en": "What can an ancestry DNA test reveal, and what can it not tell us for certain?",
+          "question_kr": "조상 DNA 검사는 무엇을 알려 줄 수 있고, 무엇은 확실하게 알려 주지 못할까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine the mechanism with a connection to another subject in a short explanation.",
+      "intro_kr": "작동 원리와 다른 과목과의 연결을 짧은 설명에 담아 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how DNA metabarcoding can find a hard-to-see species. Include one connection to chemistry, computer science, or ecology.",
+      "prompt_kr": "DNA 메타바코딩이 보기 어려운 종을 어떻게 찾아낼 수 있는지 영어 2~3문장으로 설명하세요. 화학, 컴퓨터 과학, 생태학 중 한 과목과의 연결도 하나 포함하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "dna_trace",
+          "label_en": "DNA traces",
+          "label_kr": "DNA 흔적",
+          "keywords": [
+            "environmental dna",
+            "trace",
+            "sample",
+            "evidence"
+          ]
+        },
+        {
+          "id": "barcode",
+          "label_en": "DNA barcodes",
+          "label_kr": "DNA 바코드",
+          "keywords": [
+            "dna metabarcoding",
+            "barcode",
+            "sequence",
+            "marker"
+          ]
+        },
+        {
+          "id": "match",
+          "label_en": "Species identification",
+          "label_kr": "종 확인",
+          "keywords": [
+            "species",
+            "match",
+            "reference data",
+            "identify"
+          ]
+        }
+      ],
+      "model_en": "DNA metabarcoding uses environmental DNA traces from soil or water to look for species that are hard to see. Researchers compare DNA barcodes with reference data, much like searching a digital library for a match.",
+      "model_kr": "DNA 메타바코딩은 흙이나 물에 남은 환경 DNA 흔적을 이용해 보기 어려운 종을 찾습니다. 연구자들은 디지털 도서관에서 일치하는 자료를 찾듯 DNA 바코드를 참고 자료와 대조합니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-20",
+    "theme": {
+      "id": "space_quiz",
+      "icon": "🧠",
+      "en": "Space Quiz Review",
+      "kr": "우주 퀴즈 복습",
+      "weekday_index": 6,
+      "weekday_en": "Sunday",
+      "weekday_kr": "일요일"
+    },
+    "apod": {
+      "date": "2026-12-19",
+      "title": "Pinhole Panorama Solargraph",
+      "title_kr": "Pinhole Panorama Solargraph",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Anna Milovanova",
+      "credit_line": "NASA APOD · 2026.12.19 · Credit & Copyright: Anna Milovanova",
+      "reference_credit": "NASA APOD · 2026.12.19 · Anna Milovanova",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21.",
+      "explanation_kr": "The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21.",
+      "page_url": "https://science.nasa.gov/image-article/apod-2019-december-21-solstice-to-solstice-solargraph-timelapse/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame.",
+      "summary_kr": "The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "planet",
+          "meaning_en": "a large round body that orbits a star",
+          "meaning_kr": "별 주위를 도는 크고 둥근 천체",
+          "example_en": "Astronomers used the idea of “planet” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘planet’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "star",
+          "meaning_en": "a huge ball of hot gas that makes its own light",
+          "meaning_kr": "스스로 빛을 내는 거대한 뜨거운 가스 덩어리",
+          "example_en": "Astronomers used the idea of “star” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘star’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “Pinhole Panorama Solargraph”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘Pinhole Panorama Solargraph’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of Pinhole Panorama Solargraph because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": [
+      {
+        "q_en": "How long does light from the Sun take to reach Earth?",
+        "q_kr": "태양의 빛이 지구에 도착하기까지 얼마나 걸릴까요?",
+        "options": [
+          {
+            "en": "About 8 minutes",
+            "kr": "약 8분"
+          },
+          {
+            "en": "About 8 seconds",
+            "kr": "약 8초"
+          },
+          {
+            "en": "About 8 hours",
+            "kr": "약 8시간"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Sunlight crosses about 150 million km at 300,000 km/s — roughly 8 minutes.",
+        "explain_kr": "햇빛은 약 1억 5천만 km를 초속 30만 km로 날아와 약 8분이 걸립니다."
+      },
+      {
+        "q_en": "Why does ice float on liquid water?",
+        "q_kr": "얼음은 왜 액체 물 위에 뜰까요?",
+        "options": [
+          {
+            "en": "Ice is less dense than liquid water",
+            "kr": "얼음이 액체 물보다 밀도가 작기 때문에"
+          },
+          {
+            "en": "Ice is colder, so it becomes lighter",
+            "kr": "얼음은 차가워서 가벼워지므로"
+          },
+          {
+            "en": "Water pushes ice upward by magnetism",
+            "kr": "물이 자력으로 얼음을 밀어 올리므로"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Hydrogen bonds hold ice in an open hexagonal structure, so the same mass takes more space and floats.",
+        "explain_kr": "수소 결합이 얼음을 열린 육각 구조로 잡아 주어 같은 질량이 더 큰 부피를 차지해 뜹니다."
+      },
+      {
+        "q_en": "What force keeps planets in orbit around the Sun?",
+        "q_kr": "행성이 태양 주위를 도는 것을 붙잡아 주는 힘은 무엇일까요?",
+        "options": [
+          {
+            "en": "Gravity",
+            "kr": "중력"
+          },
+          {
+            "en": "Friction",
+            "kr": "마찰력"
+          },
+          {
+            "en": "Magnetism",
+            "kr": "자력"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "The Sun’s gravity continuously pulls the planets inward, bending their straight-line motion into orbits.",
+        "explain_kr": "태양의 중력이 행성을 계속 안쪽으로 당겨, 직진하던 운동이 궤도로 휘어집니다."
+      }
+    ]
+  }
+}

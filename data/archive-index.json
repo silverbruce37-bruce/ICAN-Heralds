@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-20",
+    "vol": 232,
+    "cover_en": "NAIA Christmas rush brings farewells and reunions",
+    "cover_kr": "크리스마스 여행객으로 붐비는 NAIA, 이별과 재회가 교차",
+    "headlines_en": [
+      "NLEX traffic slows as holiday rush brings reported crashes",
+      "Money and practical items lead Filipino Christmas wish lists",
+      "National Artist Fides Cuyugan-Asensio dies at 97",
+      "DND welcomes closer Philippines-Japan defense ties",
+      "Warehouse fire reported in Taguig City"
+    ],
+    "headlines_kr": [
+      "연말 이동으로 NLEX 정체, 여러 교통사고도 보고돼",
+      "필리핀인의 크리스마스 선물 희망 목록, 현금과 실용품이 상위",
+      "국가 예술가 피데스 쿠유간-아센시오, 97세로 별세",
+      "국방부, 필리핀·일본 국방 협력 강화 환영",
+      "타기그시 창고에서 화재 발생"
+    ],
+    "tags": [
+      "Safety",
+      "Cooperation",
+      "Economy",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-19",
     "vol": 231,
     "cover_en": "Church leaders call for accountability and unity after Sara’s ouster",

@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:16:43.045577+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "title": "[Tambay] Mam Sara, it’s OK to be not OK",
+      "link": "https://www.rappler.com/people/tambay-sara-duterte-not-ok-impeachment-trial/",
+      "summary": "Calm and collected ang image ni citizen Sara nung nag-thanksgiving mass siya sa Davao City. Pero pagkatapos ng misa, nakunan siya ng video at photo na naka-dirty finger.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fire hits warehouse in Taguig City",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013176/fire-hits-warehouse-in-taguig-city/story/",
+      "summary": "A fire hit a warehouse in Western Bicutan, Taguig City on early Sunday morning, December 20.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T07:09:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013175/us-links-russia-s-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports/story/",
+      "summary": "The US intelligence community has assessed that the GRU, Russia's military intelligence directorate, was behind the explosions at a Serbian explosives plant, according to a New York Times report.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T06:20:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013173/netanyahu-calls-for-toppling-of-eisenkot-s-government-as-tel-aviv-protests-again-turn-violent/story/",
+      "summary": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel's new government, encouraged by former Prime Minister Benjamin Netanyahu.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T05:56:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Emotional farewells, joyful reunions mark Christmas rush at NAIA",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013171/emotional-farewells-joyful-reunions-mark-istmas-rush-at-naia/story/",
+      "summary": "Tears and joyful reunions marked the Christmas travel rush at the Ninoy Aquino International Airport (NAIA) on Saturday, as Filipinos traveled home to spend the holidays with their families while others left for work abroad.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T04:37:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "NLEX traffic slows amid holiday rush; multiple road crashes reported",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013170/nlex-traffic-slows-amid-holiday-rush-multiple-road-crashes-reported/story/",
+      "summary": "Motorists traveling along the North Luzon Expressway (NLEX) faced heavy traffic in both directions on Saturday, compounded by two road accidents that involved a total of seven vehicles.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T02:29:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "Comelec suspends voter registration, certification services for holidays",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013169/comelec-suspends-voter-registration-certification-services-for-holidays/story/",
+      "summary": "The Commission on Elections (Comelec) has announced the suspension of local and overseas voter registration and voter certification services on select dates during the holiday season.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T01:34:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Money, practical gifts top Christmas wish lists of Filipinos",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013168/money-practical-gifts-top-istmas-wish-lists-of-filipinos/story/",
+      "summary": "With Christmas just around the corner, Filipinos have varied wishes for the holiday, with many opting for cash and practical gifts amid rising prices of goods.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T00:50:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "DND welcomes boost in Philippines-Japan defense ties",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2577996/dnd-welcomes-boost-philippines-japan-defense-ties",
+      "summary": "The Department of National Defense welcomed yesterday the Japanese Cabinet’s approval of three vital security documents that boost defense relations between the Philippines and Japan.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Jinggoy maintains innocence amid bail denial",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2577998/jinggoy-maintains-innocence-amid-bail-denial",
+      "summary": "Following the Sandiganbayan Fifth Division’s denial of his petition for bail, Sen. Jinggoy Estrada on Friday maintained his innocence and announced plans to file a motion for reconsideration before the anti-graft court over a P573-million p",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cayetano defends ‘mistrial’ vote",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578000/cayetano-defends-mistrial-vote",
+      "summary": "Senate Minority Leader Alan Peter Cayetano stood by his vote for a “mistrial” in the impeachment trial of ousted vice president Sara Duterte, saying unresolved questions about fairness and constitutionality led him to reject both acquittal ",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "A reminder for public officials: Take SALNs seriously",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578007/reminder-public-officials-take-salns-seriously",
+      "summary": "House lead prosecutor Batangas Rep. Gerville Luistro reminded government officials to take their wealth declarations seriously, considering that it caused the ouster of former vice president Sara Duterte.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Up to ombudsman to pursue cases against Duterte",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578010/ombudsman-pursue-cases-against-duterte",
+      "summary": "It is now up to Ombudsman Jesus Crispin Remulla if he wants to pursue criminal cases against former vice president Sara Duterte for her alleged unexplained wealth after she was convicted by the Senate impeachment court on Thursday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Love, not decorations, makes Christmas’",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578013/love-not-decorations-makes-christmas",
+      "summary": "The best Christmas decorations are not bought in stores or hung on walls but are found in hearts filled with love, compassion and forgiveness, Cebu Archbishop Albert Uy said in his Misa de Gallo homily yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "House to apply same standards if Marcos is impeached",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578016/house-apply-same-standards-if-marcos-impeached",
+      "summary": "The same standards will be applied by the House of Representatives should an impeachment complaint be filed against President Marcos, Batangas 2nd District Rep. Gerville Luistro said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Court defers Teves release",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578021/court-defers-teves-release",
+      "summary": "After approving his bail petition, a Manila Regional Trial Court deferred the release of expelled Negros Oriental Rep. Arnolfo Teves Jr. on Friday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC revises Duterte trial schedule",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578023/icc-revises-duterte-trial-schedule",
+      "summary": "Trial judges of the International Criminal Court have revised the daily schedule for the crimes against humanity trial of former president Rodrigo Duterte, which is set to resume on Jan. 12.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "66% of Pinoys expect happy Christmas – SWS",
+      "link": "https://www.philstar.com/headlines/2026/12/20/2578029/66-pinoys-expect-happy-christmas-sws",
+      "summary": "Two in every three adult Filipinos expect a happy Christmas this year, although the proportion dipped slightly from last year, according to a Social Weather Stations survey.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-20T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Travelers flock to bus terminals as holiday rush intensifies",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013166/travelers-flock-to-bus-terminals-as-holiday-rush-intensifies/story/",
+      "summary": "Travelers heading to the provinces are flocking to bus terminals as the Christmas holiday rush intensifies.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T23:25:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte's ouster removes frontrunner from 2028 presidential race, but family remains a force - analysts",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013164/sara-duterte-s-ouster-removes-frontrunner-from-2028-presidential-race-but-family-remains-a-force-analy/story/",
+      "summary": "MANILA - The ouster of Vice President Sara Duterte has cost her family its frontrunner for the 2028 presidential race, but political veterans say the Dutertes remain a formidable force that could return to power unless their opponents unite",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T23:09:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto results Dec. 19, 2026: Lone bettor wins P55-M jackpot",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013163/pcso-lotto-results-dec-19-2026-lone-bettor-wins-p55-m-jackpot/story/",
+      "summary": "A lone bettor won the P55,060,963.68 jackpot in the Lotto 6/42 draw on Saturday, December 19, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-19T22:54:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC prosecutors seek to retain ex-Davao cop's testimony in Rodrigo Duterte case",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013162/icc-prosecutors-seek-to-retain-ex-davao-cop-s-testimony-in-rodrigo-duterte-case/story/",
+      "summary": "PRAGUE, Czech Republic - International Criminal Court (ICC) prosecutors are urging judges to reject the camp of former president Rodrigo Duterte\"s bid to exclude a key witness\"s testimony, accusing the defense of making “mischaracterization",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T22:08:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
+      "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "summary": "Here is Rappler's comprehensive coverage of Vice President Sara Duterte's impeachment trial",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T18:51:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Inside the Newsroom] We investigated officials, cases were filed. We want to do more.",
+      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-flood-control-investigations-expose-corruption/",
+      "summary": "In 2027, we will keep asking for accountability. Support Rappler and help us continue investigating those in power.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte: The best president we never had?",
+      "link": "https://www.rappler.com/people/newsmakers/sara-duterte-best-president-we-never-had/",
+      "summary": "Conviction may end a presidential ambition, but not necessarily the political movement behind it",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Comelec suspends voter registration during holiday season",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013151/comelec-suspends-voter-registration-during-holiday-season/story/",
+      "summary": "The Commission on Elections (Comelec) announced the temporary suspension of voter registration and voter certification services in the coming days, including during the holiday period.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICC adopts new daily hearing schedule in Rodrigo Duterte’s case",
+      "link": "https://www.rappler.com/philippines/new-daily-hearing-schedule-rodrigo-duterte-icc-case/",
+      "summary": "Starting next year, the hearings will be held four days a week, with two sessions per day",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T17:59:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lacson says he has own pick for vice president, rules out himself",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013152/lacson-says-he-has-own-pick-for-vice-president-rules-out-himself/story/",
+      "summary": "Senator Panfilo Lacson on Saturday said he has his own preferred candidate for vice president, after his name was floated as a possible replacement for former vice president Sara Duterte.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T17:33:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "House ready to submit evidence on Sara Duterte's alleged unexplained wealth to Ombudsman -- Luistro",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013149/house-ready-to-submit-evidence-on-sara-duterte-s-alleged-unexplained-wealth-to-ombudsman-luistro/story/",
+      "summary": "The decision on whether to pursue criminal charges against former vice president Sara Duterte over her alleged unexplained wealth now rests with the Office of the Ombudsman, House justice committee chairperson Gerville Luistro said on Satur",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T16:45:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "COMELEC sets September 2027 schedule for 2028 election COC filing, nominations",
+      "link": "https://www.rappler.com/philippines/elections/comelec-coc-filing-nominations-date-elections-2028/",
+      "summary": "The new COC filing and nomination period is earlier than past editions, which were usually held in October",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T16:36:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "The Philippines’ journey to the Oscars, then and now",
+      "link": "https://www.rappler.com/people/human-interest/philippines-oscars-journey-fiipinana-agapito-2027/",
+      "summary": "The Philippines advances to the Oscars shortlist for the very first time in 70 years with 'Filipiñana' and 'Agapito.' But the path it took to get there hadn't been easy.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T16:15:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ejercito hits 'misinformation' over 2027 PhilHealth budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013147/ejercito-hits-misinformation-over-2027-philhealth-budget/story/",
+      "summary": "Senate Finance Committee Chairperson JV Ejercito on Saturday criticized what he described as misinformation surrounding the allocation of the Philippine Health Insurance Corp. (PhilHealth) in the proposed 2027 national budget, saying civil ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T15:25:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate secures funding for NSCR, Subway projects during budget bicam -- SP Gatchalian",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013143/senate-secures-funding-for-nscr-subway-projects-during-budget-bicam-sp-gatchalian/story/",
+      "summary": "The Senate was able to secure full funding for two big-ticket railway projects during the recently concluded bicameral conference deliberations on the proposed P7.2-trillion 2027 national budget, Senate President Sherwin Gatchalian said Sat",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T14:58:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "UP’s Tanghal Tertulia recognized in 39th Aliw Awards",
+      "link": "https://www.rappler.com/bulletin-board/contests-awards/university-philippines-tanghal-tertulia-recognized-aliw-2026/",
+      "summary": "The University of the Philippines' annual cultural showcase earns another distinction, affirming the value of free, university-led live performances",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T14:19:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "National Artist for Music Fides Cuyugan-Asensio dies at 97",
+      "link": "https://www.rappler.com/people/obituary/national-artist-fides-cuyugan-asensio-dies/",
+      "summary": "Known as the 'grand dame of the Philippine stage,' Asensio was the first Filipino to have been accepted into the Curtis Institute of Music as a coloratura soprano",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T13:40:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "Luistro on planned impeachment complaint vs. Marcos: Same standards will apply",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013137/luistro-on-planned-impeachment-complaint-vs-marcos-same-standards-will-apply/story/",
+      "summary": "The House of Representatives' committee on justice will immediately act and apply the same standards it implemented in impeaching ousted vice president Sara Duterte should an impeachment complaint be filed against President Ferdinand Marcos",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T13:25:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Filipino engineer swaps labor camps for Dubai radio",
+      "link": "https://www.rappler.com/people/profiles/filipino-engineer-loyd-arago-radio-jock-dubai/",
+      "summary": "After enduring 12-hour shifts and isolated labor camps in the United Arab Emirates, Bataan mechanical engineering graduate Loyd Arago walks away from his job to become ‘Papsi Loyd,’ a voice of comfort for homesick OFWs",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-19T13:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "JV Ejercito sees confirmation of VP nominee, ratification of budget on Dec. 23",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013136/jv-ejercito-sees-confirmation-of-next-vp-ratification-of-budget-on-dec-23/story/",
+      "summary": "President Ferdinand \"Bongbong\" Marcos Jr.'s nominee to succeed Sara Duterte as vice president is expected to be known by Wednesday, December 23, Senator JV Ejercito said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T12:19:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCG logs over 26,000 outbound sea passengers on early Dec. 19, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013119/pcg-logs-over-26-000-outbound-sea-passengers-on-early-dec-19-2026/story/",
+      "summary": "The Philippine Coast Guard (PCG) recorded over 26,000 outbound passengers in ports across the country in the early hours of December 19, the last Saturday ahead of Christmas 2026.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T10:31:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "Upsilon lawyer questions direction of CIDG probe into Basti Roque's death",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013106/upsilon-lawyer-questions-direction-of-cidg-probe-into-basti-roque-s-death/story/",
+      "summary": "The legal counsel of the Upsilon Sigma Phi fraternity on Friday questioned the direction of the Criminal Investigation and Detection Group\"s (CIDG) investigation into the death of University of the Philippines Diliman student Nico Sebastian",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-19T01:49:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "The Brilliant Team Behind the Canada-Philippines Co-Production Horror Comedy ‘Curse of Undead’",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUy1VNmpWQjFIWm03YUZvakNPQVVmcDlGS0JSc1JZemduamplcktONHVRZkYxX0FWWWlyLWVGVEgwWGVUemtadS02ZTJtQl9HLXNrbGFaWEVJWnctZWtXWUFjanVOanFpeVBWLXRYVXg5aGd3UUVxLWNDVUhKN0FDaDNQbDhUVXp6Zk1acGxwd1FiQnNQYzdQd0tXT2d4Q3g1LWhMcXgtdnl6bUV2TXhyUWY4MHZURXF4NkFLTDU3cXZkT2Ric0pHLXRGbjRRdTV0aHc?oc=5",
+      "summary": "The Brilliant Team Behind the Canada-Philippines Co-Production Horror Comedy ‘Curse of Undead’ Metro.Style",
+      "source": "Metro.Style",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-19T20:29:06+00:00",
+      "cite": false
+    },
+    {
+      "title": "TV PATROL: Metro Manila Film Festival Parade of Stars dinumog ng fans sa San Juan City",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWDBacWxIYlZrbUxYREV3dzd3Rl9KSlp5T1JXY290bGl0NGZwU2RITldIUmRHaUxpTFVMcmJDa0dldUIwcXJ2dDN0cDVzQUlZc2FnUlNrdk9HUWFfWjNFV29oTVU5SUd0alpnQV9mM3gxNFRDR3dmYlN6Y01ZQVRZYW5GQVFfOGNtZFN5VFN3ZEF1RzRFZjRFeXhDU1Q1OFVxUF9nYWtlQ0hZaGQxOE9IVXhYMkpvdnRub2sza1Y3d25YcjJYaTI3STN5ZkhzRlA1YzdQQU9jSDNHcDYzZjdCY292WnY4OHo5QUpvaU9NbnpaTFE?oc=5",
+      "summary": "TV PATROL: Metro Manila Film Festival Parade of Stars dinumog ng fans sa San Juan City ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-19T13:32:43+00:00",
+      "cite": false
+    },
+    {
+      "title": "Newly-launched Parañaque container yard to ease Manila port congestion",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS21Sb3ptMlU3M1ZINVIxdlFQZW85VHV4djBDZXBzaUxCbEcxVktNZHFnaHUxRnVNMlVfNHNZb09UUHRtRXEyXzZyT0xWaUMwWDByUkd5TzVrR3BNX2NNM2VOUVFHMmRjc1hleFhfQ3pSU2tXZ3htdUdzZG1SajVKRkdscmZFZTdMSzNEamptSE56dEVRb2QxSnRQbjFDckpzRkZlRUd5ZXdLQ0R40gGyAUFVX3lxTE9kMGRydU9WZ0tNbExxVG5ZcWxIaDdhS1cxNjF6cEYwcTFXanUtMDdhaFJBQ05PdmV2WjlrV3ZHblZ1YlNKRHFILUlhai0zeHVsbktkYmpibFg0bHBReXZYVWZfNDBySEZlZzZJdC1NQnk3SnlFSFl5d1Jvd3RpSGFyUHBobTFkS056TUtNcFowOU9TWjdWclpRNEtEWmhpeUdNS0Y0WUdLcy1VTkdJMm5PV0E?oc=5",
+      "summary": "Newly-launched Parañaque container yard to ease Manila port congestion Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-19T11:18:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "'God bless the Philippines': Celebrities react to Sara Duterte impeachment verdict",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0E1TEV4NVp0c1lNeUJhUDhOTnI0OXIzN3RNT0FoUGU3elp6ZUN6WmZEZnl0Ym44dDd5X3pZeW1tZzVjZVVHajZxZlZHZklGdE5HeEMwT2tra0JWdjNhbldXQkw4SzduU01WeTlUUW5GTlhpVzZvUFJlWFNZVFFtVXlVcjdidHQwZTFhYmpIX1p2SWZCZEhHMTFLY0NRN0lSd1dsbWZKbVdRbU81cExBTUd3OXVuU29lamJVUXEyNnJCX1VfSEtnOHF3?oc=5",
+      "summary": "'God bless the Philippines': Celebrities react to Sara Duterte impeachment verdict Philstar.com Sara Duterte out of 2028 race: Takeaways from Philippines impeachment trial Interaksyon Senate court convicts VP Sara, bars her from public offi",
+      "source": "Philstar.com",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-19T09:45:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "NU Bulldogs hand Philippines third gold in ASEAN University Games",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNclBaRVItOFVKbjFZcVN5S3I4Sm1kQUtLSl9oREN0T2I4OGNDNmpmY2xtZDhxMzdpUlVTYVFTRWxHODMxZkFGTVYwaVlkRGVYZXlWX1FjdU9mS3hxRnV1N0xhMElEVlgyTEc4UVlUNjJEeFZzb2Y3aU53Ui1jRnRZZHVHcTFwZVhzWk80TXlBZ1l5RWFSYXFDR3h3b21uTjZDWnJDek1idkZyVHBRNGwxRjJmSQ?oc=5",
+      "summary": "NU Bulldogs hand Philippines third gold in ASEAN University Games Philstar.com",
+      "source": "Philstar.com",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-19T08:32:00+00:00",
+      "cite": false
+    }
+  ]
+}
