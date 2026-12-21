@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-21",
+    "vol": 233,
+    "cover_en": "PITX handles over 200,000 passengers daily as Christmas nears",
+    "cover_kr": "크리스마스 앞두고 PITX 하루 이용객 20만 명 넘어",
+    "headlines_en": [
+      "Skyway northbound traffic builds near Magallanes",
+      "DA expanded subsidized rice distribution in 2026",
+      "Pope Leo welcomes Filipinos at Vatican Simbang Gabi",
+      "Philippines welcomes Japan's security and defense documents",
+      "Shear line and monsoon bring rain to Luzon"
+    ],
+    "headlines_kr": [
+      "마갈라네스 인근 스카이웨이 북행 정체 심화",
+      "농업부, 2026년 보조 쌀 유통 확대",
+      "교황 레오, 바티칸 심방 가비 참석 필리핀인 환영",
+      "필리핀, 일본의 국가안보·방위 문서 채택 환영",
+      "시어라인과 계절풍 영향으로 루손에 비"
+    ],
+    "tags": [
+      "Economy",
+      "Culture",
+      "Cooperation",
+      "Safety"
+    ]
+  },
+  {
     "date": "2026-12-20",
     "vol": 232,
     "cover_en": "NAIA Christmas rush brings farewells and reunions",

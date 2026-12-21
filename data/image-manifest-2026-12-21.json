@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "date": "2026-12-21",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-21/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Christmas travelers busy Manila bus terminal",
+   "prompt": "Subject: Christmas travelers busy Manila bus terminal. Story context: The terminal is recording more than 200,000 daily passengers as the holiday approaches. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "interbeat",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013246/pitx-records-over-200-000-daily-passengers-as-istmas-nears/story/",
+   "image_url": "https://live.staticflickr.com/7215/7007219322_67b8eed7a6_b.jpg",
+   "bytes": 101427,
+   "width": 1440,
+   "height": 960,
+   "luma": 121.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-21T01:04:25Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-21/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "northbound traffic expressway Magallanes",
+   "prompt": "Subject: northbound traffic expressway Magallanes. Story context: GMA News reports that northbound traffic is building up near Magallanes ahead of Christmas. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013249/skyway-northbound-traffic-builds-up-near-magallanes-ahead-of-istmas/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/73070020_10158005629641977_4188916543347752960_n_2026_12_21_08_24_13.jpg",
+   "bytes": 203680,
+   "width": 1200,
+   "height": 800,
+   "luma": 108.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.6s]"
+    }
+   ],
+   "created_at": "2026-12-21T01:04:25Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-21/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "subsidized rice distribution sacks",
+   "prompt": "Subject: subsidized rice distribution sacks. Story context: Philstar reports that the Department of Agriculture expanded subsidized rice distribution in 2026. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/21/2578156/da-expanded-subsidized-rice-distribution-2026",
+   "image_url": "https://media.philstar.com/photos/2026/12/20/12_2026-12-20_21-41-42.jpg",
+   "bytes": 99109,
+   "width": 960,
+   "height": 720,
+   "luma": 143.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-21T01:04:26Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-21/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Filipino Simbang Gabi Vatican church",
+   "prompt": "Subject: Filipino Simbang Gabi Vatican church. Story context: Philstar reports that Pope Leo welcomed Filipinos attending Simbang Gabi at the Vatican. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/21/2578137/pope-leo-welcomes-filipinos-attending-simbang-gabi-vatican",
+   "image_url": "https://media.philstar.com/photos/2026/01/25/pope-leo-xiv_2026-01-25_07-54-46.jpg",
+   "bytes": 66760,
+   "width": 960,
+   "height": 720,
+   "luma": 106.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-21T01:04:26Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-21/news3.jpg",
+   "provider": "wikimedia",
+   "model": "",
+   "query": "Philippines Japan flags diplomacy",
+   "prompt": "Subject: Philippines Japan flags diplomacy. Story context: Philstar reports that the Philippines welcomed Japan's adoption of national security and defense documents. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Wikimedia Commons",
+   "source_url": "https://www.philstar.com/headlines/2026/12/21/2578153/philippines-welcomes-japans-adoption-national-security-defense-documents",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Stamp_of_Georgia_-_2018_-_Colnect_792544_-_25th_Anniversary_of_Diplomatic_Relations_with_Outside_World.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "bytes": 120450,
+   "width": 960,
+   "height": 720,
+   "luma": 205.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.6s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-21T01:04:28Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-21/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "rain clouds over Luzon road",
+   "prompt": "Subject: rain clouds over Luzon road. Story context: Philstar says a shear line and monsoon are bringing rain in Luzon. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/21/2578166/shear-line-monsoon-bring-rains-luzon",
+   "image_url": "https://media.philstar.com/photos/2026/12/20/8_2026-12-20_22-09-57.jpg",
+   "bytes": 69553,
+   "width": 960,
+   "height": 720,
+   "luma": 68.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-21T01:04:27Z"
+  }
+ },
+ "generated_at": "2026-12-21T01:04:28Z"
+}

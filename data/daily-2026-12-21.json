@@ -1,0 +1,927 @@
+{
+  "edition_date": "2026-12-21",
+  "header_date_line": "MONDAY, DECEMBER 21, 2026 | PHILIPPINES | VOL. 233",
+  "dashboard": {
+    "php_krw_rate": "20.92",
+    "weather_en": "29°C Cloudy",
+    "weather_kr": "29°C 흐림",
+    "date": "2026.12.21",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:3",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 32° / Low 26°",
+    "weather_range_kr": "최고 32° / 최저 26°",
+    "weather_pop": 42,
+    "date_iso": "2026-12-21",
+    "updated_at_pht": "2026-12-21 09:00 PHT"
+  },
+  "cover_story": {
+    "headline_en": "PITX handles over 200,000 passengers daily as Christmas nears",
+    "headline_kr": "크리스마스 앞두고 PITX 하루 이용객 20만 명 넘어",
+    "subtitle_en": "The terminal is recording more than 200,000 daily passengers as the holiday approaches. For Korean residents traveling through Metro Manila, the report is a reminder to allow for busy transport hubs and plan journeys carefully.",
+    "subtitle_kr": "크리스마스를 앞두고 터미널 하루 이용객이 20만 명을 넘었습니다. 메트로 마닐라에서 이동하는 한인 주민은 교통 거점이 붐빌 수 있다는 점을 염두에 두고 일정을 세우는 것이 좋겠습니다.",
+    "body_en": [
+      "The Philippine News Agency reports that the Parañaque Integrated Terminal Exchange, or PITX, is recording more than 200,000 passengers a day as Christmas nears. The headline points to heavy demand at a major transport hub, though it does not specify waiting times, routes or service changes.",
+      "That demand comes amid a wider holiday travel rush. GMA News reports that the Philippine Coast Guard recorded more than 1.29 million passengers in ports since December 18, while another report says northbound traffic is building up on the Skyway near Magallanes. These are separate reports, but together they show why travelers may want to leave room in their plans for crowded terminals and roads.",
+      "For Korean residents, the practical lesson is to check travel details before setting out and avoid assuming that a usual journey will take the usual time. A crowded terminal tests whether public information and planning can keep pace with demand. Good preparation is not a guarantee of a smooth trip, but it can help travelers make informed choices."
+    ],
+    "body_kr": [
+      "필리핀통신(PNA)은 크리스마스를 앞두고 파라냐케 통합터미널교환센터(PITX)의 하루 이용객이 20만 명을 넘었다고 전했습니다. 주요 교통 거점의 수요가 많다는 뜻이지만, 보도 제목에는 대기 시간이나 노선, 운행 변경에 관한 정보는 담기지 않았습니다.",
+      "연말 이동 수요는 다른 교통망에서도 나타납니다. GMA 뉴스는 필리핀 해안경비대가 12월 18일 이후 항만 이용객 129만 명 이상을 기록했다고 보도했고, 스카이웨이 마갈라네스 인근 북행 구간의 차량 정체도 전했습니다. 서로 다른 보도지만, 터미널과 도로가 붐빌 수 있어 이동 계획에 여유를 두는 편이 좋다는 점을 보여줍니다.",
+      "한인 주민에게는 출발 전 교통 정보를 확인하고 평소와 같은 이동 시간이 걸릴 것이라고 단정하지 않는 것이 실용적인 대비입니다. 붐비는 터미널에서는 안내와 계획이 수요 변화를 따라가는지가 중요합니다. 준비가 순조로운 이동을 보장하지는 않지만, 더 잘 알고 선택하는 데 도움이 될 수 있습니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013246/pitx-records-over-200-000-daily-passengers-as-istmas-nears/story/",
+    "image_seed": "cover-2026-12-21",
+    "image_query": "Christmas travelers busy Manila bus terminal",
+    "image_caption": "Photo: Illustrative image of holiday travelers at a bus terminal (AI-generated, December 21, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "Skyway northbound traffic builds near Magallanes",
+    "headline_kr": "마갈라네스 인근 스카이웨이 북행 정체 심화",
+    "lead_en": "GMA News reports that northbound traffic is building up near Magallanes ahead of Christmas. Motorists, including Korean residents traveling across Metro Manila, should check current conditions and allow flexibility in their plans.",
+    "lead_kr": "GMA 뉴스는 크리스마스를 앞두고 마갈라네스 인근 스카이웨이 북행 차량 정체가 심해지고 있다고 보도했습니다. 메트로 마닐라를 이동하는 한인 운전자도 출발 전 교통 상황을 확인하고 일정에 여유를 두는 것이 좋겠습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013249/skyway-northbound-traffic-builds-up-near-magallanes-ahead-of-istmas/story/",
+    "image_seed": "feat-2026-12-21",
+    "image_query": "northbound traffic expressway Magallanes",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "DA expanded subsidized rice distribution in 2026",
+      "headline_kr": "농업부, 2026년 보조 쌀 유통 확대",
+      "summary_en": "Philstar reports that the Department of Agriculture expanded subsidized rice distribution in 2026. The headline does not specify the scale or eligibility, so residents should consult official program information for details.",
+      "summary_kr": "필스타는 농업부가 2026년 보조 쌀 유통을 확대했다고 보도했습니다. 기사 제목에는 확대 규모나 지원 대상이 나오지 않으므로 자세한 내용은 공식 안내를 확인해야 합니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/21/2578156/da-expanded-subsidized-rice-distribution-2026",
+      "image_seed": "news1-2026-12-21",
+      "image_query": "subsidized rice distribution sacks",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Pope Leo welcomes Filipinos at Vatican Simbang Gabi",
+      "headline_kr": "교황 레오, 바티칸 심방 가비 참석 필리핀인 환영",
+      "summary_en": "Philstar reports that Pope Leo welcomed Filipinos attending Simbang Gabi at the Vatican. The Filipino Christmas tradition is being observed by a community far from home.",
+      "summary_kr": "필스타는 교황 레오가 바티칸에서 심방 가비에 참석한 필리핀인들을 환영했다고 보도했습니다. 필리핀의 성탄 전통이 고향을 떠난 공동체에서도 이어지고 있습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/21/2578137/pope-leo-welcomes-filipinos-attending-simbang-gabi-vatican",
+      "image_seed": "news2-2026-12-21",
+      "image_query": "Filipino Simbang Gabi Vatican church",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines welcomes Japan's security and defense documents",
+      "headline_kr": "필리핀, 일본의 국가안보·방위 문서 채택 환영",
+      "summary_en": "Philstar reports that the Philippines welcomed Japan's adoption of national security and defense documents. The headline signals a diplomatic response but does not detail its implications.",
+      "summary_kr": "필스타는 필리핀이 일본의 국가안보·방위 문서 채택을 환영했다고 보도했습니다. 제목은 필리핀의 외교적 반응을 전하지만 구체적인 영향은 설명하지 않습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/21/2578153/philippines-welcomes-japans-adoption-national-security-defense-documents",
+      "image_seed": "news3-2026-12-21",
+      "image_query": "Philippines Japan flags diplomacy",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Shear line and monsoon bring rain to Luzon",
+      "headline_kr": "시어라인과 계절풍 영향으로 루손에 비",
+      "summary_en": "Philstar says a shear line and monsoon are bringing rain in Luzon. Travelers should check local weather updates before heading out.",
+      "summary_kr": "필스타는 시어라인과 계절풍의 영향으로 루손에 비가 내린다고 전했습니다. 이동 전에는 지역별 최신 기상 정보를 확인하는 것이 좋습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/21/2578166/shear-line-monsoon-bring-rains-luzon",
+      "image_seed": "news4-2026-12-21",
+      "image_query": "rain clouds over Luzon road",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The responsibility to explain or answer for decisions and actions.",
+    "definition_kr": "결정과 행동에 대해 설명하고 책임져야 하는 의무.",
+    "example_en": "Accountability matters when travelers rely on clear terminal information.",
+    "example_kr": "이용객이 터미널의 정확한 안내에 의지할 때 책임성이 중요합니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — In a group, people need to know who made a decision and who will explain it. Accountability gives that responsibility a name.",
+      "rule_kr": "01단계 — 함께 지내는 사람들은 누가 결정을 내렸고 누가 설명할지 알아야 합니다. 책임성은 그 책임을 분명히 합니다.",
+      "reality_en": "Step 02 — The value is trust. In real life, people can see it when someone gives a clear reason and takes responsibility for a decision.",
+      "reality_kr": "02단계 — 여기서 중요한 가치는 신뢰입니다. 누군가 결정의 이유를 분명히 말하고 책임질 때 신뢰가 눈에 보입니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty promise if nobody explains decisions or answers when information fails. At a busy terminal, unclear guidance can leave travelers unsure what to do.",
+      "sandcastle_kr": "03단계 — 아무도 결정을 설명하지 않거나 안내가 잘못돼도 책임지는 사람이 없다면 규칙은 빈 약속이 됩니다. 붐비는 터미널에서는 안내가 불분명할수록 이용객이 어떻게 해야 할지 알기 어렵습니다.",
+      "new_axis_en": "Step 04 — The next standard is useful accountability: clear information that can keep up with changing demand. Today's PITX report makes us ask how travelers can know what to expect.",
+      "new_axis_kr": "04단계 — 이제는 수요 변화에 맞는 정확한 안내를 제공하는 책임성이 필요합니다. 오늘 PITX 보도는 이용객이 무엇을 예상해야 하는지 어떻게 알 수 있을지 생각하게 합니다.",
+      "kid_prompt_en": "Think about today's PITX story: what should a terminal explain to travelers, and how would you write one line about accountability?",
+      "kid_prompt_kr": "오늘 PITX 기사를 떠올리며 터미널은 이용객에게 무엇을 알려야 할까요? 책임성을 담아 한 문장으로 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that clear information is the most important way to help people travel through a busy terminal? Use the PITX report and the word accountability to support your opinion.",
+    "det_question_kr": "붐비는 터미널에서 사람들이 이동하도록 돕는 가장 중요한 방법은 정확한 정보 제공이라는 주장에 동의하나요, 반대하나요? PITX 보도와 오늘의 단어를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use the PITX report as evidence. 4. Explain how accountability matters.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 듭니다. 3. PITX 보도를 근거로 활용합니다. 4. 책임성이 왜 중요한지 설명합니다.",
+    "det_link_en": "Use the cover story's report that PITX is recording more than 200,000 daily passengers, while noting that it gives no details about waiting times or service changes.",
+    "det_link_kr": "커버 스토리의 PITX 하루 이용객 20만 명 초과 보도를 활용하되, 대기 시간이나 운행 변경에 관한 세부 정보는 기사에 없다는 점도 밝혀 보세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the information a news headline leaves out affect what we can responsibly claim about a crowded terminal?",
+    "tok_question_kr": "뉴스 제목에서 빠진 정보는 붐비는 터미널에 대해 우리가 책임 있게 주장할 수 있는 범위에 어떤 영향을 미칠까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A report of more than 200,000 daily passengers supports the claim that PITX is handling heavy passenger demand.",
+    "claim_kr": "하루 이용객이 20만 명을 넘는다는 보도는 PITX가 많은 이용 수요를 감당하고 있다는 주장을 뒷받침합니다.",
+    "counterclaim_en": "The headline alone does not establish how crowded the terminal feels, how long people wait or whether services are adequate.",
+    "counterclaim_kr": "기사 제목만으로는 터미널이 실제로 얼마나 붐비는지, 대기 시간이 얼마나 되는지, 서비스가 충분한지 알 수 없습니다.",
+    "teded_keyword": "crowd management",
+    "teded_why_en": "Look for a lesson explaining how public spaces manage many people while keeping movement and information clear.",
+    "teded_why_kr": "많은 사람이 모이는 공공장소에서 이동을 원활히 하고 안내를 명확하게 유지하는 방법을 설명하는 강의를 찾아보세요.",
+    "think_task_en": "Separate what the PITX headline confirms from what it does not tell you, then write one cautious conclusion about passenger demand.",
+    "think_task_kr": "PITX 기사 제목으로 확인할 수 있는 사실과 알 수 없는 내용을 나눈 뒤, 이용객 수요에 관해 신중한 결론을 한 문장으로 써 보세요.",
+    "dig_deeper_en": "Find the original PITX or transport-agency statement behind the passenger figure and check its date, wording and measurement period.",
+    "dig_deeper_kr": "이용객 수치의 근거가 된 PITX 또는 교통 당국의 원자료를 찾아 발표 날짜와 표현, 집계 기간을 확인하세요.",
+    "essay_task_en": "Write about 150 words on how reliable public information shapes what we can know about a busy transport hub. Use Human Sciences to consider passenger demand and Ethics to examine responsibility; compare Language, through the headline's wording, with Reason, through the evidence it provides.",
+    "essay_task_kr": "대중교통 거점의 혼잡에 관해 우리가 알 수 있는 내용이 공공 정보의 신뢰성에 어떻게 좌우되는지 약 150단어로 쓰세요. 인간과학 관점에서 이용 수요를 살피고 윤리 관점에서 책임을 검토하세요. 제목의 표현을 보는 언어와 근거를 따지는 이성을 비교하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "PITX is recording more than 200,000 daily passengers as Christmas nears. Suppose terminal planners must decide how to use limited staff attention and space to help travelers move through the hub. Passengers need useful guidance, while terminal staff need a workable way to serve a large daily flow. Transport operators also need their services to remain accessible to travelers. The headline gives no details about staffing, space or waiting times, so any plan must make its assumptions clear.",
+      "scenario_kr": "크리스마스를 앞두고 PITX의 하루 이용객이 20만 명을 넘고 있습니다. 터미널 운영 계획을 세우는 사람들이 제한된 인력과 공간을 이용해 이용객의 이동을 돕는 방법을 정해야 한다고 가정해 봅시다. 이용객에게는 도움이 되는 안내가 필요하고, 터미널 직원에게는 많은 이용객을 감당할 수 있는 실행 가능한 방식이 필요합니다. 운송업체도 이용객이 서비스를 이용할 수 있도록 해야 합니다. 기사 제목에는 인력이나 공간, 대기 시간에 관한 내용이 없으므로 계획의 가정을 분명히 밝혀야 합니다.",
+      "constraints": [
+        {
+          "en": "More staff attention for traveler guidance can mean less staff attention for other terminal tasks.",
+          "kr": "이용객 안내에 더 많은 인력을 투입하면 터미널의 다른 업무에 쓸 인력이 줄 수 있습니다."
+        },
+        {
+          "en": "Space and staff capacity are limited, and the headline does not state how much is available.",
+          "kr": "공간과 인력은 한정되어 있으며 기사 제목에는 이용 가능한 규모가 나오지 않습니다."
+        },
+        {
+          "en": "If planners prioritize one area of service, travelers and operators relying on other areas may bear the cost.",
+          "kr": "운영진이 한 서비스 분야를 우선하면 다른 분야에 의지하는 이용객과 운송업체가 그 비용을 부담할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a plan for using limited staff attention and terminal space to serve passengers and keep services accessible. Explain the trade-offs, what you would sacrifice, and what you would protect first, while stating how you would check whether your plan works.",
+      "question_kr": "제한된 인력과 터미널 공간을 활용해 이용객을 돕고 서비스를 이용할 수 있도록 하는 계획을 세우세요. 상충하는 선택을 설명하고 무엇을 포기하며 무엇을 먼저 지킬지, 계획이 효과가 있는지 어떻게 확인할지도 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "responsibility to explain actions",
+          "meaning_kr": "행동을 설명할 책임",
+          "role_in_dilemma_en": "It asks planners to explain why staff attention and space were assigned to some services rather than others.",
+          "role_in_dilemma_kr": "운영진이 왜 인력과 공간을 특정 서비스에 우선 배정했는지 설명하도록 합니다."
+        },
+        {
+          "word": "capacity",
+          "meaning_en": "the ability to hold or handle something",
+          "meaning_kr": "수용하거나 처리할 수 있는 능력",
+          "role_in_dilemma_en": "It focuses attention on the limited staff and terminal space available to serve the passenger flow.",
+          "role_in_dilemma_kr": "이용객을 지원하는 데 쓸 수 있는 한정된 인력과 터미널 공간에 주목하게 합니다."
+        },
+        {
+          "word": "accessibility",
+          "meaning_en": "the quality of being easy to reach or use",
+          "meaning_kr": "쉽게 접근하거나 이용할 수 있는 상태",
+          "role_in_dilemma_en": "It helps learners ask whether prioritizing one service makes another harder for travelers or operators to use.",
+          "role_in_dilemma_kr": "한 서비스를 우선할 때 이용객이나 운송업체가 다른 서비스를 이용하기 어려워지는지 살펴보게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability names the duty to explain priorities; capacity names the limited people and space; accessibility names who can still use services. Together they show a conflict between clear guidance and keeping other services usable.",
+          "body_kr": "책임성은 우선순위를 설명할 의무를, 수용 능력은 한정된 인력과 공간을, 접근성은 누가 서비스를 이용할 수 있는지를 가리킵니다. 이 세 단어는 명확한 안내와 다른 서비스를 계속 이용할 수 있게 하는 일 사이의 갈등을 보여줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Passengers need useful guidance, while staff and operators need a workable, accessible service. The current information has a crack: the headline gives passenger demand but does not settle how much staff or space is available.",
+          "body_kr": "이용객에게는 도움이 되는 안내가 필요하지만 직원과 운송업체에는 실행 가능하고 이용하기 쉬운 서비스가 필요합니다. 기사 제목은 이용 수요는 알려 주지만 가용 인력과 공간은 밝히지 않아 중요한 빈틈이 남습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF planners prioritize guidance, THEN accountability improves, but capacity for other tasks may shrink. IF they spread staff across services, THEN accessibility may be broader, but guidance may be less focused.",
+          "body_kr": "운영진이 안내를 우선하면 책임성이 높아지지만 다른 업무에 쓸 수 있는 인력이 줄 수 있습니다. 반대로 인력을 여러 서비스에 나누면 접근성은 넓어질 수 있지만 안내가 덜 집중될 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of accountable access: protect the most useful guidance while keeping essential services reachable, and explain the trade-off. Review the plan using evidence rather than claiming success from the passenger figure alone.",
+          "body_kr": "책임 있는 접근성을 기준으로 삼으세요. 가장 유용한 안내를 지키면서 필요한 서비스를 이용할 수 있게 하고, 선택의 이유를 설명해야 합니다. 이용객 수치만으로 성공을 단정하지 말고 근거를 살펴 계획을 평가하세요."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-21",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which vocabulary distinction best describes the planning problem before you read the conclusion?",
+          "question_kr": "결론을 읽기 전에 계획의 난제를 가장 잘 설명하는 어휘 구분은 무엇인가요?",
+          "options": [
+            {
+              "en": "Accountability explains priorities; capacity marks limited resources; accessibility concerns service use",
+              "kr": "Accountability explains priorities; capacity marks limited resources; accessibility concerns service use",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "All three words mean that demand is high",
+              "kr": "All three words mean that demand is high",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Accessibility is the number of passengers",
+              "kr": "Accessibility is the number of passengers",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The right choice separates the responsibility to explain, the limits on resources and the ability to use services.",
+          "explain_kr": "정답은 설명할 책임, 자원의 한계, 서비스 이용 가능성을 각각 구분합니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the key information gap that makes a detailed staffing plan uncertain?",
+          "question_kr": "구체적인 인력 배치 계획을 불확실하게 만드는 핵심 정보의 빈틈은 무엇인가요?",
+          "options": [
+            {
+              "en": "The headline gives no amount of available staff or terminal space",
+              "kr": "The headline gives no amount of available staff or terminal space",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline names a specific waiting time",
+              "kr": "The headline names a specific waiting time",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline lists every service at PITX",
+              "kr": "The headline lists every service at PITX",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The right answer separates the reported passenger demand from resources the headline does not describe.",
+          "explain_kr": "정답은 보도된 이용 수요와 기사 제목에 나오지 않은 자원 정보를 구분합니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch captures the genuine trade-off in the proposed plan?",
+          "question_kr": "제안된 계획의 실제 상충 관계를 나타내는 선택지는 무엇인가요?",
+          "options": [
+            {
+              "en": "If guidance gets priority, accountability may improve but capacity for other tasks may shrink",
+              "kr": "If guidance gets priority, accountability may improve but capacity for other tasks may shrink",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If guidance gets priority, staff and space become unlimited",
+              "kr": "If guidance gets priority, staff and space become unlimited",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If staff are spread across services, every service is guaranteed to improve",
+              "kr": "If staff are spread across services, every service is guaranteed to improve",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The right answer names a benefit and a cost without pretending either result is guaranteed.",
+          "explain_kr": "정답은 어느 결과도 보장된다고 단정하지 않고 이점과 비용을 함께 짚습니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard helps judge a plan without reducing the decision to a yes-or-no vote?",
+          "question_kr": "결정을 찬반 투표로 단순화하지 않고 계획을 평가할 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Accountable access, with a stated trade-off and evidence for review",
+              "kr": "Accountable access, with a stated trade-off and evidence for review",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The largest possible focus on one service, regardless of effects",
+              "kr": "The largest possible focus on one service, regardless of effects",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Assuming the passenger figure proves a plan has succeeded",
+              "kr": "Assuming the passenger figure proves a plan has succeeded",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The right choice sets a decision standard that protects access, requires explanation and can be reviewed.",
+          "explain_kr": "정답은 접근성을 지키고 선택을 설명하며 근거로 다시 살펴볼 수 있는 기준을 세웁니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Prioritize clear traveler guidance",
+          "label_kr": "이용객 안내를 우선한다",
+          "summary_en": "Put staff attention into making guidance useful.",
+          "summary_kr": "안내를 유용하게 만드는 데 인력을 집중합니다.",
+          "attack_en": "Giving guidance priority may leave less capacity for other tasks, and travelers who depend on those services could pay the cost.",
+          "attack_kr": "안내를 우선하면 다른 업무의 수용 능력이 줄 수 있고, 그 서비스에 의지하는 이용객이 비용을 치를 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Spread staff attention across services",
+          "label_kr": "인력을 여러 서비스에 나눈다",
+          "summary_en": "Protect broader access instead of concentrating on guidance.",
+          "summary_kr": "안내에 집중하기보다 폭넓은 서비스 이용을 지킵니다.",
+          "attack_en": "Spreading attention may make guidance less focused, and passengers who need clear information could bear the cost in a terminal handling heavy demand.",
+          "attack_kr": "인력을 나누면 안내가 덜 집중될 수 있고, 많은 이용객을 처리하는 터미널에서 명확한 정보가 필요한 이용객이 그 비용을 부담할 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "______ matters when travelers rely on clear terminal information.",
+        "sentence_kr": "이용객이 터미널의 정확한 안내에 의지할 때 ______이 중요합니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountability's"
+        ],
+        "explain_en": "Accountability fits because the sentence concerns responsibility for information travelers rely on.",
+        "explain_kr": "이 문장은 이용객이 의지하는 정보에 대한 책임을 말하므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "When you plan your study time or allowance, who should explain a decision that affects your plan?",
+        "prompt_kr": "공부 시간이나 용돈을 계획할 때, 네 계획에 영향을 주는 결정을 누가 설명해야 할까요?",
+        "example_en": "Accountability matters when my family and I agree how to use my allowance.",
+        "example_kr": "가족과 용돈 사용 방법을 정할 때 책임성이 중요합니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that accountability is important when a group shares limited resources?",
+        "prompt_kr": "한정된 자원을 함께 쓸 때 책임성이 중요하다는 주장에 동의하나요?",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability of …",
+            "hint_kr": "… 왜냐하면 …에 대한 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that accountability matters because people should explain how shared resources are used. For this reason, clear reasons help a group make fairer choices."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "PITX",
+        "passengers",
+        "terminal",
+        "staff",
+        "space",
+        "guidance"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-19",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "How we can detect pretty much anything",
+    "title_kr": "거의 무엇이든 찾아내는 방법",
+    "speaker": "Hélène Morlon and Anna Papadopoulou",
+    "summary_en": "Scientists have been staking out a forest in Montana for an animal that’s notoriously tricky to find. Camera traps haven’t offered definitive evidence, and experts can’t identify its tracks with certainty. But within the past decades, researchers have developed methods that can detect even the most elusive species. So how does it work? Hélène Morlon & Anna Papadopoulou dig into DNA metabarcoding.",
+    "summary_kr": "과학자들은 몬태나주의 숲에서 찾기 매우 까다로운 동물을 찾아 나섰습니다. 카메라 트랩으로는 확실한 증거를 얻지 못했고, 전문가들도 발자국만으로는 어떤 동물인지 자신 있게 알아내기 어려웠습니다. 하지만 지난 수십 년 동안 연구자들은 가장 찾기 힘든 종도 감지할 수 있는 방법을 개발해 왔습니다. 어떻게 가능할까요? 엘렌 모르롱과 안나 파파도풀루가 DNA 메타바코딩의 원리를 살펴봅니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=bdwU_ZPk1cY",
+    "youtube_id": "bdwU_ZPk1cY",
+    "thumbnail": "https://img.youtube.com/vi/bdwU_ZPk1cY/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So how does it work?",
+        "q_kr": "그 방법은 어떻게 작동할까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow each step to see how traces of DNA can reveal which species are nearby.",
+      "intro_kr": "DNA 흔적이 주변에 어떤 종이 있는지 알려 주는 과정을 단계별로 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So how does it work?",
+          "q_kr": "그 방법은 어떻게 작동할까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Living things leave traces",
+              "title_kr": "생물은 흔적을 남긴다",
+              "text_en": "Animals and other organisms leave tiny traces of DNA in places they visit, such as in soil or water. This environmental DNA can remain even when the organism is not seen.",
+              "text_kr": "동물과 다른 생물은 다녀간 흙이나 물에 아주 작은 DNA 흔적을 남깁니다. 생물을 직접 보지 못해도 이런 환경 DNA가 남아 있을 수 있습니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Researchers read DNA barcodes",
+              "title_kr": "연구자들은 DNA 바코드를 읽는다",
+              "text_en": "Researchers collect a sample and examine selected DNA regions that can help distinguish species. They make many copies of these regions so there is enough DNA to read.",
+              "text_kr": "연구자들은 시료를 모아 종을 구별하는 데 도움이 되는 특정 DNA 부분을 살펴봅니다. 읽을 수 있는 양을 확보하기 위해 그 부분을 많이 복제합니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Sequences point to species",
+              "title_kr": "DNA 서열로 종을 알아낸다",
+              "text_en": "The DNA sequences are compared with reference sequences in a database. Matching sequences can reveal which species may have left DNA in the sample.",
+              "text_kr": "분석한 DNA 서열을 데이터베이스의 기준 서열과 비교합니다. 서열이 일치하면 어떤 종이 시료에 DNA를 남겼을 가능성이 있는지 알아낼 수 있습니다."
+            }
+          ],
+          "answer_en": "It works by collecting environmental DNA, reading species-linked barcode sequences, and comparing them with reference data.",
+          "answer_kr": "이 방법은 환경 DNA를 모으고, 종을 구별하는 바코드 서열을 읽은 뒤, 기준 데이터와 비교해 작동합니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Connect DNA clues to ideas from other subjects and everyday life.",
+      "intro_kr": "DNA 단서를 다른 과목의 개념과 일상 속 사례에 연결해 보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "chemistry",
+          "tag_kr": "화학",
+          "title_en": "DNA is a molecule with a readable pattern",
+          "title_kr": "DNA는 읽을 수 있는 패턴을 지닌 분자",
+          "text_en": "DNA is built from chemical units arranged in a particular order. A barcode works because differences in that order can help distinguish one species from another.",
+          "text_kr": "DNA는 화학적 단위들이 일정한 순서로 이어진 분자입니다. 그 순서의 차이가 종을 구별하는 데 도움이 되기 때문에 바코드처럼 활용할 수 있습니다."
+        },
+        {
+          "tag_en": "mathematics",
+          "tag_kr": "수학",
+          "title_en": "Matching patterns in a large data set",
+          "title_kr": "큰 자료에서 패턴 찾기",
+          "text_en": "A DNA sequence can be treated as a pattern and compared with many reference sequences. Like searching a data set, the result depends on having useful reference information to compare against.",
+          "text_kr": "DNA 서열을 하나의 패턴으로 보고 여러 기준 서열과 비교할 수 있습니다. 자료에서 정보를 찾을 때처럼, 비교할 만한 기준 정보가 잘 갖춰져 있어야 결과가 유용합니다."
+        },
+        {
+          "tag_en": "ecology",
+          "tag_kr": "생태학",
+          "title_en": "Clues can reveal a community",
+          "title_kr": "작은 단서가 생물 공동체를 보여 준다",
+          "text_en": "A sample may contain DNA traces from more than one organism, offering clues about the species in an environment. This can help scientists study biodiversity even when some organisms are hard to observe directly.",
+          "text_kr": "시료 하나에 여러 생물의 DNA 흔적이 들어 있을 수 있어, 그 환경에 어떤 종이 사는지 단서를 얻을 수 있습니다. 덕분에 직접 관찰하기 어려운 생물이 있어도 생물다양성을 연구하는 데 도움이 됩니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The responsibility to explain or answer for decisions and actions. Connect it with today’s cover story: PITX handles over 200,000 passengers daily as Christmas nears",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 결정과 행동에 대해 설명하고 책임져야 하는 의무. 오늘의 커버 스토리와 연결해 보세요: 크리스마스 앞두고 PITX 하루 이용객 20만 명 넘어",
+        "word": "accountability",
+        "word_def_en": "The responsibility to explain or answer for decisions and actions.",
+        "word_def_kr": "결정과 행동에 대해 설명하고 책임져야 하는 의무.",
+        "cover_en": "PITX handles over 200,000 passengers daily as Christmas nears",
+        "cover_kr": "크리스마스 앞두고 PITX 하루 이용객 20만 명 넘어",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use these questions to explore other ways DNA connects to information, discovery, and identity.",
+      "intro_kr": "다음 질문을 따라가며 DNA가 정보, 발견, 정체성과 어떻게 연결되는지 탐구해 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "Is DNA the future of data storage?",
+          "url": "https://www.youtube.com/watch?v=r8qWc9X4f6k",
+          "youtube_id": "r8qWc9X4f6k",
+          "thumbnail": "https://img.youtube.com/vi/r8qWc9X4f6k/maxresdefault.jpg",
+          "question_en": "How might DNA store information, and what challenges would scientists need to solve?",
+          "question_kr": "DNA는 어떻게 정보를 저장할 수 있으며, 과학자들은 어떤 문제를 해결해야 할까요?"
+        },
+        {
+          "index": 1,
+          "title": "Rosalind Franklin: DNA's unsung hero",
+          "url": "https://www.youtube.com/watch?v=BIP0lYrdirI",
+          "youtube_id": "BIP0lYrdirI",
+          "thumbnail": "https://img.youtube.com/vi/BIP0lYrdirI/maxresdefault.jpg",
+          "question_en": "What did Rosalind Franklin contribute to understanding DNA, and why was her role overlooked?",
+          "question_kr": "로절린드 프랭클린은 DNA를 이해하는 데 어떤 기여를 했으며, 왜 그 역할이 충분히 인정받지 못했을까요?"
+        },
+        {
+          "index": 2,
+          "title": "What can DNA tests really tell us about our ancestry?",
+          "url": "https://www.youtube.com/watch?v=YiydsMxOdM8",
+          "youtube_id": "YiydsMxOdM8",
+          "thumbnail": "https://img.youtube.com/vi/YiydsMxOdM8/maxresdefault.jpg",
+          "question_en": "What can an ancestry DNA test suggest, and what can it not tell us for certain?",
+          "question_kr": "조상 DNA 검사는 무엇을 알려 줄 수 있고, 무엇을 확실하게 말해 주지는 못할까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine the mechanism with a wider connection in a short English response.",
+      "intro_kr": "작동 원리와 더 넓은 개념의 연결을 짧은 영어 답변으로 표현해 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how DNA metabarcoding can reveal hard-to-find species, and connect it to at least two concepts below.",
+      "prompt_kr": "DNA 메타바코딩이 찾기 어려운 종을 어떻게 알아내는지 설명하는 영어 문장 2~3개를 쓰고, 아래 개념 중 적어도 두 가지와 연결해 보세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "metabarcoding",
+          "label_en": "DNA metabarcoding",
+          "label_kr": "DNA 메타바코딩",
+          "keywords": [
+            "metabarcoding",
+            "environmental dna",
+            "barcode",
+            "sequence"
+          ]
+        },
+        {
+          "id": "biodiversity",
+          "label_en": "Biodiversity",
+          "label_kr": "생물다양성",
+          "keywords": [
+            "biodiversity",
+            "species",
+            "organisms",
+            "community"
+          ]
+        },
+        {
+          "id": "evidence",
+          "label_en": "Evidence and data",
+          "label_kr": "증거와 자료",
+          "keywords": [
+            "evidence",
+            "data",
+            "sample",
+            "reference"
+          ]
+        }
+      ],
+      "model_en": "DNA metabarcoding detects environmental DNA and compares its barcode sequences with reference data. This gives scientists evidence about species in an ecosystem, even when they are difficult to observe.",
+      "model_kr": "DNA 메타바코딩은 환경 DNA를 찾아내고 그 바코드 서열을 기준 자료와 비교합니다. 이를 통해 과학자들은 직접 관찰하기 어려운 종도 생태계에 있는지 알아볼 증거를 얻습니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-21",
+    "theme": {
+      "id": "solar_system",
+      "icon": "🪐",
+      "en": "Solar System · Planets",
+      "kr": "태양계 · 행성",
+      "weekday_index": 0,
+      "weekday_en": "Monday",
+      "weekday_kr": "월요일"
+    },
+    "apod": {
+      "date": "2026-12-20",
+      "title": "Solstice: A Year of California Sunsets",
+      "title_kr": "Solstice: A Year of California Sunsets",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Aaron Wilhelm",
+      "credit_line": "NASA APOD · 2026.12.20 · Credit & Copyright: Aaron Wilhelm",
+      "reference_credit": "NASA APOD · 2026.12.20 · Aaron Wilhelm",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice, and furthest north of west on the June solstice. Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere. Solar heating and stored energy in the Earth's surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.",
+      "explanation_kr": "Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice, and furthest north of west on the June solstice. Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere. Solar heating and stored energy in the Earth's surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "Does the Sun always set in the same direction? No.",
+      "summary_kr": "Does the Sun always set in the same direction? No.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "🪐",
+          "tag_en": "Planets",
+          "tag_kr": "행성",
+          "title_en": "Worlds made of the same stuff",
+          "title_kr": "같은 재료로 만든 세계들",
+          "text_en": "Planets form from the same disk of gas and dust around a young star. Their size and distance from the star decide whether they end up rocky, icy or made of gas.",
+          "text_kr": "행성은 어린 별 주위의 같은 가스·먼지 원반에서 만들어집니다. 크기와 별에서 떨어진 거리에 따라 암석형, 얼음형, 가스형으로 갈립니다."
+        },
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "star",
+          "meaning_en": "a huge ball of hot gas that makes its own light",
+          "meaning_kr": "스스로 빛을 내는 거대한 뜨거운 가스 덩어리",
+          "example_en": "Astronomers used the idea of “star” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘star’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "light-year",
+          "meaning_en": "the distance light travels in one year (about 9.46 trillion km)",
+          "meaning_kr": "빛이 1년 동안 가는 거리(약 9조 4,600억 km)",
+          "example_en": "Astronomers used the idea of “light-year” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘light-year’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “Solstice: A Year of California Sunsets”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘Solstice: A Year of California Sunsets’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of Solstice: A Year of California Sunsets because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": []
+  }
+}

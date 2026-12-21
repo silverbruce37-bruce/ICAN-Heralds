@@ -1,0 +1,143 @@
+{
+  "title_kr": "거의 무엇이든 찾아내는 방법",
+  "summary_kr": "과학자들은 몬태나주의 숲에서 찾기 매우 까다로운 동물을 찾아 나섰습니다. 카메라 트랩으로는 확실한 증거를 얻지 못했고, 전문가들도 발자국만으로는 어떤 동물인지 자신 있게 알아내기 어려웠습니다. 하지만 지난 수십 년 동안 연구자들은 가장 찾기 힘든 종도 감지할 수 있는 방법을 개발해 왔습니다. 어떻게 가능할까요? 엘렌 모르롱과 안나 파파도풀루가 DNA 메타바코딩의 원리를 살펴봅니다.",
+  "question_kr": [
+    "그 방법은 어떻게 작동할까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow each step to see how traces of DNA can reveal which species are nearby.",
+    "intro_kr": "DNA 흔적이 주변에 어떤 종이 있는지 알려 주는 과정을 단계별로 살펴보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "Living things leave traces",
+            "title_kr": "생물은 흔적을 남긴다",
+            "text_en": "Animals and other organisms leave tiny traces of DNA in places they visit, such as in soil or water. This environmental DNA can remain even when the organism is not seen.",
+            "text_kr": "동물과 다른 생물은 다녀간 흙이나 물에 아주 작은 DNA 흔적을 남깁니다. 생물을 직접 보지 못해도 이런 환경 DNA가 남아 있을 수 있습니다."
+          },
+          {
+            "step": "02",
+            "title_en": "Researchers read DNA barcodes",
+            "title_kr": "연구자들은 DNA 바코드를 읽는다",
+            "text_en": "Researchers collect a sample and examine selected DNA regions that can help distinguish species. They make many copies of these regions so there is enough DNA to read.",
+            "text_kr": "연구자들은 시료를 모아 종을 구별하는 데 도움이 되는 특정 DNA 부분을 살펴봅니다. 읽을 수 있는 양을 확보하기 위해 그 부분을 많이 복제합니다."
+          },
+          {
+            "step": "03",
+            "title_en": "Sequences point to species",
+            "title_kr": "DNA 서열로 종을 알아낸다",
+            "text_en": "The DNA sequences are compared with reference sequences in a database. Matching sequences can reveal which species may have left DNA in the sample.",
+            "text_kr": "분석한 DNA 서열을 데이터베이스의 기준 서열과 비교합니다. 서열이 일치하면 어떤 종이 시료에 DNA를 남겼을 가능성이 있는지 알아낼 수 있습니다."
+          }
+        ],
+        "answer_en": "It works by collecting environmental DNA, reading species-linked barcode sequences, and comparing them with reference data.",
+        "answer_kr": "이 방법은 환경 DNA를 모으고, 종을 구별하는 바코드 서열을 읽은 뒤, 기준 데이터와 비교해 작동합니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "Connect DNA clues to ideas from other subjects and everyday life.",
+    "intro_kr": "DNA 단서를 다른 과목의 개념과 일상 속 사례에 연결해 보세요.",
+    "crosslinks": [
+      {
+        "tag_en": "chemistry",
+        "tag_kr": "화학",
+        "title_en": "DNA is a molecule with a readable pattern",
+        "title_kr": "DNA는 읽을 수 있는 패턴을 지닌 분자",
+        "text_en": "DNA is built from chemical units arranged in a particular order. A barcode works because differences in that order can help distinguish one species from another.",
+        "text_kr": "DNA는 화학적 단위들이 일정한 순서로 이어진 분자입니다. 그 순서의 차이가 종을 구별하는 데 도움이 되기 때문에 바코드처럼 활용할 수 있습니다."
+      },
+      {
+        "tag_en": "mathematics",
+        "tag_kr": "수학",
+        "title_en": "Matching patterns in a large data set",
+        "title_kr": "큰 자료에서 패턴 찾기",
+        "text_en": "A DNA sequence can be treated as a pattern and compared with many reference sequences. Like searching a data set, the result depends on having useful reference information to compare against.",
+        "text_kr": "DNA 서열을 하나의 패턴으로 보고 여러 기준 서열과 비교할 수 있습니다. 자료에서 정보를 찾을 때처럼, 비교할 만한 기준 정보가 잘 갖춰져 있어야 결과가 유용합니다."
+      },
+      {
+        "tag_en": "ecology",
+        "tag_kr": "생태학",
+        "title_en": "Clues can reveal a community",
+        "title_kr": "작은 단서가 생물 공동체를 보여 준다",
+        "text_en": "A sample may contain DNA traces from more than one organism, offering clues about the species in an environment. This can help scientists study biodiversity even when some organisms are hard to observe directly.",
+        "text_kr": "시료 하나에 여러 생물의 DNA 흔적이 들어 있을 수 있어, 그 환경에 어떤 종이 사는지 단서를 얻을 수 있습니다. 덕분에 직접 관찰하기 어려운 생물이 있어도 생물다양성을 연구하는 데 도움이 됩니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Use these questions to explore other ways DNA connects to information, discovery, and identity.",
+    "intro_kr": "다음 질문을 따라가며 DNA가 정보, 발견, 정체성과 어떻게 연결되는지 탐구해 보세요.",
+    "items": [
+      {
+        "question_en": "How might DNA store information, and what challenges would scientists need to solve?",
+        "question_kr": "DNA는 어떻게 정보를 저장할 수 있으며, 과학자들은 어떤 문제를 해결해야 할까요?"
+      },
+      {
+        "question_en": "What did Rosalind Franklin contribute to understanding DNA, and why was her role overlooked?",
+        "question_kr": "로절린드 프랭클린은 DNA를 이해하는 데 어떤 기여를 했으며, 왜 그 역할이 충분히 인정받지 못했을까요?"
+      },
+      {
+        "question_en": "What can an ancestry DNA test suggest, and what can it not tell us for certain?",
+        "question_kr": "조상 DNA 검사는 무엇을 알려 줄 수 있고, 무엇을 확실하게 말해 주지는 못할까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Combine the mechanism with a wider connection in a short English response.",
+    "intro_kr": "작동 원리와 더 넓은 개념의 연결을 짧은 영어 답변으로 표현해 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining how DNA metabarcoding can reveal hard-to-find species, and connect it to at least two concepts below.",
+    "prompt_kr": "DNA 메타바코딩이 찾기 어려운 종을 어떻게 알아내는지 설명하는 영어 문장 2~3개를 쓰고, 아래 개념 중 적어도 두 가지와 연결해 보세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "metabarcoding",
+        "label_en": "DNA metabarcoding",
+        "label_kr": "DNA 메타바코딩",
+        "keywords": [
+          "metabarcoding",
+          "environmental dna",
+          "barcode",
+          "sequence"
+        ]
+      },
+      {
+        "id": "biodiversity",
+        "label_en": "Biodiversity",
+        "label_kr": "생물다양성",
+        "keywords": [
+          "biodiversity",
+          "species",
+          "organisms",
+          "community"
+        ]
+      },
+      {
+        "id": "evidence",
+        "label_en": "Evidence and data",
+        "label_kr": "증거와 자료",
+        "keywords": [
+          "evidence",
+          "data",
+          "sample",
+          "reference"
+        ]
+      }
+    ],
+    "model_en": "DNA metabarcoding detects environmental DNA and compares its barcode sequences with reference data. This gives scientists evidence about species in an ecosystem, even when they are difficult to observe.",
+    "model_kr": "DNA 메타바코딩은 환경 DNA를 찾아내고 그 바코드 서열을 기준 자료와 비교합니다. 이를 통해 과학자들은 직접 관찰하기 어려운 종도 생태계에 있는지 알아볼 증거를 얻습니다."
+  }
+}

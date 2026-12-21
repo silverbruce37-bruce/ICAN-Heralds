@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T08:59:18.803323+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Skyway northbound traffic builds up near Magallanes ahead of Christmas",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013249/skyway-northbound-traffic-builds-up-near-magallanes-ahead-of-istmas/story/",
+      "summary": "Heavy traffic was reported along the Skyway northbound near Magallanes on Monday morning ahead of Christmas Day, with the vehicle queue stretching approximately one kilometer, according to the latest traffic updates.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-21T08:25:10+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCG: Over 1.29M passengers recorded in ports since December 18",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013248/pcg-over-1-29m-passengers-recorded-in-ports-since-december-18/story/",
+      "summary": "More than 1.29 million passengers have traveled through ports in the country since December 18, the Philippine Coast Guard (PCG) said on Monday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-21T08:20:34+08:00",
+      "cite": true
+    },
+    {
+      "title": "PITX records over 200,000 daily passengers as Christmas nears",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013246/pitx-records-over-200-000-daily-passengers-as-istmas-nears/story/",
+      "summary": "The Parañaque Integrated Terminal Exchange (PITX) has been recording an average of around 200,000 passengers daily as more Filipinos travel to their provinces and go on vacation ahead of Christmas.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-21T07:53:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pope Leo welcomes Filipinos attending ‘Simbang Gabi’ at Vatican",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578137/pope-leo-welcomes-filipinos-attending-simbang-gabi-vatican",
+      "summary": "Pope Leo greeted the Filipinos after the Angelus at the Vatican on December 20 (Manila time), at St. Peter’s Square.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T07:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tarriela hits back at Padilla over Sabah detainees",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578096/tarriela-hits-back-padilla-over-sabah-detainees",
+      "summary": "“My designation is PCG Spokesperson for the West Philippine Sea. This is not silence; it is respect for the mandate.\"",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T07:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cardinal Tagle highlights importance of prayer for a meaningful Christmas",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013244/cardinal-tagle-highlights-importance-of-prayer-for-a-meaningful-istmas/story/",
+      "summary": "With only a few days left before Christmas Day, Cardinal Luis Antonio Tagle urged Filipinos to make the necessary preparations to celebrate the season -- but, more importantly, to spend time in prayer.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-21T05:02:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "US Senate bans sexual relations between members and staff",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013241/us-senate-bans-sexual-relations-between-members-and-staff/story/",
+      "summary": "Democratic Senator Adam Schiff of California called the change a \"long-overdue step towards addressing sexual misconduct in Congress.\"",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-21T02:26:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos, may VP nominee reveal sa Lunes, Disyembre 21, 2026, ayon sa source",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013238/marcos-may-vp-nominee-reveal-sa-lunes-disyembre-21-2026-ayon-sa-source/story/",
+      "summary": "Ihahayag umano ni Pangulong Ferdinand Marcos Jr. sa Lunes, Disyembre 21, 2026, ang kaniyang napiling maging bagong bise presidente na ipapaapruba sa Kongreso, ayon sa isang source sa Malacañang.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-21T01:27:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013237/two-oil-tankers-struck-by-drone-at-iraq-s-basra-ports-say-sources/story/",
+      "summary": "Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq's Basra ports, security and port sources said on Sunday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-21T00:03:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lacson: Senate ready in case President Marcos impeached",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578178/lacson-senate-ready-case-president-marcos-impeached",
+      "summary": "Fresh off voting to remove Sara Duterte as vice president, Sen. Panfilo Lacson signaled yesterday that the Senate stands ready to put President Marcos on trial in case the House of Representatives transmits articles of impeachment against h",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "VP ouster spotlights importance of SALN – lead prosecutor",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578148/vp-ouster-spotlights-importance-saln-lead-prosecutor",
+      "summary": "When senators voted to convict former vice president Sara Duterte on charges of unexplained wealth, it sent a message to millions in the government workforce: no one is above the law.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines welcomes Japan’s adoption of national security, defense documents",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578153/philippines-welcomes-japans-adoption-national-security-defense-documents",
+      "summary": "The National Security Council (NSC) welcomed yesterday Japan’s adoption of its revised three national security and defense strategic documents, stressing that the strengthening of its defense capabilities is a timely response to a rapidly e",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DA expanded subsidized rice distribution in 2026",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578156/da-expanded-subsidized-rice-distribution-2026",
+      "summary": "The Department of Agriculture (DA) expanded subsidized rice distribution, government procurement of farm produce, and investments in storage and logistics in 2026 to help shield households from rising food costs while improving farmers’ acc",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Senators on tight sked to scrutinize 2027 budget’",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578163/senators-tight-sked-scrutinize-2027-budget",
+      "summary": "Three days before the scheduled ratification of the proposed 2027 budget on Dec. 23, Sen. Panfilo Lacson said senators have yet to get a copy of the bicameral conference committee report, leaving them with little to no time to review the sp",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pinoys most thankful for good health – SWS poll",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578164/pinoys-most-thankful-good-health-sws-poll",
+      "summary": "Ahead of the Yuletide season, most Filipinos are thankful for good health, a survey by Social Weather Stations (SWS) showed.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "7 sent to prison over Malampaya",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578165/7-sent-prison-over-malampaya",
+      "summary": "Businesswoman Janet Lim Napoles’ seven co-accused are in prison after the Sandiganbayan found them guilty in the illegal disbursement of Malampaya funds totaling P900 million.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Shear line, monsoon bring rains in Luzon",
+      "link": "https://www.philstar.com/headlines/2026/12/21/2578166/shear-line-monsoon-bring-rains-luzon",
+      "summary": "A shear line and the northeast monsoon will bring rains in parts of Luzon today, according to the Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-21T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013235/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says/story/",
+      "summary": "New Ukrainian strikes on the strategic Crimean Bridge connecting Russia with the occupied Black Sea peninsula have \"completely halted\" transport, Kyiv said on Sunday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T23:14:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "No winners of major lotto games Sunday as Ultra Lotto jackpot reaches P769 million",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013234/no-winners-of-major-lotto-games-sunday-as-ultra-lotto-jackpot-reaches-p769-million/story/",
+      "summary": "There were no winners of either of the two major lotto games played by the PCSO on Sunday night, December 20, 2026, as one of the jackpots went past three-fourths of P1 billion.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T22:46:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Christmas rush hits Batangas Port; over 300 Batang Pinoy athletes stranded in Dumaguete",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013233/istmas-rush-hits-batangas-port-over-300-batang-pinoy-athletes-stranded-in-dumaguete/story/",
+      "summary": "Several passengers flocked to Batangas Port ahead of the Christmas break, with long queues forming at ticketing booths and some trips already fully booked.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-20T22:24:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Robin Padilla, Jay Tarriela trade words over 7 Filipinos jailed in Sabah",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013232/robin-padilla-jay-tarriela-trade-words-over-7-filipinos-jailed-in-sabah/story/",
+      "summary": "Sen. Robinhood Padilla and Philippine Coast Guard (PCG) spokesperson Rear Admiral Jay Tarriela traded sharp remarks over the case of seven Filipinos, including two police officers and five Bangsamoro civilians, who were sentenced to 15 year",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T22:12:10+08:00",
+      "cite": true
+    },
+    {
+      "title": "Dong Abay and the songs hailed as the ‘Noli Me Tangere’ of our times",
+      "link": "https://www.rappler.com/people/artists/dong-abay-songs-tribute-friends-musicians/",
+      "summary": "From his formative years at UP Diliman to his unapologetic music with Yano, Pan, and D.A.M.O., friends, mentors, and fellow artists remember the life, conviction, and enduring hooks of Dong Abay",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T18:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Inside the Newsroom] Investigative reporting does not stop after Sara Duterte’s conviction",
+      "link": "https://www.rappler.com/voices/newsletters/inside-the-newsroom-investigative-reporting-sara-duterte-conviction/",
+      "summary": "With your support and donation, bad actors in government will find it more difficult to hide because we will keep asking",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Agapito,’ ‘Filipiñana’ Oscars shortlist big honor for indie actors behind it",
+      "link": "https://www.rappler.com/people/actors/agapito-filipinana-oscars-shortlist-indie-actors/",
+      "summary": "'This is really for Jorrybell kasi pangarap niya 'to eh... Sinabi ni Bell na ayaw niyang makalimutan, and I don't think we'll ever forget her, not just because of her amazing work but because of the lives she's touched,' Nour Hooshmand says",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T17:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos to announce new vice president on Dec. 21 -- source",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013219/marcos-to-announce-new-vice-president-on-dec-21/story/",
+      "summary": "President Ferdinand Marcos Jr. will announce his choice for the new vice president on Monday, December 21, 2026, according to a Palace source.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T16:19:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "Healthcare leader, OFW ‘nanay’ in Dubai receive Presidential Awards",
+      "link": "https://www.rappler.com/people/newsmakers/dubai-overseas-filipino-workers-presidential-awards-2026/",
+      "summary": "After turning early hardships abroad into service for fellow Filipinos, health executive Dr. Dan Lester Dabon and longtime OFW advocate Emille Parcia earn 2026 Presidential Awards",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T16:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Erwin Tulfo bill seeks to protect delivery riders from fake orders, customer cancellations",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013214/erwin-tulfo-bill-seeks-to-protect-delivery-riders-from-fake-orders-customer-cancellations/story/",
+      "summary": "Senator Erwin Tulfo has filed a bill seeking to protect delivery riders from prank orders and unfair cancellations by holding customers accountable.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T15:26:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "Whatever happened to Fr. Rudy Romano?",
+      "link": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
+      "summary": "'Romano' is essential viewing. It serves as an urgent reminder of Martial Law’s darkest abuses, and for those still haunted by the disappearance, it offers a step toward collective reckoning.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T15:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "CPP-NPA declares 4-day unilateral ceasefire for holidays, 58th founding anniversary",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013213/cpp-npa-declares-4-day-unilateral-ceasefire-for-holidays-58th-founding-anniversary/story/",
+      "summary": "The Central Committee of the Communist Party of the Philippines (CPP) has declared a four-day unilateral ceasefire in solidarity with the people\"s year-end holidays and to mark its 58th anniversary.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T14:57:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman Remulla: Crackdown vs gov't. corruption to continue",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013209/ombudsman-remulla-crackdown-vs-gov-t-corruption-to-continue/story/",
+      "summary": "Ombudsman Jesus Crispin Remulla said Sunday the Office of the Ombudsman will sustain its crackdown against government corruption to encourage investments and boost the economy.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T14:27:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
+      "link": "https://www.rappler.com/technology/features/tech-thoughts-season-ai-powered-cyberattacks/",
+      "summary": "AI-powered cyberattacks have grown in frequency and severity, and while companies scramble to protect their data and customers, eventually it’ll be a near-certainty that you’ll be affected",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T14:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "How artist June Digan turns childhood nostalgia into everyday art",
+      "link": "https://www.rappler.com/people/artists/june-digan-childhood-nostalgia-everyday-art/",
+      "summary": "From childhood coloring books to everyday bread bags, visual artist June Digan turns simple neighborhood memories into art that families, including her own, can hold in their hands",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T13:10:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Dropped charges in Sara Duterte impeachment case could still be probed, says Lacson",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013192/dropped-charges-in-sara-duterte-impeachment-case-could-still-be-probed-says-lacson/story/",
+      "summary": "The Ombudsman and the Department of Justice (DOJ) could still investigate the three Articles of Impeachment against former vice president Sara Duterte that were dropped by the prosecution, Senator Panfilo Lacson said Sunday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T12:47:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Built and bought in: How UP turned transferees into a UAAP dynasty",
+      "link": "https://www.rappler.com/people/athletes/up-fighting-maroons-transferees-dynasty-uaap-men-basketball/",
+      "summary": "‘We deal with the cards we are handed,’ says UP dynasty architect Goldwin Monteverde as the Fighting Maroons build on years of effort on the way to their third UAAP title in six years",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T11:52:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Two Pronged] My long-term boyfriend is pressuring me to send him nude photos",
+      "link": "https://www.rappler.com/people/human-interest/two-pronged-long-term-boyfriend-pressuring-send-nude-photos/",
+      "summary": "'Since we were not seeing each other as frequently when we were in high school, lately he has been asking me to send nudes because 'he misses me.' However, I am uncomfortable with that idea, so I respectfully declined his request.'",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T11:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "What happens to Congress seat vacated by replacement VP? Comelec explains",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013181/what-happens-after-a-new-vp-is-confirmed-comelec-explains/story/",
+      "summary": "After the Senate impeachment court convicted Vice President Sara Duterte, President Ferdinand Marcos Jr. is expected to nominate her replacement from the Senate or the House of Representatives. Commission on Elections (Comelec) chairperson ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T10:40:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "How cybersecurity researchers talked an AI hacker out of its job",
+      "link": "https://www.rappler.com/technology/features/cybersecurity-researchers-qurium-talked-out-ai-hacker-eni/",
+      "summary": "Sweden-based Qurium used prompts to persuade an AI agent behind an automated hacking operation to abandon its instructions",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-20T10:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Heavier traffic flow along expressways observed on weekend before Christmas",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013179/heavier-traffic-flow-along-expressways-observed-on-weekend-before-istmas/story/",
+      "summary": "Heavier traffic flow along expressways was observed on the weekend before Christmas Day, the Toll Regulatory Board (TRB) said Sunday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T09:11:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "BOC warns rise in illegal drug shipments during holidays",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013177/boc-warns-rise-in-illegal-drug-shipments-during-holidays/story/",
+      "summary": "The Bureau of Customs (BOC) on Sunday warned that drug smugglers usually take advantage of the holiday season to ship illegal drugs concealed in ordinary items.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T08:27:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Emotional farewells, joyful reunions mark Christmas rush at NAIA",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013171/emotional-farewells-joyful-reunions-mark-istmas-rush-at-naia/story/",
+      "summary": "Tears and joyful reunions marked the Christmas travel rush at the Ninoy Aquino International Airport (NAIA) on Saturday, as Filipinos traveled home to spend the holidays with their families while others left for work abroad.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-20T04:37:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "3 weather systems to bring rain to parts of PH on Monday",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1BmR0w5Rnh3SS1qYV9WR1ZHOGt0ZW5OUnBhaTU4VmpPVFF1UmQ1SjVLaHN1N0lzR3h6SGVNZl9qTXpaSTVnVllVTnVfT01SZHEyd3ZrTDh0Sm9Qbnd3WHdPNWFtT25ZYkdUWDRReTBKYjJJd0piaUhHc0Z3YkhNak5jekdENThkclJ4TXR4dVo?oc=5",
+      "summary": "3 weather systems to bring rain to parts of PH on Monday Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-20T23:56:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Xiaomi opens first directly operated store in the Philippines",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR250SGNqS0xMaUlHRVAzRFRPeUpBLU1obktUXzMyZC1xYVRLRVFzNkJ4S2g2amxRYzV2U1NBMFNFSU1QR0NCdXRCTlZzWHZVel9YZW5MZDBtMGNWazYyaXJBUEpBY043ZTJQcFdFdnM4SDQyZC1zUDlwQUZ4eVZtRnZMZjdzd3FDcDZVclg0SWV0NGhXWnlkS1J5Yw?oc=5",
+      "summary": "Xiaomi opens first directly operated store in the Philippines Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-20T19:29:14+00:00",
+      "cite": false
+    },
+    {
+      "title": "Stagflation risks deepen as PIDS sees Philippine growth at just 3-3.2% in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQenNHaDVPcmNVRERLamdiOGxOT29MWm5CUkstNTIxblVOUUQ1SnBNSnVfbThTUFhCTVVjU2p4NUx2STctVkJWWklXbkRZTC0zaF9Nc25CbHl1OEZJZnYxZWJCWjE3X3lrcFJxQUlVRmNIR3I3cV8wdDhXWnFVejhTRk1kYmFBZEkwdVFZM0RXYmxmVmdxZFFmWmRoSHJCNnJCWU5OdFZLQlA?oc=5",
+      "summary": "Stagflation risks deepen as PIDS sees Philippine growth at just 3-3.2% in 2027 Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-20T16:00:15+00:00",
+      "cite": false
+    },
+    {
+      "title": "NBI nabs 2 over Philippines visa extortion scheme",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOC1oZEdUcWhUQmJreFlndzZfeUlweTdCbW5sZlB4SFVmdDBNdG9jSGxIU1gySC1LdURwN1VyNVk5aE1sOEhMUXFhNk54TllEazByRm5RQUNab0l5NUJLaWpuSWFHQTZuNWY3YWRxdVNwMlZIR0hKYlpscHhLWFFVam5SSENoS19EZ3M3Y1VIUTdwdjlfbTlJLW5rVDNvU0NHdmc?oc=5",
+      "summary": "NBI nabs 2 over Philippines visa extortion scheme Philstar.com",
+      "source": "Philstar.com",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-20T16:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "MTRCB releases ratings for 2026 MMFF entries",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYk5UTFZvSW8xU2lnMi1PMW1UMkJEcUJkdUZ3dGY3WTg0NzFuU25Ec2xyS1VJam4waHUwR0RSMEJaZjh0dVJHdlRMR0pnYXZNTXkySFpxd1ZIS2pncTdEbTNhSXRCaFlDRlJKbzZ5R3lmNlREMVowQlVsN25sb3Q4bHFPZy1NYi14c2t1cTY3dWg5UUxWWV8xVmFCNkh3a2hkekE3eml0SVAyZ3Z5cjJuVUhfTllHeGNBZFlrUV9n?oc=5",
+      "summary": "MTRCB releases ratings for 2026 MMFF entries ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-20T13:09:00+00:00",
+      "cite": false
+    }
+  ]
+}
