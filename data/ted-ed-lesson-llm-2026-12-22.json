@@ -1,0 +1,143 @@
+{
+  "title_kr": "복권에 당첨되면 더 행복해질까?",
+  "summary_kr": "내일 수백만 달러짜리 복권에 당첨된다고 상상해 보세요. 많은 사람은 믿기 어려울 만큼 기뻐할 것입니다. 하지만 몇 년이 지난 뒤에도 그 기쁨이 계속될까요? 라지 라구나탄은 그 답을 이해하는 데 도움이 될 수 있는 ‘쾌락 적응’이라는 현상을 설명합니다.",
+  "question_kr": [
+    "하지만 그 기쁨이 몇 년이 지난 뒤에도 계속될까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow the steps from a big change to the way it may feel later.",
+    "intro_kr": "큰 변화가 생긴 순간부터 시간이 지난 뒤의 느낌까지 단계별로 살펴보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "A surprising change",
+            "title_kr": "깜짝 놀랄 만한 변화",
+            "text_en": "Winning a huge lottery would suddenly bring a major change in a person's life. The surprise and excitement could make happiness feel especially strong at first.",
+            "text_kr": "거액의 복권에 당첨되면 한 사람의 삶에 갑작스럽고 큰 변화가 생깁니다. 놀라움과 설렘 때문에 처음에는 행복이 더욱 크게 느껴질 수 있습니다."
+          },
+          {
+            "step": "02",
+            "title_en": "The new normal",
+            "title_kr": "새로운 일상에 익숙해짐",
+            "text_en": "Over time, people often get used to changes in their circumstances. The once-unusual event can become part of everyday life; this process is called hedonic adaptation.",
+            "text_kr": "시간이 지나면 사람들은 달라진 생활 환경에 익숙해지는 경우가 많습니다. 한때 특별했던 일이 일상의 일부가 되는 이 과정을 ‘쾌락 적응’이라고 합니다."
+          },
+          {
+            "step": "03",
+            "title_en": "Feelings can shift",
+            "title_kr": "기분은 달라질 수 있음",
+            "text_en": "As the surprise fades, the initial burst of joy may become less intense. That does not mean a person must become unhappy; it means the first level of excitement may not last unchanged.",
+            "text_kr": "놀라움이 잦아들면 처음의 큰 기쁨도 덜 강하게 느껴질 수 있습니다. 그렇다고 반드시 불행해지는 것은 아니며, 처음의 들뜬 기분이 그대로 이어지지는 않을 수 있다는 뜻입니다."
+          }
+        ],
+        "answer_en": "But that joy may not feel just as intense a few years later, because people can adapt to a major change and make it part of everyday life.",
+        "answer_kr": "하지만 큰 변화에 익숙해져 그것이 일상의 일부가 되면, 몇 년 뒤에는 그 기쁨이 처음처럼 강하게 느껴지지 않을 수 있습니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "Explore how getting used to change connects with ideas from other subjects.",
+    "intro_kr": "변화에 익숙해지는 현상이 다른 과목의 개념과 어떻게 이어지는지 살펴보세요.",
+    "crosslinks": [
+      {
+        "tag_en": "economics",
+        "tag_kr": "경제",
+        "title_en": "More money, changing value",
+        "title_kr": "돈이 많아져도 달라지는 만족감",
+        "text_en": "Economists use the idea of diminishing marginal utility to describe how an extra unit of something may bring less additional satisfaction than an earlier one. This is related to, but not identical to, hedonic adaptation: one concerns the added benefit of more, while the other concerns getting used to a change over time.",
+        "text_kr": "경제학의 ‘한계효용 체감’은 어떤 것을 하나 더 얻을 때 추가로 느끼는 만족이 앞서 얻었을 때보다 작아질 수 있다는 생각입니다. 더 많이 얻을 때의 추가 만족을 다루는 이 개념은, 시간이 지나며 변화에 익숙해지는 쾌락 적응과 관련은 있지만 같은 뜻은 아닙니다."
+      },
+      {
+        "tag_en": "biology",
+        "tag_kr": "생물",
+        "title_en": "Noticing a familiar sensation",
+        "title_kr": "익숙한 감각을 덜 알아차리기",
+        "text_en": "You may stop noticing a steady background smell after being around it for a while. This kind of sensory adaptation is a useful comparison for getting used to a new situation, though it involves sensory responses rather than overall happiness.",
+        "text_kr": "어떤 냄새가 계속 나는 곳에 오래 있으면 그 냄새를 처음보다 덜 알아차릴 수 있습니다. 감각 적응은 새로운 상황에 익숙해지는 모습을 이해하는 데 도움이 되는 비유지만, 행복감 전반이 아니라 감각의 반응에 관한 현상입니다."
+      },
+      {
+        "tag_en": "civics",
+        "tag_kr": "시민",
+        "title_en": "Opportunity and accountability",
+        "title_kr": "기회와 책임",
+        "text_en": "A scholarship can open new opportunities, but receiving support also comes with expectations and responsibilities. Accountability means explaining your actions and accepting responsibility for their results; it is a useful idea when thinking about how to use a new opportunity well.",
+        "text_kr": "장학금은 새로운 기회를 열어 줄 수 있지만, 지원을 받는 데에는 기대와 책임도 따릅니다. ‘책임성’은 자신의 행동을 설명하고 그 결과를 받아들이는 의무로, 새 기회를 잘 활용하는 방법을 생각할 때 도움이 되는 개념입니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Use each video to explore a question connected to money, value, or choices.",
+    "intro_kr": "각 영상을 보며 돈과 가치, 선택에 관한 질문을 더 깊이 탐구해 보세요.",
+    "items": [
+      {
+        "question_en": "What financial choices can help lottery winners avoid common problems?",
+        "question_kr": "복권 당첨자가 흔히 겪는 문제를 피하려면 어떤 경제적 선택이 도움이 될까요?"
+      },
+      {
+        "question_en": "What gives a dollar bill value if the paper itself is not worth a dollar?",
+        "question_kr": "종이 자체의 값이 1달러가 아닌데도 달러 지폐에 가치를 부여하는 것은 무엇일까요?"
+      },
+      {
+        "question_en": "How do people explain away actions they know may be dishonest?",
+        "question_kr": "사람들은 부정직할 수 있다는 것을 알면서도 자신의 행동을 어떻게 정당화할까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Connect the talk's idea to a real-life choice and explain your thinking.",
+    "intro_kr": "강연의 개념을 실제 선택과 연결해 자신의 생각을 설명해 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining how hedonic adaptation might affect a lottery winner and how accountability could guide the use of a new opportunity. Include at least two concepts below.",
+    "prompt_kr": "복권 당첨자에게 쾌락 적응이 어떤 영향을 줄 수 있는지, 그리고 새로운 기회를 활용할 때 책임성이 어떻게 도움이 될 수 있는지 영어 2~3문장으로 써 보세요. 아래 개념 중 두 가지 이상을 포함하세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "adaptation",
+        "label_en": "Hedonic adaptation",
+        "label_kr": "쾌락 적응",
+        "keywords": [
+          "hedonic adaptation",
+          "get used to",
+          "adjust",
+          "new normal"
+        ]
+      },
+      {
+        "id": "lottery",
+        "label_en": "Lottery and happiness",
+        "label_kr": "복권과 행복",
+        "keywords": [
+          "lottery",
+          "happiness",
+          "joy",
+          "money"
+        ]
+      },
+      {
+        "id": "accountability",
+        "label_en": "Accountability",
+        "label_kr": "책임성",
+        "keywords": [
+          "accountability",
+          "responsibility",
+          "choices",
+          "results"
+        ]
+      }
+    ],
+    "model_en": "A lottery winner may get used to having more money, so the first rush of joy may fade through hedonic adaptation. Accountability can help the winner make thoughtful choices and take responsibility for their results.",
+    "model_kr": "복권 당첨자는 더 많은 돈을 가진 생활에 익숙해져 쾌락 적응을 겪고, 처음의 큰 기쁨이 줄어들 수 있습니다. 책임성은 당첨자가 신중하게 선택하고 그 결과를 받아들이도록 도울 수 있습니다."
+  }
+}

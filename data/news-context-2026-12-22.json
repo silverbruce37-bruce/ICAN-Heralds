@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:21:24.128900+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "‘The Upsilon was the UP, and the UP was the Upsilon’",
+      "link": "https://www.rappler.com/voices/thought-leaders/upsilon-fraternity-university-philippines-influence-accountability/",
+      "summary": "The Upsilon Sigma Phi fraternity's deep institutional entanglement with the University of the Philippines and national power ensures it will easily weather the current hazing scandal without serious consequence",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ukraine's Asian Volunteer Corps says Filipinos training in its ranks",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578290/ukraines-asian-volunteer-corps-says-filipinos-training-its-ranks",
+      "summary": "Ukraine's Asian Volunteer Corps has shared images of individuals it identifies as Filipino volunteers undergoing military training.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T07:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Up to 30 Filipinos to receive Australia scholarship starting 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013358/up-to-30-filipinos-to-receive-australia-scholarship-starting-2027/story/",
+      "summary": "Up to 30 Filipinos will have the opportunity to pursue postgraduate studies in Australia every year starting in 2027 under the expanded Australia Awards Philippines (AAP) Program.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T07:12:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013356/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock/story/",
+      "summary": "The UN Security Council recommended on Monday a senior insider as a caretaker to oversee the organization for the next two months, after the world's most powerful nations failed to agree on a new UN chief despite months of diplomatic negoti",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T06:12:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "SpaceX launches 16th Starship, aiming for first 'tower-catch' of entire vehicle",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013355/spacex-launches-16th-starship-aiming-for-first-tower-catch-of-entire-vehicle/story/",
+      "summary": "SpaceX launched the 16th flight of its Starship spacecraft from Texas on Monday, aiming to achieve the first-ever recovery of both portions of the two-stage vehicle -- the booster rocket and orbiter -- at the same spot where they left Earth",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T05:29:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hacker uses victim's face in new AI scam",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013352/hacker-uses-victim-s-face-in-new-ai-scam/story/",
+      "summary": "What if the person you see on a video call is actually yourself? That's exactly what happened to Myra Reyes, whose social media accounts on Meta were allegedly hacked. The hacker then used her account to video call one of Myra's friends, wh",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T03:05:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Spain's traffic authority says services hit by cyberattack",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013351/spain-s-traffic-authority-says-services-hit-by-cyberattack/story/",
+      "summary": "Spain's traffic and road safety authority said on Monday that some of its services had been hit by a cyberattack and that disruptions could last several days, as people prepared to travel across the country over the Christmas period.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T02:06:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "P2M worth of illegal firecrackers seized in Manila",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013350/p2m-worth-of-illegal-firecrackers-seized-in-manila/story/",
+      "summary": "Police seized an estimated P2 million worth of illegal firecrackers and fireworks from a house in Parola Compound, Tondo, Manila, just 10 days before the country welcomes 2027.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T01:31:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "LTFRB says 90% of show cause orders issued this year have been resolved",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013342/ltfrb-says-90-of-show-cause-orders-issued-this-year-have-been-resolved/story/",
+      "summary": "The Land Transportation Franchising and Regulatory Board (LTFRB) on Monday said that 90% of the show cause orders it issued this year have been resolved.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T01:02:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "MERS cases in China unusual but not alarming, say experts",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013347/mers-cases-in-china-unusual-but-not-alarming-say-experts/story/",
+      "summary": "Three cases of Middle East Respiratory Syndrome reported by China--including one death--require further investigation to establish how the patients were infected, according to experts.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T00:54:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "CHR names OIC amid chairperson's suspension",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013348/names-oic-amid-chairperson-s-suspension/story/",
+      "summary": "The Commission on Human Rights (CHR) has named Commissioner Beda Epres as officer-in-charge (OIC) following the suspension of its chairperson, Richard Palpal-Latoc.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T00:54:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lalaki, napagtripan na hampasin ng bote sa ulo sa Zamboanga City",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013346/lalaki-napagtripan-na-hampasin-ng-bote-sa-ulo-sa-zamboanga-city/story/",
+      "summary": "Sugatan ang isang lalaki matapos siyang hampasin ng bote sa ulo ng kapuwa niya customer sa isang restobar sa Zamboanga City.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T00:41:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "Teodoro: No destabilization monitored amid Sara Duterte conviction",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013343/teodoro-no-destabilization-monitored-amid-sara-duterte-conviction/story/",
+      "summary": "The Department of National Defense (DND) has not monitored any political or security destabilization amid the conviction of former vice president Sara Duterte, Secretary Gilberto Teodoro Jr. said Monday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T00:02:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Angara: School violence a wake-up call for all",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578434/angara-school-violence-wake-call-all",
+      "summary": "Education Secretary Sonny Angara described violence in schools as a wake-up call for the country, saying recent shooting incidents involving learners underscore the need for greater vigilance and stronger collaboration among schools, parent",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "January arraignment set for Sara grave threats case",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578438/january-arraignment-set-sara-grave-threats-case",
+      "summary": "The arraignment of ousted Vice President Sara Duterte in her grave threats case has been scheduled for January, the Department of Justice confirmed.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Government urged: Prioritize welfare of Filipino families",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578440/government-urged-prioritize-welfare-filipino-families",
+      "summary": "The Catholic Bishops’ Conference of the Philippines has asked government leaders to consider the welfare of Filipino families in making their decisions, saying the people’s resilience must never become an excuse for injustice, neglect or co",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Watchdog to bicam: Publicize budget documents",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578441/watchdog-bicam-publicize-budget-documents",
+      "summary": "After walking out of the bicameral conference committee hearing, budget watchdog Open Bicam Task Force said it does not support the “pork”-laden 2027 national budget.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Consensus builder’ accepts VP nomination, vows no secret funds",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578443/consensus-builder-accepts-vp-nomination-vows-no-secret-funds",
+      "summary": "Sen. Vicente Sotto accepted President Marcos’ nomination as the next vice president, vowing to help speed up the rollout of key government programs and serve as a “consensus builder” to unite Filipinos.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Support pours in for ‘Tito Vice’",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578448/support-pours-tito-vice",
+      "summary": "Senators rallied behind Senate President Pro Tempore Vicente Sotto III after President Marcos nominated the 78-year-old lawmaker to replace ousted vice president Sara Duterte.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Comelec: 13 senators to be elected in 2028",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578450/comelec-13-senators-be-elected-2028",
+      "summary": "There will be no need for a special election to fill the seat vacated by the senator chosen by President Marcos to be the next vice president, Commission on Elections Chairman George Garcia said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Socorro Ramos, National Book Store icon, 103",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578452/socorro-ramos-national-book-store-icon-103",
+      "summary": "She died with her books on.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos skips AFP anniversary rites",
+      "link": "https://www.philstar.com/headlines/2026/12/22/2578453/marcos-skips-afp-anniversary-rites",
+      "summary": "For the first time since assuming office four years ago, President Marcos skipped the anniversary celebration of the Armed Forces of the Philippines yesterday, saying he was not feeling well.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-22T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto open to talks with Sara Duterte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013339/tito-sotto-open-to-talks-with-sara-duterte/story/",
+      "summary": "Senate President Pro Tempore Vicente \"Tito\" Sotto III on Monday said he is willing to talk to former vice president Sara Duterte, following his nomination by President Ferdinand \"Bongbong\" Marcos Jr. to replace the ousted vice president.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T23:32:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC suspends lawyer for three years for calling judge",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013334/sc-suspends-lawyer-for-three-years-for-calling-judge/story/",
+      "summary": "The Supreme Court (SC) has suspended a lawyer after finding him guilty of gross misconduct for attempting to influence a judge in a pending case where he was a respondent.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T23:28:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto is Marcos’ VP pick | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-21-2026/",
+      "summary": "Today’s headlines: Tito Sotto, Duterte ICC trial, UK’s royal family",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T22:26:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Robin Padilla shaves head as support to 7 Filipinos held in Sabah",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013328/robin-padilla-shaves-head-as-support-to-7-filipinos-held-in-sabah/story/",
+      "summary": "Senator Robin Padilla on Monday shaved his head in front of the Malaysian Embassy to show support for the seven Filipinos who were apprehended off Sabah, Malaysia.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T21:18:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto wants ‘all-around’ role as vice president",
+      "link": "https://www.rappler.com/philippines/vice-president-nominee-tito-sotto-plans-all-around/",
+      "summary": "Vice presidential nominee Tito Sotto says he is willing to meet with ousted vice president Sara Duterte, if necessary, to help facilitate a smooth transition",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T19:02:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Mind the Gap] With Sara impeached and convicted, is Trump next?",
+      "link": "https://www.rappler.com/voices/thought-leaders/mind-the-gap-sara-duterte-impeached-convicted-trump-next/",
+      "summary": "Now that it happened in Manila, it is the Americans’ turn to ask: Can Washington impeach Trump?",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T19:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE: Senate holds first hearing on Basti Roque’s alleged hazing death",
+      "link": "https://www.rappler.com/philippines/video-senate-hearing-nico-sebastian-roque-hazing-death-december-22-2026/",
+      "summary": "Watch the Senate hearing on this page at 2 pm on Tuesday, December 22",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T18:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Baguio gets its field of dreams as PSC opens new football pitch",
+      "link": "https://www.rappler.com/people/human-interest/baguio-city-football-pitch/",
+      "summary": "The new artificial turf football field at Baguio Teachers Camp gives Cordillera athletes a better place to train and strengthens the city’s appeal as a high-altitude training destination",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T18:27:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP on heightened alert on CPP anniversary",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013314/pnp-on-heightened-alert-on-cpp-anniversary/story/",
+      "summary": "The Philippine National Police (PNP) will be placed on heightened alert on December 26 in connection with the anniversary of the Communist Party of the Philippines (CPP).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T18:24:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Rappler’s Best] Strike two, but what do we show for it?",
+      "link": "https://www.rappler.com/voices/newsletters/best-sara-duterte-conviction-saln-public-accountability/",
+      "summary": "Yes, let me be your Christmas scrooge",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Roster: Rappler journalism fellowships alumni",
+      "link": "https://www.rappler.com/about/roster-journalism-fellowships-alumni/",
+      "summary": "Here's a list of journalists who have successfully completed the #FactsMatter and Aries Rufo Journalism Fellowships since 2021",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T17:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos 'under the weather,' says Gibo Teodoro; skips 91st AFP anniversary",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013309/marcos-under-the-weather-says-gibo-teodoro-skips-91st-afp-anniversary/story/",
+      "summary": "President Ferdinand Marcos Jr. did not push through with attending the 91st anniversary of the Armed Forces of the Philippines at Camp Aguinaldo due to being unwell, Defense Secretary Gilberto Teodoro Jr. said Monday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T17:27:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto prefers Lacson or Pangilinan to replace him as Senate Pro Temp",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013306/tito-sotto-eyes-lacson-pangilinan-to-replace-him-as-senate-pro-temp/story/",
+      "summary": "Senate President Pro Tempore Vicente “Tito” Sotto III on Monday said he would prefer either Senator Panfilo “Ping” Lacson or Senator Francis “Kiko” Pangilinan to replace him as the upper chamber\"s second-highest-ranking official should his ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T17:12:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Sandro Marcos quote expressing interest in VP post is fake",
+      "link": "https://www.rappler.com/newsbreak/fact-check/sandro-marcos-expressing-interest-vice-president-post-fake-quote/",
+      "summary": "House Deputy Speaker and Iloilo 1st District Representative Janette Garin debunked the quote card, calling it fake news",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T17:07:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hotel101 opens branch in Niseko winter resort area of Hokkaido, Japan",
+      "link": "https://www.rappler.com/business/hotel101-niseko-hokkaido-japan-opening/",
+      "summary": "DoubleDragon Corporation says Hotel101-Niseko, with 482 rooms, is the largest hotel by room count in Hirafu Village",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-21T16:48:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "CBCP: Filipino families' resilience must not excuse injustice, corruption",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013302/cbcp-filipino-families-resilience-must-not-excuse-injustice-corruption/story/",
+      "summary": "The Catholic Bishops\" Conference of the Philippines (CBCP) on Monday urged the government to prioritize the dignity and welfare of Filipino families in policymaking, saying their resilience should not be used to justify injustice, neglect o",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T16:30:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC sets requirements for criminal liability over SSS non-registration",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013297/sc-sets-requirements-for-criminal-liability-over-sss-non-registration/story/",
+      "summary": "The Supreme Court (SC) has clarified the requirements for holding employers criminally liable for failing to register their employees with the Social Security System (SSS).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T15:57:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "House seen to ratify Sotto nomination on Dec. 23, 2026, says House leaders",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013295/house-seen-to-ratify-sotto-nomination-on-dec-23-2026-says-house-leaders/story/",
+      "summary": "The House of Representatives is expected to ratify on Wednesday, December 23, President Ferdinand \"Bongbong\" Marcos Jr.'s nomination of Senate President Pro Tempore Tito Sotto as the country's next vice president.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-21T15:41:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Amihan', shear line to bring rains over parts of Luzon",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2xKRGhwZW9heXB1dG5DTHBrUlVxWFE0MkFON3o1SmhKYUlURjJaQVpKRUFlQTRwZ1hFWHRtSzE0bDlELUgtbXI1UW1xcjNVZHBrNlNMTXdVbUE0bzdnVW9Vb2ppR2hVdU5IZ0Ric0hKYk02WEpqRmlPeHg0MFQwVEZxcGxfdnNOdWhJ?oc=5",
+      "summary": "'Amihan', shear line to bring rains over parts of Luzon Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-21T23:53:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Where to welcome 2027: Metro Manila's biggest New Year's Eve parties",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd2VLWmdibVFsbjJndWJCMTU0S3JEdnZ3UXJQRXAwMW9CTjR4WGw0SDEyeGd3NE8zYV9kdm1ZMTMwenF1YnVJUW53eTBSZTFnZmMyZ3ZOdGN0eUtyQlhlWm45Zk1yc0JwdWlJM3NOZ196MXJVUnlMRlgtN2NUQWU2WmFYN2VmMVdWZXVKQkk2M2J2b2lWQ3l0LW5lOUxaakh6Q2lTZHRGNkxzZGJNMXhTUGRoUTdUdjJoU1RNMXR1cXI0ckdDZ3VqcHEzZjd0bVpNR0UyM0dB?oc=5",
+      "summary": "Where to welcome 2027: Metro Manila's biggest New Year's Eve parties ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-21T20:47:52+00:00",
+      "cite": false
+    },
+    {
+      "title": "VinFast launches Kinet e-scooter in the Philippines; Kyo next?",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGJ0WG9DcWJLU0RONUpqdVp1NXZQbzRnRWtBTEhQaFowVDJ5dm5jNWxKNFRyeDdOMnNOdFZGSUdYUmwwMVR6MndNT0hqNXRrVzNfUG04OGo1V1RVWEIyTEVCV1FkSjQ2UmFBN1RTSFVXckhfdy1hS1luVGpaRHVGeWs0LWJnSzQtM0xWOUdXZXZXaEU?oc=5",
+      "summary": "VinFast launches Kinet e-scooter in the Philippines; Kyo next? GadgetMatch",
+      "source": "GadgetMatch",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-21T15:57:43+00:00",
+      "cite": false
+    },
+    {
+      "title": "‘Avengers: Doomsday’ sets another new record in the Philippines",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTTF6SFVXbGFSQUR3ZlJHRWNfZ0xZQmZUdHBEenFXMG5jNnpONFRtQ2Ftc0wzUFE5OU5CR3c5dHA4S1VKX0x2dDNTLWRTcDRxemdOM1VhVXNETXJRQnVyVFg4cEx6emw3NEVBSXBoeTMxdC1ZcXFsQzVUbmE2ZWhPX0t4ekR1MHRDUGQ4Y3k5ZW9fUWZRaDc40gGkAUFVX3lxTE5QT09ibjRLeUFSdkJydHhUQzBRT25rZU9rN3VkNzlseVNkM2VVcl92ZW9XTExYYW5QNjRLSUxaeHF0WjZiUFI4TGZhY1lLMUJyZFRRbUt1eUhDOWgxSHJHdHBTem5sdnJEeWFJbEh1WFlveFVOUUpEbUNjYUJfTE1UYm5NWDQzanNISFZteXBYS1dxUU5EVnpENWc5alJyTmFyMjE3?oc=5",
+      "summary": "‘Avengers: Doomsday’ sets another new record in the Philippines SunStar Publishing Inc.",
+      "source": "SunStar Publishing Inc.",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-21T13:23:04+00:00",
+      "cite": false
+    },
+    {
+      "title": "ShopeeFood to expand coverage in Greater Manila Area in 2027",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDB1Sm9ERkJlMldEYWZpWU91VlRfdDdUTVNQa3dhZFI5bGxnTlJmWndxanc5U2FJQTNNMXlydGFZd21La3pNYjlBN3RBSVJpMFpjcGotUUdkbzlXTXgzVUxlWi1vUEZIRC1uX0g1ZXRKZ3FQVE54dWw3MTFvLXZhMzVyb2hFZXZQWHUzSEJtUTJ1Y0ViZ2w3NElRN1B5OE80cnV3Y1dYR1FuNVRPNEU4aXIwRmQ?oc=5",
+      "summary": "ShopeeFood to expand coverage in Greater Manila Area in 2027 BusinessWorld",
+      "source": "BusinessWorld",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-21T10:28:10+00:00",
+      "cite": false
+    }
+  ]
+}

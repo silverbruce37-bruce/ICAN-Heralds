@@ -1,0 +1,215 @@
+{
+  "week": "2026-W52",
+  "food_feature": {
+    "badge_en": "EDITOR'S CHOICE",
+    "badge_kr": "에디터 추천",
+    "name_en": "Manam Comfort Filipino",
+    "name_kr": "마남 컴포트 필리피노",
+    "cuisine_tags": [
+      {
+        "en": "Filipino",
+        "kr": "필리핀 요리"
+      },
+      {
+        "en": "Comfort food",
+        "kr": "컴포트 푸드"
+      }
+    ],
+    "rating": 4.7,
+    "stars": "★★★★★",
+    "lead_en": "Manam is the kind of place where a table quickly fills with dishes meant to be shared. At Greenbelt, the lively dining room and familiar Filipino aromas make an easy landing after a day in Makati. Order a classic alongside one of the restaurant’s playful twists, then pass everything around while the rice is still steaming. It feels celebratory without needing a special occasion.",
+    "lead_kr": "마남은 여럿이 나눠 먹을 음식으로 테이블이 금세 가득 차는 곳입니다. 그린벨트 지점의 활기찬 분위기와 익숙한 필리핀 음식 향은 마카티에서 하루를 보낸 뒤 들르기 좋습니다. 클래식한 메뉴와 색다르게 풀어낸 요리를 하나씩 주문하고, 따끈한 밥이 식기 전에 함께 나눠 보세요. 특별한 날이 아니어도 충분히 기분 좋은 한 끼입니다.",
+    "quote_en": "“Comfort food, with a little something unexpected.”",
+    "quote_kr": "“익숙한 컴포트 푸드에 더한 작은 새로움.”",
+    "location": "Greenbelt 2, Greenbelt, Makati City, Metro Manila, Philippines",
+    "price_range": "₱400–900 per person",
+    "hours": "Hours vary by day; check the restaurant’s official listing before visiting.",
+    "hours_closed_en": "Hours may change on holidays; check ahead.",
+    "hours_closed_kr": "공휴일에는 영업시간이 달라질 수 있으니 방문 전 확인하세요.",
+    "language_en": "English, Filipino",
+    "language_kr": "영어, 필리핀어",
+    "must_try": [
+      {
+        "en": "Sinigang na Beef Short Rib and Watermelon",
+        "kr": "수박을 곁들인 소갈비 시니강",
+        "price": "Check current menu"
+      },
+      {
+        "en": "House Crispy Sisig",
+        "kr": "하우스 크리스피 시식",
+        "price": "Check current menu"
+      },
+      {
+        "en": "Kare-Kare",
+        "kr": "카레카레",
+        "price": "Check current menu"
+      }
+    ],
+    "tip_en": "For a group, order several dishes in different sizes and ask your server which portions work best for sharing. Prices and branch hours can change, so check the current menu before you go.",
+    "tip_kr": "여럿이 간다면 여러 요리를 크기가 다른 메뉴로 주문하고, 나눠 먹기 좋은 양을 직원에게 물어보세요. 가격과 지점별 영업시간은 바뀔 수 있으니 방문 전 최신 메뉴를 확인하세요.",
+    "hero_image_seed": "food-w2026-W52",
+    "image_query": "Filipino sinigang comfort food Makati",
+    "gallery_seeds": [
+      "food-g1-w2026-W52",
+      "food-g2-w2026-W52",
+      "food-g3-w2026-W52"
+    ]
+  },
+  "travel_cards": [
+    {
+      "image_seed": "travel1-w2026-W52",
+      "image_query": "Makati Ayala Triangle holiday lights",
+      "badge_en": "SEASONAL FAVORITE",
+      "badge_kr": "시즌 명소",
+      "tags": [
+        {
+          "en": "City",
+          "kr": "도시"
+        },
+        {
+          "en": "Evening walk",
+          "kr": "저녁 산책"
+        }
+      ],
+      "name_en": "Ayala Triangle Gardens",
+      "name_kr": "아얄라 트라이앵글 가든스",
+      "stars": "★★★★☆",
+      "rating": 4.5,
+      "lead_en": "A pocket of green tucked between Makati’s glass towers, Ayala Triangle is especially inviting after sunset. In the holiday season, the surrounding district often adds festive lights and events, though the 2026 program should be confirmed before making a special trip. Come for an easy stroll, then find dinner nearby.",
+      "lead_kr": "마카티의 유리 빌딩 사이에 자리한 아얄라 트라이앵글은 해가 진 뒤 특히 걷기 좋은 도심 속 녹지입니다. 연말에는 주변 지역에 조명과 행사가 열리곤 하지만, 2026년 일정은 방문 전 확인하세요. 가볍게 산책한 뒤 근처에서 저녁을 즐겨 보세요.",
+      "location": "Ayala Avenue, Makati City, Metro Manila",
+      "cost": "Garden access is generally free; event access and schedules may vary.",
+      "tip_en": "Check Ayala Land’s official channels for current holiday-light schedules, access rules and any event restrictions.",
+      "tip_kr": "연말 조명 일정과 출입 규정, 행사 제한 사항은 아얄라랜드 공식 채널에서 확인하세요."
+    },
+    {
+      "image_seed": "travel2-w2026-W52",
+      "image_query": "Intramuros Manila stone walls heritage walk",
+      "badge_en": "HERITAGE",
+      "badge_kr": "유산 탐방",
+      "tags": [
+        {
+          "en": "Culture",
+          "kr": "문화"
+        },
+        {
+          "en": "Walking",
+          "kr": "도보"
+        }
+      ],
+      "name_en": "Intramuros",
+      "name_kr": "인트라무로스",
+      "stars": "★★★★★",
+      "rating": 4.7,
+      "lead_en": "Inside Intramuros, old stone walls and quiet lanes offer a striking contrast to modern Manila. Give yourself time to explore the historic streets on foot and pause at churches, museums or cafés along the way. Individual attractions have separate opening hours and admission policies, so plan the stops that matter most to you.",
+      "lead_kr": "인트라무로스 안에서는 오래된 석벽과 한적한 골목이 현대적인 마닐라와 뚜렷한 대비를 이룹니다. 역사적인 거리를 천천히 걸으며 교회와 박물관, 카페에 들러 보세요. 각 명소의 운영시간과 입장 정책은 다르니 꼭 가고 싶은 곳을 미리 정해 두는 편이 좋습니다.",
+      "location": "Intramuros, Manila, Metro Manila",
+      "cost": "Walking the district is free; individual attractions may charge admission.",
+      "tip_en": "Wear comfortable shoes, bring water and check each attraction’s official opening hours before setting out.",
+      "tip_kr": "편한 신발과 물을 챙기고, 출발 전에 각 명소의 공식 운영시간을 확인하세요."
+    }
+  ],
+  "events": [
+    {
+      "date_badge": "DEC 22",
+      "day_of_week_en": "Tuesday",
+      "day_of_week_kr": "화요일",
+      "image_seed": "event1-w2026-W52",
+      "image_query": "Makati holiday lights evening garden",
+      "title": "Ayala Triangle Holiday Lights Visit",
+      "desc_en": "Take an evening walk through Ayala Triangle Gardens and enjoy the city’s holiday-season atmosphere. The 2026 display schedule has not been confirmed here; check official Ayala Land announcements before travelling.",
+      "desc_kr": "저녁 산책을 하며 아얄라 트라이앵글 가든스의 연말 분위기를 즐겨 보세요. 이곳에 2026년 조명 일정이 확인되어 있지 않으니 이동 전에 아얄라랜드 공식 안내를 확인하세요.",
+      "venue_en": "Ayala Triangle Gardens",
+      "venue_kr": "아얄라 트라이앵글 가든스",
+      "address_en": "Ayala Avenue corner Makati Avenue, Makati City, Metro Manila, Philippines",
+      "address_kr": "필리핀 메트로 마닐라 마카티시 아얄라 애비뉴와 마카티 애비뉴 교차로",
+      "time_en": "Visit after dusk; 2026 display hours to be confirmed",
+      "time_kr": "해 진 뒤 방문 권장 · 2026년 운영시간 미정",
+      "price_en": "Garden access generally free; confirm event details",
+      "price_kr": "정원 입장 일반 무료 · 행사 세부사항 확인 필요",
+      "contact": "Ayala Land official website and social channels",
+      "note_en": "The 2026 program and access conditions are unconfirmed. Check official channels before making the trip.",
+      "note_kr": "2026년 프로그램과 출입 조건은 확인되지 않았습니다. 방문 전에 공식 채널을 확인하세요."
+    },
+    {
+      "date_badge": "DEC 24",
+      "day_of_week_en": "Thursday",
+      "day_of_week_kr": "목요일",
+      "image_seed": "event2-w2026-W52",
+      "image_query": "Manila Cathedral Christmas Eve mass",
+      "title": "Christmas Eve at Manila Cathedral",
+      "desc_en": "Manila Cathedral is a landmark setting for Christmas worship in the historic district. Christmas Eve service times and entry arrangements for 2026 should be confirmed directly with the cathedral before attending.",
+      "desc_kr": "마닐라 대성당은 역사 지구의 대표적인 크리스마스 예배 장소입니다. 2026년 크리스마스이브 예배 시간과 입장 안내는 참석 전에 성당에 직접 확인하세요.",
+      "venue_en": "Minor Basilica and Metropolitan Cathedral of the Immaculate Conception (Manila Cathedral)",
+      "venue_kr": "원죄 없이 잉태되신 성모 대성전 겸 마닐라 대성당",
+      "address_en": "Cabildo Street, Intramuros, Manila, Metro Manila, Philippines",
+      "address_kr": "필리핀 메트로 마닐라 마닐라 인트라무로스 카빌도 스트리트",
+      "time_en": "Christmas Eve service schedule to be confirmed by the cathedral",
+      "time_kr": "크리스마스이브 예배 시간은 성당에 확인 필요",
+      "price_en": "Worship services generally free; confirm entry arrangements",
+      "price_kr": "예배는 일반적으로 무료 · 입장 안내 확인 필요",
+      "contact": "Manila Cathedral official website and social channels",
+      "note_en": "This is a religious service, not a ticketed show. Arrive early and follow the cathedral’s visitor and service guidance.",
+      "note_kr": "유료 공연이 아닌 종교 예식입니다. 일찍 도착하고 성당의 방문객 및 예배 안내를 따라 주세요."
+    },
+    {
+      "date_badge": "DEC 26",
+      "day_of_week_en": "Saturday",
+      "day_of_week_kr": "토요일",
+      "image_seed": "event3-w2026-W52",
+      "image_query": "National Museum Manila galleries visitors",
+      "title": "National Museum Gallery Day",
+      "desc_en": "Spend a post-Christmas afternoon with Philippine art, history and natural heritage in the National Museum complex. Holiday opening arrangements can change, so verify which galleries are open before setting out.",
+      "desc_kr": "크리스마스 다음 날 오후를 필리핀의 미술과 역사, 자연유산을 둘러보며 보내 보세요. 공휴일 운영 일정은 달라질 수 있으니 출발 전에 개관하는 전시관을 확인하세요.",
+      "venue_en": "National Museum of Fine Arts",
+      "venue_kr": "필리핀 국립미술관",
+      "address_en": "Padre Burgos Avenue, Ermita, Manila, Metro Manila, Philippines",
+      "address_kr": "필리핀 메트로 마닐라 마닐라 에르미타 파드레 부르고스 애비뉴",
+      "time_en": "Hours and holiday opening status to be confirmed with the museum",
+      "time_kr": "운영시간 및 공휴일 개관 여부는 미술관에 확인 필요",
+      "price_en": "Admission policies may change; check the official museum channels",
+      "price_kr": "입장 정책은 달라질 수 있으니 미술관 공식 채널 확인",
+      "contact": "National Museum of the Philippines official website and social channels",
+      "note_en": "Check holiday hours, visitor rules and gallery availability before travelling.",
+      "note_kr": "이동 전에 공휴일 운영시간과 방문 규정, 개관 전시관을 확인하세요."
+    },
+    {
+      "date_badge": "DEC 27",
+      "day_of_week_en": "Sunday",
+      "day_of_week_kr": "일요일",
+      "image_seed": "event4-w2026-W52",
+      "image_query": "BGC High Street holiday decorations",
+      "title": "BGC High Street Holiday Stroll",
+      "desc_en": "Make a relaxed evening of BGC’s open-air shopping and dining district, where seasonal decorations may add a festive backdrop. Specific 2026 activities are not confirmed; check the venue’s current announcements before going.",
+      "desc_kr": "야외 쇼핑·다이닝 거리인 BGC 하이 스트리트에서 여유로운 저녁 산책을 즐겨 보세요. 시즌 장식이 더해질 수 있지만 2026년 구체적인 행사는 확인되지 않았으니 방문 전에 최신 안내를 살펴보세요.",
+      "venue_en": "Bonifacio High Street",
+      "venue_kr": "보니파시오 하이 스트리트",
+      "address_en": "5th Avenue, Bonifacio Global City, Taguig City, Metro Manila, Philippines",
+      "address_kr": "필리핀 메트로 마닐라 타기그시 보니파시오 글로벌 시티 5번가",
+      "time_en": "Public district; individual shop and activity hours vary",
+      "time_kr": "개방형 상업 지구 · 매장 및 활동별 운영시간 상이",
+      "price_en": "Public access generally free; shopping and activities extra",
+      "price_kr": "일반 구역 입장 무료 · 쇼핑 및 활동 비용 별도",
+      "contact": "Bonifacio High Street official website and social channels",
+      "note_en": "Confirm current event details and individual business hours; allow extra time for weekend traffic.",
+      "note_kr": "최신 행사와 매장별 영업시간을 확인하고 주말 교통을 고려해 여유 있게 이동하세요."
+    }
+  ],
+  "picks": {
+    "date": "2026.12.22",
+    "title_en": "A Table Made for Passing Around",
+    "title_kr": "함께 나눌수록 좋아지는 식탁",
+    "body_en": [
+      "There is a particular pleasure in ordering a meal that does not belong to just one person. At Manam, a bowl of sinigang, a plate of sisig and a generous serving of rice turn dinner into a conversation: taste this, try that, tell me what you think.",
+      "Filipino comfort food carries the feeling of being welcomed in. Sour, savory and crisp notes sit side by side, and the best bites often come from combining things on your plate rather than keeping to a single dish. That small act of sharing can make a busy Makati evening feel less hurried.",
+      "Go with people who like to pass plates around, order at a pace that leaves room for another bite, and let the meal take its time. In a city that is always moving, a table shared generously is its own kind of destination."
+    ],
+    "body_kr": [
+      "한 사람만을 위한 음식이 아닌 식사를 주문할 때만 생기는 즐거움이 있습니다. 마남에서 시니강 한 그릇, 시식 한 접시, 넉넉한 밥을 놓으면 저녁 식사는 대화가 됩니다. 이거 먹어 봐, 저것도 맛봐, 어땠는지 말해 줘.",
+      "필리핀의 컴포트 푸드에는 손님을 반기는 마음이 담겨 있습니다. 새콤함과 감칠맛, 바삭한 식감이 나란히 어우러지고, 한 가지 요리에만 머무르기보다 접시 위에서 여러 맛을 함께 즐길 때 더 좋은 한입이 나오곤 합니다. 음식을 나누는 작은 행동만으로도 분주한 마카티의 저녁이 한결 느긋해집니다.",
+      "접시를 기꺼이 나눌 사람들과 함께 가서, 한입 더 먹을 여유를 남기며 천천히 주문해 보세요. 늘 움직이는 도시에서 넉넉히 나누는 식탁은 그 자체로 찾아갈 만한 목적지가 됩니다."
+    ],
+    "connect_label_en": "This story connects: ",
+    "connect_label_kr": "이 이야기가 연결하는 것: "
+  }
+}

@@ -1,0 +1,169 @@
+{
+ "version": 1,
+ "date": "2026-12-22",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-22/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "students scholarship application campus",
+   "prompt": "Subject: students scholarship application campus. Story context: A scholarship program for Filipinos is set to begin in 2027, with up to 30 recipients. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013358/up-to-30-filipinos-to-receive-australia-scholarship-starting-2027/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/PH_Aus_flag_2026_12_22_07_10_10.jpg",
+   "bytes": 41286,
+   "width": 1440,
+   "height": 960,
+   "luma": 96.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-22T00:25:54Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-22/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "military training field",
+   "prompt": "Subject: military training field. Story context: Philstar reports that Ukraine's Asian Volunteer Corps says Filipinos are training in its ranks. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/22/2578290/ukraines-asian-volunteer-corps-says-filipinos-training-its-ranks",
+   "image_url": "https://media.philstar.com/photos/2026/12/21/solider-ukraine-pinoyjpeg_2026-12-21_16-55-23.jpg",
+   "bytes": 165175,
+   "width": 1200,
+   "height": 800,
+   "luma": 128.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-22T00:25:53Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-22/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "public transport regulatory office",
+   "prompt": "Subject: public transport regulatory office. Story context: The Land Transportation Franchising and Regulatory Board says 90% of show-cause orders it issued this year have been resolved. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013342/ltfrb-says-90-of-show-cause-orders-issued-this-year-have-been-resolved/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2022/04/ltfrb_2022_04_20_16_51_59.jpg",
+   "bytes": 48457,
+   "width": 960,
+   "height": 720,
+   "luma": 144.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.8s]"
+    }
+   ],
+   "created_at": "2026-12-22T00:25:55Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-22/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "bookstore shelves books",
+   "prompt": "Subject: bookstore shelves books. Story context: Philstar reports the death of Socorro Ramos, identified in its headline as an icon of National Book Store. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/22/2578452/socorro-ramos-national-book-store-icon-103",
+   "image_url": "https://media.philstar.com/photos/2026/12/21/3_2026-12-21_23-21-02.jpg",
+   "bytes": 87485,
+   "width": 960,
+   "height": 720,
+   "luma": 140.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-22T00:25:55Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-22/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "students scholarship campus",
+   "prompt": "Subject: students scholarship campus. Story context: GMA News says the scholarship program is to start in 2027. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013358/up-to-30-filipinos-to-receive-australia-scholarship-starting-2027/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/PH_Aus_flag_2026_12_22_07_10_10.jpg",
+   "bytes": 40312,
+   "width": 960,
+   "height": 720,
+   "luma": 96.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.1s]"
+    }
+   ],
+   "created_at": "2026-12-22T00:25:55Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-22/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "firecrackers police seizure",
+   "prompt": "Subject: firecrackers police seizure. Story context: GMA News reports that illegal firecrackers worth P2 million were seized in Manila. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013350/p2m-worth-of-illegal-firecrackers-seized-in-manila/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/firecrackers_2026_12_22_01_30_40.jpg",
+   "bytes": 38372,
+   "width": 960,
+   "height": 720,
+   "luma": 130.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-22T00:25:56Z"
+  }
+ },
+ "generated_at": "2026-12-22T00:25:56Z"
+}

@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-22",
+    "vol": 234,
+    "cover_en": "Australia scholarship program to support up to 30 Filipinos from 2027",
+    "cover_kr": "호주 장학 프로그램, 2027년부터 필리핀인 최대 30명 지원",
+    "headlines_en": [
+      "Philippines training in Ukraine's Asian Volunteer Corps, group says",
+      "LTFRB says 90% of this year's show-cause orders resolved",
+      "National Book Store icon Socorro Ramos dies at 103",
+      "Australia scholarship program to support up to 30 Filipinos",
+      "Manila authorities seize illegal firecrackers"
+    ],
+    "headlines_kr": [
+      "우크라이나 아시아 의용군단, 필리핀인 대원들이 훈련 중이라고 밝혀",
+      "LTFRB, 올해 발부한 소명명령의 90%가 해결됐다고 밝혀",
+      "내셔널 북스토어의 상징 소코로 라모스, 향년 103세로 별세",
+      "호주 장학 프로그램, 필리핀인 최대 30명 지원 예정",
+      "마닐라 당국, 불법 폭죽 압수"
+    ],
+    "tags": [
+      "Culture",
+      "Cooperation",
+      "Security",
+      "Safety",
+      "Economy"
+    ]
+  },
+  {
     "date": "2026-12-21",
     "vol": 233,
     "cover_en": "PITX handles over 200,000 passengers daily as Christmas nears",

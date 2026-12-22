@@ -1,0 +1,915 @@
+{
+  "edition_date": "2026-12-22",
+  "header_date_line": "TUESDAY, DECEMBER 22, 2026 | PHILIPPINES | VOL. 234",
+  "dashboard": {
+    "php_krw_rate": "20.73",
+    "weather_en": "27°C Mainly Clear",
+    "weather_kr": "27°C 대체로 맑음",
+    "date": "2026.12.22",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:1",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 31° / Low 25°",
+    "weather_range_kr": "최고 31° / 최저 25°",
+    "weather_pop": 28,
+    "date_iso": "2026-12-22",
+    "updated_at_pht": "2026-12-22 08:22 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Australia scholarship program to support up to 30 Filipinos from 2027",
+    "headline_kr": "호주 장학 프로그램, 2027년부터 필리핀인 최대 30명 지원",
+    "subtitle_en": "A scholarship program for Filipinos is set to begin in 2027, with up to 30 recipients. The announcement raises practical questions about how limited opportunities are shared and explained.",
+    "subtitle_kr": "필리핀인을 위한 장학 프로그램이 2027년 시작되며 최대 30명이 지원받을 예정입니다. 이 발표는 제한된 기회를 어떻게 배분하고 설명할지에 관한 현실적인 질문을 던집니다.",
+    "body_en": [
+      "GMA News reports that up to 30 Filipinos will receive an Australia scholarship starting in 2027. The headline does not specify the selection rules, subjects of study or other program details, so those points should not be assumed.",
+      "A scholarship is a scarce opportunity: applicants may want support, while those administering a program need a way to make and explain decisions. Fairness depends not only on who receives an award but also on whether the rules are clear enough for people to understand.",
+      "For Korean residents in the Philippines, the announcement is a reminder to check official program information before making plans or sharing claims about eligibility. In this story, accountability means being able to explain how decisions are made, without pretending the headline answers questions it leaves open."
+    ],
+    "body_kr": [
+      "GMA News는 2027년부터 필리핀인 최대 30명이 호주 장학금을 받게 된다고 보도했습니다. 헤드라인에는 선발 기준이나 전공 분야 등 세부 내용이 나오지 않으므로 이를 미리 단정해서는 안 됩니다.",
+      "장학금은 수혜자가 제한된 기회입니다. 지원자는 도움을 원하고, 프로그램 운영자는 선정 결과를 내리고 설명할 방법이 필요합니다. 공정성은 누가 지원을 받는지뿐 아니라 사람들이 규칙을 이해할 수 있을 만큼 기준이 명확한지에도 달려 있습니다.",
+      "필리핀에 거주하는 한국인에게 이번 소식은 계획을 세우거나 자격 요건에 관한 내용을 공유하기 전에 공식 프로그램 정보를 확인해야 한다는 점을 일깨웁니다. 이 기사에서 책임성이란 결정이 어떻게 내려졌는지 설명할 수 있는 것이며, 헤드라인에 없는 정보를 사실처럼 말하지 않는 태도도 포함합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013358/up-to-30-filipinos-to-receive-australia-scholarship-starting-2027/story/",
+    "image_seed": "cover-2026-12-22",
+    "image_query": "students scholarship application campus",
+    "image_caption": "Photo: Illustrative image of students reviewing scholarship applications; AI-generated, December 22, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Philippines training in Ukraine's Asian Volunteer Corps, group says",
+    "headline_kr": "우크라이나 아시아 의용군단, 필리핀인 대원들이 훈련 중이라고 밝혀",
+    "lead_en": "Philstar reports that Ukraine's Asian Volunteer Corps says Filipinos are training in its ranks. The headline provides no further details, so the circumstances and identities involved remain unspecified.",
+    "lead_kr": "Philstar는 우크라이나 아시아 의용군단이 필리핀인 대원들이 소속 부대에서 훈련 중이라고 밝혔다고 보도했습니다. 헤드라인에 추가 정보가 없어 구체적인 상황과 관련 인물은 확인되지 않았습니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/22/2578290/ukraines-asian-volunteer-corps-says-filipinos-training-its-ranks",
+    "image_seed": "feat-2026-12-22",
+    "image_query": "military training field",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "LTFRB says 90% of this year's show-cause orders resolved",
+      "headline_kr": "LTFRB, 올해 발부한 소명명령의 90%가 해결됐다고 밝혀",
+      "summary_en": "The Land Transportation Franchising and Regulatory Board says 90% of show-cause orders it issued this year have been resolved. The headline does not say what outcomes the resolutions produced.",
+      "summary_kr": "육상교통가맹규제위원회(LTFRB)는 올해 발부한 소명명령의 90%가 해결됐다고 밝혔습니다. 헤드라인에는 해결의 구체적인 결과는 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013342/ltfrb-says-90-of-show-cause-orders-issued-this-year-have-been-resolved/story/",
+      "image_seed": "news1-2026-12-22",
+      "image_query": "public transport regulatory office",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "National Book Store icon Socorro Ramos dies at 103",
+      "headline_kr": "내셔널 북스토어의 상징 소코로 라모스, 향년 103세로 별세",
+      "summary_en": "Philstar reports the death of Socorro Ramos, identified in its headline as an icon of National Book Store. The headline gives her age but no further details.",
+      "summary_kr": "Philstar는 내셔널 북스토어의 상징으로 소개된 소코로 라모스의 별세를 보도했습니다. 헤드라인에는 향년만 나와 있으며 다른 세부 내용은 담기지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/22/2578452/socorro-ramos-national-book-store-icon-103",
+      "image_seed": "news2-2026-12-22",
+      "image_query": "bookstore shelves books",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Australia scholarship program to support up to 30 Filipinos",
+      "headline_kr": "호주 장학 프로그램, 필리핀인 최대 30명 지원 예정",
+      "summary_en": "GMA News says the scholarship program is to start in 2027. The headline does not provide eligibility or application details; Korean residents should rely on official information when advising Filipino colleagues or friends.",
+      "summary_kr": "GMA News에 따르면 장학 프로그램은 2027년 시작될 예정입니다. 헤드라인에는 지원 자격이나 신청 방법이 나오지 않으므로, 필리핀인 지인이나 동료에게 안내할 때는 공식 정보를 확인해야 합니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013358/up-to-30-filipinos-to-receive-australia-scholarship-starting-2027/story/",
+      "image_seed": "news3-2026-12-22",
+      "image_query": "students scholarship campus",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Manila authorities seize illegal firecrackers",
+      "headline_kr": "마닐라 당국, 불법 폭죽 압수",
+      "summary_en": "GMA News reports that illegal firecrackers worth P2 million were seized in Manila. The headline does not describe the operation or identify a specific location.",
+      "summary_kr": "GMA News는 마닐라에서 200만 페소 상당의 불법 폭죽이 압수됐다고 보도했습니다. 헤드라인에는 단속 경위나 구체적인 장소가 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013350/p2m-worth-of-illegal-firecrackers-seized-in-manila/story/",
+      "image_seed": "news4-2026-12-22",
+      "image_query": "firecrackers police seizure",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The duty to explain your actions and accept responsibility for their results.",
+    "definition_kr": "자신의 행동을 설명하고 그 결과에 책임지는 의무.",
+    "example_en": "Clear scholarship rules make accountability easier to check.",
+    "example_kr": "장학금 기준이 명확하면 책임성을 확인하기가 더 쉽습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "When a group makes a decision that affects others, people need to know who made it and why. Accountability names the duty to explain that decision and answer for it.",
+      "rule_kr": "한 집단이 다른 사람에게 영향을 주는 결정을 내리면, 사람들은 누가 왜 결정했는지 알아야 합니다. 책임성은 그 결정을 설명하고 결과에 책임지는 의무를 말합니다.",
+      "reality_en": "That rule supports trust and fairness. In real life, people can see it when decision-makers explain how they used the rules.",
+      "reality_kr": "이 규칙은 신뢰와 공정성을 뒷받침합니다. 현실에서는 결정권자가 기준을 어떻게 적용했는지 설명할 때 그 가치를 확인할 수 있습니다.",
+      "sandcastle_en": "The rule cracks if people cannot find out what criteria were used or who can answer questions. Then accountability is only a word, like a sandcastle washed away by the tide.",
+      "sandcastle_kr": "어떤 기준이 쓰였는지 알 수 없고 질문에 답할 사람도 없다면 규칙은 무너집니다. 그러면 책임성은 밀물에 쓸려간 모래성처럼 말뿐이 됩니다.",
+      "new_axis_en": "The scholarship headline says up to 30 Filipinos may receive support, but it does not give selection details. A useful new standard is not just making decisions, but making them understandable and open to review.",
+      "new_axis_kr": "장학금 헤드라인은 필리핀인 최대 30명이 지원받을 수 있다고 하지만 선발 세부 기준은 밝히지 않습니다. 이제 필요한 기준은 결정을 내리는 데 그치지 않고, 그 결정을 이해하고 검토할 수 있게 하는 것입니다.",
+      "kid_prompt_en": "Connect accountability to the scholarship story and write one sentence about what a fair decision should explain—what would you write?",
+      "kid_prompt_kr": "책임성을 장학금 기사와 연결해 공정한 결정이 무엇을 설명해야 하는지 한 문장으로 써 보세요. 여러분은 어떻게 쓰겠어요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that clear selection rules matter more than the number of scholarships offered? Use today's scholarship story and the word accountability to explain your view.",
+    "det_question_kr": "장학금의 수보다 명확한 선발 기준이 더 중요하다는 말에 동의하나요, 동의하지 않나요? 오늘 장학금 기사와 accountability라는 단어를 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use the scholarship headline as evidence. 4. Close by explaining what accountability requires.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. 이유를 하나 듭니다. 3. 장학금 헤드라인을 근거로 씁니다. 4. 책임성에 무엇이 필요한지 설명하며 마무리합니다.",
+    "det_link_en": "Use the cover story's report of up to 30 recipients from 2027 and its note that selection details are not in the headline.",
+    "det_link_kr": "커버 스토리에 나온 2027년부터 최대 30명 지원 계획과 헤드라인에 선발 세부 기준이 없다는 점을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How can we know whether a decision is fair when the rules behind it are not fully reported?",
+    "tok_question_kr": "결정의 근거가 된 규칙이 충분히 보도되지 않았을 때, 우리는 그 결정이 공정한지 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A report that identifies a program's stated limit but not its selection rules is not enough to establish how fairly individual decisions will be made.",
+    "claim_kr": "프로그램의 지원 상한은 알려 주지만 선발 기준은 밝히지 않는 보도만으로는 개별 결정이 얼마나 공정하게 내려질지 판단하기 어렵습니다.",
+    "counterclaim_en": "A brief headline may accurately report the announcement without being intended to provide every program detail; the missing information may be available elsewhere.",
+    "counterclaim_kr": "짧은 헤드라인은 모든 세부 정보를 제공하려는 것이 아니라 발표 내용을 정확히 전할 수 있습니다. 빠진 정보는 다른 곳에서 확인할 수 있습니다.",
+    "teded_keyword": "fair selection criteria",
+    "teded_why_en": "Look for how a lesson explains the way shared criteria can make decisions more consistent and open to scrutiny.",
+    "teded_why_kr": "공통 기준이 결정을 더 일관되게 하고 검토 가능하게 만드는 방식을 설명하는 수업을 찾아보세요.",
+    "think_task_en": "Separate what the headline states from what it leaves unknown, then list one question an applicant would need answered before applying.",
+    "think_task_kr": "헤드라인에 나온 사실과 아직 알 수 없는 내용을 나눈 뒤, 지원 전에 신청자가 확인해야 할 질문을 하나 적어 보세요.",
+    "dig_deeper_en": "Find an official Australian or Philippine government primary source about the scholarship program and check whether it states eligibility, selection criteria and how decisions can be queried.",
+    "dig_deeper_kr": "장학 프로그램에 관한 호주 또는 필리핀 정부의 공식 1차 자료를 찾아 지원 자격, 선발 기준, 결정에 질문하는 방법이 나와 있는지 확인하세요.",
+    "essay_task_en": "Write about 150 words on whether transparency alone can establish fairness in scholarship decisions. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing; distinguish what the headline reports from what it does not establish.",
+    "essay_task_kr": "투명성만으로 장학금 결정의 공정성을 보장할 수 있는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 언어를 활용하고, 헤드라인이 보도한 사실과 입증하지 못한 내용을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "A scholarship program is set to begin in 2027 and may support up to 30 Filipinos. Applicants need a fair chance to be considered, while program administrators need to make selection decisions and explain them. The headline does not specify the selection rules or other program details. With a limited number of awards and incomplete public information, administrators cannot promise support to every applicant and still need a process people can understand. Decide what the process should protect first without claiming details the report does not give.",
+      "scenario_kr": "장학 프로그램은 2027년 시작될 예정이며 필리핀인 최대 30명을 지원할 수 있습니다. 지원자는 공정하게 심사받을 기회를 원하고, 운영자는 선발 결정을 내리고 설명해야 합니다. 헤드라인에는 선발 기준이나 다른 세부 내용이 나오지 않습니다. 지원 인원이 제한되어 있고 공개된 정보도 충분하지 않은 상황에서 모든 지원자에게 지원을 약속할 수는 없지만, 사람들이 이해할 수 있는 절차는 필요합니다. 보도에 없는 세부 사항을 지어내지 않으면서 절차가 무엇을 우선 보호해야 할지 결정하세요.",
+      "constraints": [
+        {
+          "en": "Applicants want fair consideration, but a program with support for up to 30 people cannot promise an award to every applicant.",
+          "kr": "지원자는 공정한 심사를 원하지만, 최대 30명을 지원하는 프로그램은 모든 지원자에게 수혜를 약속할 수 없습니다."
+        },
+        {
+          "en": "Administrators must make decisions, but the headline supplies no selection criteria or further program details.",
+          "kr": "운영자는 결정을 내려야 하지만 헤드라인에는 선발 기준이나 추가 프로그램 정보가 없습니다."
+        },
+        {
+          "en": "If administrators spend their limited effort explaining every individual decision, applicants may receive less attention during the selection process.",
+          "kr": "운영자가 제한된 시간과 노력을 모든 개별 결정의 설명에 쓰면 선발 과정에서 지원자에게 쓸 수 있는 노력이 줄어들 수 있습니다."
+        }
+      ],
+      "question_en": "Design a selection and explanation process for a program supporting up to 30 people. Explain how you would balance applicants' fair consideration with administrators' need to make decisions, and state what you would sacrifice and what you would safeguard first.",
+      "question_kr": "최대 30명을 지원하는 프로그램의 선발·설명 절차를 설계하세요. 지원자의 공정한 심사와 운영자의 결정 필요성을 어떻게 조정할지 설명하고, 무엇을 먼저 포기하고 무엇을 우선 지킬지 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "The duty to explain actions and accept responsibility for results.",
+          "meaning_kr": "행동을 설명하고 결과에 책임지는 의무.",
+          "role_in_dilemma_en": "It highlights that administrators must be able to explain how they made scholarship decisions.",
+          "role_in_dilemma_kr": "운영자가 장학금 선발 결정을 어떻게 내렸는지 설명해야 한다는 점을 보여 줍니다."
+        },
+        {
+          "word": "equity",
+          "meaning_en": "Fairness or justice in the way people are treated.",
+          "meaning_kr": "사람을 대하는 방식의 공정함 또는 정당함.",
+          "role_in_dilemma_en": "It directs attention to applicants who need a fair chance even though the program can support only a limited number.",
+          "role_in_dilemma_kr": "프로그램 지원 인원이 제한돼 있어도 지원자에게 공정한 기회가 필요하다는 점을 짚어 줍니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "The quality of being open and easy to understand.",
+          "meaning_kr": "내용이 공개되어 있고 이해하기 쉬운 상태.",
+          "role_in_dilemma_en": "It names the need to make the process understandable when the headline does not provide selection details.",
+          "role_in_dilemma_kr": "헤드라인에 선발 세부 기준이 없는 상황에서 절차를 이해하기 쉽게 해야 한다는 필요를 나타냅니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Equity names applicants' need for fair consideration, while transparency names the need for understandable rules. Accountability means administrators must explain the decisions made under those rules.",
+          "body_kr": "equity는 지원자가 공정하게 심사받아야 한다는 요구를, transparency는 기준을 이해할 수 있어야 한다는 요구를 나타냅니다. accountability는 운영자가 그 기준에 따른 결정을 설명해야 한다는 뜻입니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Applicants need fair consideration; administrators must select recipients, but the headline does not say how. The rule cracks if people are asked to trust a selection process whose criteria they cannot see.",
+          "body_kr": "지원자는 공정한 심사를 원하고 운영자는 수혜자를 뽑아야 하지만, 헤드라인에는 방법이 나오지 않습니다. 사람들이 기준을 알 수 없는 선발 과정을 믿으라고만 한다면 규칙은 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF administrators publish clear criteria, THEN transparency and accountability improve, but preparing and explaining them takes effort. IF they keep the process less detailed, THEN decisions may be simpler to administer, but applicants have less basis to judge equity.",
+          "body_kr": "IF 운영자가 명확한 기준을 공개하면 THEN transparency와 accountability가 높아지지만, 기준을 마련하고 설명하는 데 노력이 듭니다. IF 절차를 덜 상세하게 운영하면 THEN 관리가 간단해질 수 있지만, 지원자는 equity가 지켜졌는지 판단할 근거가 줄어듭니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of explainable fairness: protect a fair chance and make the rules clear enough to review, while acknowledging that support is limited. That axis balances equity with transparency and makes accountability possible.",
+          "body_kr": "설명할 수 있는 공정성을 기준으로 삼으세요. 지원 규모가 제한적이라는 점을 인정하면서도 공정한 기회를 지키고 기준을 검토할 수 있게 해야 합니다. 이 기준은 equity와 transparency를 함께 고려해 accountability가 가능하게 합니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-22",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which pair best names the competing needs in the scholarship dilemma?",
+          "question_kr": "장학금 난제에서 서로 맞서는 필요를 가장 잘 나타내는 어휘 조합은 무엇인가요?",
+          "options": [
+            {
+              "en": "Equity for applicants and transparency about rules",
+              "kr": "Equity for applicants and transparency about rules",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Weather information and transport access",
+              "kr": "Weather information and transport access",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Fame for recipients and secrecy for administrators",
+              "kr": "Fame for recipients and secrecy for administrators",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This choice identifies the real values at stake: fair consideration and understandable rules.",
+          "explain_kr": "이 답은 공정한 심사와 이해할 수 있는 기준이라는 실제 쟁점을 짚습니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What makes it difficult to judge whether the reported scholarship selection process is fair?",
+          "question_kr": "보도된 장학금 선발이 공정한지 판단하기 어려운 이유는 무엇인가요?",
+          "options": [
+            {
+              "en": "The headline does not state the selection criteria",
+              "kr": "The headline does not state the selection criteria",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline lists every applicant",
+              "kr": "The headline lists every applicant",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline says all applicants will receive support",
+              "kr": "The headline says all applicants will receive support",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "It shows that missing criteria—not a reported outcome—are the central information gap.",
+          "explain_kr": "보도된 결과가 아니라 기준에 관한 정보의 공백이 핵심 문제임을 보여 줍니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which conditional choice captures the real trade-off?",
+          "question_kr": "실제 상충 관계를 나타내는 조건부 선택은 무엇인가요?",
+          "options": [
+            {
+              "en": "If criteria are made clear, review becomes easier, but preparing and explaining them takes effort",
+              "kr": "If criteria are made clear, review becomes easier, but preparing and explaining them takes effort",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If criteria are published, every applicant is guaranteed a scholarship",
+              "kr": "If criteria are published, every applicant is guaranteed a scholarship",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If no criteria are reported in a headline, the program has no selection process",
+              "kr": "If no criteria are reported in a headline, the program has no selection process",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "It recognizes that clearer rules help accountability but require work; it does not invent a guaranteed outcome.",
+          "explain_kr": "명확한 기준은 책임성을 돕지만 노력이 필요하다는 점을 인정하며, 보장된 결과를 지어내지 않습니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard offers a useful way to judge a proposed process?",
+          "question_kr": "제안된 절차를 평가할 때 유용한 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Can applicants understand and review the rules while receiving a fair chance?",
+              "kr": "Can applicants understand and review the rules while receiving a fair chance?",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Does the process guarantee that every applicant wins?",
+              "kr": "Does the process guarantee that every applicant wins?",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Can administrators avoid explaining any decision?",
+              "kr": "Can administrators avoid explaining any decision?",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "It sets a decision standard that joins fair opportunity with understandable, reviewable rules.",
+          "explain_kr": "공정한 기회와 이해·검토 가능한 기준을 함께 고려하는 판단 기준입니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Publish detailed criteria before choosing recipients",
+          "label_kr": "수혜자를 선정하기 전에 세부 기준을 공개한다",
+          "summary_en": "Make the process understandable and reviewable first.",
+          "summary_kr": "절차를 이해하고 검토할 수 있게 하는 일을 우선합니다.",
+          "attack_en": "Detailed rules take effort to prepare and explain, and may not resolve every close decision. Administrators could lose time for the selection work itself, while applicants still compete for limited support.",
+          "attack_kr": "세부 기준을 마련하고 설명하는 데는 노력이 들며, 모든 경계선상의 결정을 해결해 주지는 않을 수 있습니다. 운영자는 실제 선발에 쓸 시간이 줄 수 있고 지원자는 여전히 제한된 지원을 두고 경쟁해야 합니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Keep the process simpler so administrators can focus on selection",
+          "label_kr": "운영자가 선발에 집중하도록 절차를 간결하게 유지한다",
+          "summary_en": "Limit administrative work before adding more explanation.",
+          "summary_kr": "설명을 늘리기 전에 행정 업무를 줄이는 데 우선순위를 둡니다.",
+          "attack_en": "If applicants cannot see the criteria, they may have little basis to judge whether decisions were fair. Applicants bear the cost of a process that is harder to understand or question.",
+          "attack_kr": "지원자가 기준을 알 수 없다면 결정이 공정했는지 판단할 근거가 부족할 수 있습니다. 이해하거나 질문하기 어려운 절차의 부담은 지원자가 지게 됩니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "In this story, ______ means being able to explain how scholarship decisions are made.",
+        "sentence_kr": "이 기사에서 ______은 장학금 결정이 어떻게 내려지는지 설명할 수 있음을 뜻합니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because it means a duty to explain actions and accept responsibility.",
+        "explain_kr": "accountability는 행동을 설명하고 책임지는 의무를 뜻하므로 문장에 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "When you and a classmate divide a study task, what would accountability look like?",
+        "prompt_kr": "친구와 공부 과제를 나눌 때 책임성은 어떤 모습일까요?",
+        "example_en": "Accountability means I tell my classmate what I finished and what I still need to do.",
+        "example_kr": "책임성이란 내가 끝낸 일과 아직 해야 할 일을 친구에게 알리는 것입니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people making important decisions should explain how they made them?",
+        "prompt_kr": "중요한 결정을 내리는 사람은 결정을 내린 과정을 설명해야 한다는 데 동의하나요?",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability of …",
+            "hint_kr": "… 왜냐하면 …의 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that decision-makers should explain their choices because accountability helps people understand the rules. For this reason, explanations should be clear."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "scholarship",
+        "Australia",
+        "Filipinos",
+        "2027",
+        "selection",
+        "criteria"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-22",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "Would winning the lottery make you happier?",
+    "title_kr": "복권에 당첨되면 더 행복해질까?",
+    "speaker": "Raj Raghunathan",
+    "summary_en": "Imagine winning a multi-million dollar lottery tomorrow. If you’re like many of us, you’d be ecstatic, unable to believe your good luck. But would that joy still be there a few years later? Raj Raghunathan describes a phenomenon called hedonic adaptation, which may shed light on the answer.",
+    "summary_kr": "내일 수백만 달러짜리 복권에 당첨된다고 상상해 보세요. 많은 사람은 믿기 어려울 만큼 기뻐할 것입니다. 하지만 몇 년이 지난 뒤에도 그 기쁨이 계속될까요? 라지 라구나탄은 그 답을 이해하는 데 도움이 될 수 있는 ‘쾌락 적응’이라는 현상을 설명합니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=juO4zxsjSjw",
+    "youtube_id": "juO4zxsjSjw",
+    "thumbnail": "https://img.youtube.com/vi/juO4zxsjSjw/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "But would that joy still be there a few years later?",
+        "q_kr": "하지만 그 기쁨이 몇 년이 지난 뒤에도 계속될까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow the steps from a big change to the way it may feel later.",
+      "intro_kr": "큰 변화가 생긴 순간부터 시간이 지난 뒤의 느낌까지 단계별로 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "But would that joy still be there a few years later?",
+          "q_kr": "하지만 그 기쁨이 몇 년이 지난 뒤에도 계속될까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "A surprising change",
+              "title_kr": "깜짝 놀랄 만한 변화",
+              "text_en": "Winning a huge lottery would suddenly bring a major change in a person's life. The surprise and excitement could make happiness feel especially strong at first.",
+              "text_kr": "거액의 복권에 당첨되면 한 사람의 삶에 갑작스럽고 큰 변화가 생깁니다. 놀라움과 설렘 때문에 처음에는 행복이 더욱 크게 느껴질 수 있습니다."
+            },
+            {
+              "step": "02",
+              "title_en": "The new normal",
+              "title_kr": "새로운 일상에 익숙해짐",
+              "text_en": "Over time, people often get used to changes in their circumstances. The once-unusual event can become part of everyday life; this process is called hedonic adaptation.",
+              "text_kr": "시간이 지나면 사람들은 달라진 생활 환경에 익숙해지는 경우가 많습니다. 한때 특별했던 일이 일상의 일부가 되는 이 과정을 ‘쾌락 적응’이라고 합니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Feelings can shift",
+              "title_kr": "기분은 달라질 수 있음",
+              "text_en": "As the surprise fades, the initial burst of joy may become less intense. That does not mean a person must become unhappy; it means the first level of excitement may not last unchanged.",
+              "text_kr": "놀라움이 잦아들면 처음의 큰 기쁨도 덜 강하게 느껴질 수 있습니다. 그렇다고 반드시 불행해지는 것은 아니며, 처음의 들뜬 기분이 그대로 이어지지는 않을 수 있다는 뜻입니다."
+            }
+          ],
+          "answer_en": "But that joy may not feel just as intense a few years later, because people can adapt to a major change and make it part of everyday life.",
+          "answer_kr": "하지만 큰 변화에 익숙해져 그것이 일상의 일부가 되면, 몇 년 뒤에는 그 기쁨이 처음처럼 강하게 느껴지지 않을 수 있습니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Explore how getting used to change connects with ideas from other subjects.",
+      "intro_kr": "변화에 익숙해지는 현상이 다른 과목의 개념과 어떻게 이어지는지 살펴보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "economics",
+          "tag_kr": "경제",
+          "title_en": "More money, changing value",
+          "title_kr": "돈이 많아져도 달라지는 만족감",
+          "text_en": "Economists use the idea of diminishing marginal utility to describe how an extra unit of something may bring less additional satisfaction than an earlier one. This is related to, but not identical to, hedonic adaptation: one concerns the added benefit of more, while the other concerns getting used to a change over time.",
+          "text_kr": "경제학의 ‘한계효용 체감’은 어떤 것을 하나 더 얻을 때 추가로 느끼는 만족이 앞서 얻었을 때보다 작아질 수 있다는 생각입니다. 더 많이 얻을 때의 추가 만족을 다루는 이 개념은, 시간이 지나며 변화에 익숙해지는 쾌락 적응과 관련은 있지만 같은 뜻은 아닙니다."
+        },
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "Noticing a familiar sensation",
+          "title_kr": "익숙한 감각을 덜 알아차리기",
+          "text_en": "You may stop noticing a steady background smell after being around it for a while. This kind of sensory adaptation is a useful comparison for getting used to a new situation, though it involves sensory responses rather than overall happiness.",
+          "text_kr": "어떤 냄새가 계속 나는 곳에 오래 있으면 그 냄새를 처음보다 덜 알아차릴 수 있습니다. 감각 적응은 새로운 상황에 익숙해지는 모습을 이해하는 데 도움이 되는 비유지만, 행복감 전반이 아니라 감각의 반응에 관한 현상입니다."
+        },
+        {
+          "tag_en": "civics",
+          "tag_kr": "시민",
+          "title_en": "Opportunity and accountability",
+          "title_kr": "기회와 책임",
+          "text_en": "A scholarship can open new opportunities, but receiving support also comes with expectations and responsibilities. Accountability means explaining your actions and accepting responsibility for their results; it is a useful idea when thinking about how to use a new opportunity well.",
+          "text_kr": "장학금은 새로운 기회를 열어 줄 수 있지만, 지원을 받는 데에는 기대와 책임도 따릅니다. ‘책임성’은 자신의 행동을 설명하고 그 결과를 받아들이는 의무로, 새 기회를 잘 활용하는 방법을 생각할 때 도움이 되는 개념입니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The duty to explain your actions and accept responsibility for their results. Connect it with today’s cover story: Australia scholarship program to support up to 30 Filipinos from 2027",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 자신의 행동을 설명하고 그 결과에 책임지는 의무. 오늘의 커버 스토리와 연결해 보세요: 호주 장학 프로그램, 2027년부터 필리핀인 최대 30명 지원",
+        "word": "accountability",
+        "word_def_en": "The duty to explain your actions and accept responsibility for their results.",
+        "word_def_kr": "자신의 행동을 설명하고 그 결과에 책임지는 의무.",
+        "cover_en": "Australia scholarship program to support up to 30 Filipinos from 2027",
+        "cover_kr": "호주 장학 프로그램, 2027년부터 필리핀인 최대 30명 지원",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use each video to explore a question connected to money, value, or choices.",
+      "intro_kr": "각 영상을 보며 돈과 가치, 선택에 관한 질문을 더 깊이 탐구해 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "The biggest mistake lottery winners make",
+          "url": "https://www.youtube.com/watch?v=wxf_pKCOCBo",
+          "youtube_id": "wxf_pKCOCBo",
+          "thumbnail": "https://img.youtube.com/vi/wxf_pKCOCBo/maxresdefault.jpg",
+          "question_en": "What financial choices can help lottery winners avoid common problems?",
+          "question_kr": "복권 당첨자가 흔히 겪는 문제를 피하려면 어떤 경제적 선택이 도움이 될까요?"
+        },
+        {
+          "index": 1,
+          "title": "What gives a dollar bill its value?",
+          "url": "https://www.youtube.com/watch?v=XNu5ppFZbHo",
+          "youtube_id": "XNu5ppFZbHo",
+          "thumbnail": "https://img.youtube.com/vi/XNu5ppFZbHo/maxresdefault.jpg",
+          "question_en": "What gives a dollar bill value if the paper itself is not worth a dollar?",
+          "question_kr": "종이 자체의 값이 1달러가 아닌데도 달러 지폐에 가치를 부여하는 것은 무엇일까요?"
+        },
+        {
+          "index": 2,
+          "title": "How people rationalize fraud",
+          "url": "https://www.youtube.com/watch?v=Tb6QX9Yy1GM",
+          "youtube_id": "Tb6QX9Yy1GM",
+          "thumbnail": "https://img.youtube.com/vi/Tb6QX9Yy1GM/maxresdefault.jpg",
+          "question_en": "How do people explain away actions they know may be dishonest?",
+          "question_kr": "사람들은 부정직할 수 있다는 것을 알면서도 자신의 행동을 어떻게 정당화할까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Connect the talk's idea to a real-life choice and explain your thinking.",
+      "intro_kr": "강연의 개념을 실제 선택과 연결해 자신의 생각을 설명해 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how hedonic adaptation might affect a lottery winner and how accountability could guide the use of a new opportunity. Include at least two concepts below.",
+      "prompt_kr": "복권 당첨자에게 쾌락 적응이 어떤 영향을 줄 수 있는지, 그리고 새로운 기회를 활용할 때 책임성이 어떻게 도움이 될 수 있는지 영어 2~3문장으로 써 보세요. 아래 개념 중 두 가지 이상을 포함하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "adaptation",
+          "label_en": "Hedonic adaptation",
+          "label_kr": "쾌락 적응",
+          "keywords": [
+            "hedonic adaptation",
+            "get used to",
+            "adjust",
+            "new normal"
+          ]
+        },
+        {
+          "id": "lottery",
+          "label_en": "Lottery and happiness",
+          "label_kr": "복권과 행복",
+          "keywords": [
+            "lottery",
+            "happiness",
+            "joy",
+            "money"
+          ]
+        },
+        {
+          "id": "accountability",
+          "label_en": "Accountability",
+          "label_kr": "책임성",
+          "keywords": [
+            "accountability",
+            "responsibility",
+            "choices",
+            "results"
+          ]
+        }
+      ],
+      "model_en": "A lottery winner may get used to having more money, so the first rush of joy may fade through hedonic adaptation. Accountability can help the winner make thoughtful choices and take responsibility for their results.",
+      "model_kr": "복권 당첨자는 더 많은 돈을 가진 생활에 익숙해져 쾌락 적응을 겪고, 처음의 큰 기쁨이 줄어들 수 있습니다. 책임성은 당첨자가 신중하게 선택하고 그 결과를 받아들이도록 도울 수 있습니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-22",
+    "theme": {
+      "id": "stars_galaxies",
+      "icon": "✨",
+      "en": "Stars · Galaxies",
+      "kr": "별과 은하",
+      "weekday_index": 1,
+      "weekday_en": "Tuesday",
+      "weekday_kr": "화요일"
+    },
+    "apod": {
+      "date": "2026-12-21",
+      "title": "NGC 1365: The Great Barred Spiral Galaxy",
+      "title_kr": "NGC 1365: 거대한 막대나선은하",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Michele Hernandez Bayliss",
+      "credit_line": "NASA APOD · 2026.12.21 · Credit & Copyright: Michele Hernandez Bayliss",
+      "reference_credit": "NASA APOD · 2026.12.21 · Michele Hernandez Bayliss",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "Have you heard of island universes? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365, called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly. However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies. The central bar is easily visible (compare it with the Whirlpool Galaxy), but this could be a double-barred galaxy. The bar drives gas into an accretion disk that feeds and spins up its central supermassive black hole. X-ray observations tell us that this black hole is spinning close to the speed of light. More recently, infrared observations pierced through the dust to show details of intense star formation at a rate 10 times higher than in our Milky Way. This galaxy is roughly 60 million light-years away from us, a faraway island in the cosmic ocean. Tomorrow's image: what's next?",
+      "explanation_kr": "Have you heard of island universes? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365, called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly. However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies. The central bar is easily visible (compare it with the Whirlpool Galaxy), but this could be a double-barred galaxy. The bar drives gas into an accretion disk that feeds and spins up its central supermassive black hole. X-ray observations tell us that this black hole is spinning close to the speed of light. More recently, infrared observations pierced through the dust to show details of intense star formation at a rate 10 times higher than in our Milky Way. This galaxy is roughly 60 million light-years away from us, a faraway island in the cosmic ocean. Tomorrow's image: what's next?",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "Picture foreground stars from the Milky Way and the barred spiral galaxy NGC 1365, a distant island in space. Its central bar is prominent, and the galaxy belongs to the Fornax Cluster.",
+      "summary_kr": "우리은하의 앞쪽 별들과 우주에 있는 먼 섬 같은 막대나선은하 NGC 1365를 떠올려 보세요. 중심의 막대 구조가 뚜렷하며, 이 은하는 화로자리 은하단에 속합니다.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "A galaxy’s light and shape can tell us what is happening inside it, even from far away.",
+      "intro_kr": "은하의 빛과 모양은 아주 멀리서도 그 안에서 무슨 일이 일어나는지 알려 줍니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "Infrared sees through cosmic dust",
+          "title_kr": "적외선은 우주 먼지를 꿰뚫어 봐요",
+          "text_en": "Dust can hide young stars, much like fog can hide a streetlight. Infrared light can reveal details behind some of that dust, helping astronomers study star-forming regions.",
+          "text_kr": "먼지는 안개가 가로등을 가리듯 어린 별을 숨길 수 있어요. 적외선은 먼지 뒤쪽의 모습을 드러낼 수 있어 천문학자들이 별이 태어나는 곳을 살펴보는 데 도움을 줍니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "A faraway island in space",
+          "title_kr": "우주의 먼 섬",
+          "text_en": "NGC 1365 is about 60 million light-years away, so its light has traveled for about 60 million years to reach us. It is like seeing a very old postcard: the farther away the object, the farther back in time we see it.",
+          "text_kr": "NGC 1365는 약 6천만 광년 떨어져 있어, 그 빛은 우리에게 오기까지 약 6천만 년을 여행했어요. 아주 오래된 엽서를 보는 것처럼, 천체가 멀수록 우리는 더 오래전의 모습을 보게 됩니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "The bar helps send gas inward",
+          "title_kr": "막대 구조가 가스를 안쪽으로 보내요",
+          "text_en": "The galaxy’s central bar helps drive gas toward its center, where it can feed the supermassive black hole. Imagine a funnel guiding water toward a drain—though in a galaxy, gravity and motion guide the gas.",
+          "text_kr": "은하 중심의 막대 구조는 가스가 중심으로 향하도록 도와 초대질량 블랙홀에 물질을 공급할 수 있어요. 물을 배수구로 모아 주는 깔때기를 떠올려 보세요. 은하에서는 중력과 움직임이 가스를 이끕니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "These numbers help us imagine the distance, activity, and motion described for NGC 1365.",
+      "intro_kr": "이 숫자들을 통해 NGC 1365의 거리와 활동, 움직임을 상상해 보세요.",
+      "facts": [
+        {
+          "label_en": "Distance from Earth",
+          "label_kr": "지구에서의 거리",
+          "value": "60 million light-years",
+          "note_en": "Its light takes about 60 million years to reach us—far longer than the age of human civilization.",
+          "note_kr": "빛이 우리에게 오는 데 약 6천만 년이 걸려요. 인류 문명의 역사보다 훨씬 긴 시간입니다."
+        },
+        {
+          "label_en": "Star formation rate",
+          "label_kr": "별 생성 속도",
+          "value": "10 times the Milky Way's rate",
+          "note_en": "NGC 1365 is forming stars at a rate ten times higher than our home galaxy, the Milky Way.",
+          "note_kr": "NGC 1365에서는 우리은하보다 10배 높은 속도로 별이 만들어지고 있어요."
+        },
+        {
+          "label_en": "Speed of light",
+          "label_kr": "빛의 속도",
+          "value": "about 300,000 km/s",
+          "note_en": "That is roughly 1.08 billion km/h; NASA's explanation says the central black hole spins close to this speed.",
+          "note_kr": "시속으로는 약 10억 8천만 km예요. NASA 설명에 따르면 은하 중심의 블랙홀은 이 속도에 가까운 빠르기로 회전합니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "galaxy",
+          "meaning_en": "A huge system of stars, gas, and dust held together by gravity.",
+          "meaning_kr": "중력으로 묶인 별, 가스, 먼지의 거대한 집단인 은하.",
+          "example_en": "NGC 1365 is a galaxy in the Fornax Cluster.",
+          "example_kr": "NGC 1365는 화로자리 은하단에 있는 은하예요."
+        },
+        {
+          "word": "barred spiral galaxy",
+          "meaning_en": "A spiral galaxy with a bar-shaped structure through its center.",
+          "meaning_kr": "중심을 가로지르는 막대 모양 구조가 있는 나선은하.",
+          "example_en": "NGC 1365 is a great barred spiral galaxy.",
+          "example_kr": "NGC 1365는 거대한 막대나선은하예요."
+        },
+        {
+          "word": "supermassive black hole",
+          "meaning_en": "An extremely massive black hole found at the center of a galaxy.",
+          "meaning_kr": "은하 중심에 있는 아주 무거운 블랙홀.",
+          "example_en": "Gas from the galaxy can feed its central supermassive black hole.",
+          "example_kr": "은하의 가스가 중심의 초대질량 블랙홀에 공급될 수 있어요."
+        },
+        {
+          "word": "star formation",
+          "meaning_en": "The process by which new stars are born from gas and dust.",
+          "meaning_kr": "가스와 먼지에서 새로운 별이 태어나는 과정.",
+          "example_en": "Infrared observations reveal intense star formation in NGC 1365.",
+          "example_kr": "적외선 관측으로 NGC 1365의 활발한 별 생성을 볼 수 있어요."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "How does thinking of a galaxy as an island in space help you picture NGC 1365 and its place in the universe?",
+      "question_kr": "은하를 우주에 떠 있는 섬이라고 생각하면 NGC 1365와 우주에서의 위치를 어떻게 그려 보는 데 도움이 되나요?",
+      "hint_en": "I picture NGC 1365 as an island because...",
+      "hint_kr": "저는 NGC 1365를 섬처럼 떠올려요. 왜냐하면…",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "island",
+          "label_en": "Island in space",
+          "label_kr": "우주의 섬",
+          "keywords": [
+            "island",
+            "space",
+            "galaxy"
+          ]
+        },
+        {
+          "id": "distance",
+          "label_en": "Vast distance",
+          "label_kr": "아주 먼 거리",
+          "keywords": [
+            "distant",
+            "light-years",
+            "far"
+          ]
+        },
+        {
+          "id": "cluster",
+          "label_en": "Galaxy's place",
+          "label_kr": "은하의 위치",
+          "keywords": [
+            "cluster",
+            "fornax",
+            "universe"
+          ]
+        }
+      ],
+      "model_en": "I picture NGC 1365 as an island because it is surrounded by vast space. It is far away, but it is also part of the Fornax Cluster.",
+      "model_kr": "NGC 1365는 넓은 우주 공간에 둘러싸여 있어서 섬처럼 떠올릴 수 있어요. 아주 멀리 있지만 화로자리 은하단의 일부이기도 합니다."
+    },
+    "quiz": [],
+    "explanation_kr": "은하를 예전에는 ‘섬 우주’라고 부르기도 했습니다. 소개된 장면에는 우리은하의 앞쪽 별들과 NGC 1365 은하가 함께 보입니다. NGC 1365는 별들이 드문드문 흩어진 더 텅 빈 우주 공간에 둘러싸인 섬처럼 보이지만, 완전히 고립된 것은 아닙니다. 이 은하는 화로자리 은하단의 일부입니다. 은하 중심의 막대 구조가 뚜렷하며, 소용돌이은하와 비교해 볼 수 있습니다. 막대가 두 개 있는 은하일 가능성도 있습니다. 이 막대는 가스를 안쪽으로 보내 중심의 초대질량 블랙홀에 물질을 공급하고, 블랙홀의 회전을 더 빠르게 합니다. X선 관측에 따르면 이 블랙홀은 빛의 속도에 가까운 속도로 회전합니다. 최근 적외선 관측은 먼지를 꿰뚫어 우리은하보다 10배 높은 별 생성 속도를 보이는 곳의 세부 모습을 드러냈습니다. 이 은하는 우리에게서 약 6천만 광년 떨어져 있습니다. 우주라는 바다에 있는 아주 먼 섬인 셈입니다."
+  }
+}

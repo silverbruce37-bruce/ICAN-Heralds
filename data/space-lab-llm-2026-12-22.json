@@ -1,0 +1,132 @@
+{
+  "apod": {
+    "title_kr": "NGC 1365: 거대한 막대나선은하"
+  },
+  "explanation_kr": "은하를 예전에는 ‘섬 우주’라고 부르기도 했습니다. 소개된 장면에는 우리은하의 앞쪽 별들과 NGC 1365 은하가 함께 보입니다. NGC 1365는 별들이 드문드문 흩어진 더 텅 빈 우주 공간에 둘러싸인 섬처럼 보이지만, 완전히 고립된 것은 아닙니다. 이 은하는 화로자리 은하단의 일부입니다. 은하 중심의 막대 구조가 뚜렷하며, 소용돌이은하와 비교해 볼 수 있습니다. 막대가 두 개 있는 은하일 가능성도 있습니다. 이 막대는 가스를 안쪽으로 보내 중심의 초대질량 블랙홀에 물질을 공급하고, 블랙홀의 회전을 더 빠르게 합니다. X선 관측에 따르면 이 블랙홀은 빛의 속도에 가까운 속도로 회전합니다. 최근 적외선 관측은 먼지를 꿰뚫어 우리은하보다 10배 높은 별 생성 속도를 보이는 곳의 세부 모습을 드러냈습니다. 이 은하는 우리에게서 약 6천만 광년 떨어져 있습니다. 우주라는 바다에 있는 아주 먼 섬인 셈입니다.",
+  "observe": {
+    "summary_en": "Picture foreground stars from the Milky Way and the barred spiral galaxy NGC 1365, a distant island in space. Its central bar is prominent, and the galaxy belongs to the Fornax Cluster.",
+    "summary_kr": "우리은하의 앞쪽 별들과 우주에 있는 먼 섬 같은 막대나선은하 NGC 1365를 떠올려 보세요. 중심의 막대 구조가 뚜렷하며, 이 은하는 화로자리 은하단에 속합니다."
+  },
+  "decode": {
+    "intro_en": "A galaxy’s light and shape can tell us what is happening inside it, even from far away.",
+    "intro_kr": "은하의 빛과 모양은 아주 멀리서도 그 안에서 무슨 일이 일어나는지 알려 줍니다.",
+    "principles": [
+      {
+        "icon": "💡",
+        "tag_en": "Light",
+        "tag_kr": "빛",
+        "title_en": "Infrared sees through cosmic dust",
+        "title_kr": "적외선은 우주 먼지를 꿰뚫어 봐요",
+        "text_en": "Dust can hide young stars, much like fog can hide a streetlight. Infrared light can reveal details behind some of that dust, helping astronomers study star-forming regions.",
+        "text_kr": "먼지는 안개가 가로등을 가리듯 어린 별을 숨길 수 있어요. 적외선은 먼지 뒤쪽의 모습을 드러낼 수 있어 천문학자들이 별이 태어나는 곳을 살펴보는 데 도움을 줍니다."
+      },
+      {
+        "icon": "🧭",
+        "tag_en": "Distance",
+        "tag_kr": "거리",
+        "title_en": "A faraway island in space",
+        "title_kr": "우주의 먼 섬",
+        "text_en": "NGC 1365 is about 60 million light-years away, so its light has traveled for about 60 million years to reach us. It is like seeing a very old postcard: the farther away the object, the farther back in time we see it.",
+        "text_kr": "NGC 1365는 약 6천만 광년 떨어져 있어, 그 빛은 우리에게 오기까지 약 6천만 년을 여행했어요. 아주 오래된 엽서를 보는 것처럼, 천체가 멀수록 우리는 더 오래전의 모습을 보게 됩니다."
+      },
+      {
+        "icon": "🧲",
+        "tag_en": "Gravity",
+        "tag_kr": "중력",
+        "title_en": "The bar helps send gas inward",
+        "title_kr": "막대 구조가 가스를 안쪽으로 보내요",
+        "text_en": "The galaxy’s central bar helps drive gas toward its center, where it can feed the supermassive black hole. Imagine a funnel guiding water toward a drain—though in a galaxy, gravity and motion guide the gas.",
+        "text_kr": "은하 중심의 막대 구조는 가스가 중심으로 향하도록 도와 초대질량 블랙홀에 물질을 공급할 수 있어요. 물을 배수구로 모아 주는 깔때기를 떠올려 보세요. 은하에서는 중력과 움직임이 가스를 이끕니다."
+      }
+    ]
+  },
+  "scale": {
+    "intro_en": "These numbers help us imagine the distance, activity, and motion described for NGC 1365.",
+    "intro_kr": "이 숫자들을 통해 NGC 1365의 거리와 활동, 움직임을 상상해 보세요.",
+    "facts": [
+      {
+        "label_en": "Distance from Earth",
+        "label_kr": "지구에서의 거리",
+        "value": "60 million light-years",
+        "note_en": "Its light takes about 60 million years to reach us—far longer than the age of human civilization.",
+        "note_kr": "빛이 우리에게 오는 데 약 6천만 년이 걸려요. 인류 문명의 역사보다 훨씬 긴 시간입니다."
+      },
+      {
+        "label_en": "Star formation rate",
+        "label_kr": "별 생성 속도",
+        "value": "10 times the Milky Way's rate",
+        "note_en": "NGC 1365 is forming stars at a rate ten times higher than our home galaxy, the Milky Way.",
+        "note_kr": "NGC 1365에서는 우리은하보다 10배 높은 속도로 별이 만들어지고 있어요."
+      },
+      {
+        "label_en": "Speed of light",
+        "label_kr": "빛의 속도",
+        "value": "about 300,000 km/s",
+        "note_en": "That is roughly 1.08 billion km/h; NASA's explanation says the central black hole spins close to this speed.",
+        "note_kr": "시속으로는 약 10억 8천만 km예요. NASA 설명에 따르면 은하 중심의 블랙홀은 이 속도에 가까운 빠르기로 회전합니다."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "galaxy",
+        "meaning_en": "A huge system of stars, gas, and dust held together by gravity.",
+        "meaning_kr": "중력으로 묶인 별, 가스, 먼지의 거대한 집단인 은하.",
+        "example_en": "NGC 1365 is a galaxy in the Fornax Cluster.",
+        "example_kr": "NGC 1365는 화로자리 은하단에 있는 은하예요."
+      },
+      {
+        "word": "barred spiral galaxy",
+        "meaning_en": "A spiral galaxy with a bar-shaped structure through its center.",
+        "meaning_kr": "중심을 가로지르는 막대 모양 구조가 있는 나선은하.",
+        "example_en": "NGC 1365 is a great barred spiral galaxy.",
+        "example_kr": "NGC 1365는 거대한 막대나선은하예요."
+      },
+      {
+        "word": "supermassive black hole",
+        "meaning_en": "An extremely massive black hole found at the center of a galaxy.",
+        "meaning_kr": "은하 중심에 있는 아주 무거운 블랙홀.",
+        "example_en": "Gas from the galaxy can feed its central supermassive black hole.",
+        "example_kr": "은하의 가스가 중심의 초대질량 블랙홀에 공급될 수 있어요."
+      },
+      {
+        "word": "star formation",
+        "meaning_en": "The process by which new stars are born from gas and dust.",
+        "meaning_kr": "가스와 먼지에서 새로운 별이 태어나는 과정.",
+        "example_en": "Infrared observations reveal intense star formation in NGC 1365.",
+        "example_kr": "적외선 관측으로 NGC 1365의 활발한 별 생성을 볼 수 있어요."
+      }
+    ]
+  },
+  "think": {
+    "question_en": "How does thinking of a galaxy as an island in space help you picture NGC 1365 and its place in the universe?",
+    "question_kr": "은하를 우주에 떠 있는 섬이라고 생각하면 NGC 1365와 우주에서의 위치를 어떻게 그려 보는 데 도움이 되나요?",
+    "hint_en": "I picture NGC 1365 as an island because...",
+    "hint_kr": "저는 NGC 1365를 섬처럼 떠올려요. 왜냐하면…",
+    "min_sentences": 1,
+    "max_sentences": 2,
+    "min_words": 8,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "island",
+        "label_en": "Island in space",
+        "label_kr": "우주의 섬",
+        "keywords": ["island", "space", "galaxy"]
+      },
+      {
+        "id": "distance",
+        "label_en": "Vast distance",
+        "label_kr": "아주 먼 거리",
+        "keywords": ["distant", "light-years", "far"]
+      },
+      {
+        "id": "cluster",
+        "label_en": "Galaxy's place",
+        "label_kr": "은하의 위치",
+        "keywords": ["cluster", "fornax", "universe"]
+      }
+    ],
+    "model_en": "I picture NGC 1365 as an island because it is surrounded by vast space. It is far away, but it is also part of the Fornax Cluster.",
+    "model_kr": "NGC 1365는 넓은 우주 공간에 둘러싸여 있어서 섬처럼 떠올릴 수 있어요. 아주 멀리 있지만 화로자리 은하단의 일부이기도 합니다."
+  }
+}
