@@ -343,7 +343,7 @@ def generate_similar_image(prompt: str, out_path: Path, timeout: int = 150) -> t
             break
         payload = {"model": model, "prompt": prompt, "n": 1}
         if model.startswith("dall-e"):
-            payload.update({"size": "1792x1024", "quality": "standard", "response_format": "url"})
+            payload.update({"size": "1792x1024", "quality": "standard"})
         else:
             payload.update({
                 "size": "1536x1024",

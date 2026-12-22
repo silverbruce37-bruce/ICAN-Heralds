@@ -1,38 +1,38 @@
 {
   "_schema": "ican-heralds/ted-ed-daily/v1",
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "source": "TED-Ed Daily <education@ted.com>",
   "message_id": "",
-  "subject": "How we can detect pretty much anything",
-  "title": "How we can detect pretty much anything",
-  "speaker": "Hélène Morlon and Anna Papadopoulou",
-  "summary": "Scientists have been staking out a forest in Montana for an animal that’s notoriously tricky to find. Camera traps haven’t offered definitive evidence, and experts can’t identify its tracks with certainty. But within the past decades, researchers have developed methods that can detect even the most elusive species. So how does it work? Hélène Morlon & Anna Papadopoulou dig into DNA metabarcoding.",
+  "subject": "Would winning the lottery make you happier?",
+  "title": "Would winning the lottery make you happier?",
+  "speaker": "Raj Raghunathan",
+  "summary": "Imagine winning a multi-million dollar lottery tomorrow. If you’re like many of us, you’d be ecstatic, unable to believe your good luck. But would that joy still be there a few years later? Raj Raghunathan describes a phenomenon called hedonic adaptation, which may shed light on the answer.",
   "core_questions": [
-    "So how does it work?"
+    "But would that joy still be there a few years later?"
   ],
-  "youtube_url": "https://www.youtube.com/watch?v=bdwU_ZPk1cY",
-  "youtube_id": "bdwU_ZPk1cY",
-  "thumbnail": "https://img.youtube.com/vi/bdwU_ZPk1cY/maxresdefault.jpg",
+  "youtube_url": "https://www.youtube.com/watch?v=juO4zxsjSjw",
+  "youtube_id": "juO4zxsjSjw",
+  "thumbnail": "https://img.youtube.com/vi/juO4zxsjSjw/maxresdefault.jpg",
   "dig_deeper": [
     {
-      "title": "Is DNA the future of data storage?",
-      "url": "https://www.youtube.com/watch?v=r8qWc9X4f6k",
-      "youtube_id": "r8qWc9X4f6k",
-      "thumbnail": "https://img.youtube.com/vi/r8qWc9X4f6k/maxresdefault.jpg"
+      "title": "The biggest mistake lottery winners make",
+      "url": "https://www.youtube.com/watch?v=wxf_pKCOCBo",
+      "youtube_id": "wxf_pKCOCBo",
+      "thumbnail": "https://img.youtube.com/vi/wxf_pKCOCBo/maxresdefault.jpg"
     },
     {
-      "title": "Rosalind Franklin: DNA's unsung hero",
-      "url": "https://www.youtube.com/watch?v=BIP0lYrdirI",
-      "youtube_id": "BIP0lYrdirI",
-      "thumbnail": "https://img.youtube.com/vi/BIP0lYrdirI/maxresdefault.jpg"
+      "title": "What gives a dollar bill its value?",
+      "url": "https://www.youtube.com/watch?v=XNu5ppFZbHo",
+      "youtube_id": "XNu5ppFZbHo",
+      "thumbnail": "https://img.youtube.com/vi/XNu5ppFZbHo/maxresdefault.jpg"
     },
     {
-      "title": "What can DNA tests really tell us about our ancestry?",
-      "url": "https://www.youtube.com/watch?v=YiydsMxOdM8",
-      "youtube_id": "YiydsMxOdM8",
-      "thumbnail": "https://img.youtube.com/vi/YiydsMxOdM8/maxresdefault.jpg"
+      "title": "How people rationalize fraud",
+      "url": "https://www.youtube.com/watch?v=Tb6QX9Yy1GM",
+      "youtube_id": "Tb6QX9Yy1GM",
+      "thumbnail": "https://img.youtube.com/vi/Tb6QX9Yy1GM/maxresdefault.jpg"
     }
   ],
   "email_date": "",
-  "parsed_at": "2026-12-19T08:18:49+08:00"
+  "parsed_at": "2026-12-22T08:20:03+08:00"
 }
