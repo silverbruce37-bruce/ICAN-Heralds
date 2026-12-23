@@ -1,0 +1,38 @@
+{
+  "_schema": "ican-heralds/ted-ed-daily/v1",
+  "date": "2026-12-23",
+  "source": "TED-Ed Daily <education@ted.com>",
+  "message_id": "",
+  "subject": "Why does it sometimes feel impossible to wake up?",
+  "title": "Why does it sometimes feel impossible to wake up?",
+  "speaker": "Andrew McHill",
+  "summary": "A tendril of sound reaches out and pulls you from profound depths of peaceful oblivion. The noise is coming from your alarm clock. You’re the one who set it; and you’ve done it thousands of times— but waking up today feels especially hard. So, what causes that groggy feeling when you’re transitioning from asleep to awake? Andrew McHill digs into the phenomenon known as sleep inertia.",
+  "core_questions": [
+    "So, what causes that groggy feeling when you’re transitioning from asleep to awake?"
+  ],
+  "youtube_url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk",
+  "youtube_id": "ngjMB3Cq8tk",
+  "thumbnail": "https://img.youtube.com/vi/ngjMB3Cq8tk/maxresdefault.jpg",
+  "dig_deeper": [
+    {
+      "title": "What would happen if you didn’t sleep?",
+      "url": "https://www.youtube.com/watch?v=dqONk48l5vY",
+      "youtube_id": "dqONk48l5vY",
+      "thumbnail": "https://img.youtube.com/vi/dqONk48l5vY/maxresdefault.jpg"
+    },
+    {
+      "title": "What lack of sleep does to the teenage brain",
+      "url": "https://www.youtube.com/watch?v=WJhCa12UTsg",
+      "youtube_id": "WJhCa12UTsg",
+      "thumbnail": "https://img.youtube.com/vi/WJhCa12UTsg/maxresdefault.jpg"
+    },
+    {
+      "title": "Can you change your sleep schedule?",
+      "url": "https://www.youtube.com/watch?v=Amkg1cdDCpM",
+      "youtube_id": "Amkg1cdDCpM",
+      "thumbnail": "https://img.youtube.com/vi/Amkg1cdDCpM/maxresdefault.jpg"
+    }
+  ],
+  "email_date": "",
+  "parsed_at": "2026-12-23T08:21:02+08:00"
+}

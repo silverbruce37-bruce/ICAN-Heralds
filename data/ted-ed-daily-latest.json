@@ -1,38 +1,38 @@
 {
   "_schema": "ican-heralds/ted-ed-daily/v1",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "TED-Ed Daily <education@ted.com>",
   "message_id": "",
-  "subject": "Would winning the lottery make you happier?",
-  "title": "Would winning the lottery make you happier?",
-  "speaker": "Raj Raghunathan",
-  "summary": "Imagine winning a multi-million dollar lottery tomorrow. If you’re like many of us, you’d be ecstatic, unable to believe your good luck. But would that joy still be there a few years later? Raj Raghunathan describes a phenomenon called hedonic adaptation, which may shed light on the answer.",
+  "subject": "Why does it sometimes feel impossible to wake up?",
+  "title": "Why does it sometimes feel impossible to wake up?",
+  "speaker": "Andrew McHill",
+  "summary": "A tendril of sound reaches out and pulls you from profound depths of peaceful oblivion. The noise is coming from your alarm clock. You’re the one who set it; and you’ve done it thousands of times— but waking up today feels especially hard. So, what causes that groggy feeling when you’re transitioning from asleep to awake? Andrew McHill digs into the phenomenon known as sleep inertia.",
   "core_questions": [
-    "But would that joy still be there a few years later?"
+    "So, what causes that groggy feeling when you’re transitioning from asleep to awake?"
   ],
-  "youtube_url": "https://www.youtube.com/watch?v=juO4zxsjSjw",
-  "youtube_id": "juO4zxsjSjw",
-  "thumbnail": "https://img.youtube.com/vi/juO4zxsjSjw/maxresdefault.jpg",
+  "youtube_url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk",
+  "youtube_id": "ngjMB3Cq8tk",
+  "thumbnail": "https://img.youtube.com/vi/ngjMB3Cq8tk/maxresdefault.jpg",
   "dig_deeper": [
     {
-      "title": "The biggest mistake lottery winners make",
-      "url": "https://www.youtube.com/watch?v=wxf_pKCOCBo",
-      "youtube_id": "wxf_pKCOCBo",
-      "thumbnail": "https://img.youtube.com/vi/wxf_pKCOCBo/maxresdefault.jpg"
+      "title": "What would happen if you didn’t sleep?",
+      "url": "https://www.youtube.com/watch?v=dqONk48l5vY",
+      "youtube_id": "dqONk48l5vY",
+      "thumbnail": "https://img.youtube.com/vi/dqONk48l5vY/maxresdefault.jpg"
     },
     {
-      "title": "What gives a dollar bill its value?",
-      "url": "https://www.youtube.com/watch?v=XNu5ppFZbHo",
-      "youtube_id": "XNu5ppFZbHo",
-      "thumbnail": "https://img.youtube.com/vi/XNu5ppFZbHo/maxresdefault.jpg"
+      "title": "What lack of sleep does to the teenage brain",
+      "url": "https://www.youtube.com/watch?v=WJhCa12UTsg",
+      "youtube_id": "WJhCa12UTsg",
+      "thumbnail": "https://img.youtube.com/vi/WJhCa12UTsg/maxresdefault.jpg"
     },
     {
-      "title": "How people rationalize fraud",
-      "url": "https://www.youtube.com/watch?v=Tb6QX9Yy1GM",
-      "youtube_id": "Tb6QX9Yy1GM",
-      "thumbnail": "https://img.youtube.com/vi/Tb6QX9Yy1GM/maxresdefault.jpg"
+      "title": "Can you change your sleep schedule?",
+      "url": "https://www.youtube.com/watch?v=Amkg1cdDCpM",
+      "youtube_id": "Amkg1cdDCpM",
+      "thumbnail": "https://img.youtube.com/vi/Amkg1cdDCpM/maxresdefault.jpg"
     }
   ],
   "email_date": "",
-  "parsed_at": "2026-12-22T08:20:03+08:00"
+  "parsed_at": "2026-12-23T08:21:02+08:00"
 }
