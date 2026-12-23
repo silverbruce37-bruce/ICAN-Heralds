@@ -1,0 +1,503 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Does a Volcano Alert Mean?",
+        "title_kr": "화산 경보 단계란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A volcano alert level is an official signal about a volcano’s activity and possible danger. PHIVOLCS, the Philippines’ volcano and earthquake agency, has raised Kanlaon Volcano’s alert to <span class=kw>Level 3</span>. This is an important change, but the headline alone does not tell us what residents should do. People should look for current instructions from official authorities.",
+        "text_kr": "화산 <span class=kw>경보 단계</span>는 화산 활동과 위험 가능성에 대해 당국이 알리는 신호입니다. 필리핀의 화산·지진 담당 기관인 PHIVOLCS가 칸라온 화산의 경보를 <span class=kw>3단계</span>로 올렸습니다. 이는 중요한 변화이지만, 이 소식의 제목만으로 주민들이 무엇을 해야 하는지는 알 수 없습니다. 최신 안내는 공식 기관에서 확인해야 합니다.",
+        "bilingual_en": "An alert level signals concern; official instructions explain what people should do.",
+        "bilingual_kr": "경보 단계는 주의가 필요하다는 신호이며, 구체적인 행동은 공식 안내에서 확인해야 합니다.",
+        "speaking_en": "Explain in one sentence what an alert level tells people.",
+        "speaking_kr": "경보 단계가 사람들에게 알려 주는 내용을 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence distinguishing an alert from an instruction.",
+        "writing_kr": "경보와 행동 지침의 차이를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "alert level",
+            "kr": "경보 단계"
+          },
+          {
+            "en": "volcano",
+            "kr": "화산"
+          },
+          {
+            "en": "official",
+            "kr": "공식적인"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Reading an Alert Carefully",
+        "title_kr": "경보를 신중하게 읽기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A rise in an alert level means the agency has changed its assessment of the volcano. To understand what that means in practice, readers need the current official notice, including any stated affected areas or safety directions. News headlines are useful summaries, but they may leave out details. It is important not to guess those details from the alert number alone.",
+        "text_kr": "경보 단계가 올라갔다는 것은 담당 기관이 화산에 대한 평가를 바꾸었다는 뜻입니다. 실제로 어떤 의미인지 알려면 영향을 받는 지역이나 안전 지침이 적혀 있는 최신 공식 공지를 확인해야 합니다. 뉴스 제목은 소식을 간단히 전해 주지만 세부 사항을 생략할 수 있습니다. 경보 숫자만 보고 빠진 내용을 추측하지 않는 것이 중요합니다.",
+        "bilingual_en": "A headline tells us that an alert changed; the official notice gives the details.",
+        "bilingual_kr": "제목은 경보가 바뀌었다는 사실을 전하고, 구체적인 내용은 공식 공지에서 확인할 수 있습니다.",
+        "speaking_en": "Name one detail you would look for in an official volcano notice.",
+        "speaking_kr": "화산 관련 공식 공지에서 확인하고 싶은 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write a question that a reader should ask after seeing this headline.",
+        "writing_kr": "이 소식을 읽은 사람이 확인할 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "assessment",
+            "kr": "평가"
+          },
+          {
+            "en": "notice",
+            "kr": "공지"
+          },
+          {
+            "en": "affected area",
+            "kr": "영향을 받는 지역"
+          }
+        ],
+        "quiz": {
+          "q_en": "What can we safely conclude from the reported alert increase?",
+          "q_kr": "보도된 경보 단계 상승으로 확실히 알 수 있는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The headline provides every safety instruction.",
+              "kr": "제목에 모든 안전 지침이 담겨 있다.",
+              "correct": false
+            },
+            {
+              "en": "PHIVOLCS has raised Kanlaon’s alert to Level 3.",
+              "kr": "PHIVOLCS가 칸라온 화산의 경보를 3단계로 올렸다.",
+              "correct": true
+            },
+            {
+              "en": "We know exactly which places are affected.",
+              "kr": "영향을 받는 장소를 정확히 알 수 있다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Information for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와 안전 정보",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may need to understand official safety messages in English, Filipino, or other local languages. Families can discuss where they would check reliable updates, while avoiding unverified posts or assumptions about the alert. The article headline does not identify affected locations or give specific instructions, so readers should consult current guidance from PHIVOLCS and relevant local authorities.",
+        "text_kr": "필리핀에 사는 한인들은 영어, 필리핀어 등으로 된 공식 안전 정보를 확인해야 할 수 있습니다. 가족끼리 믿을 만한 최신 정보를 어디서 확인할지 이야기하고, 확인되지 않은 게시물이나 경보에 대한 추측은 피할 수 있습니다. 이 기사의 제목에는 영향을 받는 지역이나 구체적인 행동 지침이 나오지 않으므로 PHIVOLCS와 관련 지방 당국의 최신 안내를 확인해야 합니다.",
+        "bilingual_en": "For Korean residents, knowing where to find reliable local updates is part of being prepared.",
+        "bilingual_kr": "필리핀 한인에게는 신뢰할 수 있는 현지 정보를 어디서 찾는지 아는 것도 대비의 일부입니다.",
+        "speaking_en": "Tell a family member which official source you would check for an update.",
+        "speaking_kr": "최신 소식을 확인할 공식 정보원을 가족에게 말해 봅시다.",
+        "writing_en": "Write a two-step plan for checking an official update without guessing the risk.",
+        "writing_kr": "위험을 추측하지 않고 공식 정보를 확인하는 두 단계 계획을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reliable source",
+            "kr": "신뢰할 수 있는 정보원"
+          },
+          {
+            "en": "local authority",
+            "kr": "지방 당국"
+          },
+          {
+            "en": "update",
+            "kr": "최신 정보"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Alerts, Evidence, and Public Trust",
+        "title_kr": "경보와 근거, 그리고 공공의 신뢰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Volcano alerts turn scientific observations into messages the public can use. A short headline cannot show all the evidence or explain every decision behind an alert, so readers should distinguish reported facts from details that remain unknown. Clear communication matters: people need messages that are both evidence-based and understandable, without adding unsupported claims.",
+        "text_kr": "화산 경보는 과학적 관측 결과를 대중이 활용할 수 있는 정보로 바꾸어 전달합니다. 짧은 제목만으로는 모든 근거나 경보 결정의 배경을 알 수 없으므로, 보도된 사실과 아직 알 수 없는 세부 사항을 구분해야 합니다. 근거에 바탕을 두면서도 이해하기 쉬운 안내를 제공하고, 확인되지 않은 내용을 덧붙이지 않는 소통이 중요합니다.",
+        "bilingual_en": "Trustworthy risk communication explains what is known and what is still uncertain.",
+        "bilingual_kr": "신뢰할 수 있는 위험 안내는 알려진 사실과 아직 불확실한 점을 함께 설명합니다.",
+        "speaking_en": "State whether a headline alone is enough for a safety decision, and give one reason.",
+        "speaking_kr": "제목만으로 안전 관련 결정을 내리기에 충분한지, 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how authorities should communicate changing alerts.",
+        "writing_kr": "당국이 바뀌는 경보를 어떻게 알려야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should news reports always explain the limits of what a headline can tell us about a volcano alert?",
+        "debate_kr": "뉴스 보도는 화산 경보에 관해 제목만으로 알 수 없는 점도 항상 설명해야 할까요?",
+        "vocab": [
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "uncertainty",
+            "kr": "불확실성"
+          },
+          {
+            "en": "risk communication",
+            "kr": "위험 소통"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What can an alert level tell us, and what can it not tell us?",
+      "Why should readers check an official notice after reading a headline?",
+      "How can families avoid spreading unverified volcano information?"
+    ],
+    "suggestions_kr": [
+      "경보 단계로 알 수 있는 것과 알 수 없는 것은 무엇인가요?",
+      "제목을 읽은 뒤 공식 공지를 확인해야 하는 이유는 무엇인가요?",
+      "가족은 확인되지 않은 화산 정보를 퍼뜨리지 않으려면 어떻게 해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do observations become knowledge that justifies raising a volcano alert, and what evidence would let the public evaluate that claim?",
+      "question_kr": "관측 결과는 어떻게 화산 경보를 올릴 근거가 되는 지식으로 바뀌며, 대중은 어떤 증거로 그 주장을 평가할 수 있을까요?",
+      "aok_en": "Natural Sciences",
+      "aok_kr": "자연과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that a higher alert means every nearby area faces the same danger: identify what the headline supports, then consider a counter-example in which risk differs by location.",
+      "task_kr": "경보가 높아지면 주변 모든 지역이 똑같은 위험에 놓인다는 주장을 검토해 봅시다. 제목이 뒷받침하는 내용을 찾고, 지역에 따라 위험이 다를 수 있는 반례도 생각해 봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Busy Ports at Christmas",
+        "title_kr": "크리스마스에 붐비는 항구",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "During the Christmas season, many people travel, and ports can become crowded. GMA News reports that Christmas travelers are filling ports while security measures are being tightened. The headline does not name specific ports or give travel instructions. Passengers should check current information from their carrier and port authorities.",
+        "text_kr": "크리스마스 시즌에는 많은 사람이 이동해 항구가 붐빌 수 있습니다. GMA News는 여행객이 항구에 몰리는 가운데 보안 조치가 강화되고 있다고 보도했습니다. 제목에는 구체적인 항구 이름이나 여행 지침이 나오지 않습니다. 승객은 이용하는 운송 회사와 항만 당국의 최신 안내를 확인해야 합니다.",
+        "bilingual_en": "When travel gets busy, check current guidance rather than guessing from a headline.",
+        "bilingual_kr": "이동이 붐빌 때는 제목만 보고 추측하지 말고 최신 안내를 확인하세요.",
+        "speaking_en": "Say where a passenger should check for current travel guidance.",
+        "speaking_kr": "승객이 최신 여행 안내를 어디서 확인해야 하는지 말해 봅시다.",
+        "writing_en": "Write one sentence explaining why a traveler should check before leaving.",
+        "writing_kr": "여행을 떠나기 전에 안내를 확인해야 하는 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "port",
+            "kr": "항구"
+          },
+          {
+            "en": "passenger",
+            "kr": "승객"
+          },
+          {
+            "en": "security measure",
+            "kr": "보안 조치"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Crowds and Security",
+        "title_kr": "혼잡과 보안",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A busy travel period can put extra demands on transport services and security teams. Tightened security is reported, but the headline does not explain which measures are in place or how long they will last. Travelers should use direct, up-to-date information from their carrier and the port authority rather than relying on assumptions or old posts. Planning ahead can help people respond calmly if arrangements change.",
+        "text_kr": "여행객이 몰리는 시기에는 운송 서비스와 보안 인력에 더 큰 부담이 생길 수 있습니다. 보안이 강화됐다는 보도는 있지만, 어떤 조치가 시행 중인지 또는 얼마나 계속될지는 제목에 나와 있지 않습니다. 여행객은 추측이나 오래된 게시물에 의존하지 말고 운송 회사와 항만 당국의 최신 정보를 확인해야 합니다. 미리 계획하면 일정이 바뀌어도 침착하게 대응하는 데 도움이 됩니다.",
+        "bilingual_en": "Busy travel days call for current information, not assumptions about what security measures mean.",
+        "bilingual_kr": "여행객이 많은 날에는 보안 조치를 추측하기보다 최신 정보를 확인해야 합니다.",
+        "speaking_en": "Explain why an old travel post may not be enough for planning today.",
+        "speaking_kr": "오래된 여행 안내만으로 오늘의 계획을 세우기 어려운 이유를 설명해 봅시다.",
+        "writing_en": "List two sources a passenger could check before going to a port.",
+        "writing_kr": "항구로 가기 전에 승객이 확인할 수 있는 정보원 두 곳을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "up-to-date",
+            "kr": "최신의"
+          },
+          {
+            "en": "arrangement",
+            "kr": "준비 사항"
+          },
+          {
+            "en": "rely on",
+            "kr": "의존하다"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which detail does the headline provide?",
+          "q_kr": "기사 제목에 포함된 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "A named port and a precise travel schedule.",
+              "kr": "항구 이름과 정확한 여행 일정",
+              "correct": false
+            },
+            {
+              "en": "Travelers are filling ports as security measures tighten.",
+              "kr": "보안 조치가 강화되는 가운데 여행객이 항구에 몰리고 있다.",
+              "correct": true
+            },
+            {
+              "en": "A complete list of security procedures.",
+              "kr": "보안 절차 전체 목록",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Planning for Korean Families in the Philippines",
+        "title_kr": "필리핀 한인 가족의 이동 준비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may travel through ports during the holiday season. They can confirm their route and schedule with their carrier and check the relevant port authority’s current notices. If language is a challenge, family members can compare the official information together and make sure they understand it before setting out. The report does not specify locations or special passenger instructions, so each traveler should check details for their own trip.",
+        "text_kr": "필리핀에 사는 한인 가족도 연휴에 항구를 통해 이동할 수 있습니다. 이용하는 운송 회사에 경로와 일정을 확인하고, 관련 항만 당국의 최신 공지를 살펴볼 수 있습니다. 언어가 어렵다면 가족끼리 공식 정보를 함께 읽고, 출발 전에 내용을 제대로 이해했는지 확인하면 좋습니다. 보도에는 구체적인 장소나 승객을 위한 특별 지침이 없으므로 각자 여행에 맞는 세부 사항을 확인해야 합니다.",
+        "bilingual_en": "For Korean families, checking the right local source is more useful than assuming every port has the same arrangements.",
+        "bilingual_kr": "필리핀 한인 가족에게는 모든 항구의 상황이 같다고 여기기보다 해당 항구의 안내를 확인하는 것이 유용합니다.",
+        "speaking_en": "Describe one way a family can check that everyone understands a travel update.",
+        "speaking_kr": "가족 모두가 여행 안내를 이해했는지 확인하는 방법 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short checklist with two items to confirm before a port trip.",
+        "writing_kr": "항구로 출발하기 전에 확인할 두 가지 항목을 짧은 목록으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "route",
+            "kr": "경로"
+          },
+          {
+            "en": "carrier",
+            "kr": "운송 회사"
+          },
+          {
+            "en": "checklist",
+            "kr": "확인 목록"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Balancing Security and Ease of Travel",
+        "title_kr": "보안과 편리한 이동의 균형",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Security measures can aim to protect travelers, while added checks may also affect how smoothly people move through a crowded port. This report says measures have tightened but does not describe their exact effects, so it would be premature to claim that delays have occurred or that every passenger faces the same experience. Good public communication explains what travelers need to know without overstating what is known.",
+        "text_kr": "보안 조치는 여행객을 보호하기 위한 것일 수 있지만, 확인 절차가 늘면 붐비는 항구에서 이동이 얼마나 원활한지에도 영향을 줄 수 있습니다. 이 보도는 조치가 강화됐다고 전할 뿐 정확한 영향은 설명하지 않으므로, 지연이 생겼다거나 모든 승객이 같은 경험을 한다고 단정하기는 이릅니다. 좋은 안내는 알려진 내용을 과장하지 않으면서 여행객에게 필요한 정보를 전합니다.",
+        "bilingual_en": "A report of tighter security does not, by itself, tell us whether travel has become slower or safer.",
+        "bilingual_kr": "보안 강화 보도만으로 이동이 느려졌는지 더 안전해졌는지 단정할 수는 없습니다.",
+        "speaking_en": "State which should come first in your view—security, speed, or a balance—and explain why.",
+        "speaking_kr": "보안, 이동 속도, 두 가치의 균형 중 무엇이 우선이라고 생각하는지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how ports can communicate security changes clearly.",
+        "writing_kr": "항구가 보안 조치의 변화를 어떻게 분명하게 안내할 수 있을지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "During a crowded holiday period, should ports prioritize stricter security checks even if they may slow passenger movement?",
+        "debate_kr": "승객이 붐비는 연휴에 이동이 느려질 가능성이 있더라도 항구는 더 엄격한 보안 검사를 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "trade-off",
+            "kr": "상충 관계"
+          },
+          {
+            "en": "procedure",
+            "kr": "절차"
+          },
+          {
+            "en": "overstate",
+            "kr": "과장하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What travel details are missing from the headline?",
+      "Which sources should passengers check before going to a port?",
+      "How can port authorities explain security changes clearly?"
+    ],
+    "suggestions_kr": [
+      "기사 제목에서 알 수 없는 여행 정보는 무엇인가요?",
+      "항구로 가기 전에 승객은 어떤 정보원을 확인해야 할까요?",
+      "항만 당국은 보안 조치의 변화를 어떻게 분명하게 설명할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether tightened security changes the experience of port travelers when a headline does not describe the measures or their effects?",
+      "question_kr": "제목에 보안 조치나 그 영향이 설명되지 않았을 때, 보안 강화가 항구 이용객의 경험을 바꾸는지 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that tighter security necessarily causes long delays: identify what the report supports, then consider a counter-example in which extra checks are organized efficiently.",
+      "task_kr": "보안 강화는 반드시 긴 지연을 일으킨다는 주장을 검토해 봅시다. 보도가 뒷받침하는 내용을 찾고, 추가 검사가 효율적으로 운영되는 반례도 생각해 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Prices of Basic Goods",
+        "title_kr": "기본 생필품 가격",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The Department of Trade and Industry, or DTI, is a Philippine government department. Philstar reports that DTI is seeking an extension of a <span class=kw>no-price-hike measure</span> for basic goods. The headline does not list which goods are covered or how long an extension would last. It reports a request, not the outcome of that request.",
+        "text_kr": "필리핀 무역산업부인 DTI는 정부 부처입니다. Philstar는 DTI가 기본 생필품에 대한 <span class=kw>가격 인상 금지 조치</span>의 연장을 추진하고 있다고 보도했습니다. 제목에는 어떤 물품이 대상인지, 연장 기간이 얼마나 될지 나오지 않습니다. 이 보도는 연장 요청을 전할 뿐, 그 요청이 받아들여졌는지는 알려 주지 않습니다.",
+        "bilingual_en": "Seeking an extension is not the same as confirming that a policy has been extended.",
+        "bilingual_kr": "연장을 추진하는 것과 실제로 연장이 결정되는 것은 다릅니다.",
+        "speaking_en": "Explain the difference between requesting an extension and approving one.",
+        "speaking_kr": "연장을 요청하는 것과 승인하는 것의 차이를 말해 봅시다.",
+        "writing_en": "Write one sentence stating what the headline confirms and what it does not.",
+        "writing_kr": "제목으로 확인할 수 있는 사실과 확인할 수 없는 사실을 한 문장씩 써 봅시다.",
+        "vocab": [
+          {
+            "en": "basic goods",
+            "kr": "기본 생필품"
+          },
+          {
+            "en": "extension",
+            "kr": "연장"
+          },
+          {
+            "en": "request",
+            "kr": "요청"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "What a Price Measure Can Do",
+        "title_kr": "가격 조치의 역할 이해하기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A no-price-hike measure aims to prevent covered basic goods from becoming more expensive during the period it applies. DTI is seeking to extend the measure, but the headline does not say which goods are included, the proposed length, or whether the extension has been approved. Those details matter when assessing who may be affected. Readers should separate the department’s request from a final policy decision.",
+        "text_kr": "가격 인상 금지 조치는 적용 기간 동안 대상 기본 생필품의 가격이 오르지 않도록 하는 것을 목표로 합니다. DTI는 조치를 연장하려 하지만, 제목에는 대상 물품과 제안된 기간, 연장 승인 여부가 나오지 않습니다. 누가 영향을 받을지 판단하려면 이런 세부 내용이 중요합니다. 부처의 요청과 최종 정책 결정을 구분해서 읽어야 합니다.",
+        "bilingual_en": "To understand a price policy, we need to know its coverage, duration, and decision status.",
+        "bilingual_kr": "가격 정책을 이해하려면 적용 대상, 기간, 결정 상태를 확인해야 합니다.",
+        "speaking_en": "Name two details you would need before judging who the measure affects.",
+        "speaking_kr": "이 조치의 영향을 받는 사람을 판단하기 전에 알아야 할 세부 사항 두 가지를 말해 봅시다.",
+        "writing_en": "Write a question asking whether the proposed extension has been approved.",
+        "writing_kr": "제안된 연장이 승인됐는지 확인하는 질문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "covered goods",
+            "kr": "대상 물품"
+          },
+          {
+            "en": "duration",
+            "kr": "기간"
+          },
+          {
+            "en": "policy decision",
+            "kr": "정책 결정"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say DTI is doing?",
+          "q_kr": "보도에 따르면 DTI는 무엇을 하고 있나요?",
+          "opts": [
+            {
+              "en": "It has confirmed how long the extension will last.",
+              "kr": "연장 기간을 확정했다.",
+              "correct": false
+            },
+            {
+              "en": "It is seeking an extension of the measure.",
+              "kr": "해당 조치의 연장을 추진하고 있다.",
+              "correct": true
+            },
+            {
+              "en": "It has listed every good covered by the measure.",
+              "kr": "조치 대상 물품을 모두 공개했다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What Korean Residents in the Philippines Can Check",
+        "title_kr": "필리핀 한인이 확인할 정보",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines also buy everyday essentials, so changes to a policy on basic goods may be relevant to their household planning. However, this headline does not say which items are covered or whether an extension has been approved. Residents can check current DTI announcements and reliable local reporting before drawing conclusions about particular products or expected costs. Comparing listed prices over time can be more informative than guessing from the policy’s name.",
+        "text_kr": "필리핀에 사는 한인도 일상에 필요한 물품을 구매하므로 기본 생필품 정책의 변화가 가계 계획과 관련될 수 있습니다. 하지만 이 제목만으로는 어떤 물품이 대상인지, 연장이 승인됐는지 알 수 없습니다. 특정 상품이나 예상 지출을 단정하기 전에 최신 DTI 공지와 믿을 만한 현지 보도를 확인할 수 있습니다. 정책 이름만 보고 추측하기보다 실제 가격을 시간에 따라 비교하는 편이 더 유용할 수 있습니다.",
+        "bilingual_en": "Korean residents should check the actual policy details before predicting changes to their household costs.",
+        "bilingual_kr": "필리핀 한인은 가계 지출의 변화를 예상하기 전에 실제 정책 세부 내용을 확인해야 합니다.",
+        "speaking_en": "Tell a classmate what information a Korean household should verify before changing its shopping plan.",
+        "speaking_kr": "한인 가정이 장보기 계획을 바꾸기 전에 확인할 정보를 친구에게 말해 봅시다.",
+        "writing_en": "Write a short note explaining why a household should not assume every basic item is covered.",
+        "writing_kr": "모든 생필품이 대상이라고 단정하면 안 되는 이유를 가정에 전하는 짧은 메모로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "household",
+            "kr": "가정"
+          },
+          {
+            "en": "essential",
+            "kr": "필수품"
+          },
+          {
+            "en": "verify",
+            "kr": "확인하다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Price Rules and Everyday Choices",
+        "title_kr": "가격 규제와 일상의 선택",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A policy that limits price increases can be discussed in terms of its intended protection for consumers and the practical effects of its design. To evaluate this particular proposal, we would need details about covered goods, timing, enforcement, and outcomes. The headline does not provide that evidence, so it cannot by itself show whether extending the measure would help every household or how businesses would respond. Careful analysis separates a policy’s goal from evidence about its results.",
+        "text_kr": "가격 인상을 제한하는 정책은 소비자를 보호하려는 목적과 실제 제도 운영의 효과를 함께 살펴볼 수 있습니다. 이번 연장 제안을 평가하려면 대상 물품, 시행 시기, 집행 방식, 결과에 관한 정보가 필요합니다. 제목에는 이런 근거가 없으므로, 연장이 모든 가정에 도움이 될지 또는 기업이 어떻게 대응할지 단정할 수 없습니다. 신중한 분석은 정책의 목표와 실제 결과에 대한 근거를 구분합니다.",
+        "bilingual_en": "A policy’s purpose is important, but evidence about its effects is needed to judge its success.",
+        "bilingual_kr": "정책의 목적도 중요하지만, 효과를 판단하려면 실제 결과에 관한 근거가 필요합니다.",
+        "speaking_en": "State one question you would ask before supporting or opposing an extension.",
+        "speaking_kr": "연장에 찬성하거나 반대하기 전에 확인할 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph that separates the policy’s goal from evidence about its effects.",
+        "writing_kr": "정책의 목적과 효과에 대한 근거를 구분해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should a government extend a no-price-hike measure for basic goods when the effects and coverage of the proposal have not yet been specified?",
+        "debate_kr": "제안의 효과와 적용 대상이 아직 구체적으로 밝혀지지 않았더라도 정부는 기본 생필품 가격 인상 금지 조치를 연장해야 할까요?",
+        "vocab": [
+          {
+            "en": "consumer",
+            "kr": "소비자"
+          },
+          {
+            "en": "enforcement",
+            "kr": "집행"
+          },
+          {
+            "en": "outcome",
+            "kr": "결과"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What is the difference between seeking and approving a policy extension?",
+      "What details would help shoppers know which goods are covered?",
+      "What evidence would help evaluate whether a price measure is working?"
+    ],
+    "suggestions_kr": [
+      "정책 연장을 추진하는 것과 승인하는 것은 어떻게 다른가요?",
+      "어떤 물품이 대상인지 알기 위해 소비자는 어떤 정보를 확인해야 할까요?",
+      "가격 조치가 효과적인지 평가하려면 어떤 근거가 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would let us know whether a no-price-hike measure actually improves household well-being, rather than only knowing what the policy aims to do?",
+      "question_kr": "가격 인상 금지 조치가 목표로 하는 바를 아는 데 그치지 않고 실제로 가계의 삶을 나아지게 하는지 알려면 어떤 근거가 필요할까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that extending the measure would help every household equally: identify what the headline supports, then consider a counter-example in which households buy different goods or the policy covers only some items.",
+      "task_kr": "조치를 연장하면 모든 가정이 똑같이 도움을 받는다는 주장을 검토해 봅시다. 제목이 뒷받침하는 내용을 찾고, 가정마다 사는 물품이 다르거나 일부 품목만 대상인 반례도 생각해 봅시다."
+    }
+  }
+}

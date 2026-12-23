@@ -1,0 +1,142 @@
+{
+  "title_kr": "아침에 눈뜨기가 왜 가끔 그렇게 힘들까?",
+  "summary_kr": "평화로운 잠의 깊은 곳에서 소리가 뻗어 나와 당신을 끌어냅니다. 알람 시계 소리입니다. 알람을 맞춘 사람도, 수없이 그렇게 해 온 사람도 바로 당신이지만, 오늘은 유난히 일어나기 어렵습니다. 잠에서 깨어나는 동안 느끼는 그 멍한 기분은 왜 생길까요? 앤드루 맥힐이 ‘수면 관성’이라는 현상을 살펴봅니다.",
+  "question_kr": [
+    "잠에서 깨어나는 동안 느끼는 그 멍한 기분은 무엇 때문에 생길까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow the steps from what is happening in your body to the groggy feeling you notice.",
+    "intro_kr": "몸에서 일어나는 변화가 어떻게 멍한 기분으로 이어지는지 단계를 따라가 보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "Sleep ends, but waking takes time",
+            "title_kr": "잠은 끝나도 깨어나는 데는 시간이 걸려요",
+            "text_en": "An alarm can wake you while your body and brain are still in a sleep state. The change from asleep to awake is not always instant.",
+            "text_kr": "알람이 울리면 몸과 뇌가 아직 잠든 상태에 있을 때도 잠에서 깰 수 있어요. 잠에서 깨어 있는 상태로 바뀌는 과정이 늘 즉각적인 것은 아닙니다."
+          },
+          {
+            "step": "02",
+            "title_en": "The brain shifts gradually",
+            "title_kr": "뇌는 서서히 깨어나요",
+            "text_en": "During sleep inertia, the brain’s move toward full alertness is gradual. How you feel can depend on factors such as when you wake in your sleep cycle and your body clock.",
+            "text_kr": "수면 관성이 나타나면 뇌가 완전히 또렷해지기까지 시간이 걸려요. 잠의 어느 시점에 깼는지, 몸의 생체 시계가 어떤 상태인지에 따라 느낌이 달라질 수 있습니다."
+          },
+          {
+            "step": "03",
+            "title_en": "Grogginess is the visible result",
+            "title_kr": "그 결과 멍하고 졸릴 수 있어요",
+            "text_en": "While this transition is underway, you may feel drowsy or mentally slow. This temporary grogginess is called sleep inertia.",
+            "text_kr": "이 전환이 진행되는 동안 졸리거나 생각이 느리게 느껴질 수 있어요. 이렇게 잠에서 깬 뒤 잠시 이어지는 멍한 상태를 수면 관성이라고 합니다."
+          }
+        ],
+        "answer_en": "That groggy feeling during the transition from asleep to awake is sleep inertia, as the brain takes time to become fully alert.",
+        "answer_kr": "잠에서 깨어나는 동안 느끼는 멍한 기분은 뇌가 완전히 또렷해지는 데 시간이 걸려 생기는 수면 관성입니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "A gradual transition can show up in the body, in data, and in everyday systems.",
+    "intro_kr": "서서히 상태가 바뀌는 현상은 우리 몸뿐 아니라 자료와 일상 속 여러 시스템에서도 찾아볼 수 있어요.",
+    "crosslinks": [
+      {
+        "tag_en": "biology",
+        "tag_kr": "생물",
+        "title_en": "The body follows more than an alarm",
+        "title_kr": "몸은 알람만 따라 움직이지 않아요",
+        "text_en": "Your body clock helps shape when you feel sleepy or alert. An alarm can start the waking process, but it cannot instantly make your brain feel fully awake.",
+        "text_kr": "생체 시계는 언제 졸리고 또렷한지에 영향을 줍니다. 알람은 잠에서 깨는 과정을 시작할 수 있지만, 뇌를 한순간에 완전히 깨어나게 하지는 못해요."
+      },
+      {
+        "tag_en": "mathematics",
+        "tag_kr": "수학",
+        "title_en": "Notice the pattern over time",
+        "title_kr": "시간에 따른 변화를 살펴봐요",
+        "text_en": "You could rate your alertness at several times after waking and plot the results. A graph may show how alertness changes instead of treating waking as an instant switch.",
+        "text_kr": "잠에서 깬 뒤 여러 시점에 얼마나 또렷한지 점수로 매겨 그래프로 나타내 볼 수 있어요. 그러면 깨어나는 일이 순간적인 전환이 아니라 시간에 따라 달라지는 과정임을 살펴볼 수 있습니다."
+      },
+      {
+        "tag_en": "physics",
+        "tag_kr": "물리",
+        "title_en": "A useful—but limited—comparison",
+        "title_kr": "도움이 되지만 한계도 있는 비유",
+        "text_en": "In physics, inertia describes an object's resistance to a change in motion. The phrase sleep inertia is a comparison for difficulty shifting into alertness, not the same physical process.",
+        "text_kr": "물리에서 관성은 물체의 운동 상태가 바뀌는 데 저항하는 성질을 말해요. ‘수면 관성’은 또렷한 상태로 바뀌기 어려운 느낌을 빗댄 말이지, 물체의 관성과 같은 물리 과정은 아닙니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Use each question to guide your viewing of the related talk.",
+    "intro_kr": "각 질문을 길잡이 삼아 관련 영상을 살펴보세요.",
+    "items": [
+      {
+        "question_en": "What changes in the body and brain when a person goes without sleep?",
+        "question_kr": "사람이 잠을 자지 않으면 몸과 뇌에는 어떤 변화가 생길까요?"
+      },
+      {
+        "question_en": "How can too little sleep affect a teenager’s brain?",
+        "question_kr": "잠이 부족하면 십 대의 뇌에 어떤 영향을 줄 수 있을까요?"
+      },
+      {
+        "question_en": "What factors can help someone shift their sleep schedule?",
+        "question_kr": "수면 시간을 바꾸는 데 어떤 요인들이 도움이 될 수 있을까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Connect the waking mechanism to a related idea and explain it in your own words.",
+    "intro_kr": "잠에서 깨는 원리를 관련 개념과 연결해 자신의 말로 설명해 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining sleep inertia, how alertness changes after waking, and one way to observe that change.",
+    "prompt_kr": "수면 관성이 무엇인지, 잠에서 깬 뒤 또렷함이 어떻게 달라지는지, 그 변화를 관찰할 방법 한 가지를 영어 2~3문장으로 써 보세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "sleep_inertia",
+        "label_en": "Sleep inertia",
+        "label_kr": "수면 관성",
+        "keywords": [
+          "sleep inertia",
+          "grogginess",
+          "drowsiness"
+        ]
+      },
+      {
+        "id": "gradual_waking",
+        "label_en": "Gradual waking",
+        "label_kr": "서서히 깨어나기",
+        "keywords": [
+          "alertness",
+          "transition",
+          "gradual",
+          "awake"
+        ]
+      },
+      {
+        "id": "observe_change",
+        "label_en": "Observe change",
+        "label_kr": "변화 관찰하기",
+        "keywords": [
+          "rate",
+          "track",
+          "time",
+          "graph"
+        ]
+      }
+    ],
+    "model_en": "Sleep inertia is the groggy feeling that can happen as the brain shifts from sleep toward full alertness. I could rate how alert I feel at different times after waking and graph the change.",
+    "model_kr": "수면 관성은 뇌가 잠든 상태에서 완전히 또렷한 상태로 바뀌는 동안 느낄 수 있는 멍한 기분입니다. 잠에서 깬 뒤 여러 시점에 얼마나 또렷한지 점수로 매기고 변화를 그래프로 나타낼 수 있어요."
+  }
+}

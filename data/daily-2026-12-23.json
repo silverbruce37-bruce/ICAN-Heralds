@@ -1,0 +1,925 @@
+{
+  "edition_date": "2026-12-23",
+  "header_date_line": "WEDNESDAY, DECEMBER 23, 2026 | PHILIPPINES | VOL. 235",
+  "dashboard": {
+    "php_krw_rate": "20.81",
+    "weather_en": "28°C Partly Cloudy",
+    "weather_kr": "28°C 구름 조금",
+    "date": "2026.12.23",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:2",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 33° / Low 26°",
+    "weather_range_kr": "최고 33° / 최저 26°",
+    "weather_pop": 55,
+    "date_iso": "2026-12-23",
+    "updated_at_pht": "2026-12-23 08:22 PHT"
+  },
+  "cover_story": {
+    "headline_en": "PHIVOLCS raises Kanlaon Volcano alert to Level 3",
+    "headline_kr": "PHIVOLCS, 칸라온 화산 경보 3단계로 격상",
+    "subtitle_en": "The alert increase is the central fact reported today. For residents, clear information about what an alert means matters; the headline does not specify further instructions or impacts.",
+    "subtitle_kr": "오늘 보도된 핵심은 경보 단계가 올라갔다는 사실입니다. 주민들에게는 경보의 의미를 명확히 알리는 일이 중요하지만, 기사 제목만으로는 구체적인 지침이나 영향을 확인할 수 없습니다.",
+    "body_en": [
+      "PHIVOLCS raised the alert for Kanlaon Volcano to Level 3, GMA News reported on Wednesday. The headline confirms the change in alert level but does not provide further details about volcanic activity or specify what residents should do.",
+      "An alert is useful only when people can understand what it means for them. Residents need information they can act on, while officials need to communicate carefully and avoid presenting details that have not been confirmed in the report.",
+      "For Korean residents in the Philippines, the practical lesson is to follow official updates about the places where they live or travel rather than infer local conditions from a headline. Accountability matters too: public guidance should make clear who issued it and where people can check for updates."
+    ],
+    "body_kr": [
+      "GMA 뉴스는 수요일 PHIVOLCS가 칸라온 화산 경보를 3단계로 올렸다고 보도했습니다. 제목으로 확인되는 사실은 경보 단계의 변화이며, 화산 활동의 세부 내용이나 주민 행동 지침은 제시되지 않았습니다.",
+      "경보는 사람들이 자신에게 어떤 의미인지 이해할 수 있어야 도움이 됩니다. 주민에게는 행동으로 옮길 수 있는 정보가 필요하고, 당국은 보도에서 확인되지 않은 내용을 사실처럼 전하지 않도록 신중해야 합니다.",
+      "필리핀에 거주하는 한국인에게도 거주지나 이동할 지역에 관한 공식 안내를 확인하고, 제목만으로 현지 상황을 단정하지 않는 것이 중요합니다. 책임성도 필요합니다. 공공 안내에는 누가 발표했는지, 어디에서 추가 정보를 확인할 수 있는지가 분명해야 합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
+    "image_seed": "cover-2026-12-23",
+    "image_query": "Kanlaon volcano alert landscape",
+    "image_caption": "Photo: Illustrative view of a volcano and surrounding landscape; AI-generated image, December 23, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Christmas travelers fill ports as security measures tighten",
+    "headline_kr": "강화된 보안 조치 속 크리스마스 여행객으로 붐비는 항구",
+    "lead_en": "GMA News reports that Christmas travelers are filling ports amid tightened security measures. The headline offers no specific locations or travel instructions, so passengers should check current guidance from their carrier and port authorities.",
+    "lead_kr": "GMA 뉴스는 보안 조치가 강화된 가운데 크리스마스 여행객들이 항구로 몰리고 있다고 보도했습니다. 제목에는 구체적인 항구나 이동 안내가 없으므로 승객은 운송사와 항만 당국의 최신 공지를 확인해야 합니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013455/istmas-travelers-fill-ports-amid-tightened-security-measures/story/",
+    "image_seed": "feat-2026-12-23",
+    "image_query": "travelers waiting port security",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "DTI seeks extension of no-price-hike policy on basic goods",
+      "headline_kr": "DTI, 생필품 가격 인상 금지 조치 연장 추진",
+      "summary_en": "Philstar reports that the Department of Trade and Industry is seeking an extension of the no-price-hike measure for basic goods. The headline does not specify which goods or how long an extension would last.",
+      "summary_kr": "필스타는 무역산업부가 생필품 가격 인상 금지 조치의 연장을 추진한다고 보도했습니다. 제목에는 대상 품목이나 연장 기간이 구체적으로 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/23/2578603/dti-seeks-extension-no-price-hike-basic-goods",
+      "image_seed": "news1-2026-12-23",
+      "image_query": "basic goods market shelves",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Simbang Gabi called a Filipino gift to the world",
+      "headline_kr": "‘필리핀인의 세계를 향한 선물’로 불린 심방 가비",
+      "summary_en": "Philstar reports on the view that Simbang Gabi is a Filipino gift to the world. The headline highlights the tradition’s cultural meaning without providing further details.",
+      "summary_kr": "필스타는 심방 가비를 필리핀인이 세계에 전하는 선물이라고 보는 시각을 전했습니다. 제목은 이 전통의 문화적 의미를 조명하지만 구체적인 내용은 담고 있지 않습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/23/2578583/simbang-gabi-filipinos-gift-world",
+      "image_seed": "news2-2026-12-23",
+      "image_query": "Filipino dawn church service",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "New laws strengthen DepEd's education reform push",
+      "headline_kr": "새 법률 3건, 교육부 개혁 추진 강화",
+      "summary_en": "Philstar says three new laws strengthen the Department of Education’s push for reforms. The headline does not name the laws or describe their provisions.",
+      "summary_kr": "필스타는 새 법률 세 건이 교육부의 개혁 추진을 강화한다고 보도했습니다. 제목에는 법률의 이름이나 구체적인 내용이 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/23/2578589/3-new-laws-strengthen-depeds-push-education-reforms",
+      "image_seed": "news3-2026-12-23",
+      "image_query": "classroom education reform",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Supreme Court acquits man in gun and explosives cases",
+      "headline_kr": "대법원, 총기·폭발물 사건 피고인 무죄 선고",
+      "summary_en": "Philstar reports that the Supreme Court acquitted a man in gun and explosives cases after finding the search warrant invalid. The case underscores the role of lawful procedures in criminal investigations.",
+      "summary_kr": "필스타에 따르면 대법원은 수색영장이 무효라고 판단해 총기·폭발물 사건의 한 남성에게 무죄를 선고했습니다. 이 사건은 형사 수사에서 적법한 절차가 중요하다는 점을 보여줍니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/23/2578507/supreme-court-acquits-man-gun-explosives-cases-over-invalid-search-warrant",
+      "image_seed": "news4-2026-12-23",
+      "image_query": "courtroom legal documents",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The obligation to explain decisions and accept responsibility for their effects.",
+    "definition_kr": "결정의 이유를 설명하고 그 결과에 책임을 지는 의무.",
+    "example_en": "Clear public updates help officials show accountability when an alert changes.",
+    "example_kr": "명확한 공공 안내는 경보가 바뀌었을 때 당국이 책임성을 보이는 데 도움이 됩니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A group needs a way to ask who made a decision and who must explain it. Accountability names that duty.",
+      "rule_kr": "01단계 — 공동체에는 누가 결정을 내렸고 누가 설명해야 하는지 물을 방법이 필요합니다. accountability는 그 설명 의무를 가리킵니다.",
+      "reality_en": "Step 02 — The value is trust: people can see who gave guidance and where to ask questions. In real life, a clear notice makes responsibility easier to check.",
+      "reality_kr": "02단계 — 여기서 중요한 가치는 신뢰입니다. 사람들은 누가 안내를 발표했는지, 어디에 질문할 수 있는지 알 수 있습니다. 분명한 공지는 책임을 확인하기 쉽게 합니다.",
+      "sandcastle_en": "Step 03 — Accountability becomes an empty promise if officials give no clear reason, or if people cannot find who is responsible for an update.",
+      "sandcastle_kr": "03단계 — 당국이 이유를 분명히 설명하지 않거나, 안내를 누가 책임지는지 알 수 없다면 책임성은 빈말이 됩니다.",
+      "new_axis_en": "Step 04 — With Kanlaon's alert raised to Level 3, ask for guidance that is both careful and useful: what is confirmed, who issued it, and where to check next.",
+      "new_axis_kr": "04단계 — 칸라온 경보가 3단계로 올라간 오늘, 신중하면서도 도움이 되는 안내를 생각해 봅시다. 무엇이 확인됐는지, 누가 발표했는지, 어디서 다음 정보를 확인할 수 있는지가 중요합니다.",
+      "kid_prompt_en": "Kanlaon's alert has been raised; write one line about what an accountable public update should tell people—what would you ask?",
+      "kid_prompt_kr": "칸라온 경보가 올라갔습니다. 책임 있는 공공 안내가 사람들에게 알려줘야 할 내용을 한 문장으로 써 보세요. 여러분은 무엇을 묻고 싶나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree that public safety updates should explain both what is known and what is still uncertain? Use today's Kanlaon alert story and the word accountability to support your opinion.",
+    "det_question_kr": "공공 안전 안내는 확인된 사실과 아직 불확실한 점을 모두 설명해야 한다고 생각하나요? 오늘의 칸라온 경보 기사와 accountability라는 단어를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason using accountability. 3. Use the Kanlaon alert as an example. 4. Close with the kind of guidance people need.",
+    "det_structure_kr": "1. 의견을 밝힙니다. 2. accountability를 활용해 이유를 듭니다. 3. 칸라온 경보를 예로 듭니다. 4. 사람들이 어떤 안내를 필요로 하는지로 마무리합니다.",
+    "det_link_en": "Use the cover story's confirmed fact—the alert was raised to Level 3—and its note that the headline gives no further instructions.",
+    "det_link_kr": "커버 기사에서 확인된 사실인 경보 3단계 격상과, 제목에 추가 지침이 없다는 점을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do the limits of available evidence shape what we can responsibly claim about a changing public-safety situation?",
+    "tok_question_kr": "변화하는 공공 안전 상황에 관해 책임 있게 주장할 수 있는 범위는 이용 가능한 근거의 한계에 따라 어떻게 달라질까요?",
+    "aok_en": "Human Sciences · Natural Sciences",
+    "aok_kr": "인간과학 · 자연과학",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "The report establishes that PHIVOLCS raised Kanlaon's alert to Level 3, but the headline alone does not establish specific local impacts or instructions.",
+    "claim_kr": "보도는 PHIVOLCS가 칸라온 경보를 3단계로 올렸다는 사실을 전하지만, 제목만으로는 구체적인 지역 영향이나 지침을 알 수 없습니다.",
+    "counterclaim_en": "A headline may omit details that are available in the full report or in official notices, so its limits should not be mistaken for the limits of all available knowledge.",
+    "counterclaim_kr": "제목에는 본문이나 공식 공지에 담긴 세부 내용이 생략될 수 있으므로, 제목의 한계를 이용 가능한 모든 지식의 한계로 여겨서는 안 됩니다.",
+    "teded_keyword": "volcano alert levels",
+    "teded_why_en": "Look for a lesson explaining how scientific observations are translated into alert levels and public guidance.",
+    "teded_why_kr": "과학적 관측이 경보 단계와 대중 안내로 어떻게 이어지는지 설명하는 학습 자료를 찾아보세요.",
+    "think_task_en": "Separate the cover story's confirmed statement from details it does not provide; list one question that should be checked in an official update.",
+    "think_task_kr": "커버 기사에서 확인되는 내용과 제시되지 않은 세부 사항을 구분하고, 공식 안내에서 확인할 질문 한 가지를 적어 보세요.",
+    "dig_deeper_en": "Find a primary PHIVOLCS notice about Kanlaon's alert, then compare its wording and guidance with the short headline.",
+    "dig_deeper_kr": "칸라온 경보에 관한 PHIVOLCS의 1차 공지를 찾아 짧은 기사 제목과 표현 및 안내 내용을 비교해 보세요.",
+    "essay_task_en": "In about 150 words, discuss how evidence limits public claims about a volcanic alert. Use Natural Sciences to consider how observations support an alert, and Human Sciences to consider how language shapes public understanding. Use Reason to distinguish what the report establishes from what it leaves open.",
+    "essay_task_kr": "화산 경보에 관한 공적 주장이 근거의 한계에 따라 어떻게 달라지는지 약 150단어로 논하세요. 자연과학의 관점에서 관측이 경보를 어떻게 뒷받침하는지 살피고, 인간과학의 관점에서 언어가 대중의 이해에 미치는 영향을 생각해 보세요. 이성을 활용해 보도가 확인한 사실과 남겨 둔 질문을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "PHIVOLCS has raised Kanlaon's alert to Level 3, according to today's report. In a planning exercise, residents want guidance they can use, while public officials need to communicate accurately without claiming details the report does not establish. People who rely on public updates also need to know where information comes from and where to check again. Your group has limited space for a short notice, so every added detail means another detail may be left out. The headline alone does not settle what specific instructions should be given.",
+      "scenario_kr": "오늘 보도에 따르면 PHIVOLCS는 칸라온 경보를 3단계로 올렸습니다. 계획을 세우는 상황에서 주민은 실제로 활용할 수 있는 안내를 원하고, 공공기관은 보도에서 확인되지 않은 내용을 주장하지 않으면서 정확히 전달해야 합니다. 공공 안내에 의존하는 사람들은 정보가 어디에서 왔고 다음에 어디서 확인할지도 알고 싶어 합니다. 짧은 공지에 쓸 수 있는 공간은 한정되어 있어 내용을 더하면 다른 내용을 빼야 합니다. 구체적으로 어떤 지침을 내릴지는 기사 제목만으로 결정할 수 없습니다.",
+      "constraints": [
+        {
+          "en": "Residents need usable guidance, while officials must avoid presenting unconfirmed details as fact.",
+          "kr": "주민은 활용할 수 있는 안내를 원하지만, 당국은 확인되지 않은 내용을 사실처럼 전달해서는 안 됩니다."
+        },
+        {
+          "en": "A short notice has limited space, so clarity and completeness compete.",
+          "kr": "짧은 공지의 공간은 한정되어 있어 명확성과 정보의 완전성이 충돌합니다."
+        },
+        {
+          "en": "If the notice focuses only on officials' caution, residents may be left without useful direction; if it overstates what is known, public trust may bear the cost.",
+          "kr": "당국의 신중함만 강조하면 주민에게 필요한 안내가 부족할 수 있고, 확인된 내용을 과장하면 그 대가를 공공의 신뢰가 치를 수 있습니다."
+        }
+      ],
+      "question_en": "Design a short public-update plan for this situation: decide what to include, what to leave out, and how people can check for updates. Weigh the competing needs, then explain what you would sacrifice first and what you would protect above all.",
+      "question_kr": "이 상황에 맞는 짧은 공공 안내 계획을 설계하세요. 어떤 내용을 넣고 뺄지, 사람들이 다음 정보를 어디서 확인할 수 있게 할지 정하세요. 서로 충돌하는 필요를 따져 본 뒤 무엇을 먼저 포기하고 무엇을 가장 우선해 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility to explain decisions",
+          "meaning_kr": "결정을 설명할 책임",
+          "role_in_dilemma_en": "It helps learners identify which public body must explain the alert information and where people can check the next update.",
+          "role_in_dilemma_kr": "경보 정보를 어느 공공기관이 설명해야 하고 사람들이 다음 안내를 어디서 확인할 수 있는지 살펴보게 합니다."
+        },
+        {
+          "word": "uncertainty",
+          "meaning_en": "A state of not knowing for sure",
+          "meaning_kr": "확실히 알지 못하는 상태",
+          "role_in_dilemma_en": "It names the gap between the confirmed alert-level change and the specific instructions the headline does not provide.",
+          "role_in_dilemma_kr": "확인된 경보 단계 변화와 제목에 나오지 않은 구체적인 지침 사이의 정보 공백을 가리킵니다."
+        },
+        {
+          "word": "clarity",
+          "meaning_en": "The quality of being easy to understand",
+          "meaning_kr": "쉽게 이해할 수 있는 특성",
+          "role_in_dilemma_en": "It helps learners weigh how much usable guidance fits in a notice with limited space.",
+          "role_in_dilemma_kr": "공간이 한정된 공지에 사람들이 활용할 수 있는 안내를 얼마나 담을지 따져 보게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use uncertainty for what the headline does not settle and clarity for residents' need for usable guidance. Accountability names the duty to explain who issued the update and where to check again.",
+          "body_kr": "제목만으로 알 수 없는 부분은 uncertainty로, 주민이 활용할 수 있는 안내의 필요성은 clarity로 표현하세요. accountability는 누가 안내를 발표했고 어디서 다시 확인할 수 있는지 설명할 의무를 가리킵니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Residents need useful guidance, while officials must not present unconfirmed details as facts; limited notice space makes those needs harder to meet together. The headline establishes the Level 3 increase but does not settle specific instructions, leaving a gap a notice must handle honestly.",
+          "body_kr": "주민은 쓸모 있는 안내를 원하지만 당국은 확인되지 않은 내용을 사실처럼 말해서는 안 되며, 공지 공간도 한정되어 있습니다. 제목은 경보 3단계 격상을 전하지만 구체적 지침은 정하지 않으므로, 공지는 그 공백을 솔직하게 다뤄야 합니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the notice gives only confirmed information, THEN it protects accountability but may offer residents too little clarity. IF it adds specific instructions not established by the report, THEN it may seem more useful but mishandle uncertainty and weaken trust.",
+          "body_kr": "IF 공지가 확인된 정보만 담으면 THEN accountability는 지킬 수 있지만 주민에게 필요한 clarity가 부족할 수 있습니다. IF 보도에서 확인되지 않은 구체적 지침을 더하면 THEN 더 유용해 보일 수 있지만 uncertainty를 잘못 다루고 신뢰를 약화할 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of useful honesty: state the confirmed alert change clearly, identify the source, and mark what the notice does not establish. Protect accountability and clarity together without pretending uncertainty has disappeared.",
+          "body_kr": "유용하면서도 정직한 안내를 판단 기준으로 삼으세요. 확인된 경보 변화와 출처를 분명히 밝히고, 공지에서 확인할 수 없는 내용도 표시합니다. 불확실성이 사라진 것처럼 말하지 않으면서 accountability와 clarity를 함께 지키는 것이 중요합니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-23",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which word best names the duty to explain who issued a public update?",
+          "question_kr": "공공 안내를 누가 발표했는지 설명할 의무를 가장 잘 나타내는 단어는 무엇인가요?",
+          "options": [
+            {
+              "en": "Accountability",
+              "kr": "Accountability",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Uncertainty",
+              "kr": "Uncertainty",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Clarity",
+              "kr": "Clarity",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "Accountability lets you identify who must explain a decision and its communication.",
+          "explain_kr": "책임성은 결정과 그 전달에 대해 누가 설명해야 하는지 살펴보게 합니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the key gap a careful notice must handle in this headline?",
+          "question_kr": "이 기사 제목을 바탕으로 신중한 공지가 다뤄야 할 핵심 공백은 무엇인가요?",
+          "options": [
+            {
+              "en": "The alert-level change is reported, but specific instructions are not given in the headline.",
+              "kr": "The alert-level change is reported, but specific instructions are not given in the headline.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline names a specific evacuation route.",
+              "kr": "The headline names a specific evacuation route.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline reports that the alert level was lowered.",
+              "kr": "The headline reports that the alert level was lowered.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This separates the confirmed alert change from instructions the headline does not provide.",
+          "explain_kr": "이 답은 확인된 경보 변화와 제목에 없는 지침을 구분합니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch accurately describes the trade-off in a notice that gives only confirmed information?",
+          "question_kr": "확인된 정보만 담은 공지의 상충 관계를 정확히 설명한 선택지는 무엇인가요?",
+          "options": [
+            {
+              "en": "It protects accountability but may leave residents wanting more usable clarity.",
+              "kr": "It protects accountability but may leave residents wanting more usable clarity.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "It guarantees every resident will receive specific instructions.",
+              "kr": "It guarantees every resident will receive specific instructions.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "It removes all uncertainty about the situation.",
+              "kr": "It removes all uncertainty about the situation.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The report's limited details mean confirmed-only communication may still leave practical questions open.",
+          "explain_kr": "보도에 세부 내용이 적으므로 확인된 정보만 전달해도 실질적인 질문은 남을 수 있습니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard balances useful guidance with honest limits?",
+          "question_kr": "유용한 안내와 정직한 한계를 함께 고려하는 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "State what is confirmed, identify the source, and mark what remains unspecified.",
+              "kr": "State what is confirmed, identify the source, and mark what remains unspecified.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Include the most detailed instructions, even if the report does not establish them.",
+              "kr": "Include the most detailed instructions, even if the report does not establish them.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Avoid explaining the source so the notice stays short.",
+              "kr": "Avoid explaining the source so the notice stays short.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard protects accountability while making the limits of the information visible.",
+          "explain_kr": "이 기준은 책임성을 지키면서 정보의 한계도 드러냅니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Lead with confirmed facts",
+          "label_kr": "확인된 사실을 우선하는 입장",
+          "summary_en": "State only what the report confirms and direct people to check official updates.",
+          "summary_kr": "보도에서 확인된 내용만 알리고 공식 안내를 확인하도록 합니다.",
+          "attack_en": "Residents may still need practical guidance, and a notice that only repeats the alert change may leave them unsure what to do. Residents bear the cost of that lack of clarity.",
+          "attack_kr": "주민에게는 실제로 활용할 지침이 필요할 수 있으며, 경보 변화만 되풀이하는 공지는 무엇을 해야 할지 모르게 할 수 있습니다. 그 불명확함의 부담은 주민이 집니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Prioritize immediate usefulness",
+          "label_kr": "즉시 활용할 수 있는 안내를 우선하는 입장",
+          "summary_en": "Make the notice as practical as possible for residents.",
+          "summary_kr": "주민이 공지를 최대한 실용적으로 활용하도록 합니다.",
+          "attack_en": "The headline does not establish specific instructions, so adding details without support could mislead people. Residents who act on unsupported guidance would bear the cost.",
+          "attack_kr": "제목에는 구체적인 지침이 확인되지 않으므로 근거 없이 내용을 더하면 사람들을 오도할 수 있습니다. 근거 없는 안내에 따라 행동한 주민이 그 대가를 치를 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "Public guidance should make ______ clear by naming who issued it and where people can check for updates.",
+        "sentence_kr": "공공 안내는 누가 발표했고 어디서 새 소식을 확인할 수 있는지 밝혀 ______을 분명히 해야 합니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because the sentence is about explaining who is responsible for public guidance.",
+        "explain_kr": "이 문장은 공공 안내의 책임자가 누구인지 설명하는 내용이므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "What is one way you can show accountability when you forget a study task or use your allowance?",
+        "prompt_kr": "공부 과제를 잊거나 용돈을 쓸 때 책임성을 보일 수 있는 방법 한 가지는 무엇인가요?",
+        "example_en": "I show accountability by telling my family what I spent and planning how to finish my study task.",
+        "example_kr": "가족에게 돈을 어디에 썼는지 말하고 공부 과제를 끝낼 계획을 세워 책임성을 보입니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should explain important decisions that affect others? Use accountability in your answer.",
+        "prompt_kr": "다른 사람에게 영향을 주는 중요한 결정은 설명해야 한다고 생각하나요? 답변에 accountability를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because accountability means …",
+            "hint_kr": "… 왜냐하면 accountability는 …을 뜻하기 때문이다"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that important decisions should be explained because accountability helps people understand who is responsible. For this reason, clear explanations build trust."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "PHIVOLCS",
+        "Kanlaon",
+        "alert",
+        "Level 3",
+        "official updates"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-23",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "Why does it sometimes feel impossible to wake up?",
+    "title_kr": "아침에 눈뜨기가 왜 가끔 그렇게 힘들까?",
+    "speaker": "Andrew McHill",
+    "summary_en": "A tendril of sound reaches out and pulls you from profound depths of peaceful oblivion. The noise is coming from your alarm clock. You’re the one who set it; and you’ve done it thousands of times— but waking up today feels especially hard. So, what causes that groggy feeling when you’re transitioning from asleep to awake? Andrew McHill digs into the phenomenon known as sleep inertia.",
+    "summary_kr": "평화로운 잠의 깊은 곳에서 소리가 뻗어 나와 당신을 끌어냅니다. 알람 시계 소리입니다. 알람을 맞춘 사람도, 수없이 그렇게 해 온 사람도 바로 당신이지만, 오늘은 유난히 일어나기 어렵습니다. 잠에서 깨어나는 동안 느끼는 그 멍한 기분은 왜 생길까요? 앤드루 맥힐이 ‘수면 관성’이라는 현상을 살펴봅니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk",
+    "youtube_id": "ngjMB3Cq8tk",
+    "thumbnail": "https://img.youtube.com/vi/ngjMB3Cq8tk/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So, what causes that groggy feeling when you’re transitioning from asleep to awake?",
+        "q_kr": "잠에서 깨어나는 동안 느끼는 그 멍한 기분은 무엇 때문에 생길까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow the steps from what is happening in your body to the groggy feeling you notice.",
+      "intro_kr": "몸에서 일어나는 변화가 어떻게 멍한 기분으로 이어지는지 단계를 따라가 보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So, what causes that groggy feeling when you’re transitioning from asleep to awake?",
+          "q_kr": "잠에서 깨어나는 동안 느끼는 그 멍한 기분은 무엇 때문에 생길까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Sleep ends, but waking takes time",
+              "title_kr": "잠은 끝나도 깨어나는 데는 시간이 걸려요",
+              "text_en": "An alarm can wake you while your body and brain are still in a sleep state. The change from asleep to awake is not always instant.",
+              "text_kr": "알람이 울리면 몸과 뇌가 아직 잠든 상태에 있을 때도 잠에서 깰 수 있어요. 잠에서 깨어 있는 상태로 바뀌는 과정이 늘 즉각적인 것은 아닙니다."
+            },
+            {
+              "step": "02",
+              "title_en": "The brain shifts gradually",
+              "title_kr": "뇌는 서서히 깨어나요",
+              "text_en": "During sleep inertia, the brain’s move toward full alertness is gradual. How you feel can depend on factors such as when you wake in your sleep cycle and your body clock.",
+              "text_kr": "수면 관성이 나타나면 뇌가 완전히 또렷해지기까지 시간이 걸려요. 잠의 어느 시점에 깼는지, 몸의 생체 시계가 어떤 상태인지에 따라 느낌이 달라질 수 있습니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Grogginess is the visible result",
+              "title_kr": "그 결과 멍하고 졸릴 수 있어요",
+              "text_en": "While this transition is underway, you may feel drowsy or mentally slow. This temporary grogginess is called sleep inertia.",
+              "text_kr": "이 전환이 진행되는 동안 졸리거나 생각이 느리게 느껴질 수 있어요. 이렇게 잠에서 깬 뒤 잠시 이어지는 멍한 상태를 수면 관성이라고 합니다."
+            }
+          ],
+          "answer_en": "That groggy feeling during the transition from asleep to awake is sleep inertia, as the brain takes time to become fully alert.",
+          "answer_kr": "잠에서 깨어나는 동안 느끼는 멍한 기분은 뇌가 완전히 또렷해지는 데 시간이 걸려 생기는 수면 관성입니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "A gradual transition can show up in the body, in data, and in everyday systems.",
+      "intro_kr": "서서히 상태가 바뀌는 현상은 우리 몸뿐 아니라 자료와 일상 속 여러 시스템에서도 찾아볼 수 있어요.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "The body follows more than an alarm",
+          "title_kr": "몸은 알람만 따라 움직이지 않아요",
+          "text_en": "Your body clock helps shape when you feel sleepy or alert. An alarm can start the waking process, but it cannot instantly make your brain feel fully awake.",
+          "text_kr": "생체 시계는 언제 졸리고 또렷한지에 영향을 줍니다. 알람은 잠에서 깨는 과정을 시작할 수 있지만, 뇌를 한순간에 완전히 깨어나게 하지는 못해요."
+        },
+        {
+          "tag_en": "mathematics",
+          "tag_kr": "수학",
+          "title_en": "Notice the pattern over time",
+          "title_kr": "시간에 따른 변화를 살펴봐요",
+          "text_en": "You could rate your alertness at several times after waking and plot the results. A graph may show how alertness changes instead of treating waking as an instant switch.",
+          "text_kr": "잠에서 깬 뒤 여러 시점에 얼마나 또렷한지 점수로 매겨 그래프로 나타내 볼 수 있어요. 그러면 깨어나는 일이 순간적인 전환이 아니라 시간에 따라 달라지는 과정임을 살펴볼 수 있습니다."
+        },
+        {
+          "tag_en": "physics",
+          "tag_kr": "물리",
+          "title_en": "A useful—but limited—comparison",
+          "title_kr": "도움이 되지만 한계도 있는 비유",
+          "text_en": "In physics, inertia describes an object's resistance to a change in motion. The phrase sleep inertia is a comparison for difficulty shifting into alertness, not the same physical process.",
+          "text_kr": "물리에서 관성은 물체의 운동 상태가 바뀌는 데 저항하는 성질을 말해요. ‘수면 관성’은 또렷한 상태로 바뀌기 어려운 느낌을 빗댄 말이지, 물체의 관성과 같은 물리 과정은 아닙니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The obligation to explain decisions and accept responsibility for their effects. Connect it with today’s cover story: PHIVOLCS raises Kanlaon Volcano alert to Level 3",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 결정의 이유를 설명하고 그 결과에 책임을 지는 의무. 오늘의 커버 스토리와 연결해 보세요: PHIVOLCS, 칸라온 화산 경보 3단계로 격상",
+        "word": "accountability",
+        "word_def_en": "The obligation to explain decisions and accept responsibility for their effects.",
+        "word_def_kr": "결정의 이유를 설명하고 그 결과에 책임을 지는 의무.",
+        "cover_en": "PHIVOLCS raises Kanlaon Volcano alert to Level 3",
+        "cover_kr": "PHIVOLCS, 칸라온 화산 경보 3단계로 격상",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use each question to guide your viewing of the related talk.",
+      "intro_kr": "각 질문을 길잡이 삼아 관련 영상을 살펴보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "What would happen if you didn’t sleep?",
+          "url": "https://www.youtube.com/watch?v=dqONk48l5vY",
+          "youtube_id": "dqONk48l5vY",
+          "thumbnail": "https://img.youtube.com/vi/dqONk48l5vY/maxresdefault.jpg",
+          "question_en": "What changes in the body and brain when a person goes without sleep?",
+          "question_kr": "사람이 잠을 자지 않으면 몸과 뇌에는 어떤 변화가 생길까요?"
+        },
+        {
+          "index": 1,
+          "title": "What lack of sleep does to the teenage brain",
+          "url": "https://www.youtube.com/watch?v=WJhCa12UTsg",
+          "youtube_id": "WJhCa12UTsg",
+          "thumbnail": "https://img.youtube.com/vi/WJhCa12UTsg/maxresdefault.jpg",
+          "question_en": "How can too little sleep affect a teenager’s brain?",
+          "question_kr": "잠이 부족하면 십 대의 뇌에 어떤 영향을 줄 수 있을까요?"
+        },
+        {
+          "index": 2,
+          "title": "Can you change your sleep schedule?",
+          "url": "https://www.youtube.com/watch?v=Amkg1cdDCpM",
+          "youtube_id": "Amkg1cdDCpM",
+          "thumbnail": "https://img.youtube.com/vi/Amkg1cdDCpM/maxresdefault.jpg",
+          "question_en": "What factors can help someone shift their sleep schedule?",
+          "question_kr": "수면 시간을 바꾸는 데 어떤 요인들이 도움이 될 수 있을까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Connect the waking mechanism to a related idea and explain it in your own words.",
+      "intro_kr": "잠에서 깨는 원리를 관련 개념과 연결해 자신의 말로 설명해 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining sleep inertia, how alertness changes after waking, and one way to observe that change.",
+      "prompt_kr": "수면 관성이 무엇인지, 잠에서 깬 뒤 또렷함이 어떻게 달라지는지, 그 변화를 관찰할 방법 한 가지를 영어 2~3문장으로 써 보세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "sleep_inertia",
+          "label_en": "Sleep inertia",
+          "label_kr": "수면 관성",
+          "keywords": [
+            "sleep inertia",
+            "grogginess",
+            "drowsiness"
+          ]
+        },
+        {
+          "id": "gradual_waking",
+          "label_en": "Gradual waking",
+          "label_kr": "서서히 깨어나기",
+          "keywords": [
+            "alertness",
+            "transition",
+            "gradual",
+            "awake"
+          ]
+        },
+        {
+          "id": "observe_change",
+          "label_en": "Observe change",
+          "label_kr": "변화 관찰하기",
+          "keywords": [
+            "rate",
+            "track",
+            "time",
+            "graph"
+          ]
+        }
+      ],
+      "model_en": "Sleep inertia is the groggy feeling that can happen as the brain shifts from sleep toward full alertness. I could rate how alert I feel at different times after waking and graph the change.",
+      "model_kr": "수면 관성은 뇌가 잠든 상태에서 완전히 또렷한 상태로 바뀌는 동안 느낄 수 있는 멍한 기분입니다. 잠에서 깬 뒤 여러 시점에 얼마나 또렷한지 점수로 매기고 변화를 그래프로 나타낼 수 있어요."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-23",
+    "theme": {
+      "id": "black_holes",
+      "icon": "🕳️",
+      "en": "Black Holes · Gravity · Spacetime",
+      "kr": "블랙홀 · 중력 · 시공간",
+      "weekday_index": 2,
+      "weekday_en": "Wednesday",
+      "weekday_kr": "수요일"
+    },
+    "apod": {
+      "date": "2026-12-22",
+      "title": "Stars Dance and Sing with Gaia",
+      "title_kr": "Stars Dance and Sing with Gaia",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+      "credit_line": "NASA APOD · 2026.12.22 · Credit & Copyright: ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+      "reference_credit": "NASA APOD · 2026.12.22 · ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way, and 2) parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun. Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s parallax! The actual motion of these stars is tiny — like watching a smartphone from 1,000 km (621 miles) away — and has been amplified over 100,000 times for this video. For the 100 brightest stars, parallax is captured by slow audio pulses, and proper motion by chord loudness.",
+      "explanation_kr": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way, and 2) parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun. Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s parallax! The actual motion of these stars is tiny — like watching a smartphone from 1,000 km (621 miles) away — and has been amplified over 100,000 times for this video. For the 100 brightest stars, parallax is captured by slow audio pulses, and proper motion by chord loudness.",
+      "page_url": "https://science.nasa.gov/image-article/apod-2018-april-27-gaias-milky-way/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission.",
+      "summary_kr": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "🕳️",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Where gravity wins completely",
+          "title_kr": "중력이 완전히 이기는 곳",
+          "text_en": "If enough mass is squeezed into a small enough space, gravity becomes so strong that not even light can escape — that is a black hole. Its pull bends the path of everything near it.",
+          "text_kr": "충분한 질량이 아주 작은 공간에 눌려 들어가면 빛조차 빠져나오지 못할 만큼 중력이 강해집니다. 이것이 블랙홀이며, 주변 모든 것의 길을 휘게 만듭니다."
+        },
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "star",
+          "meaning_en": "a huge ball of hot gas that makes its own light",
+          "meaning_kr": "스스로 빛을 내는 거대한 뜨거운 가스 덩어리",
+          "example_en": "Astronomers used the idea of “star” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘star’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "light-year",
+          "meaning_en": "the distance light travels in one year (about 9.46 trillion km)",
+          "meaning_kr": "빛이 1년 동안 가는 거리(약 9조 4,600억 km)",
+          "example_en": "Astronomers used the idea of “light-year” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘light-year’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “Stars Dance and Sing with Gaia”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘Stars Dance and Sing with Gaia’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of Stars Dance and Sing with Gaia because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": []
+  }
+}

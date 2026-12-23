@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T08:21:49.677835+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013466/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/story/",
+      "summary": "Russian forces attacked the Ukrainian capital Kyiv with ballistic missiles on Tuesday evening, killing at least one person, injuring six, and striking infrastructure and residential buildings, officials said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T07:35:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Supreme Court acquits man in gun, explosives cases over invalid search warrant",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578507/supreme-court-acquits-man-gun-explosives-cases-over-invalid-search-warrant",
+      "summary": "The Supreme Court has acquitted a man previously convicted of illegal possession of firearms, ammunition and explosives, ruling that the evidence used against him was obtained through an invalid search warrant.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T07:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque sustained blunt force injuries to the head — forensic expert",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578611/basti-roque-sustained-blunt-force-injuries-head-forensic-expert",
+      "summary": "University of the Philippines Diliman student Nico Sebastian \"Basti\" Roque sustained blunt force injuries to the head, body and extremities that contributed to his death, a Philippine National Police forensic expert told senators on Tuesday",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T07:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Angara, nabahala sa naarestong 12-anyos na bata sa London na sangkot umano sa online grooming sa Pilipinas",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013459/angara-nabahala-sa-naarestong-12-anyos-na-bata-sa-london-na-sangkot-umano-sa-online-grooming-sa-/story/",
+      "summary": "Ikinabahala ni Department of Education (DepEd) Secretary Sonny Angara ang ulat na isang 12-anyos na Briton ang inaresto ng mga awtoridad sa London dahil sa umano'y may kaugnay siya sa online grooming sa estudyanteng Pinoy na nasangkot sa pa",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T02:01:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "PHIVOLCS raises Kanlaon Volcano alert to Level 3",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
+      "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) late Tuesday raised Kanlaon Volcano's alert status to Level 3, recommending the evacuation of residents within a six-kilometer radius of its summit crater.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T01:40:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rider, patay nang sumalpok sa pickup truck sa Bataan; 1 pang rider, sa poste naman bumangga sa Ilocos Norte",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013457/rider-patay-nang-sumalpok-sa-pickup-truck-sa-bataan-1-pang-rider-sa-poste-naman-bumangga-sa-iloc/story/",
+      "summary": "Dalawang rider ang nasawi sa magkahiwalay na aksidente sa Bataan at Ilocos Norte. Ang isang biktima, bumangga sa lumilikong pickup truck, habang sa kongkretong poste naman sumalpok ang isa.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T01:28:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pulis, patay matapos itulak ng suspek mula sa umaandar na patrol vehicle",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013456/pulis-patay-matapos-itulak-ng-suspek-mula-sa-umaandar-na-patrol-vehicle/story/",
+      "summary": "Isang pulis ang nasawi matapos na itulak ng isang arestadong suspek habang nasa umaandar silang patrol vehicle sa Sipalay City, Negros Occidental.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T00:41:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Christmas travelers fill ports amid tightened security measures",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013455/istmas-travelers-fill-ports-amid-tightened-security-measures/story/",
+      "summary": "Security across ports is tightening as more people travel during the holiday rush, with authorities also arresting one traveler due to marijuana possession.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T00:39:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lalaki, patay matapos barilin sa harap ng kaniyang bahay sa Ilocos Norte",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013453/lalaki-patay-matapos-barilin-sa-harap-ng-kaniyang-bahay-sa-ilocos-norte/story/",
+      "summary": "Isang lalaki ang nasawi matapos siyang barilin sa labas ng kaniyang bahay ng salarin na nakasakay sa motorsiklo sa Laoag City, Ilocos Norte.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T00:04:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sotto denies being offered DILG post",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578582/sotto-denies-being-offered-dilg-post",
+      "summary": "Senate President Pro Tempore Vicente Sotto III denied Monday that he was offered the helm of the Department of the Interior and Local Government, saying he instead wants to serve as an all-around “troubleshooter” for any agency that needs h",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Simbang Gabi is Filipinos’ gift to the world’",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578583/simbang-gabi-filipinos-gift-world",
+      "summary": "The traditional nine-day votive mass Simbang Gabi is the Filipino people’s gift to the world, according to Kalookan Bishop Pablo Virgilio Cardinal David.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos to spend Christmas at Malacañang",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578585/marcos-spend-christmas-malacaang",
+      "summary": "Unlike thousands of Filipinos who are spending the holidays in their respective provinces, President Marcos is expected to stay in Manila and to celebrate Christmas at the Palace.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bishop to Sara: There’s life after conviction",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578587/bishop-sara-theres-life-after-conviction",
+      "summary": "Hurt as she may be, ousted vice president Sara Duterte should look forward to life after conviction, a bishop said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "3 new laws strengthen DepEd’s push for education reforms",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578589/3-new-laws-strengthen-depeds-push-education-reforms",
+      "summary": "Three landmark laws enacted in 2026 have equipped the Department of Education with stronger tools to address classroom congestion, improve teaching strategies and reach remote communities, Education Secretary Sonny Angara said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO, PAGCOR to directly remit funds to PhilHealth",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578595/pcso-pagcor-directly-remit-funds-philhealth",
+      "summary": "To ensure the timely delivery and expansion of health care benefits for Filipinos, the Philippine Amusement and Gaming Corp. and the Philippine Charity Sweepstakes Office will directly remit their mandated contributions to the Philippine He",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Majority hoping to recruit more minority senators",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578601/majority-hoping-recruit-more-minority-senators",
+      "summary": "The Senate majority members are hoping to recruit one or two colleagues from the minority if they would drop to a “thin” 13 members should Senate President Pro Tempore Vicente Sotto III be confirmed as vice president.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DTI seeks extension of no price hike on basic goods",
+      "link": "https://www.philstar.com/headlines/2026/12/23/2578603/dti-seeks-extension-no-price-hike-basic-goods",
+      "summary": "The Department of Trade and Industry is in talks with manufacturers of basic goods to keep prices steady until next year.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-23T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Budget watchdog slams P1-trillion worth of 'red flags' in 2027 budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013452/budget-watchdog-slams-p1-trillion-worth-of-red-flags-in-2027-budget/story/",
+      "summary": "A budget watchdog group warned there were P1 trillion worth of \"red flags\" in the 2027 national budget after it passed through the bicameral conference committee.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T23:56:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Robin Padilla, Bong Go ask SC to stop Sotto's confirmation as VP",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013451/robin-padilla-bong-go-ask-sc-to-stop-sotto-s-confirmation-as-vp/story/",
+      "summary": "The camp of Senators Robin Padilla and Bong Go has asked the Supreme Court to issue a temporary restraining order and a status quo ante order to halt the confirmation of Senator Vicente Sotto III as the new vice president.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T23:21:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "12-anyos na Briton na hinihinalang may kaugnayan sa estudyanteng nanaksak sa Caloocan , nadakip sa London",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013450/12-anyos-na-briton-na-hinihinalang-may-kaugnayan-sa-estudyanteng-nanaksak-sa-caloocan-nadakip-sa/story/",
+      "summary": "Inihayag ng Department of the Interior and Local Government (DILG) nitong Martes na natunton at nasa kustodiya ng mga awtoridad sa London ang isang 12-anyos na British boy na umano'y nang-“groom” online o nag-udyok sa isang 11-anyos na estu",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-22T23:14:04+08:00",
+      "cite": true
+    },
+    {
+      "title": "No suspension of number coding scheme in Baguio City over holidays",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013444/no-suspension-of-number-coding-scheme-in-baguio-city-over-holidays/story/",
+      "summary": "The number coding scheme for motor vehicles in Baguio City will continue over the holidays, the city government has announced.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T22:32:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque’s frat brods: Paddling only on back of thighs | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-22-2026/",
+      "summary": "Today’s headlines: Basti Roque, Baguio City, ‘Dune’ movie",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T22:23:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: Lone winner bags P788-M jackpot on Dec.22 draw",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013439/pcso-lotto-results-lone-bettor-wins-p788-m-jackpot-on-dec-22-draw/story/",
+      "summary": "One winner bagged the P788,562,075.44 jackpot in the Ultra Lotto 6/58 draw on Tuesday, December 22, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T21:42:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Upsilon calls for independent forensic probe into Basti Roque's death",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013437/upsilon-calls-for-independent-forensic-probe-into-basti-roque-s-death/story/",
+      "summary": "The Upsilon Sigma Phi fraternity on Tuesday called for an independent probe into the death of University of the Philippines (UP) Diliman student Nico “Basti” Roque.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T21:16:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Robin Padilla asks Basti Roque's family if death penalty should be revived",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013429/robin-padilla-asks-basti-roque-s-family-if-death-penalty-should-be-revived/story/",
+      "summary": "Senator Robin Padilla on Tuesday asked the parents of Nico Sebastian “Basti” Roque, who died due to alleged hazing, if they believe in the death penalty.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T19:38:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Upsilon head admits hazing law violation for not disclosing Basti Roque initiations",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013430/upsilon-leader-admits-violating-anti-hazing-law-over-basti-roque-application-process/story/",
+      "summary": "The head of the Upsilon Sigma Phi fraternity on Tuesday admitted not complying with a provision of the Anti-Hazing Act of 2018 by not submitting a written application to conduct initiation rites involving the late University of the Philippi",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T19:18:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "Heidi Mendoza receives international anti-corruption award",
+      "link": "https://www.rappler.com/people/newsmakers/heidi-mendoza-receives-international-anti-corruption-award/",
+      "summary": "Former COA commissioner Heidi Mendoza is recognized for her contributions to fighting corruption and promoting good governance",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T19:09:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque suffered blunt force trauma to the head - PNP forensic expert",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013426/basti-roque-suffered-blunt-force-trauma-to-the-head-pnp-forensic-expert/story/",
+      "summary": "A forensic medicine specialist from the Philippine National Police (PNP) said that fraternity member Nico “Basti” Roque sustained blunt force trauma to the head, which contributed to his death.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T18:57:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "Upsilon member explains selfie with Basti",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013425/upsilon-member-explains-selfie-with-basti/story/",
+      "summary": "Senators and parents of Nico Sebastian “Basti” Roque on Tuesday asked Upsilon Sigma Phi member Gilen Reyes why he had to take the viral selfie showing the victim lying in a hospital bed while covered with sheets, just a day before he died.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T18:47:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Gokongwei-led JG Summit to acquire 49% stake in DHL Supply Chain Philippines",
+      "link": "https://www.rappler.com/business/jg-summit-stake-dhl-supply-chain/",
+      "summary": "DHL Supply Chain will retain a 51% stake in the business, allowing it to maintain operational control of its logistics operations in the country",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T18:21:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "Upsilon member didn't report Basti Roque's paddling to doctors, nurses",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013421/upsilon-member-didn-t-report-basti-roque-s-paddling-to-doctors-nurses/story/",
+      "summary": "One of the fraternity members who was with University of the Philippines (UP) student Nico Sebastian \"Basti\" Roque in the hospital admitted that he did not report to doctors and nurses the paddling that transpired among Upsilon Sigma Phi br",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T18:14:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Vantage Point] The P15-billion Semirara bid faces a July test",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-billion-semirara-bid-faces-july-test/",
+      "summary": "Can the San Miguel-led consortium take over the Semirara coal mine without passing the cost of a supply interruption to power producers, cement plants, and, ultimately, Filipino consumers?",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T18:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Trump, Israel’s Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "link": "https://www.rappler.com/world/us-canada/donald-trump-gadi-eisenkot-first-meeting/",
+      "summary": "Eisenkot, who took office this month after ousting Benjamin Netanyahu following an October election, is the first Israeli prime minister Trump has worked with other than Netanyahu",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T17:52:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Chinese movie-goers still hoping to see ‘Dune’ after Dalai Lama costume clash",
+      "link": "https://www.rappler.com/people/human-interest/dune-dalai-lama-costume-clash-china/",
+      "summary": "The premiere and early showings of 'Dune: Part Three' were scrapped after the film's costume designer said an outfit worn by the protagonist was inspired by the Dalai Lama, the exiled Tibetan spiritual leader and Nobel Peace Prize winner wh",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T17:41:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque's parents turn emotional as Senate begins probe on son's death",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013415/basti-roque-s-parents-turn-emotional-as-senate-begins-probe-on-son-s-death/story/",
+      "summary": "The parents of the late University of the Philippines (UP) student Nico Sebastian \"Basti\" Roque on Tuesday made an emotional appeal for truth and justice as two Senate committees began the joint hearing on the death of their son due to alle",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T17:25:13+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ejercito hits back at criticism of P7.2-T 2027 budget",
+      "link": "https://www.rappler.com/philippines/jv-ejercito-defends-2027-national-budget/",
+      "summary": "Senator JV Ejercito, chair of the Senate Finance Committee, explains that the P77B subsidy for PhilHealth in the bicam-version of the spending bill appeared lower due to a funding arrangement under a new circular",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T17:23:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC clarifies territorial limits of search warrants, acquits firearms suspect",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013412/sc-clarifies-territorial-limits-of-search-warrants-acquits-firearms-suspect/story/",
+      "summary": "The Supreme Court (SC) has clarified the territorial limits of search warrants, ruling that warrants issued for enforcement outside a court\"s territorial jurisdiction must be supported by a compelling reason, including under the rules gover",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-22T17:07:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Milksha brings a taste of Taiwan to BGC with a new concept store",
+      "link": "https://www.rappler.com/brandrap/milksha-new-concept-store/",
+      "summary": "Bringing together Taiwanese tea heritage, signature handcrafted drinks and exclusive food offerings, Milksha creates a new space for you to make room for",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T14:18:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE: Senate holds first hearing on Basti Roque’s alleged hazing death",
+      "link": "https://www.rappler.com/philippines/video-senate-hearing-nico-sebastian-roque-hazing-death-december-22-2026/",
+      "summary": "Watch the Senate hearing on this page at 2 pm on Tuesday, December 22",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T14:06:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "As sole bidder, Ramon Ang’s San Miguel offers gov’t 60% share in Semirara",
+      "link": "https://www.rappler.com/business/ramon-ang-san-miguel-semirara-financial-proposal/",
+      "summary": "The San Miguel consortium faces no competition in the race for the country’s largest coal mine after the DOE disqualified its two other rivals",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-22T12:34:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "Nestlé Philippines advances net-zero goals through renewable energy, regenerative agriculture and sustainable sourcing",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWFV6U0J6QWxEMjNtUUYwNTNXTERjeEI5UFJIcVhjWGhGeEJmd2xHcW1TbjlWdWc5MW5lLWhjM0RwRzZuNE9sN28zbDdHSDVGSjljMmhPUlczQ2JkTFhZU2pFWnduSWpyb3M2MHY0Nk1wdlBteDdnS183em5Cc0FmMWV0UXdsSXI2VnlMYmJlQXFkNGFtb3dTVnpVMVUwZzdPekdMc09fNFRDSWtRVy1Ud1JjZjQzbVFsbWhsa2VkcHNYclVnOWpSTWVOMDlsZWtmQ3JZeW1oZE5UMFh0STBj?oc=5",
+      "summary": "Nestlé Philippines advances net-zero goals through renewable energy, regenerative agriculture and sustainable sourcing Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-22T23:24:56+00:00",
+      "cite": false
+    },
+    {
+      "title": "'Amihan', easterlies to bring rains over parts of Luzon, rest of country",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0xJUjZNOHVwLS0wSm1QNVVkM2w5Z1ExZEVIWEw1V1RDd1Rpa0x0OXdEbGJkWGQxSTFqaVNFSkJxemNBR3d1eVV0czJocVhzalQ0Z0ZzbFNPSk9JYW5KUW5XSkVMMEp3ZUZ1c1JVdXQxQzJvT3JGSzhrdnhGZ0NMZFRiUUpmTFltSlhkQ3Z4ZkV5bTBrZERZYVVwejh1Wkkz?oc=5",
+      "summary": "'Amihan', easterlies to bring rains over parts of Luzon, rest of country Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-22T23:21:17+00:00",
+      "cite": false
+    },
+    {
+      "title": "If we want Philippine baseball and other sports to blossom, we need to show up",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXVHhsOGdrTWNrZFhMeG5oY1pKZExnRmhVSTRudWd2YTJuVjEybjVNWkt6UGc0MGlNc05QbXRua0hTRDhwdk9INGozTlR5YXI5VGJObVlXcnE4VHBndkZSWW0xWWFHU2RSM3dzZkhsNUdrLVNsckRoWdIBfkFVX3lxTE1fellYbnlmemM2amVCUUR2VEpHajVTaklMN3NrUl9ta1J5Z2l3R29temEyeGtFeVQwNDNkdVpMUXZTazFNaElhaE1mWFRkaFlnQ0R2OVk5ZWZCM1BZRmU5TlVxMGtQd3hGcmx2aWZOSTJSbzFXbllyUllCTHhuZw?oc=5",
+      "summary": "If we want Philippine baseball and other sports to blossom, we need to show up Lifestyle.INQ",
+      "source": "Lifestyle.INQ",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-22T22:30:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Fides Cuyugan-Asensio, 'grand dame of the Philippine stage,' laid to rest",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUtRUGpLSXJJUU5iaS1lUEdRcmJhM2ZVUzFnYW5GLTM2THViMDFvM0VjcUF2bDhYeFA3aEV0V2g1U21Pc0EzbHJkZmVXZkU1QUdITmx5MXh4STh3YVdTNnhOY0RmY3dFM2lnSmpSdFlqNjlrOHV4b0FYMW94V2JrSlUwVVZ4cWRfTUN2N0Nqam45djVjckhwbTNvY1lrYTI5Ni0zZkVjZUlwd2o2MWJPYUZEeVZQTzRGVFBKLUpKSzhZZnVieDlHdXhJSlRjWWtpbUp5QTNla3Q?oc=5",
+      "summary": "Fides Cuyugan-Asensio, 'grand dame of the Philippine stage,' laid to rest ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-22T16:33:57+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippine teams open M8 title defense in Istanbul",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTlFWa1NjeHFuemlQLThpcno2RXZwLWwycWxqUmZJcWVpaEtILVBZSmlvSEtGbmZQNV84b3dxQ3Y4OFVIeGlIOWNhZ1hPMVN2ckp6SUVVaXgta2xNVE5hamZUT1pqeWhRNEVidEx5UTUyS0k1V0VRZDZDRnVrNDFoeHJKeEhPY3FBcnfSAZcBQVVfeXFMT3JxdzhiTUprRXJ2OEFGT2hubFRobVkyR2VtcEh6MllvQUtjSFF3eXBJSlZuSlZEVm9wTktVc012aFMtU2RxMkU1VG4zUUkxdHlzcU9MWjFYTFNXUUMyMjRkWVQtTmw1cU40cnctek1tNE1qdzFPNnNZX0ZRTTFvalE5a0htS3AxSmdTVm54ZldfNjRPT3hrSQ?oc=5",
+      "summary": "Philippine teams open M8 title defense in Istanbul SunStar Publishing Inc.",
+      "source": "SunStar Publishing Inc.",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-22T13:10:06+00:00",
+      "cite": false
+    }
+  ]
+}

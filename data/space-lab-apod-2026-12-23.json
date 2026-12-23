@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-12-23T08:24:41+08:00",
+  "apod": {
+    "date": "2026-12-22",
+    "title": "Stars Dance and Sing with Gaia",
+    "explanation": "How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way, and 2) parallax is the apparent “twirl” caused by Gaia and Earth circling the Sun. Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’s parallax! The actual motion of these stars is tiny — like watching a smartphone from 1,000 km (621 miles) away — and has been amplified over 100,000 times for this video. For the 100 brightest stars, parallax is captured by slow audio pulses, and proper motion by chord loudness.",
+    "image_url": "",
+    "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+    "credit": "ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+    "page_url": "https://science.nasa.gov/image-article/apod-2018-april-27-gaias-milky-way/",
+    "source": "NASA Astronomy Picture of the Day",
+    "media_type": "image",
+    "fetched_via": "apod-page",
+    "license_status": "copyrighted",
+    "license_basis": "individual copyright holder named",
+    "reuse_confirmed": false,
+    "fetched_at": "2026-12-23T08:23:22+08:00",
+    "image_mode": "link_only",
+    "local_image": "",
+    "ai_generated": false,
+    "ai_error": "dall-e-3 HTTP 400: The model 'dall-e-3' does not exist."
+  }
+}

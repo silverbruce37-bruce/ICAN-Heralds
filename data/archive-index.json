@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-23",
+    "vol": 235,
+    "cover_en": "PHIVOLCS raises Kanlaon Volcano alert to Level 3",
+    "cover_kr": "PHIVOLCS, 칸라온 화산 경보 3단계로 격상",
+    "headlines_en": [
+      "Christmas travelers fill ports as security measures tighten",
+      "DTI seeks extension of no-price-hike policy on basic goods",
+      "Simbang Gabi called a Filipino gift to the world",
+      "New laws strengthen DepEd's education reform push",
+      "Supreme Court acquits man in gun and explosives cases"
+    ],
+    "headlines_kr": [
+      "강화된 보안 조치 속 크리스마스 여행객으로 붐비는 항구",
+      "DTI, 생필품 가격 인상 금지 조치 연장 추진",
+      "‘필리핀인의 세계를 향한 선물’로 불린 심방 가비",
+      "새 법률 3건, 교육부 개혁 추진 강화",
+      "대법원, 총기·폭발물 사건 피고인 무죄 선고"
+    ],
+    "tags": [
+      "Culture",
+      "Security",
+      "Economy",
+      "Safety",
+      "Cooperation"
+    ]
+  },
+  {
     "date": "2026-12-22",
     "vol": 234,
     "cover_en": "Australia scholarship program to support up to 30 Filipinos from 2027",

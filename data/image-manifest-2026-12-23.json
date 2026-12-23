@@ -1,0 +1,171 @@
+{
+ "version": 1,
+ "date": "2026-12-23",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-23/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Kanlaon volcano alert landscape",
+   "prompt": "Subject: Kanlaon volcano alert landscape. Story context: The alert increase is the central fact reported today. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013458/phivolcs-raises-kanlaon-volcano-alert-to-level-3/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/11/kanlaon_2026_11_16_09_18_52.jpg",
+   "bytes": 67546,
+   "width": 1440,
+   "height": 960,
+   "luma": 130.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.1s]"
+    }
+   ],
+   "created_at": "2026-12-23T00:26:16Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-23/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "travelers waiting port security",
+   "prompt": "Subject: travelers waiting port security. Story context: GMA News reports that Christmas travelers are filling ports amid tightened security measures. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013455/istmas-travelers-fill-ports-amid-tightened-security-measures/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/port_2026_12_23_00_39_04.jpg",
+   "bytes": 59825,
+   "width": 1200,
+   "height": 800,
+   "luma": 125.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-23T00:26:16Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-23/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "basic goods market shelves",
+   "prompt": "Subject: basic goods market shelves. Story context: Philstar reports that the Department of Trade and Industry is seeking an extension of the no-price-hike measure for basic goods. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/23/2578603/dti-seeks-extension-no-price-hike-basic-goods",
+   "image_url": "https://media.philstar.com/photos/2026/12/22/5_2026-12-22_22-00-48.jpg",
+   "bytes": 182072,
+   "width": 960,
+   "height": 720,
+   "luma": 114.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-23T00:26:18Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "",
+   "status": "failed",
+   "query": "Filipino dawn church service",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (page fetch: The read operation timed out) [18.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "miss (no usable openverse image) [0.7s]"
+    },
+    {
+     "provider": "flickr",
+     "result": "miss (flickr: HTTP Error 401: Unauthorized) [4.4s]"
+    }
+   ]
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-23/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "classroom education reform",
+   "prompt": "Subject: classroom education reform. Story context: Philstar says three new laws strengthen the Department of Education’s push for reforms. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/23/2578589/3-new-laws-strengthen-depeds-push-education-reforms",
+   "image_url": "https://media.philstar.com/photos/2026/12/22/8_2026-12-22_21-42-24.jpg",
+   "bytes": 87042,
+   "width": 960,
+   "height": 720,
+   "luma": 152.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-23T00:26:19Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "",
+   "status": "failed",
+   "query": "courtroom legal documents",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "miss (no usable openverse image) [0.9s]"
+    },
+    {
+     "provider": "flickr",
+     "result": "miss (flickr: HTTP Error 401: Unauthorized) [4.4s]"
+    }
+   ]
+  }
+ },
+ "generated_at": "2026-12-23T00:26:40Z"
+}
