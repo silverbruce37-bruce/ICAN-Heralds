@@ -1,38 +1,38 @@
 {
   "_schema": "ican-heralds/ted-ed-daily/v1",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "TED-Ed Daily <education@ted.com>",
   "message_id": "",
-  "subject": "Why does it sometimes feel impossible to wake up?",
-  "title": "Why does it sometimes feel impossible to wake up?",
-  "speaker": "Andrew McHill",
-  "summary": "A tendril of sound reaches out and pulls you from profound depths of peaceful oblivion. The noise is coming from your alarm clock. You’re the one who set it; and you’ve done it thousands of times— but waking up today feels especially hard. So, what causes that groggy feeling when you’re transitioning from asleep to awake? Andrew McHill digs into the phenomenon known as sleep inertia.",
+  "subject": "Why do we kiss under mistletoe?",
+  "title": "Why do we kiss under mistletoe?",
+  "speaker": "Carlos Reif",
+  "summary": "The sight of mistletoe may either send you scurrying or, if you have your eye on someone, awaiting an opportunity beneath its snow-white berries. But how did the festive tradition of kissing under mistletoe come about? Carlos Reif explains how this long-lived custom intertwines the mythology and biology of this intriguing plant.",
   "core_questions": [
-    "So, what causes that groggy feeling when you’re transitioning from asleep to awake?"
+    "But how did the festive tradition of kissing under mistletoe come about?"
   ],
-  "youtube_url": "https://www.youtube.com/watch?v=ngjMB3Cq8tk",
-  "youtube_id": "ngjMB3Cq8tk",
-  "thumbnail": "https://img.youtube.com/vi/ngjMB3Cq8tk/maxresdefault.jpg",
+  "youtube_url": "https://www.youtube.com/watch?v=QtJqBiF6EF0",
+  "youtube_id": "QtJqBiF6EF0",
+  "thumbnail": "https://img.youtube.com/vi/QtJqBiF6EF0/maxresdefault.jpg",
   "dig_deeper": [
     {
-      "title": "What would happen if you didn’t sleep?",
-      "url": "https://www.youtube.com/watch?v=dqONk48l5vY",
-      "youtube_id": "dqONk48l5vY",
-      "thumbnail": "https://img.youtube.com/vi/dqONk48l5vY/maxresdefault.jpg"
+      "title": "The science of snowflakes",
+      "url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
+      "youtube_id": "FwGH4gulLX4",
+      "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg"
     },
     {
-      "title": "What lack of sleep does to the teenage brain",
-      "url": "https://www.youtube.com/watch?v=WJhCa12UTsg",
-      "youtube_id": "WJhCa12UTsg",
-      "thumbnail": "https://img.youtube.com/vi/WJhCa12UTsg/maxresdefault.jpg"
+      "title": "What is a gift economy?",
+      "url": "https://www.youtube.com/watch?v=EaxjxICgahc",
+      "youtube_id": "EaxjxICgahc",
+      "thumbnail": "https://img.youtube.com/vi/EaxjxICgahc/maxresdefault.jpg"
     },
     {
-      "title": "Can you change your sleep schedule?",
-      "url": "https://www.youtube.com/watch?v=Amkg1cdDCpM",
-      "youtube_id": "Amkg1cdDCpM",
-      "thumbnail": "https://img.youtube.com/vi/Amkg1cdDCpM/maxresdefault.jpg"
+      "title": "Winter got you feeling down? Watch this",
+      "url": "https://www.youtube.com/watch?v=0RiDPisQAzM",
+      "youtube_id": "0RiDPisQAzM",
+      "thumbnail": "https://img.youtube.com/vi/0RiDPisQAzM/maxresdefault.jpg"
     }
   ],
   "email_date": "",
-  "parsed_at": "2026-12-23T08:21:02+08:00"
+  "parsed_at": "2026-12-24T08:17:25+08:00"
 }
