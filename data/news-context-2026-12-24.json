@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T08:17:54.682960+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "PNP cracks down on illegal firecrackers",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578797/pnp-cracks-down-illegal-firecrackers",
+      "summary": "To ensure public safety as Christmas and New Year festivities draw closer, Philippine National Police chief Gen. Jose Melencio Nartatez Jr. has ordered a nationwide crackdown on illegal firecrackers and pyrotechnic devices.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Super El Niño to weaken by early 2027",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578798/super-el-nio-weaken-early-2027",
+      "summary": "The super El Niño phenomenon is approaching its peak before gradually weakening, but the impact will last through 2027, according to the United Nations weather agency.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandro won’t block impeach efforts vs Marcos Jr.",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578799/sandro-wont-block-impeach-efforts-vs-marcos-jr",
+      "summary": "House Majority Leader Sandro Marcos said he will not block any impeachment complaint filed against his father, President Marcos.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DPWH to dismiss 10 erring project engineers",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578801/dpwh-dismiss-10-erring-project-engineers",
+      "summary": "The Department of Public Works and Highways is set to dismiss at least 10 project engineers by January after internal audits uncovered thousands of recycled photographs being submitted as fake progress reports for DPWH infrastructure projec",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara camp denies pressuring Zubiri to vote for acquittal",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578807/sara-camp-denies-pressuring-zubiri-vote-acquittal",
+      "summary": "Former vice president Sara Duterte’s camp has denied pressuring Sen. Juan Miguel Zubiri to vote for her acquittal in the Senate impeachment trial last Dec. 17.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Amid protests, 2027 budget ratified; Sandro gets P4.9 billion",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578821/amid-protests-2027-budget-ratified-sandro-gets-p49-billion",
+      "summary": "Congress ratified the bicameral conference committee report on the proposed P7.2-trillion national budget for 2027 yesterday, paving the way for its transmission to President Marcos for his signature despite concerns over alleged questionab",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Issue writ of kalikasan amid sea turtle deaths, SC asked",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578832/issue-writ-kalikasan-amid-sea-turtle-deaths-sc-asked",
+      "summary": "Following the deaths of more than 200 marine turtles or pawikan in Romblon, a concerned citizen implored the Supreme Court (SC) to compel various government agencies to come up with measures that would protect marine wildlife.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Only 26% expect ‘more prosperous’ Christmas – Pulse Asia",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578838/only-26-expect-more-prosperous-christmas-pulse-asia",
+      "summary": "Most Filipinos are expecting to celebrate Christmas this year much like they did in 2025, while only a quarter anticipate a more prosperous holiday season, according to a Pulse Asia survey.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Go, Padilla ask SC: Stop Sotto’s confirmation",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578842/go-padilla-ask-sc-stop-sottos-confirmation",
+      "summary": "A day before lawmakers approved overwhelmingly yesterday the designation of senator Vicente Sotto III as vice president, senator-allies of his predecessor Sara Duterte sought the Supreme Court help in stopping the confirmation of his appoin",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DBM chief De Leon gets CA nod",
+      "link": "https://www.philstar.com/headlines/2026/12/24/2578851/dbm-chief-de-leon-gets-ca-nod",
+      "summary": "The Commission on Appointments managed to confirm only the ad interim appointment of Budget Secretary Kim de Leon yesterday, effectively bypassing Executive Secretary Ralph Recto and Finance Secretary Frederick Go.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-24T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Passengers at PITX to surpass 233,000",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013559/passengers-at-pitx-to-surpass-233-000/story/",
+      "summary": "With only one day before Christmas eve, travelers are flocking to different bus terminals, including the Parañaque Integrated Terminal Exchange (PITX), which is expected to accommodate more than 233,000 passengers.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T23:31:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "Isang nanay sa Parañaque, pinagsama ang salad at carbonara: 'Masarap 'yan!'",
+      "link": "https://www.gmanetwork.com/news/balitambayan/umg/1013557/isang-nanay-sa-para-aque-pinagsama-ang-salad-at-carbonara-masarap-yan/story/",
+      "summary": "\"May salad ka na, may spaghetti ka pa!\" Iyan ang sinabi sa viral video ng isang nanay sa Parañaque na sa halip na elbow macaroni ang ilagay sa salad, gumamit siya ng spaghetti pasta.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T23:15:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lotto winner plans to use prize money for business, charities",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013555/lotto-winner-plans-to-use-prize-money-for-business-charities/story/",
+      "summary": "The lone jackpot winner of the P788 million Ultra Lotto 6/58 plans to use his winnings on businesses, charities and insurance for his children, according to Philippine Charity Sweepstakes Office (PCSO) General Manager Mel Robles.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T22:58:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Negosyante, nakitang patay sa duyan at laslas ang leeg sa Ilocos Sur",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013554/negosyante-nakitang-patay-sa-duyan-at-laslas-ang-leeg-sa-ilocos-sur/story/",
+      "summary": "Patay na nang matagpuan sa duyan ang isang negosyante na may laslas sa leeg sa Sto. Domingo, Ilocos Sur.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T22:40:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "Congress confirms Tito Sotto as new VP | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-23-2026/",
+      "summary": "Today’s headlines: Tito Sotto, national budget, Clint Eastwood",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T22:28:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Death toll from landslide in southern Peru climbs to 34",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013551/death-toll-from-landslide-in-southern-peru-climbs-to-34/story/",
+      "summary": "A devastating landslide in southern Peru has killed at least 34 people, authorities said on Wednesday, as the country battles the effects of heavy rains from the strongest El Niño on record.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T22:16:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Four ex-Marines recant allegations vs. former NSA Eduardo Año",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013550/four-ex-marines-recant-allegations-vs-former-nsa-eduardo-a-o/story/",
+      "summary": "Four former Marines, also known as “maleta boys,” have recanted their earlier allegations linking former National Security Adviser Eduardo Año to a controversy over alleged cash deliveries from former Ako Bicol representative Zaldy Co.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T21:43:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pulse Asia: 85% Filipinos will welcome 2027 with hope",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013546/pulse-asia-85-filipinos-will-welcome-2027-with-hope/story/",
+      "summary": "A huge majority, or 85%, of Filipinos will welcome 2027 with hope, according to a December 2026 Pulse Asia survey issued Wednesday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T21:13:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "P300,000 reward offered for info on Cotabato City bombers",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013541/p300-000-reward-offered-for-info-on-cotabato-city-bombers/story/",
+      "summary": "The Cotabato City government is offering a P300,000 reward to anyone who can provide information that would lead to the identification of those behind bombing incidents in the city.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T20:45:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "[In This Economy] Why the 2027 budget is an election budget",
+      "link": "https://www.rappler.com/voices/thought-leaders/in-this-economy-why-2027-election-national-budget/",
+      "summary": "By and large, the 2027 budget is shaping up to be more than a business-as-usual budget. It is, in fact, also rightfully called an 'election budget.'",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T20:40:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "Metro Manila turns glass waste into flood-ready pavements",
+      "link": "https://www.rappler.com/environment/metro-manila-permeable-pavement-flood-garbage-solution/",
+      "summary": "Metro Manila Flood Management Project Manager RJ Dela Cruz says the MMDA opted to use glass instead of plastic to avoid generating microplastics that could potentially pollute waterways",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T19:55:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pagtalaga kay De Leon bilang DBM chief, lusot na sa CA; pero sina Recto at Go, na bypass",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013540/pagtalaga-kay-de-leon-bilang-dbm-chief-lusot-na-sa-ca-pero-sina-recto-at-go-na-bypass/story/",
+      "summary": "Lusot na sa Commission on Appointments (CA) nitong Miyerkules ang ad interim appointment ni Budget Secretary Kim De Leon. Pero na-bypass naman ng komisyon ang mga appointment nina Executive Secretary Ralph Recto at Finance Secretary Frederi",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T19:31:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP: Commanders relieved if indiscriminate firing of guns unsolved after 36 hours",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013538/pnp-commanders-relieved-if-indiscriminate-firing-of-guns-unsolved-after-36-hours/story/",
+      "summary": "The Philippine National Police (PNP) on Wednesday said it will implement a one-strike policy against police commanders who will fail to address illegal firing of guns during the Christmas and New Year holidays.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-23T19:21:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC: Motions vs. ruling on votes needed to convict Sara Duterte remain pending",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013533/sc-motions-vs-ruling-on-votes-needed-to-convict-sara-duterte-remain-pending/story/",
+      "summary": "The oath-taking of Vice President Vicente \"Tito\" Sotto III before Senior Associate Justice Marvic Leonen will not affect the pending motions for reconsideration of the Supreme Court's ruling on December 9, which said computing the two-third",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T18:30:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "LTO extends driver's license, vehicle registration renewal until Jan. 29, 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013529/lto-extends-license-vehicle-registration-renewal-until-jan-29-2027/story/",
+      "summary": "The Land Transportation Office (LTO) on Wednesday announced that the renewal of registration for select vehicles and driver's licenses has been extended until January 29, 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T17:58:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Sara Duterte not reinstated as vice president",
+      "link": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-not-reinstated-as-vice-president/",
+      "summary": "Tito Sotto has succeeded Sara Duterte as the country’s second-highest official; contrary to the claim, the Supreme Court has not reversed Duterte’s conviction",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T17:31:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "House members hail Tito Sotto's confirmation as vice president",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013526/house-members-hail-tito-sotto-s-confirmation-as-vice-president/story/",
+      "summary": "Several political parties and congressmen of the House of Representatives on Wednesday voiced their support for Vicente \"Tito\" Sotto III as the new vice president of the Philippines.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T17:23:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto on confirmation as VP: 'To God be the glory!'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013518/tito-sotto-on-confirmation-as-vp-to-god-be-the-glory/story/",
+      "summary": "Newly confirmed Vice President Vicente “Tito” Sotto III on Wednesday thanked President Ferdinand Marcos Jr. and members of Congress following the approval of his nomination as the country\"s second-highest official.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T16:23:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "DBM chief De Leon hurdles CA; Recto, Go bypassed",
+      "link": "https://www.rappler.com/philippines/dbm-kim-de-leon-hurdles-commission-appointments/",
+      "summary": "Senate President Sherwin Gatchalian says some members of the Commission on Appointments wanted more time to speak with Executive Secretary Ralph Recto and Finance Secretary Frederick Go",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T16:17:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos may sign P7.2T 2027 budget on Jan. 4 -- Recto",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013514/marcos-may-sign-p7-2t-2027-budget-on-jan-4-recto/story/",
+      "summary": "Executive Secretary Ralph Recto said Wednesday that President Ferdinand Marcos Jr. may sign the proposed P7.2-trillion national budget for 2027 on Jan. 4, assuring the public that the brief use of a reenacted budget would not affect governm",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T15:52:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP seizes P3.3M in illegal fireworks, arrests 27 ahead of New Year",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013512/pnp-seizes-p3-3m-in-illegal-fireworks-arrests-27-ahead-of-new-year/story/",
+      "summary": "The Philippine National Police (PNP) has confiscated 27,828 illegal fireworks and pyrotechnic products worth P3.3 million and arrested 27 individuals since the third quarter of 2026 as part of its intensified crackdown ahead of the New Year",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T15:30:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto’s long and winding road to the vice presidency",
+      "link": "https://www.rappler.com/newsbreak/in-depth/vice-president-tito-sotto-profile/",
+      "summary": "His first potential bid for the vice presidency dates back to 1997, when he was considered as the running mate of then-senator Gloria Macapagal-Arroyo, but the tandem never made it to the ballot",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T15:29:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "It’s official: Tito Sotto takes over as vice president from Sara Duterte",
+      "link": "https://www.rappler.com/philippines/tito-sotto-new-vice-president/",
+      "summary": "The Senate and House of Representatives confirm the appointment of Tito Sotto as the country's 16th vice president",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T15:25:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto to take oath as VP on Dec. 24",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013510/tito-sotto-to-take-oath-as-vp-on-dec-24/story/",
+      "summary": "Newly confirmed Vice President Vicente “Tito” Sotto III on Wednesday said he will take his oath on December 24, Christmas Eve.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T15:21:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOLE issues wage reminders for Christmas Eve, Dec, 24",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013507/dole-issues-wage-reminders-for-istmas-eve-dec-24/story/",
+      "summary": "The Department of Labor and Employment (DOLE) reminded employers that workers are due their basic wages and an additional 30% if they work on Christmas Eve.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T15:06:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto to be a 'troubleshooter' as new vice president -- ES Recto",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013505/tito-sotto-to-be-a-troubleshooter-as-new-vice-president-es-recto/story/",
+      "summary": "Vice President Vicente \"Tito\" Sotto III will serve as the government\"s \"troubleshooter\" as he assumes his new post, Executive Secretary Ralph Recto said Wednesday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T14:54:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "NUSTAR Cebu raises the bar for Philippine hospitality with global accolades",
+      "link": "https://www.rappler.com/brandrap/nustar-resort-cebu-awards-2026/",
+      "summary": "Here’s a look back at the resort’s awards this 2026 as the year comes to a close",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T14:23:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Sara Duterte can’t run for president in 2028",
+      "link": "https://www.rappler.com/newsbreak/fact-check/sara-duterte-cannot-run-president-2028/",
+      "summary": "A viral video takes out of context a remark made by Senator Chiz Escudero before the impeachment court’s verdict; contrary to the claim, Duterte is perpetually barred from holding public office",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T14:19:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Congress ratifies proposed P7.2-trillion national budget for 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013503/house-ratifies-proposed-p7-2-trillion-national-budget-for-2027/story/",
+      "summary": "The Senate and House of Representatives on Wednesday both ratified the bicameral conference committee report outlining the P7.2-trillion national budget for 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-23T14:15:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cotabato blast kills Marine, wounds another ahead of Christmas",
+      "link": "https://www.rappler.com/philippines/mindanao/cotabato-blast-marines-ahead-christmas-2026/",
+      "summary": "CCTV footage show that a suspect had planted the still-unidentified explosive",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-23T13:39:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Home prices in Philippines climb 6.9% as Filipinos' appetite for buying weakens",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHFyT1NZbGVNRDJaZEVRRkFZa0ZCaDRSU1VuMjM2ZmFWT2hpYXprdVhUaVNRUlU1RlhDcTZmNlhUblRna0R0YVI1TnNjUGxpTzNRRm9RUVMyRVdjTzBVQjhRbTdJbVp6S2UtQjZHbkFrSUQ3eUlnY1RfckVlWkdLUHUzTVFsVWVfS1JPZGNLTks2dmxvYlpJdmhKU0s3V2ZRSV9OMXlRMThSc3NlMEFrc2RkRFJyX0RNQjBiX9IBwwFBVV95cUxNOTZreWI0OVhwYllZNkdheHM5S2ktMjBMeHFPdmp5dGt5RWFhbENZWjMwSUwyRldCMWZqZnNDUy1aNE45NHhWWHFldUdOMXRJZHZRVkhiNTlHck5FVTN0enFtQWpHLVg2bTdGbW1XZEJfei1ubXBkZVR1S282QUZhRHlGUTNibGxQeXVzQXNXalE0SlZmWHk0VFNQTEZRM2V2RW5Fby1aMXlXeXNoRjBWRk1ad3dyd2oxN09ucngtRW51Skk?oc=5",
+      "summary": "Home prices in Philippines climb 6.9% as Filipinos' appetite for buying weakens Philstar.com",
+      "source": "Philstar.com",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-24T00:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "What happens when Filipino youth step outside their social bubbles?",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jWGl1bThYQTQ4OFYyS3lhU1VRZGVpUjk0aVVzS2drbERIVjg1M3FGWHhyanZDM3MxRE1JOHJpRWFzOGtycnE3QWV3VGg3QTk3RnJJWEpDRGNfTTYtRVBiWkR0VlI4T3ZFVHBjRGYyM0ZhMVVGMC1WSkJ30gF_QVVfeXFMUDg0NTJHamNiVGpOdlNUV3lna0Y1LWk1X19ZMzRnVUNYWGdiSUxGeml2bGRHUlEydEJHelFhLW12TjdFMl9xbC1BQ1lMV3VJOFJTRW8zcS1IT1R4RVFqa0hodmE1cUVITjZMdk96QnpNd1NMQUhMQmVfNGNLdjZEOA?oc=5",
+      "summary": "What happens when Filipino youth step outside their social bubbles? Lifestyle.INQ",
+      "source": "Lifestyle.INQ",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-23T23:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Over 16,000 cops, force multipliers deployed across Metro Manila for holiday security; public warned against AI-powered scams",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZjFnZUhxX213emkxRy1OMlJkX2tIRVptVF9ndVNXVjI0MHI0dkNWWGJEM1JLZm9aQTlOaGhUdXE3eEJHV2QzQXltMFFrT2ZqaW9Udlo4TXFLcElMZHNWRERFSExVNjhwRnYxUXF1ZVBubmx3X2FCUmhQYmQ2amNiZlRRTVdTcDhLeDVZS00wNzFtekZiUV9IeTlIbkpFNXpLc01pY0tNSDZZWldBVXBmWTJYRU1BaXowSWFWWWlPRUZ0NHR4Y1V0LWtWR0lXelhuNk5KdWF0Z3d2bnM1ZTJibXFRUDA0QQ?oc=5",
+      "summary": "Over 16,000 cops, force multipliers deployed across Metro Manila for holiday security; public warned against AI-powered scams DZRH",
+      "source": "DZRH",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-23T22:55:47+00:00",
+      "cite": false
+    },
+    {
+      "title": "EU unveils Philippines’ 1st Europe Corner in Cagayan",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWVNVZmVzaXBsS0xOQVdKMEdvbkdtUzM1UGhMdTdrTXA4YU9sanJ3aGNnQ2hkQlNlOGNhdWs1WWlTNXhZRE5KbHhNSHYwTk5KTlVCYzl1SkY0cWZJRFBQTGRNQW42V3h5c2RIZVRZdXlrMGI4UjhqbHVobTdTdmhZNS1tUFZnUHVNMlQwWUhza3d2NE9kclB2VQ?oc=5",
+      "summary": "EU unveils Philippines’ 1st Europe Corner in Cagayan BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-23T16:02:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "New Mitsubishi Pajero goes on sale in Japan, Philippines due in 2027",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObnpMV0ZvV2tnYThkLXNFLTN0VlcweGtQVm5GRkM0OFJEVnVjVzVuUjRZdUdZNDlpWkdfcXJBTFl6bklCelAxR2pzM016cGNoU2Jqc2w2MXBxMFFxeEp2clUxUkttbTNZQXNydTFLSTBabjBVdzV1S2NyVmdQN2puMjNPVGVRdVFJWUVudXduV191MXc2S0dBNVJWQWt1Nnkx?oc=5",
+      "summary": "New Mitsubishi Pajero goes on sale in Japan, Philippines due in 2027 YugaAuto",
+      "source": "YugaAuto",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-23T14:31:57+00:00",
+      "cite": false
+    }
+  ]
+}

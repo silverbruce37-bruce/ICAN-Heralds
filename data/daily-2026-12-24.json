@@ -1,0 +1,911 @@
+{
+  "edition_date": "2026-12-24",
+  "header_date_line": "THURSDAY, DECEMBER 24, 2026 | PHILIPPINES | VOL. 236",
+  "dashboard": {
+    "php_krw_rate": "20.83",
+    "weather_en": "28°C Cloudy",
+    "weather_kr": "28°C 흐림",
+    "date": "2026.12.24",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:3",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 26°",
+    "weather_range_kr": "최고 34° / 최저 26°",
+    "weather_pop": 37,
+    "date_iso": "2026-12-24",
+    "updated_at_pht": "2026-12-24 08:18 PHT"
+  },
+  "cover_story": {
+    "headline_en": "2027 Budget Ratified Amid Protests; Sandro Gets P4.9 Billion",
+    "headline_kr": "항의 속 2027년 예산안 비준…산드로에 49억 페소 배정",
+    "subtitle_en": "Congress ratified the proposed P7.2-trillion national budget amid protests. The reported P4.9-billion allocation for Sandro puts transparency and accountability in focus.",
+    "subtitle_kr": "의회가 항의 속에 7조2천억 페소 규모의 2027년 국가 예산안을 비준했습니다. 산드로에게 배정된 것으로 보도된 49억 페소를 두고 투명성과 책임성이 주목됩니다.",
+    "body_en": [
+      "The proposed 2027 national budget has been ratified by Congress amid protests, according to Philstar. The headline reports that Sandro gets P4.9 billion, but does not specify what the allocation will fund or describe the protests in detail.",
+      "For residents, including Koreans living in the Philippines, a national budget is relevant because public spending decisions shape government priorities. The headline alone does not establish how any particular service or community will be affected, so readers should distinguish the reported allocation from conclusions about its impact.",
+      "Accountability means being able to ask what public money is for and how decisions are explained. With lawmakers having ratified the proposal and protests reported, the next useful questions are what the allocation covers and what information will let the public assess it."
+    ],
+    "body_kr": [
+      "Philstar에 따르면 의회는 항의가 이어지는 가운데 2027년 국가 예산안을 비준했습니다. 기사 제목은 산드로에게 49억 페소가 배정됐다고 전하지만, 그 돈의 구체적인 용도나 항의의 자세한 내용은 밝히지 않았습니다.",
+      "필리핀에 사는 한국인을 포함한 주민에게 국가 예산은 정부가 어떤 분야를 우선하는지 보여주는 결정이라는 점에서 중요합니다. 다만 제목만으로 특정 서비스나 지역사회가 어떤 영향을 받을지 단정할 수는 없으므로, 보도된 배정액과 그 영향에 대한 추측을 구분해야 합니다.",
+      "책임성은 공공 예산이 어디에 쓰이는지 묻고 결정의 근거를 설명받을 수 있는 상태를 뜻합니다. 예산안이 비준되고 항의도 보도된 만큼, 다음으로 확인할 것은 배정액의 용도와 시민이 그 결정을 평가할 수 있게 해 줄 정보입니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/24/2578821/amid-protests-2027-budget-ratified-sandro-gets-p49-billion",
+    "image_seed": "cover-2026-12-24",
+    "image_query": "Philippine Congress budget session",
+    "image_caption": "Photo: AI-generated illustration of a Philippine legislative budget session (ICAN Herald, December 24, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "PNP Cracks Down on Illegal Firecrackers",
+    "headline_kr": "필리핀 경찰, 불법 폭죽 단속 강화",
+    "lead_en": "The Philippine National Police is cracking down on illegal firecrackers, Philstar reports. The headline gives no further details, so residents should follow official local safety guidance rather than assume what products or areas are covered.",
+    "lead_kr": "Philstar는 필리핀 경찰이 불법 폭죽 단속에 나섰다고 보도했습니다. 제목에는 구체적인 단속 품목이나 지역이 나오지 않으므로, 주민은 어떤 제품이나 지역이 대상인지 추측하기보다 현지 당국의 안전 안내를 확인해야 합니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/24/2578797/pnp-cracks-down-illegal-firecrackers",
+    "image_seed": "feat-2026-12-24",
+    "image_query": "police inspecting firecrackers",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Only 26% Expect a More Prosperous Christmas",
+      "headline_kr": "성탄절이 더 풍요로울 것으로 기대하는 응답은 26%",
+      "summary_en": "A Pulse Asia survey found that 26% expect a more prosperous Christmas, Philstar reports. The headline gives the share but not the survey’s other findings or details.",
+      "summary_kr": "Philstar는 Pulse Asia 조사에서 성탄절이 더 풍요로울 것으로 기대하는 응답이 26%였다고 보도했습니다. 제목에는 이 비율만 제시돼 있으며 조사의 다른 결과나 세부 내용은 나오지 않습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/24/2578838/only-26-expect-more-prosperous-christmas-pulse-asia",
+      "image_seed": "news1-2026-12-24",
+      "image_query": "Filipino Christmas family table",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Filipino Mother Combines Salad and Carbonara",
+      "headline_kr": "샐러드와 카르보나라를 함께 만든 파라냐케 어머니",
+      "summary_en": "GMA News features a Parañaque mother who combined salad and carbonara, saying the combination was delicious. The light holiday-season story offers a glimpse of a home-cooking experiment.",
+      "summary_kr": "GMA News는 샐러드와 카르보나라를 함께 만들어 맛있다고 말한 파라냐케 어머니의 이야기를 전했습니다. 연말에 집에서 새로운 조합을 시도한 가벼운 소식입니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/balitambayan/umg/1013557/isang-nanay-sa-para-aque-pinagsama-ang-salad-at-carbonara-masarap-yan/story/",
+      "image_seed": "news2-2026-12-24",
+      "image_query": "salad carbonara dinner",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "EU Opens First Europe Corner in Cagayan",
+      "headline_kr": "EU, 카가얀에 첫 ‘유럽 코너’ 개설",
+      "summary_en": "BusinessMirror reports that the European Union has unveiled the Philippines’ first Europe Corner in Cagayan. The headline does not provide further details about its program or operations.",
+      "summary_kr": "BusinessMirror는 유럽연합이 카가얀에 필리핀 최초의 ‘유럽 코너’를 공개했다고 보도했습니다. 제목에는 운영 방식이나 프로그램에 관한 자세한 내용은 담기지 않았습니다.",
+      "image_seed": "news3-2026-12-24",
+      "image_query": "Europe Philippines information corner",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "More Than 16,000 Cops and Force Multipliers Deployed in Metro Manila",
+      "headline_kr": "메트로 마닐라에 경찰·지원 인력 1만6천여 명 배치",
+      "summary_en": "DZRH reports a holiday-security deployment across Metro Manila and warns the public about AI-powered scams. Residents should remain alert and check suspicious messages through trusted channels.",
+      "summary_kr": "DZRH는 메트로 마닐라 전역에 연말 치안 인력이 배치됐으며 AI 기반 사기에 주의해야 한다고 보도했습니다. 주민은 의심스러운 메시지를 신뢰할 수 있는 경로로 확인하는 것이 좋습니다.",
+      "image_seed": "news4-2026-12-24",
+      "image_query": "Metro Manila holiday police",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The duty to explain decisions and accept responsibility for their effects.",
+    "definition_kr": "결정의 근거를 설명하고 그 결과에 책임지는 의무.",
+    "example_en": "The public can ask for accountability about how the budget allocation will be used.",
+    "example_kr": "시민은 예산 배정액이 어떻게 쓰일지 책임 있는 설명을 요구할 수 있습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — When people share a decision, they need a way to ask who made it and why. Accountability gives that duty a name.",
+      "rule_kr": "01단계 — 사람들이 함께 결정할 때는 누가 왜 결정했는지 물을 방법이 필요합니다. 책임성은 설명해야 할 의무를 가리킵니다.",
+      "reality_en": "Step 02 — That duty can build trust when people can see reasons and take responsibility. In real life, it means giving an answer, not just making a promise.",
+      "reality_kr": "02단계 — 결정의 이유를 확인하고 책임지는 모습은 신뢰를 만듭니다. 현실에서 책임성은 약속만 하는 것이 아니라 설명하는 일입니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty castle if people cannot learn what a decision covers or question its effects. A label alone cannot prove that anyone answered for the choice.",
+      "sandcastle_kr": "03단계 — 결정의 내용이나 결과를 물을 수 없다면 규칙은 모래성처럼 무너집니다. ‘책임’이라는 말만으로 실제 설명이 있었다고 증명할 수는 없습니다.",
+      "new_axis_en": "Step 04 — With the reported budget allocation, ask for both a clear explanation and information people can use to assess it. Accountability should make public choices understandable, not merely visible.",
+      "new_axis_kr": "04단계 — 보도된 예산 배정액에 관해서는 명확한 설명과 시민이 평가에 쓸 수 있는 정보를 함께 요구해야 합니다. 책임성은 공공의 결정을 보이게 할 뿐 아니라 이해할 수 있게 해야 합니다.",
+      "kid_prompt_en": "Today’s budget story raises questions about who explains a public decision; what decision in your school or family should come with accountability, and why?",
+      "kid_prompt_kr": "오늘 예산 기사는 공공의 결정을 누가 설명해야 하는지 묻습니다. 학교나 가족에서 어떤 결정에 책임 있는 설명이 따라야 한다고 생각하나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree that public officials should explain how a large budget allocation will be used? Use today's budget story and the word accountability to support your view.",
+    "det_question_kr": "공직자는 큰 예산 배정액이 어떻게 쓰일지 설명해야 한다는 데 동의하나요? 오늘 예산 기사와 ‘accountability’를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your view. 2. Give one reason. 3. Use the reported budget allocation as evidence. 4. Close by explaining why accountability matters.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 보도된 예산 배정액을 근거로 씁니다. 4. 책임성이 왜 중요한지 설명하며 마무리합니다.",
+    "det_link_en": "Use the cover story’s reported ratification, protests, and P4.9-billion allocation, while noting that the headline does not state the allocation’s purpose.",
+    "det_link_kr": "커버 스토리의 예산안 비준, 항의, 49억 페소 배정 보도를 근거로 활용하되, 제목에 배정 목적이 나오지 않는다는 점을 밝혀 주세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we know whether a public explanation is enough to justify a decision when the available report leaves important details unanswered?",
+    "tok_question_kr": "보도에 중요한 세부 내용이 빠져 있을 때, 공공의 설명이 결정을 정당화하기에 충분한지 우리는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "The headline supports the claim that Congress ratified the proposed budget amid protests and that it reports a P4.9-billion allocation for Sandro.",
+    "claim_kr": "이 기사 제목은 항의 속에 의회가 예산안을 비준했고 산드로에게 49억 페소가 배정됐다고 보도했다는 주장을 뒷받침합니다.",
+    "counterclaim_en": "A headline alone does not show what the allocation funds, what the protests concerned, or whether the decision was adequately explained.",
+    "counterclaim_kr": "기사 제목만으로는 배정액의 용도, 항의의 이유, 결정에 충분한 설명이 있었는지 알 수 없습니다.",
+    "teded_keyword": "public budget accountability",
+    "teded_why_en": "Look for a lesson explaining how public budgets are decided, monitored, and made answerable to citizens.",
+    "teded_why_kr": "공공 예산이 어떻게 결정되고 감시되며 시민에게 설명되는지 다루는 수업을 찾아보세요.",
+    "think_task_en": "Separate what the headline states from what it leaves unknown, then list two questions a reader would need answered before judging the allocation.",
+    "think_task_kr": "기사 제목에 명시된 사실과 밝혀지지 않은 내용을 나눈 뒤, 배정액을 평가하기 전에 독자가 답을 알아야 할 질문 두 가지를 적어 보세요.",
+    "dig_deeper_en": "Find the primary congressional record or official budget document for the ratified proposal; identify what it says about the reported allocation and compare it with the headline.",
+    "dig_deeper_kr": "비준된 예산안에 관한 의회의 1차 기록이나 공식 예산 문서를 찾아 보도된 배정액을 어떻게 설명하는지 확인하고 기사 제목과 비교하세요.",
+    "essay_task_en": "Write about 150 words on how far a headline can support knowledge about a public budget decision. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Distinguish the report’s explicit claims from what would require a primary source.",
+    "essay_task_kr": "기사 제목이 공공 예산 결정에 관한 지식을 어디까지 뒷받침할 수 있는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 보도에 명시된 주장과 1차 자료가 있어야 확인할 수 있는 내용을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "Congress has ratified the proposed 2027 national budget amid protests, and the headline reports a P4.9-billion allocation for Sandro. Citizens seeking a way to assess the decision need clear information about what the allocation covers. Lawmakers and budget officials need to proceed with the ratified proposal, while the office receiving the allocation needs the decision to be treated accurately. The headline does not give the allocation’s purpose or explain the protests, so a public explanation must not pretend those questions are already settled. With limited attention for review and explanation, deciding what to publish first creates a trade-off between speed, detail, and public understanding.",
+      "scenario_kr": "의회는 항의 속에 2027년 국가 예산안을 비준했고, 기사 제목은 산드로에게 49억 페소가 배정됐다고 전합니다. 결정을 평가하려는 시민에게는 배정액의 용도를 분명히 알 수 있는 정보가 필요합니다. 의원과 예산 담당자는 비준된 예산안을 진행해야 하고, 배정을 받는 측은 결정 내용이 정확히 다뤄지길 원합니다. 기사 제목에는 배정 목적이나 항의의 이유가 나오지 않으므로, 공공 설명이 이미 답이 나온 것처럼 말해서는 안 됩니다. 검토와 설명에 쓸 수 있는 관심이 제한된 상황에서 무엇을 먼저 공개할지 정하면 속도, 세부 정보, 시민의 이해 사이에 선택이 생깁니다.",
+      "constraints": [
+        {
+          "en": "Citizens need enough detail to assess the allocation, while lawmakers and budget officials need to proceed with the proposal Congress has ratified.",
+          "kr": "시민은 배정액을 평가할 만큼의 세부 정보를 원하지만, 의원과 예산 담당자는 의회가 비준한 예산안을 진행해야 합니다."
+        },
+        {
+          "en": "The headline leaves the allocation’s purpose and the protests’ reasons unanswered, while time and attention for public explanation are limited.",
+          "kr": "기사 제목에는 배정 목적과 항의의 이유가 나오지 않으며, 공공 설명에 쓸 시간과 관심은 제한돼 있습니다."
+        },
+        {
+          "en": "If officials prioritize speed over detail, citizens bear the cost of uncertainty; if they delay action for fuller explanation, those responsible for carrying out the ratified proposal bear the cost of delay.",
+          "kr": "담당자가 세부 정보보다 속도를 앞세우면 시민이 불확실성의 부담을 집니다. 충분한 설명을 위해 진행을 늦추면 비준된 예산안을 실행할 책임이 있는 쪽이 지연의 부담을 집니다."
+        }
+      ],
+      "question_en": "Design a plan for what information to publish first and how to follow up on unanswered questions. Weigh speed against detail, explain what you would sacrifice, and state what you would protect first so citizens can assess the decision without claiming facts the headline does not provide.",
+      "question_kr": "어떤 정보를 먼저 공개하고 아직 답이 없는 질문을 어떻게 후속 확인할지 계획을 세우세요. 속도와 세부 정보를 비교하고 무엇을 포기할지, 기사 제목에 없는 사실을 단정하지 않으면서 시민이 결정을 평가할 수 있도록 무엇을 우선 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out by the people responsible for explaining the ratified proposal?",
+          "kr": "실현 가능성 — 비준된 예산안을 설명할 책임이 있는 사람들이 그 계획을 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost if information is delayed, incomplete, or misunderstood?",
+          "kr": "의도하지 않은 결과 — 정보가 늦거나 불완전하거나 잘못 이해되면 누가 부담을 지는가"
+        },
+        {
+          "en": "Evidence and accountability — what primary information would show whether the explanation is complete, and who must answer if it is not?",
+          "kr": "근거와 책임 — 설명이 충분한지 어떤 1차 정보로 확인할 수 있으며, 충분하지 않을 때 누가 답해야 하는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Duty to explain decisions and accept responsibility.",
+          "meaning_kr": "결정을 설명하고 책임지는 의무",
+          "role_in_dilemma_en": "It identifies the duty of officials to explain what the reported allocation covers and answer questions about the decision.",
+          "role_in_dilemma_kr": "보도된 배정액의 용도를 설명하고 결정에 관한 질문에 답해야 할 담당자의 의무를 가리킵니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "Openness that makes information accessible.",
+          "meaning_kr": "정보를 공개해 확인할 수 있게 하는 투명성",
+          "role_in_dilemma_en": "It names the citizens’ need for accessible details that the headline itself does not supply.",
+          "role_in_dilemma_kr": "기사 제목만으로는 알 수 없는 세부 내용을 시민이 확인할 수 있어야 한다는 필요를 나타냅니다."
+        },
+        {
+          "word": "trade-off",
+          "meaning_en": "A balance in which gaining one thing costs another.",
+          "meaning_kr": "한 가지를 얻기 위해 다른 것을 감수하는 선택",
+          "role_in_dilemma_en": "It makes visible the choice between publishing quickly and taking time to provide fuller explanations.",
+          "role_in_dilemma_kr": "빠르게 공개하는 일과 더 충분히 설명하기 위해 시간을 들이는 일 사이의 선택을 드러냅니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Use transparency for citizens’ need to see relevant details, accountability for officials’ duty to explain, and trade-off for the choice between speed and depth. These words name different needs rather than pretending the headline resolves them.",
+          "body_kr": "투명성은 시민이 관련 정보를 확인할 필요를, 책임성은 담당자가 설명할 의무를, trade-off는 속도와 깊이 사이의 선택을 나타냅니다. 이 단어들은 서로 다른 필요를 구분하며 기사 제목에 답이 다 나왔다고 가정하지 않습니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Citizens need details while those responsible for the ratified proposal need to proceed; the headline does not tell readers what the allocation funds or what prompted the protests. The existing public account cracks if people are asked to judge a decision without those missing details.",
+          "body_kr": "시민은 세부 내용을 원하고 비준된 예산안을 맡은 사람들은 진행해야 하지만, 기사 제목에는 배정 용도나 항의의 이유가 없습니다. 빠진 정보를 모른 채 결정을 평가하라고 한다면 현재의 설명은 허술해집니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF officials publish a short initial account quickly, THEN they gain speed but risk leaving citizens without enough transparency; IF they wait to assemble fuller detail, THEN accountability may improve but the explanation is delayed. Either branch should state what remains unknown and how it will be checked.",
+          "body_kr": "IF 담당자가 간단한 설명을 먼저 공개하면 속도를 얻지만 시민에게 충분한 투명성을 주지 못할 수 있습니다. IF 더 많은 정보를 모을 때까지 기다리면 책임 있는 설명은 나아질 수 있지만 공개가 늦어집니다. 어느 쪽이든 아직 모르는 내용과 확인 방법을 밝혀야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of staged clarity: publish verified information promptly, mark what remains unknown, and name how it will be answered. This protects transparency and accountability without claiming detail the headline does not provide.",
+          "body_kr": "단계적으로 명확하게 공개하는 기준을 세우세요. 확인된 정보는 신속히 공개하고, 아직 모르는 내용은 표시하며, 어떻게 답을 확인할지 밝혀야 합니다. 그러면 기사 제목에 없는 세부 정보를 단정하지 않으면서 투명성과 책임성을 지킬 수 있습니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-24",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which vocabulary distinction best helps map the problem before choosing a plan?",
+          "question_kr": "계획을 고르기 전에 문제를 나누어 볼 때 가장 도움이 되는 어휘 구분은 무엇인가요?",
+          "options": [
+            {
+              "en": "Transparency is access to information; accountability is the duty to explain.",
+              "kr": "Transparency is access to information; accountability is the duty to explain.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Transparency means speed; accountability means silence.",
+              "kr": "Transparency means speed; accountability means silence.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Both words mean that every question has already been answered.",
+              "kr": "Both words mean that every question has already been answered.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The distinction lets you see that access to information and the duty to answer are related but different needs.",
+          "explain_kr": "이 구분을 통해 정보에 접근할 필요와 답변할 의무가 서로 관련은 있지만 다르다는 점을 볼 수 있습니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the key gap a careful reader must not fill with a guess?",
+          "question_kr": "신중한 독자가 추측으로 메워서는 안 되는 핵심 정보의 공백은 무엇인가요?",
+          "options": [
+            {
+              "en": "The headline does not state the allocation’s purpose or explain the protests.",
+              "kr": "The headline does not state the allocation’s purpose or explain the protests.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline gives the allocation’s full spending plan.",
+              "kr": "The headline gives the allocation’s full spending plan.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline proves every resident supports the proposal.",
+              "kr": "The headline proves every resident supports the proposal.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "Noticing the missing purpose and protest details keeps your assessment within the evidence.",
+          "explain_kr": "배정 목적과 항의 세부 내용이 빠졌음을 알아야 근거의 범위 안에서 평가할 수 있습니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which conditional branch captures the actual trade-off in the scenario?",
+          "question_kr": "어떤 조건 분기가 이 상황의 실제 상충 관계를 나타내나요?",
+          "options": [
+            {
+              "en": "Publish quickly for speed, or wait for fuller detail and accept delay.",
+              "kr": "Publish quickly for speed, or wait for fuller detail and accept delay.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Publish quickly and automatically gain complete information.",
+              "kr": "Publish quickly and automatically gain complete information.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Wait indefinitely, which removes every cost for every group.",
+              "kr": "Wait indefinitely, which removes every cost for every group.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This branch shows that speed and fuller explanation can pull in different directions.",
+          "explain_kr": "이 선택지는 신속한 공개와 충분한 설명이 서로 다른 방향으로 작용할 수 있음을 보여줍니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which decision standard best protects public understanding without pretending to know missing facts?",
+          "question_kr": "빠진 사실을 아는 척하지 않으면서 시민의 이해를 가장 잘 지키는 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Share verified details, mark unknowns, and explain how they will be checked.",
+              "kr": "Share verified details, mark unknowns, and explain how they will be checked.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Choose speed alone and leave missing details unmentioned.",
+              "kr": "Choose speed alone and leave missing details unmentioned.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Treat the headline as a complete account of the allocation.",
+              "kr": "Treat the headline as a complete account of the allocation.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard joins transparency with accountability while respecting the limits of the report.",
+          "explain_kr": "이 기준은 보도의 한계를 지키면서 투명성과 책임성을 함께 고려합니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Publish verified information immediately",
+          "label_kr": "확인된 정보를 즉시 공개한다",
+          "summary_en": "Prioritize timely public access to what is confirmed.",
+          "summary_kr": "확인된 정보를 시민이 신속히 볼 수 있게 하는 일을 우선합니다.",
+          "attack_en": "A short release may leave citizens unable to assess the reported allocation because the headline does not state its purpose; citizens bear the cost of that information gap.",
+          "attack_kr": "간단한 공개만으로는 기사 제목에 없는 배정 목적을 시민이 평가하기 어렵습니다. 정보 공백의 부담은 시민이 집니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Wait for a fuller public explanation",
+          "label_kr": "더 충분한 공공 설명을 기다린다",
+          "summary_en": "Prioritize enough detail for citizens to assess the decision.",
+          "summary_kr": "시민이 결정을 평가할 만큼 충분한 세부 내용을 우선합니다.",
+          "attack_en": "Waiting can delay information about a proposal Congress has ratified; people responsible for carrying it forward bear the cost of delay.",
+          "attack_kr": "기다리면 의회가 비준한 예산안에 관한 정보 공개가 늦어질 수 있습니다. 예산안을 진행할 책임이 있는 쪽이 지연의 부담을 집니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "The public can ask for ______ about how the budget allocation will be used.",
+        "sentence_kr": "시민은 예산 배정액이 어떻게 쓰일지 ______을 요구할 수 있습니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because the sentence is about asking for an explanation and responsibility.",
+        "explain_kr": "이 문장은 설명과 책임을 요구하는 내용이므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "When you and your family make a plan for your allowance, what would accountability look like?",
+        "prompt_kr": "가족과 용돈 사용 계획을 세울 때 accountability는 어떤 모습일까요?",
+        "example_en": "I show how I used my allowance and explain any choice I changed.",
+        "example_kr": "나는 용돈을 어떻게 썼는지 보여 주고 계획을 바꾼 이유도 설명합니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should explain how they use shared money? Use accountability in your one-minute answer.",
+        "prompt_kr": "함께 쓰는 돈을 어떻게 사용했는지 설명해야 한다는 데 동의하나요? 1분 답변에 accountability를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability of …",
+            "hint_kr": "… 왜냐하면 …의 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that people should explain how they use shared money because accountability helps others understand a decision. For this reason, clear reasons matter."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "Congress",
+        "ratified",
+        "protests",
+        "proposed budget",
+        "P4.9 billion",
+        "allocation"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-24",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "Why do we kiss under mistletoe?",
+    "title_kr": "겨우살이 아래에서 키스하는 이유는 무엇일까?",
+    "speaker": "Carlos Reif",
+    "summary_en": "The sight of mistletoe may either send you scurrying or, if you have your eye on someone, awaiting an opportunity beneath its snow-white berries. But how did the festive tradition of kissing under mistletoe come about? Carlos Reif explains how this long-lived custom intertwines the mythology and biology of this intriguing plant.",
+    "summary_kr": "겨우살이를 보면 슬쩍 자리를 피하고 싶을 수도 있고, 마음에 둔 사람이 있다면 눈처럼 하얀 열매 아래에서 기회를 기다릴 수도 있습니다. 그렇다면 겨우살이 아래에서 키스하는 오랜 축제 풍습은 어떻게 생겨났을까요? 카를로스 레이프는 이 흥미로운 식물의 신화와 생물학이 어떻게 오랜 풍습과 얽혀 있는지 설명합니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=QtJqBiF6EF0",
+    "youtube_id": "QtJqBiF6EF0",
+    "thumbnail": "https://img.youtube.com/vi/QtJqBiF6EF0/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+        "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow each step to see how plant biology and cultural stories helped shape a holiday custom.",
+      "intro_kr": "식물의 생물학적 특징과 문화 속 이야기가 어떻게 축제 풍습을 만들었는지 차근차근 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+          "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "A striking plant",
+              "title_kr": "눈에 띄는 식물",
+              "text_en": "Mistletoe stays green and grows clusters of pale berries, making it noticeable in winter. Its unusual growth on trees helped make it seem special to people.",
+              "text_kr": "겨우살이는 겨울에도 초록빛을 띠고 옅은 색의 열매를 맺어 눈에 잘 띕니다. 나무 위에서 자라는 독특한 모습은 사람들에게 특별한 식물이라는 인상을 주었습니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Stories and customs",
+              "title_kr": "이야기와 풍습",
+              "text_en": "People connected mistletoe with folklore and symbolic ideas. Over time, customs involving the plant became part of winter celebrations.",
+              "text_kr": "사람들은 겨우살이를 민간 설화와 상징적인 생각에 연결했습니다. 시간이 흐르면서 겨우살이를 둘러싼 풍습은 겨울 축제의 일부가 되었습니다."
+            },
+            {
+              "step": "03",
+              "title_en": "A kiss beneath the plant",
+              "title_kr": "식물 아래에서 나누는 키스",
+              "text_en": "In one later holiday custom, people kissed beneath hanging mistletoe. The plant's distinctive appearance and the stories around it helped the custom last.",
+              "text_kr": "후대의 한 축제 풍습에서는 사람들이 걸어 둔 겨우살이 아래에서 키스했습니다. 눈에 띄는 식물의 모습과 그에 얽힌 이야기들이 이 풍습이 이어지는 데 한몫했습니다."
+            }
+          ],
+          "answer_en": "The festive tradition of kissing under mistletoe grew from folklore and winter customs linked to this striking plant.",
+          "answer_kr": "겨우살이 아래에서 키스하는 축제 풍습은 눈에 띄는 이 식물과 관련된 민간 설화와 겨울 풍습에서 비롯되었습니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Explore how living things can shape human stories, and how those stories can shape traditions.",
+      "intro_kr": "생물이 사람들의 이야기에 영향을 주고, 그 이야기가 다시 풍습을 만드는 과정을 여러 과목과 연결해 보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "A plant that relies on a host",
+          "title_kr": "숙주 나무에 기대어 사는 식물",
+          "text_en": "Mistletoe is a parasitic plant: it grows on a host tree and takes some water and nutrients from it. Its unusual way of growing may help explain why people noticed it and gave it meaning.",
+          "text_kr": "겨우살이는 기생식물로, 숙주 나무에 붙어 자라며 나무에서 물과 영양분의 일부를 얻습니다. 독특한 생장 방식은 사람들이 이 식물에 주목하고 의미를 부여한 까닭을 이해하는 데 도움이 됩니다."
+        },
+        {
+          "tag_en": "history",
+          "tag_kr": "역사",
+          "title_en": "How customs travel through time",
+          "title_kr": "풍습은 어떻게 세대를 건널까?",
+          "text_en": "A custom can change as people retell stories and celebrate holidays in new ways. The mistletoe kissing tradition shows how a plant can become part of a shared cultural practice.",
+          "text_kr": "사람들이 이야기를 되풀이하고 새로운 방식으로 명절을 보내면서 풍습은 달라질 수 있습니다. 겨우살이 아래에서 키스하는 풍습은 식물이 어떻게 공동의 문화적 관습에 들어가는지 보여 줍니다."
+        },
+        {
+          "tag_en": "ecology",
+          "tag_kr": "생태",
+          "title_en": "Plants, birds, and seeds",
+          "title_kr": "식물과 새, 그리고 씨앗",
+          "text_en": "Birds eat mistletoe berries and can help spread its seeds to other trees. This links the plant's life cycle to animal behavior and the surrounding habitat.",
+          "text_kr": "새들은 겨우살이 열매를 먹고 씨앗을 다른 나무로 옮기는 데 도움을 줄 수 있습니다. 이처럼 겨우살이의 생활사는 동물의 행동과 주변 서식지에 연결되어 있습니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The duty to explain decisions and accept responsibility for their effects. Connect it with today’s cover story: 2027 Budget Ratified Amid Protests; Sandro Gets P4.9 Billion",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 결정의 근거를 설명하고 그 결과에 책임지는 의무. 오늘의 커버 스토리와 연결해 보세요: 항의 속 2027년 예산안 비준…산드로에 49억 페소 배정",
+        "word": "accountability",
+        "word_def_en": "The duty to explain decisions and accept responsibility for their effects.",
+        "word_def_kr": "결정의 근거를 설명하고 그 결과에 책임지는 의무.",
+        "cover_en": "2027 Budget Ratified Amid Protests; Sandro Gets P4.9 Billion",
+        "cover_kr": "항의 속 2027년 예산안 비준…산드로에 49억 페소 배정",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Choose a question to investigate as you watch each related talk.",
+      "intro_kr": "이어지는 영상을 보며 각 질문의 답을 찾아보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "The science of snowflakes",
+          "url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
+          "youtube_id": "FwGH4gulLX4",
+          "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg",
+          "question_en": "How do the conditions in a cloud shape the patterns of snowflakes?",
+          "question_kr": "구름 속 조건은 눈송이의 무늬를 어떻게 결정할까요?"
+        },
+        {
+          "index": 1,
+          "title": "What is a gift economy?",
+          "url": "https://www.youtube.com/watch?v=EaxjxICgahc",
+          "youtube_id": "EaxjxICgahc",
+          "thumbnail": "https://img.youtube.com/vi/EaxjxICgahc/maxresdefault.jpg",
+          "question_en": "How does a gift economy work, and what keeps people sharing?",
+          "question_kr": "선물 경제는 어떻게 작동하며, 사람들은 무엇 때문에 나눔을 이어 갈까요?"
+        },
+        {
+          "index": 2,
+          "title": "Winter got you feeling down? Watch this",
+          "url": "https://www.youtube.com/watch?v=0RiDPisQAzM",
+          "youtube_id": "0RiDPisQAzM",
+          "thumbnail": "https://img.youtube.com/vi/0RiDPisQAzM/maxresdefault.jpg",
+          "question_en": "How can winter affect a person's mood, and what may help?",
+          "question_kr": "겨울은 사람의 기분에 어떤 영향을 줄 수 있으며, 무엇이 도움이 될까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine the plant's biology, its place in folklore, and the tradition people developed around it.",
+      "intro_kr": "식물의 생물학적 특징, 민간 설화 속 역할, 그리고 사람들이 만든 풍습을 연결해 써 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how mistletoe's biology and folklore are connected to the kissing custom. Use at least two concepts below.",
+      "prompt_kr": "겨우살이의 생물학적 특징과 민간 설화가 키스 풍습과 어떻게 연결되는지 영어로 2~3문장 써 보세요. 아래 개념 중 두 가지 이상을 사용하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "parasitism",
+          "label_en": "Parasitism",
+          "label_kr": "기생",
+          "keywords": [
+            "parasitism",
+            "parasitic plant",
+            "host",
+            "dependence"
+          ]
+        },
+        {
+          "id": "seed_spread",
+          "label_en": "Seed dispersal",
+          "label_kr": "씨앗 퍼뜨리기",
+          "keywords": [
+            "seed dispersal",
+            "seeds",
+            "spread",
+            "birds"
+          ]
+        },
+        {
+          "id": "folklore",
+          "label_en": "Folklore and custom",
+          "label_kr": "민간 설화와 풍습",
+          "keywords": [
+            "folklore",
+            "story",
+            "tradition",
+            "custom"
+          ]
+        }
+      ],
+      "model_en": "Mistletoe is a parasitic plant that grows on a host tree, and its unusual appearance helped people notice it. Folklore and winter customs linked to the plant helped shape the tradition of kissing beneath it.",
+      "model_kr": "겨우살이는 숙주 나무에 붙어 자라는 기생식물이며, 독특한 모습 때문에 사람들의 눈에 띄었습니다. 겨우살이와 관련된 민간 설화와 겨울 풍습이 이 식물 아래에서 키스하는 전통을 만드는 데 영향을 주었습니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-24",
+    "theme": {
+      "id": "rockets_exploration",
+      "icon": "🚀",
+      "en": "Rockets · Space Exploration",
+      "kr": "로켓 · 우주탐사",
+      "weekday_index": 3,
+      "weekday_en": "Thursday",
+      "weekday_kr": "목요일"
+    },
+    "apod": {
+      "date": "2026-12-23",
+      "title": "The Missing Corpse in SNR G156.2+5.7",
+      "title_kr": "SNR G156.2+5.7의 사라진 잔해",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Beman Astrophotography",
+      "credit_line": "NASA APOD · 2026.12.23 · Credit & Copyright: Beman Astrophotography",
+      "reference_credit": "NASA APOD · 2026.12.23 · Beman Astrophotography",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays. Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova, leaving behind a neutron star or black hole. Neither has been found. Was the central object expelled? Does this mean SNR G156.2+5.7 comes from a different type of supernova? Or is there a missing, faint corpse lurking in its center?",
+      "explanation_kr": "What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays. Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova, leaving behind a neutron star or black hole. Neither has been found. Was the central object expelled? Does this mean SNR G156.2+5.7 comes from a different type of supernova? Or is there a missing, faint corpse lurking in its center?",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "Imagine an uneven bubble glowing red from hydrogen, with delicate blue wisps from ionized oxygen. This supernova remnant has a faint radio signal, and astronomers have not yet found the expected neutron star or black hole at its center.",
+      "summary_kr": "수소가 붉게 빛나는 울퉁불퉁한 거품과 이온화된 산소가 만든 파란 흔적을 떠올려 보세요. 이 초신성 잔해는 전파 신호가 희미하고, 중심에서 예상되는 중성자별이나 블랙홀은 아직 발견되지 않았습니다.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Astronomers use different kinds of light to investigate what a supernova leaves behind.",
+      "intro_kr": "천문학자들은 초신성이 남긴 것을 알아내기 위해 여러 종류의 빛을 관측합니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "Different colors reveal different clues",
+          "title_kr": "빛의 색마다 단서가 달라요",
+          "text_en": "Hydrogen in this remnant glows red, while wisps of ionized oxygen appear blue. It is a bit like using different colors of highlighter to mark different parts of a science notebook.",
+          "text_kr": "이 잔해에서 수소는 붉게 빛나고, 이온화된 산소의 흔적은 파랗게 보입니다. 과학 노트에서 서로 다른 내용을 여러 색 형광펜으로 표시하는 것과 비슷해요."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Light carries clues across space",
+          "title_kr": "빛은 우주의 단서를 전해요",
+          "text_en": "Light and radio waves travel across space to our telescopes, bringing information from distant objects. Like a message arriving from far away, the signal can tell us what is happening even when we cannot visit the place ourselves.",
+          "text_kr": "빛과 전파는 우주를 지나 망원경에 도착해 멀리 있는 천체의 정보를 전해 줍니다. 멀리서 도착한 메시지처럼, 직접 찾아갈 수 없어도 그곳에서 무슨 일이 일어나는지 알려 줄 수 있어요."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "A massive star can leave a compact remnant",
+          "title_kr": "무거운 별은 작은 잔해를 남길 수 있어요",
+          "text_en": "When a massive star’s core collapses, gravity squeezes its material inward, and a supernova explosion can follow. Imagine a soft ball being pressed into a much smaller, denser shape; the actual process is far more powerful and complex.",
+          "text_kr": "무거운 별의 중심핵이 붕괴할 때 중력이 물질을 안쪽으로 강하게 끌어당기고, 이어 초신성 폭발이 일어날 수 있습니다. 부드러운 공을 눌러 훨씬 작고 빽빽하게 만드는 모습을 떠올려 보세요. 실제 과정은 그보다 훨씬 강력하고 복잡합니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "A few familiar numbers help us picture the observations and signals involved.",
+      "intro_kr": "익숙한 숫자 몇 가지로 관측 시간과 신호를 상상해 볼 수 있어요.",
+      "facts": [
+        {
+          "label_en": "Exposure time",
+          "label_kr": "노출 시간",
+          "value": "400 hours",
+          "note_en": "That is about 16.7 days of adding up light, longer than two weeks.",
+          "note_kr": "빛을 모은 시간을 합하면 약 16.7일로, 2주가 넘는 시간이에요."
+        },
+        {
+          "label_en": "Speed of light",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "In one second, light could circle Earth's roughly 40,000-kilometer circumference about 7.5 times.",
+          "note_kr": "빛은 1초 동안 지구 둘레 약 4만 km를 약 7.5바퀴 돌 수 있을 만큼 빨라요."
+        },
+        {
+          "label_en": "Earth–Moon light travel time",
+          "label_kr": "지구에서 달까지 빛이 가는 시간",
+          "value": "1.3 seconds",
+          "note_en": "A radio signal traveling at the speed of light takes about this long to cross the average Earth–Moon distance.",
+          "note_kr": "빛의 속도로 가는 전파 신호도 평균적인 지구와 달 사이 거리를 건너는 데 약 1.3초가 걸려요."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "supernova remnant",
+          "meaning_en": "The expanding material and shock wave left after a star explodes.",
+          "meaning_kr": "별이 폭발한 뒤 남아 퍼져 나가는 물질과 충격파.",
+          "example_en": "A supernova remnant can glow in different kinds of light.",
+          "example_kr": "초신성 잔해는 여러 종류의 빛으로 빛날 수 있어요."
+        },
+        {
+          "word": "shock wave",
+          "meaning_en": "A traveling wave that pushes and heats material.",
+          "meaning_kr": "물질을 밀어내고 가열하며 퍼져 나가는 파동.",
+          "example_en": "The shock wave from the explosion expands into space.",
+          "example_kr": "폭발에서 나온 충격파가 우주로 퍼져 나가요."
+        },
+        {
+          "word": "neutron star",
+          "meaning_en": "An extremely dense object that can remain after a massive star explodes.",
+          "meaning_kr": "무거운 별이 폭발한 뒤 남을 수 있는 매우 밀도가 높은 천체.",
+          "example_en": "Astronomers have not found a neutron star at the remnant's center.",
+          "example_kr": "천문학자들은 잔해의 중심에서 중성자별을 아직 찾지 못했어요."
+        },
+        {
+          "word": "ionized oxygen",
+          "meaning_en": "Oxygen atoms that have lost electrons and carry an electric charge.",
+          "meaning_kr": "전자를 잃어 전하를 띠게 된 산소 원자.",
+          "example_en": "Wisps of ionized oxygen appear blue in the described image.",
+          "example_kr": "설명에 따르면 이온화된 산소의 흔적은 파랗게 보여요."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a rocket carrying a telescope to investigate this remnant, what clue would you look for to find out what happened to its missing stellar corpse?",
+      "question_kr": "이 잔해를 조사할 망원경을 실은 로켓을 보낼 수 있다면, 사라진 별의 잔해에 무슨 일이 있었는지 알아내기 위해 어떤 단서를 찾고 싶나요?",
+      "hint_en": "I would look for...",
+      "hint_kr": "저라면 …을 찾아볼 거예요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "signals",
+          "label_en": "Signals",
+          "label_kr": "신호",
+          "keywords": [
+            "light",
+            "radio",
+            "x-rays"
+          ]
+        },
+        {
+          "id": "remnant",
+          "label_en": "Stellar remnant",
+          "label_kr": "별의 잔해",
+          "keywords": [
+            "neutron star",
+            "black hole",
+            "center"
+          ]
+        },
+        {
+          "id": "exploration",
+          "label_en": "Space exploration",
+          "label_kr": "우주탐사",
+          "keywords": [
+            "rocket",
+            "telescope",
+            "investigate"
+          ]
+        }
+      ],
+      "model_en": "I would send a telescope to look for radio and X-ray signals near the center. These clues might help us find a neutron star or black hole, or learn whether it moved away.",
+      "model_kr": "중심 근처의 전파와 엑스선 신호를 찾도록 망원경을 보내고 싶어요. 이런 단서는 중성자별이나 블랙홀을 찾거나, 그것이 다른 곳으로 이동했는지 알아내는 데 도움이 될 수 있어요."
+    },
+    "quiz": [],
+    "explanation_kr": "초신성 잔해의 중심에는 무엇이 있을까요? 가까운 초신성 잔해는 보통 전파 관측으로 발견됩니다. 별이 폭발하면 퍼져 나가는 충격파가 성간 전자를 빛에 가까운 속도로 가속하고, 전자들이 자기장 주위를 나선형으로 움직이며 전파를 내보냅니다. SNR G156.2+5.7의 이번 가시광선 사진을 얻는 데에는 거의 400시간의 노출이 필요했습니다. 빛나는 수소는 비대칭적인 붉은 거품을 만들고, 이온화된 산소의 가느다란 흔적은 파랗게 보입니다. 이 잔해는 전파 신호가 유난히 희미해, 성간 가스와 먼지가 거의 없는 ‘공동’ 속으로 퍼져 나간 것으로 보입니다. 대신 엑스선 관측 위성 ROSAT이 이 잔해를 발견했습니다. 무거운 별은 강한 항성풍으로 주변 성간 물질에 거품 같은 공간을 만들 수 있습니다. 그런 별이 중심핵 붕괴 초신성으로 폭발했다면 중성자별이나 블랙홀이 남았을 텐데, 아직 어느 것도 발견되지 않았습니다. 중심 천체가 튕겨 나간 걸까요? 다른 종류의 초신성에서 비롯된 잔해일까요? 아니면 중심부에 희미한 잔해가 숨어 있을까요?"
+  }
+}

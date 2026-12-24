@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-24",
+    "vol": 236,
+    "cover_en": "2027 Budget Ratified Amid Protests; Sandro Gets P4.9 Billion",
+    "cover_kr": "항의 속 2027년 예산안 비준…산드로에 49억 페소 배정",
+    "headlines_en": [
+      "PNP Cracks Down on Illegal Firecrackers",
+      "Only 26% Expect a More Prosperous Christmas",
+      "Filipino Mother Combines Salad and Carbonara",
+      "EU Opens First Europe Corner in Cagayan",
+      "More Than 16,000 Cops and Force Multipliers Deployed in Metro Manila"
+    ],
+    "headlines_kr": [
+      "필리핀 경찰, 불법 폭죽 단속 강화",
+      "성탄절이 더 풍요로울 것으로 기대하는 응답은 26%",
+      "샐러드와 카르보나라를 함께 만든 파라냐케 어머니",
+      "EU, 카가얀에 첫 ‘유럽 코너’ 개설",
+      "메트로 마닐라에 경찰·지원 인력 1만6천여 명 배치"
+    ],
+    "tags": [
+      "Security",
+      "Cooperation",
+      "Culture",
+      "Economy",
+      "Safety"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "vol": 235,
     "cover_en": "PHIVOLCS raises Kanlaon Volcano alert to Level 3",

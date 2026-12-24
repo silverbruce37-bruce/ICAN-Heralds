@@ -1,0 +1,209 @@
+{
+ "version": 1,
+ "date": "2026-12-24",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-24/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine Congress budget session",
+   "prompt": "Subject: Philippine Congress budget session. Story context: Congress ratified the proposed P7.2-trillion national budget amid protests. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/24/2578821/amid-protests-2027-budget-ratified-sandro-gets-p49-billion",
+   "image_url": "https://media.philstar.com/photos/2026/12/23/hans_2026-12-23_22-11-24.jpg",
+   "bytes": 202665,
+   "width": 1440,
+   "height": 960,
+   "luma": 144.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-24T00:22:17Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-24/feat.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "police inspecting firecrackers",
+   "prompt": "Subject: police inspecting firecrackers. Story context: The Philippine National Police is cracking down on illegal firecrackers, Philstar reports. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Jeff Pioquinto, SJ",
+   "source_url": "https://www.philstar.com/headlines/2026/12/24/2578797/pnp-cracks-down-illegal-firecrackers",
+   "image_url": "https://live.staticflickr.com/2868/11669056006_b53fa25ba6_b.jpg",
+   "bytes": 136193,
+   "width": 1200,
+   "height": 800,
+   "luma": 95.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.3s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.4s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.7s]"
+    }
+   ],
+   "created_at": "2026-12-24T00:22:19Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-24/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Filipino Christmas family table",
+   "prompt": "Subject: Filipino Christmas family table. Story context: A Pulse Asia survey found that 26% expect a more prosperous Christmas, Philstar reports. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Openverse",
+   "source_url": "https://www.philstar.com/headlines/2026/12/24/2578838/only-26-expect-more-prosperous-christmas-pulse-asia",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Foosball_Table_%40_Philippines_28_January_2025a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "bytes": 87787,
+   "width": 960,
+   "height": 720,
+   "luma": 115.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-24T00:22:20Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-24/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "salad carbonara dinner",
+   "prompt": "Subject: salad carbonara dinner. Story context: GMA News features a Parañaque mother who combined salad and carbonara, saying the combination was delicious. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "TagaSanPedroAko",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/umg/1013557/isang-nanay-sa-para-aque-pinagsama-ang-salad-at-carbonara-masarap-yan/story/",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2019-07-20_Dinner%2C_Philippine_Airlines_PR116_MNL-YVR_0889.jpg",
+   "bytes": 88168,
+   "width": 960,
+   "height": 720,
+   "luma": 88.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.8s]"
+    }
+   ],
+   "created_at": "2026-12-24T00:22:23Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-24/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Europe Philippines information corner",
+   "prompt": "Subject: Europe Philippines information corner. Story context: BusinessMirror reports that the European Union has unveiled the Philippines’ first Europe Corner in Cagayan. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Asturio Cantabrio",
+   "source_url": "",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Nukata_Center_information_corner_ac_%282%29.jpg",
+   "bytes": 90226,
+   "width": 960,
+   "height": 720,
+   "luma": 77.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.4s]"
+    }
+   ],
+   "created_at": "2026-12-24T00:22:23Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-24/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Metro Manila holiday police",
+   "prompt": "Subject: Metro Manila holiday police. Story context: DZRH reports a holiday-security deployment across Metro Manila and warns the public about AI-powered scams. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Inventorchris",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/6136/5917203360_c65fdc91bd_b.jpg",
+   "bytes": 107796,
+   "width": 960,
+   "height": 720,
+   "luma": 99.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.6s]"
+    }
+   ],
+   "created_at": "2026-12-24T00:22:26Z"
+  }
+ },
+ "generated_at": "2026-12-24T00:22:26Z"
+}

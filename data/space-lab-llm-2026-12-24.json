@@ -1,0 +1,133 @@
+{
+  "apod": {
+    "title_kr": "SNR G156.2+5.7의 사라진 잔해"
+  },
+  "explanation_kr": "초신성 잔해의 중심에는 무엇이 있을까요? 가까운 초신성 잔해는 보통 전파 관측으로 발견됩니다. 별이 폭발하면 퍼져 나가는 충격파가 성간 전자를 빛에 가까운 속도로 가속하고, 전자들이 자기장 주위를 나선형으로 움직이며 전파를 내보냅니다. SNR G156.2+5.7의 이번 가시광선 사진을 얻는 데에는 거의 400시간의 노출이 필요했습니다. 빛나는 수소는 비대칭적인 붉은 거품을 만들고, 이온화된 산소의 가느다란 흔적은 파랗게 보입니다. 이 잔해는 전파 신호가 유난히 희미해, 성간 가스와 먼지가 거의 없는 ‘공동’ 속으로 퍼져 나간 것으로 보입니다. 대신 엑스선 관측 위성 ROSAT이 이 잔해를 발견했습니다. 무거운 별은 강한 항성풍으로 주변 성간 물질에 거품 같은 공간을 만들 수 있습니다. 그런 별이 중심핵 붕괴 초신성으로 폭발했다면 중성자별이나 블랙홀이 남았을 텐데, 아직 어느 것도 발견되지 않았습니다. 중심 천체가 튕겨 나간 걸까요? 다른 종류의 초신성에서 비롯된 잔해일까요? 아니면 중심부에 희미한 잔해가 숨어 있을까요?"
+  ,
+  "observe": {
+    "summary_en": "Imagine an uneven bubble glowing red from hydrogen, with delicate blue wisps from ionized oxygen. This supernova remnant has a faint radio signal, and astronomers have not yet found the expected neutron star or black hole at its center.",
+    "summary_kr": "수소가 붉게 빛나는 울퉁불퉁한 거품과 이온화된 산소가 만든 파란 흔적을 떠올려 보세요. 이 초신성 잔해는 전파 신호가 희미하고, 중심에서 예상되는 중성자별이나 블랙홀은 아직 발견되지 않았습니다."
+  },
+  "decode": {
+    "intro_en": "Astronomers use different kinds of light to investigate what a supernova leaves behind.",
+    "intro_kr": "천문학자들은 초신성이 남긴 것을 알아내기 위해 여러 종류의 빛을 관측합니다.",
+    "principles": [
+      {
+        "icon": "💡",
+        "tag_en": "Light",
+        "tag_kr": "빛",
+        "title_en": "Different colors reveal different clues",
+        "title_kr": "빛의 색마다 단서가 달라요",
+        "text_en": "Hydrogen in this remnant glows red, while wisps of ionized oxygen appear blue. It is a bit like using different colors of highlighter to mark different parts of a science notebook.",
+        "text_kr": "이 잔해에서 수소는 붉게 빛나고, 이온화된 산소의 흔적은 파랗게 보입니다. 과학 노트에서 서로 다른 내용을 여러 색 형광펜으로 표시하는 것과 비슷해요."
+      },
+      {
+        "icon": "🧭",
+        "tag_en": "Distance",
+        "tag_kr": "거리",
+        "title_en": "Light carries clues across space",
+        "title_kr": "빛은 우주의 단서를 전해요",
+        "text_en": "Light and radio waves travel across space to our telescopes, bringing information from distant objects. Like a message arriving from far away, the signal can tell us what is happening even when we cannot visit the place ourselves.",
+        "text_kr": "빛과 전파는 우주를 지나 망원경에 도착해 멀리 있는 천체의 정보를 전해 줍니다. 멀리서 도착한 메시지처럼, 직접 찾아갈 수 없어도 그곳에서 무슨 일이 일어나는지 알려 줄 수 있어요."
+      },
+      {
+        "icon": "🧲",
+        "tag_en": "Gravity",
+        "tag_kr": "중력",
+        "title_en": "A massive star can leave a compact remnant",
+        "title_kr": "무거운 별은 작은 잔해를 남길 수 있어요",
+        "text_en": "When a massive star’s core collapses, gravity squeezes its material inward, and a supernova explosion can follow. Imagine a soft ball being pressed into a much smaller, denser shape; the actual process is far more powerful and complex.",
+        "text_kr": "무거운 별의 중심핵이 붕괴할 때 중력이 물질을 안쪽으로 강하게 끌어당기고, 이어 초신성 폭발이 일어날 수 있습니다. 부드러운 공을 눌러 훨씬 작고 빽빽하게 만드는 모습을 떠올려 보세요. 실제 과정은 그보다 훨씬 강력하고 복잡합니다."
+      }
+    ]
+  },
+  "scale": {
+    "intro_en": "A few familiar numbers help us picture the observations and signals involved.",
+    "intro_kr": "익숙한 숫자 몇 가지로 관측 시간과 신호를 상상해 볼 수 있어요.",
+    "facts": [
+      {
+        "label_en": "Exposure time",
+        "label_kr": "노출 시간",
+        "value": "400 hours",
+        "note_en": "That is about 16.7 days of adding up light, longer than two weeks.",
+        "note_kr": "빛을 모은 시간을 합하면 약 16.7일로, 2주가 넘는 시간이에요."
+      },
+      {
+        "label_en": "Speed of light",
+        "label_kr": "빛의 속도",
+        "value": "300,000 km/s",
+        "note_en": "In one second, light could circle Earth's roughly 40,000-kilometer circumference about 7.5 times.",
+        "note_kr": "빛은 1초 동안 지구 둘레 약 4만 km를 약 7.5바퀴 돌 수 있을 만큼 빨라요."
+      },
+      {
+        "label_en": "Earth–Moon light travel time",
+        "label_kr": "지구에서 달까지 빛이 가는 시간",
+        "value": "1.3 seconds",
+        "note_en": "A radio signal traveling at the speed of light takes about this long to cross the average Earth–Moon distance.",
+        "note_kr": "빛의 속도로 가는 전파 신호도 평균적인 지구와 달 사이 거리를 건너는 데 약 1.3초가 걸려요."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "supernova remnant",
+        "meaning_en": "The expanding material and shock wave left after a star explodes.",
+        "meaning_kr": "별이 폭발한 뒤 남아 퍼져 나가는 물질과 충격파.",
+        "example_en": "A supernova remnant can glow in different kinds of light.",
+        "example_kr": "초신성 잔해는 여러 종류의 빛으로 빛날 수 있어요."
+      },
+      {
+        "word": "shock wave",
+        "meaning_en": "A traveling wave that pushes and heats material.",
+        "meaning_kr": "물질을 밀어내고 가열하며 퍼져 나가는 파동.",
+        "example_en": "The shock wave from the explosion expands into space.",
+        "example_kr": "폭발에서 나온 충격파가 우주로 퍼져 나가요."
+      },
+      {
+        "word": "neutron star",
+        "meaning_en": "An extremely dense object that can remain after a massive star explodes.",
+        "meaning_kr": "무거운 별이 폭발한 뒤 남을 수 있는 매우 밀도가 높은 천체.",
+        "example_en": "Astronomers have not found a neutron star at the remnant's center.",
+        "example_kr": "천문학자들은 잔해의 중심에서 중성자별을 아직 찾지 못했어요."
+      },
+      {
+        "word": "ionized oxygen",
+        "meaning_en": "Oxygen atoms that have lost electrons and carry an electric charge.",
+        "meaning_kr": "전자를 잃어 전하를 띠게 된 산소 원자.",
+        "example_en": "Wisps of ionized oxygen appear blue in the described image.",
+        "example_kr": "설명에 따르면 이온화된 산소의 흔적은 파랗게 보여요."
+      }
+    ]
+  },
+  "think": {
+    "question_en": "If you could send a rocket carrying a telescope to investigate this remnant, what clue would you look for to find out what happened to its missing stellar corpse?",
+    "question_kr": "이 잔해를 조사할 망원경을 실은 로켓을 보낼 수 있다면, 사라진 별의 잔해에 무슨 일이 있었는지 알아내기 위해 어떤 단서를 찾고 싶나요?",
+    "hint_en": "I would look for...",
+    "hint_kr": "저라면 …을 찾아볼 거예요.",
+    "min_sentences": 1,
+    "max_sentences": 2,
+    "min_words": 8,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "signals",
+        "label_en": "Signals",
+        "label_kr": "신호",
+        "keywords": ["light", "radio", "x-rays"]
+      },
+      {
+        "id": "remnant",
+        "label_en": "Stellar remnant",
+        "label_kr": "별의 잔해",
+        "keywords": ["neutron star", "black hole", "center"]
+      },
+      {
+        "id": "exploration",
+        "label_en": "Space exploration",
+        "label_kr": "우주탐사",
+        "keywords": ["rocket", "telescope", "investigate"]
+      }
+    ],
+    "model_en": "I would send a telescope to look for radio and X-ray signals near the center. These clues might help us find a neutron star or black hole, or learn whether it moved away.",
+    "model_kr": "중심 근처의 전파와 엑스선 신호를 찾도록 망원경을 보내고 싶어요. 이런 단서는 중성자별이나 블랙홀을 찾거나, 그것이 다른 곳으로 이동했는지 알아내는 데 도움이 될 수 있어요."
+  }
+}
