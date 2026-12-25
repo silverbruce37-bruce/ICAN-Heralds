@@ -1,0 +1,503 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Firecracker Safety Basics",
+        "title_kr": "폭죽 안전의 기초",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The Department of Health reported 14 <span class=kw>firecracker injuries</span> and urged parents to protect children. Firecrackers can cause burns and other injuries when they are handled or used carelessly. Children should stay away from firecrackers and follow adults’ safety guidance. The report is a reminder to choose safer ways to celebrate.",
+        "text_kr": "보건부는 <span class=kw>폭죽 사고 부상자</span> 14명이 발생했다고 알리며 부모에게 아이들을 보호해 달라고 당부했습니다. 폭죽을 부주의하게 다루거나 사용하면 화상이나 다른 부상을 입을 수 있습니다. 아이들은 폭죽 가까이 가지 말고 어른의 안전 지침을 따라야 합니다. 이 소식은 더 안전한 축하 방법을 선택하라는 알림입니다.",
+        "bilingual_en": "A celebration is not worth a child’s safety.",
+        "bilingual_kr": "아이의 안전보다 중요한 축하 행사는 없습니다.",
+        "speaking_en": "Name one safety rule that could keep a child away from firecracker injuries.",
+        "speaking_kr": "폭죽 사고로부터 아이를 지킬 안전 수칙 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence advising a child what to do around firecrackers.",
+        "writing_kr": "폭죽 주변에서 아이가 어떻게 행동해야 하는지 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "injury",
+            "kr": "부상"
+          },
+          {
+            "en": "protect",
+            "kr": "보호하다"
+          },
+          {
+            "en": "firecracker",
+            "kr": "폭죽"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Safety Advice Matters",
+        "title_kr": "안전 당부가 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The Department of Health’s warning comes after 14 firecracker injuries were reported. A reported number can show that a safety issue deserves attention, but it does not tell us who was injured or exactly how each injury happened. Parents can reduce risks by keeping children away from firecrackers and choosing safer celebrations. More detailed information would help explain the pattern of injuries.",
+        "text_kr": "보건부의 당부는 폭죽 사고 부상자 14명이 보고된 뒤 나왔습니다. 부상자 수는 안전 문제에 관심을 기울여야 한다는 점을 보여 주지만, 누가 다쳤는지 또는 사고가 각각 어떻게 발생했는지까지 알려 주지는 않습니다. 부모는 아이들을 폭죽에서 멀리하게 하고 더 안전한 축하 방법을 선택해 위험을 줄일 수 있습니다. 부상 상황에 관한 자세한 정보가 있으면 사고 양상을 더 잘 이해할 수 있습니다.",
+        "bilingual_en": "A statistic can warn us about risk, but more context helps us understand it.",
+        "bilingual_kr": "통계는 위험을 알릴 수 있지만, 상황을 이해하려면 더 많은 맥락이 필요합니다.",
+        "speaking_en": "Explain what the number 14 tells us—and one thing it does not tell us.",
+        "speaking_kr": "부상자 수 14명이 알려 주는 점과 알려 주지 않는 점을 하나씩 말해 봅시다.",
+        "writing_en": "Write one question you would ask to learn more about the reported injuries.",
+        "writing_kr": "보고된 부상에 관해 더 알고 싶을 때 물어볼 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "report",
+            "kr": "보고하다"
+          },
+          {
+            "en": "risk",
+            "kr": "위험"
+          },
+          {
+            "en": "context",
+            "kr": "맥락"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report of 14 injuries tell us?",
+          "q_kr": "부상자 14명이라는 보고가 알려 주는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "It proves exactly how every injury happened.",
+              "kr": "모든 사고가 정확히 어떻게 발생했는지 증명합니다.",
+              "correct": false
+            },
+            {
+              "en": "It shows that firecracker safety deserves attention.",
+              "kr": "폭죽 안전에 관심을 기울일 필요가 있음을 보여 줍니다.",
+              "correct": true
+            },
+            {
+              "en": "It means every child was injured.",
+              "kr": "모든 아이가 다쳤다는 뜻입니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Safety for Korean Families in the Philippines",
+        "title_kr": "필리핀 한인 가정의 안전",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may encounter local firecracker celebrations and public safety announcements. They can discuss a family plan in both Korean and English, including where children should stay and which adult they should ask for help. Families should check current guidance from local authorities rather than rely on guesses about rules or risks. Clear communication helps children know what to do in an unfamiliar situation.",
+        "text_kr": "필리핀에 사는 한인 가정은 현지의 폭죽 행사나 공공 안전 안내를 접할 수 있습니다. 가족끼리 한국어와 영어로 안전 계획을 이야기하고, 아이들이 어디에 있어야 하는지와 누구에게 도움을 요청할지 정해 둘 수 있습니다. 규정이나 위험을 짐작하기보다 현지 당국의 최신 안내를 확인하는 것이 좋습니다. 분명하게 소통하면 아이들이 낯선 상황에서 어떻게 행동해야 할지 알 수 있습니다.",
+        "bilingual_en": "A family safety plan works best when every child understands it.",
+        "bilingual_kr": "가족 안전 계획은 아이도 내용을 정확히 알 때 가장 효과적입니다.",
+        "speaking_en": "Role-play telling a visiting relative, in English, one rule your family will follow around firecrackers.",
+        "speaking_kr": "폭죽 주변에서 가족이 지킬 규칙 한 가지를 영어로 친척에게 설명하는 역할극을 해 봅시다.",
+        "writing_en": "Write a two-step firecracker safety plan for a Korean family living in the Philippines.",
+        "writing_kr": "필리핀에 사는 한인 가족을 위한 폭죽 안전 계획을 두 단계로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local authority",
+            "kr": "현지 당국"
+          },
+          {
+            "en": "safety plan",
+            "kr": "안전 계획"
+          },
+          {
+            "en": "guidance",
+            "kr": "안내"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Celebration, Choice, and Responsibility",
+        "title_kr": "축하와 선택, 그리고 책임",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "The report raises a broader question: how should communities balance celebration with preventing avoidable injuries? A health warning can inform families, but its impact also depends on whether people understand and follow practical advice. Safer alternatives may preserve the shared joy of an event while reducing exposure to danger. Good decisions should use evidence without treating one reported figure as the whole story.",
+        "text_kr": "이 소식은 지역사회가 축하의 즐거움과 예방 가능한 부상 방지 사이에서 어떻게 균형을 잡아야 하는지 생각하게 합니다. 보건 당국의 경고는 가족에게 정보를 줄 수 있지만, 실제 효과는 사람들이 실천 가능한 조언을 이해하고 따르는지에도 달려 있습니다. 더 안전한 대안은 위험을 줄이면서도 행사의 즐거움을 함께 나누게 할 수 있습니다. 현명한 판단은 한 번 보고된 수치만으로 전체 상황을 단정하지 않고 근거를 살펴야 합니다.",
+        "bilingual_en": "Communities can protect safety while still finding ways to celebrate together.",
+        "bilingual_kr": "지역사회는 함께 축하하면서도 안전을 지킬 방법을 찾을 수 있습니다.",
+        "speaking_en": "State whether communities should promote alternatives to firecrackers, and give one reason.",
+        "speaking_kr": "지역사회가 폭죽 대신 다른 축하 방법을 권해야 하는지 입장을 정하고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how families and communities can celebrate more safely.",
+        "writing_kr": "가족과 지역사회가 더 안전하게 축하할 방법에 대한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should communities discourage firecrackers when injuries are reported, or focus mainly on teaching people to use them safely?",
+        "debate_kr": "부상자가 보고되면 지역사회는 폭죽 사용을 자제하도록 해야 할까요, 아니면 안전한 사용법을 가르치는 데 주력해야 할까요?",
+        "vocab": [
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "alternative",
+            "kr": "대안"
+          },
+          {
+            "en": "responsibility",
+            "kr": "책임"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What safety rule would you share with a younger child?",
+      "What extra information would help explain the reported injuries?",
+      "How can families celebrate while reducing risk?"
+    ],
+    "suggestions_kr": [
+      "어린아이에게 어떤 안전 수칙을 알려 주고 싶나요?",
+      "보고된 부상 상황을 이해하려면 어떤 정보가 더 필요할까요?",
+      "가족은 위험을 줄이면서 어떻게 축하할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether a reported number of injuries is enough to justify a particular safety response?",
+      "question_kr": "보고된 부상자 수가 특정한 안전 대책을 정당화하기에 충분한지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Natural Sciences, Human Sciences",
+      "aok_kr": "자연과학, 인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that firecrackers pose a serious safety concern using the reported 14 injuries, then identify a counter-example or missing detail that could change your judgment.",
+      "task_kr": "보고된 부상자 14명을 근거로 폭죽이 심각한 안전 문제라는 주장을 검토한 뒤, 판단을 바꿀 수 있는 반례나 빠진 정보를 찾아봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Notice of Violation?",
+        "title_kr": "위반 통지서란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>notice of violation</span> is an official notice that a possible rule violation has been identified. Philstar reports that five firecracker stores in Bulacan received such notices. The headline does not say what the stores allegedly did or what will happen next. Receiving a notice is not, by itself, proof of every detail of an allegation.",
+        "text_kr": "<span class=kw>위반 통지서</span>는 규정 위반 가능성이 확인되었을 때 발급되는 공식 안내입니다. 필스타는 불라칸의 폭죽 판매점 다섯 곳이 이런 통지서를 받았다고 보도했습니다. 제목에는 어떤 위반이 의심되는지, 다음 절차가 무엇인지는 나오지 않습니다. 통지서를 받았다는 사실만으로 의혹의 세부 내용이 모두 입증된 것은 아닙니다.",
+        "bilingual_en": "A notice signals an issue to review; it does not tell us the full story.",
+        "bilingual_kr": "통지서는 확인할 문제가 있다는 뜻이지, 사건의 전부를 알려 주지는 않습니다.",
+        "speaking_en": "Explain what a notice of violation tells us and what it does not tell us.",
+        "speaking_kr": "위반 통지서가 알려 주는 점과 알려 주지 않는 점을 설명해 봅시다.",
+        "writing_en": "Write one sentence summarizing the report without guessing what the stores did.",
+        "writing_kr": "판매점의 행위를 짐작하지 말고 보도 내용을 한 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "notice",
+            "kr": "통지서"
+          },
+          {
+            "en": "violation",
+            "kr": "위반"
+          },
+          {
+            "en": "alleged",
+            "kr": "의심되는, 주장된"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "What the Headline Leaves Unanswered",
+        "title_kr": "제목만으로는 알 수 없는 것",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The report identifies the number of stores and their location, but the headline does not specify the alleged violations. It also does not describe whether the stores can respond, whether a follow-up inspection will happen, or what outcome is expected. Those details matter because a notice may begin a process rather than conclude it. Readers should separate reported facts from questions that still need answers.",
+        "text_kr": "보도 제목은 판매점 수와 지역을 전하지만, 어떤 위반이 의심되는지는 구체적으로 밝히지 않습니다. 판매점이 소명할 수 있는지, 후속 점검이 이뤄지는지, 어떤 결과가 예상되는지도 설명하지 않습니다. 통지서는 절차의 시작일 수 있으므로 이런 내용이 중요합니다. 독자는 보도된 사실과 아직 답을 기다리는 질문을 구분해야 합니다.",
+        "bilingual_en": "Knowing that a notice was issued is different from knowing the alleged violation or the final outcome.",
+        "bilingual_kr": "통지서가 발급됐다는 사실을 아는 것과 의심되는 위반 내용이나 최종 결과를 아는 것은 다릅니다.",
+        "speaking_en": "Ask one fair follow-up question about what may happen after the notices.",
+        "speaking_kr": "통지서 발급 뒤의 절차에 관해 공정한 후속 질문 한 가지를 만들어 말해 봅시다.",
+        "writing_en": "Write two questions a reader should investigate before drawing a conclusion.",
+        "writing_kr": "결론을 내리기 전에 확인해야 할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "allegation",
+            "kr": "의혹, 혐의 주장"
+          },
+          {
+            "en": "follow-up",
+            "kr": "후속 조치"
+          },
+          {
+            "en": "outcome",
+            "kr": "결과"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline confirm?",
+          "q_kr": "기사 제목으로 확인할 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The exact rule each store allegedly broke.",
+              "kr": "각 판매점이 위반했다고 의심되는 정확한 규정",
+              "correct": false
+            },
+            {
+              "en": "Five Bulacan firecracker stores received notices of violations.",
+              "kr": "불라칸의 폭죽 판매점 다섯 곳이 위반 통지서를 받았습니다.",
+              "correct": true
+            },
+            {
+              "en": "The final penalties for all five stores.",
+              "kr": "다섯 판매점 모두에게 내려진 최종 처분",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Understanding Local Notices as a Korean Community",
+        "title_kr": "한인 사회가 현지 통지를 이해하는 법",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families and business owners in the Philippines may encounter local announcements about shops or product safety. If a notice affects a place they use, they should check the full announcement and ask the relevant local office for clarification rather than rely on a headline or rumor. When sharing the news in Korean, it is important to distinguish a reported notice from a proven violation. Careful translation helps prevent misunderstandings in a multilingual community.",
+        "text_kr": "필리핀에 사는 한인 가정이나 사업자는 상점 또는 제품 안전에 관한 현지 안내를 접할 수 있습니다. 자신이 이용하는 곳과 관련된 통지라면 제목이나 소문에 의존하지 말고 전체 안내를 확인한 뒤 담당 기관에 문의하는 것이 좋습니다. 한국어로 소식을 전할 때는 통지서가 발급됐다는 보도와 위반이 입증됐다는 판단을 구분해야 합니다. 정확한 번역은 여러 언어를 쓰는 지역사회에서 오해를 줄여 줍니다.",
+        "bilingual_en": "In a multilingual community, careful translation is part of responsible reporting.",
+        "bilingual_kr": "여러 언어를 쓰는 지역사회에서는 정확한 번역도 책임 있는 정보 전달의 일부입니다.",
+        "speaking_en": "Practise explaining in Korean that the notices were reported but the alleged violations are unspecified.",
+        "speaking_kr": "통지서 발급은 보도됐지만 의심되는 위반 내용은 구체적으로 나오지 않았다고 한국어로 설명해 봅시다.",
+        "writing_en": "Write a short message advising a Korean-speaking neighbor where to check for complete information.",
+        "writing_kr": "전체 정보를 어디에서 확인할지 한인 이웃에게 안내하는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "clarification",
+            "kr": "확인, 해명"
+          },
+          {
+            "en": "multilingual",
+            "kr": "다언어의"
+          },
+          {
+            "en": "misunderstanding",
+            "kr": "오해"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Enforcement and Fairness",
+        "title_kr": "규정 집행과 공정성",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Notices can help authorities address possible safety or regulatory problems, but fair enforcement also requires clear rules and a chance to respond. The report’s headline does not tell us the alleged violations or the next steps, so readers cannot yet judge whether the response is proportionate. Transparency about procedures can build public trust while avoiding premature blame. This case invites us to ask how the public can be informed without treating an allegation as a final finding.",
+        "text_kr": "통지서는 당국이 안전이나 규정과 관련된 문제를 다루는 데 도움이 될 수 있지만, 공정한 집행을 위해서는 규정이 명확하고 당사자에게 소명할 기회가 있어야 합니다. 보도 제목에는 의심되는 위반 내용이나 다음 절차가 나오지 않으므로, 독자는 조치가 적절한지 아직 판단하기 어렵습니다. 절차를 투명하게 알리면 성급한 비난을 피하면서 대중의 신뢰를 높일 수 있습니다. 의혹을 최종 판단처럼 취급하지 않고도 대중에게 정보를 전달하는 방법을 생각해 볼 수 있습니다.",
+        "bilingual_en": "Fair enforcement needs both public information and a careful process.",
+        "bilingual_kr": "공정한 규정 집행에는 대중을 위한 정보와 신중한 절차가 모두 필요합니다.",
+        "speaking_en": "State what information authorities should share next to help the public understand the notices fairly.",
+        "speaking_kr": "통지서 내용을 공정하게 이해하도록 당국이 다음에 공개해야 할 정보를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how authorities can enforce rules while protecting fairness.",
+        "writing_kr": "공정성을 지키면서 규정을 집행하는 방법에 대해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should authorities publish more details about notices of violation quickly, or wait until they have checked the facts and given businesses a chance to respond?",
+        "debate_kr": "당국은 위반 통지의 세부 내용을 신속히 공개해야 할까요, 아니면 사실을 확인하고 업체에 소명 기회를 준 뒤 공개해야 할까요?",
+        "vocab": [
+          {
+            "en": "enforcement",
+            "kr": "규정 집행"
+          },
+          {
+            "en": "proportionate",
+            "kr": "상황에 비례하는"
+          },
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What facts about the notices are confirmed?",
+      "What would you want to know before judging the stores?",
+      "How can news reports avoid turning an allegation into a conclusion?"
+    ],
+    "suggestions_kr": [
+      "통지서에 관해 확인된 사실은 무엇인가요?",
+      "판매점을 판단하기 전에 무엇을 더 알고 싶나요?",
+      "뉴스는 의혹을 확정된 결론처럼 보이지 않게 어떻게 보도할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we tell whether an official notice is evidence of a violation or only evidence that an authority has raised a concern?",
+      "question_kr": "공식 통지서가 위반의 증거인지, 아니면 당국이 문제를 제기했다는 증거일 뿐인지 어떻게 구분할 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the stores broke rules using only the reported notices; then give a counter-example or missing piece of evidence that would make the claim uncertain.",
+      "task_kr": "보도된 통지서만으로 판매점이 규정을 위반했다는 주장을 검토한 뒤, 그 주장을 불확실하게 만드는 반례나 빠진 증거를 제시해 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Excise Tax and Household Fuels",
+        "title_kr": "개별소비세와 가정용 연료",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "An <span class=kw>excise tax</span> is a tax placed on particular goods. LPG, or liquefied petroleum gas, and kerosene are fuels used by some households. Philstar reports that Marcos Jr. suspended the excise tax on these fuels. The headline does not say exactly how this decision will change prices or household bills.",
+        "text_kr": "<span class=kw>개별소비세</span>는 특정 상품에 부과되는 세금입니다. LPG, 즉 액화석유가스와 등유는 일부 가정에서 사용하는 연료입니다. 필스타는 마르코스 주니어 대통령이 이 연료들에 대한 개별소비세를 중단했다고 보도했습니다. 제목만으로는 이 결정이 가격이나 가계 지출을 정확히 어떻게 바꿀지 알 수 없습니다.",
+        "bilingual_en": "Suspending a tax changes a tax rule, but it does not by itself tell us the final price.",
+        "bilingual_kr": "세금 중단은 과세 규칙을 바꾸지만, 그것만으로 최종 가격을 알 수는 없습니다.",
+        "speaking_en": "Explain what an excise tax is using LPG or kerosene as an example.",
+        "speaking_kr": "LPG나 등유를 예로 들어 개별소비세가 무엇인지 설명해 봅시다.",
+        "writing_en": "Write one sentence stating what the headline says and one detail it does not provide.",
+        "writing_kr": "제목에 나온 내용과 제목에 없는 정보 한 가지를 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "excise tax",
+            "kr": "개별소비세"
+          },
+          {
+            "en": "suspend",
+            "kr": "중단하다, 유예하다"
+          },
+          {
+            "en": "household",
+            "kr": "가정"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "From Tax Policy to Prices",
+        "title_kr": "세금 정책에서 가격까지",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A tax is one part of the final price people pay for a product. Suspending an excise tax may affect costs, but the headline alone cannot show whether or when consumers will see a price change. Other costs and pricing decisions can also matter. To assess the effect on household bills, readers would need details about implementation and actual prices.",
+        "text_kr": "세금은 소비자가 상품에 내는 최종 가격을 구성하는 요소 중 하나입니다. 개별소비세를 중단하면 비용에 영향을 줄 수 있지만, 제목만으로 소비자가 가격 변화를 언제, 얼마나 체감할지는 알 수 없습니다. 다른 비용과 가격 결정도 영향을 줄 수 있습니다. 가계 지출에 미칠 영향을 판단하려면 시행 방식과 실제 가격에 관한 정보가 필요합니다.",
+        "bilingual_en": "A policy change may affect prices, but the size and timing of that effect need evidence.",
+        "bilingual_kr": "정책 변화가 가격에 영향을 줄 수 있지만, 그 폭과 시기는 근거를 통해 확인해야 합니다.",
+        "speaking_en": "Give one reason a tax suspension might not immediately change the price a household pays.",
+        "speaking_kr": "세금 중단이 가정이 내는 가격을 바로 바꾸지 않을 수도 있는 이유 한 가지를 말해 봅시다.",
+        "writing_en": "List two pieces of information you would need to check whether household bills changed.",
+        "writing_kr": "가계 지출이 달라졌는지 확인하기 위해 필요한 정보 두 가지를 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "consumer",
+            "kr": "소비자"
+          },
+          {
+            "en": "implementation",
+            "kr": "시행"
+          },
+          {
+            "en": "cost",
+            "kr": "비용"
+          }
+        ],
+        "quiz": {
+          "q_en": "What can we conclude from the headline alone?",
+          "q_kr": "제목만으로 내릴 수 있는 결론은 무엇인가요?",
+          "opts": [
+            {
+              "en": "Every household’s fuel bill has already fallen.",
+              "kr": "모든 가정의 연료비가 이미 내려갔습니다.",
+              "correct": false
+            },
+            {
+              "en": "The excise tax on LPG and kerosene was suspended, according to the report.",
+              "kr": "보도에 따르면 LPG와 등유에 대한 개별소비세가 중단됐습니다.",
+              "correct": true
+            },
+            {
+              "en": "The exact amount of each household’s savings is known.",
+              "kr": "각 가정이 절약할 정확한 금액을 알 수 있습니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Considering Korean Households in the Philippines",
+        "title_kr": "필리핀 한인 가정의 관점에서 살펴보기",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean households living in the Philippines may use different fuels and face different local prices, so this policy headline should not be assumed to describe their own energy costs. They can check local notices and bills to learn which products and taxes apply where they live. Comparing fuel costs over time can help families understand their budgets, but it is important to compare like with like. The article is about a reported Philippine tax decision, not a confirmed saving for every household.",
+        "text_kr": "필리핀에 사는 한인 가정은 서로 다른 연료를 사용하고 지역별 가격도 다를 수 있으므로, 이 정책 기사가 자기 집의 에너지 비용을 설명한다고 단정해서는 안 됩니다. 거주 지역에 어떤 상품과 세금이 적용되는지 현지 안내와 요금 고지서를 확인할 수 있습니다. 연료비를 시기별로 비교하면 가계 예산을 이해하는 데 도움이 되지만, 같은 조건끼리 비교해야 합니다. 이 기사는 필리핀의 세금 결정에 관한 보도이지 모든 가정의 절약액이 확인됐다는 뜻은 아닙니다.",
+        "bilingual_en": "A national policy headline does not automatically describe every family’s local costs.",
+        "bilingual_kr": "전국 단위 정책 기사가 모든 가정의 지역별 지출을 그대로 설명하는 것은 아닙니다.",
+        "speaking_en": "Explain how a Korean family in the Philippines could check whether the decision affects its own fuel spending.",
+        "speaking_kr": "필리핀에 사는 한인 가정이 이 결정이 자기 집 연료비에 영향을 주는지 확인할 방법을 설명해 봅시다.",
+        "writing_en": "Write a short checklist of two items a family should compare when tracking fuel costs.",
+        "writing_kr": "가정에서 연료비를 살펴볼 때 비교할 항목 두 가지를 체크리스트로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local price",
+            "kr": "지역 가격"
+          },
+          {
+            "en": "budget",
+            "kr": "예산"
+          },
+          {
+            "en": "apply",
+            "kr": "적용되다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Who Benefits from a Tax Suspension?",
+        "title_kr": "세금 중단의 혜택은 누구에게 갈까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Suspending a tax can be intended to reduce pressure on fuel costs, but its actual effects depend on how the policy is implemented and how prices respond. A careful evaluation would ask whether consumers see lower prices, how different households are affected, and what happens to public revenue. The headline does not answer those questions, so claims about the size or fairness of any benefit require more evidence. This issue connects economic choices with public priorities.",
+        "text_kr": "세금 중단은 연료비 부담을 줄이려는 조치일 수 있지만, 실제 효과는 정책 시행 방식과 가격 변화에 달려 있습니다. 꼼꼼히 평가하려면 소비자가 더 낮은 가격을 실제로 누리는지, 가정마다 영향이 다른지, 정부 세입은 어떻게 되는지 살펴야 합니다. 제목은 이런 질문에 답하지 않으므로 혜택의 크기나 공정성에 관한 주장은 더 많은 근거가 필요합니다. 이 문제는 경제적 선택과 공공의 우선순위를 함께 생각하게 합니다.",
+        "bilingual_en": "To judge a tax policy, look at who benefits, by how much, and what trade-offs follow.",
+        "bilingual_kr": "세금 정책을 평가할 때는 누가 얼마나 혜택을 받고 어떤 대가가 따르는지 살펴야 합니다.",
+        "speaking_en": "State whether you support suspending the fuel tax, and name one possible benefit and one possible trade-off.",
+        "speaking_kr": "연료세 중단을 지지하는지 밝히고, 가능한 혜택 한 가지와 감수해야 할 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining what evidence would help you judge this tax decision.",
+        "writing_kr": "이 세금 결정을 평가하는 데 어떤 근거가 필요한지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a government suspend a fuel tax to ease household costs even if it may reduce public revenue, or should it use a different form of support?",
+        "debate_kr": "가계 부담을 덜기 위해 정부가 세입 감소 가능성을 감수하고 연료세를 중단해야 할까요, 아니면 다른 지원 방식을 선택해야 할까요?",
+        "vocab": [
+          {
+            "en": "public revenue",
+            "kr": "정부 세입"
+          },
+          {
+            "en": "trade-off",
+            "kr": "상충 관계, 맞바꿈"
+          },
+          {
+            "en": "evaluate",
+            "kr": "평가하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the headline confirm about the tax?",
+      "What information would show whether families actually pay less?",
+      "How might a government weigh household costs against public revenue?"
+    ],
+    "suggestions_kr": [
+      "세금에 관해 기사 제목으로 확인할 수 있는 내용은 무엇인가요?",
+      "가정의 실제 지출이 줄었는지 보여 주려면 어떤 정보가 필요할까요?",
+      "정부는 가계 부담과 세입을 어떻게 함께 고려할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would allow us to know whether suspending an excise tax actually lowers the fuel costs paid by households?",
+      "question_kr": "개별소비세 중단이 가정이 부담하는 연료비를 실제로 낮추는지 알려면 어떤 근거가 필요할까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Sense perception",
+      "wok_kr": "이성, 감각 지각",
+      "task_en": "Test the claim that suspending the tax lowers household fuel bills by proposing a comparison of actual prices before and after; identify one counter-example or other factor that could affect the result.",
+      "task_kr": "세금 중단이 가정의 연료비를 낮춘다는 주장을 검토하기 위해 시행 전후의 실제 가격을 비교하는 방법을 제안하고, 결과에 영향을 줄 수 있는 반례나 다른 요인 한 가지를 찾아봅시다."
+    }
+  }
+}

@@ -1,0 +1,934 @@
+{
+  "edition_date": "2026-12-25",
+  "header_date_line": "FRIDAY, DECEMBER 25, 2026 | PHILIPPINES | VOL. 237",
+  "dashboard": {
+    "php_krw_rate": "20.79",
+    "weather_en": "28°C Clear",
+    "weather_kr": "28°C 맑음",
+    "date": "2026.12.25",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 26°",
+    "weather_range_kr": "최고 34° / 최저 26°",
+    "weather_pop": 59,
+    "date_iso": "2026-12-25",
+    "updated_at_pht": "2026-12-25 08:23 PHT"
+  },
+  "cover_story": {
+    "headline_en": "DOH Urges Parents to Keep Children Away From Firecrackers",
+    "headline_kr": "보건부, 어린이를 폭죽에서 멀리하도록 부모에 당부",
+    "subtitle_en": "The Department of Health urged parents to protect children after 14 firecracker injuries were reported. A separate report says five Bulacan firecracker stores received notices of violations.",
+    "subtitle_kr": "보건부는 폭죽 부상 14건이 보고된 뒤 부모들에게 어린이를 보호해 달라고 당부했습니다. 별도 보도에 따르면 불라칸의 폭죽 판매점 다섯 곳이 위반 통지서를 받았습니다.",
+    "body_en": [
+      "The Department of Health urged parents to keep children away from firecrackers after 14 injuries were logged, according to GMA News. The report makes child safety a clear concern for families during the holidays.",
+      "Philstar separately reported that five firecracker stores in Bulacan were served notices of violations. The headlines do not specify the violations or describe what action will follow, so the notices should not be treated as a final finding.",
+      "For Korean residents in the Philippines, the practical message is to take the DOH warning seriously and keep children away from firecrackers. Safety depends on more than a rule on paper: parents, sellers and authorities all have a role in making the warning meaningful."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 폭죽 부상 14건이 집계된 뒤 보건부가 부모들에게 어린이를 폭죽에서 멀리하도록 당부했습니다. 연말연시 가족들에게 어린이 안전이 중요한 문제로 떠올랐습니다.",
+      "필스타는 불라칸의 폭죽 판매점 다섯 곳이 위반 통지서를 받았다고 별도로 보도했습니다. 보도 제목에는 구체적인 위반 내용이나 후속 조치가 나오지 않으므로, 통지서만으로 최종 위반이 확정됐다고 볼 수는 없습니다.",
+      "필리핀에 거주하는 한국인 가족도 보건부의 당부를 유념하고 어린이가 폭죽에 가까이 가지 않도록 살펴야 합니다. 규정만으로 안전이 보장되는 것은 아닙니다. 부모와 판매자, 당국이 각자 역할을 해야 경고가 실제 보호로 이어질 수 있습니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013641/doh-urges-parents-to-keep-children-away-from-firecrackers-after-14-injuries-logged/story/",
+    "image_seed": "cover-2026-12-25",
+    "image_query": "parent guiding child away firecrackers",
+    "image_caption": "Illustration: A parent guiding a child away from firecrackers. (AI-generated, December 25, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "Five Bulacan Firecracker Stores Served Notices of Violations",
+    "headline_kr": "불라칸 폭죽 판매점 다섯 곳에 위반 통지",
+    "lead_en": "Philstar reports that five firecracker stores in Bulacan were served notices of violations. The headline does not specify the alleged violations or the next steps.",
+    "lead_kr": "필스타는 불라칸의 폭죽 판매점 다섯 곳이 위반 통지서를 받았다고 보도했습니다. 제목에는 구체적인 위반 내용이나 후속 절차가 담기지 않았습니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/25/2579047/5-bulacan-firecracker-stores-served-notices-violations",
+    "image_seed": "feat-2026-12-25",
+    "image_query": "firecracker shop inspection notice",
+    "desk": "Safety Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Marcos Suspends Excise Tax on LPG and Kerosene",
+      "headline_kr": "마르코스, LPG·등유 소비세 유예",
+      "summary_en": "Philstar reports that Marcos Jr. suspended excise tax on LPG and kerosene. The headline does not state how prices or household bills will change.",
+      "summary_kr": "필스타는 마르코스 대통령이 LPG와 등유의 소비세를 유예했다고 보도했습니다. 제목에는 가격이나 가계 지출이 어떻게 달라질지 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/25/2579053/marcos-jr-suspends-excise-tax-lpg-kerosene",
+      "image_seed": "news1-2026-12-25",
+      "image_query": "LPG cylinder kerosene container",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Poll Says Filipinos Prefer Giving to Receiving Gifts",
+      "headline_kr": "필리핀인, 선물 받기보다 주기를 선호한다는 조사",
+      "summary_en": "A Philstar headline reports a poll finding that Filipinos prefer giving rather than receiving gifts. The headline provides no further details about the poll.",
+      "summary_kr": "필스타는 필리핀인들이 선물을 받기보다 주는 것을 선호한다는 조사 결과를 보도했습니다. 제목에는 조사에 관한 추가 정보가 없습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/25/2579045/pinoys-prefer-giving-receiving-gifts-poll",
+      "image_seed": "news2-2026-12-25",
+      "image_query": "family exchanging holiday gifts",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines Reaffirms Legal Rights Over Sabah",
+      "headline_kr": "필리핀, 사바에 대한 법적 권리 재확인",
+      "summary_en": "Philstar reports that the Philippines reaffirmed its legal rights over Sabah. The headline does not provide further detail on the statement.",
+      "summary_kr": "필스타는 필리핀이 사바에 대한 법적 권리를 재확인했다고 보도했습니다. 제목에는 발언의 구체적인 내용이 더 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/25/2579048/philippines-reaffirms-legal-rights-over-sabah",
+      "image_seed": "news3-2026-12-25",
+      "image_query": "Philippines Malaysia diplomatic flags",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "DOH Urges Health-Conscious Choices During the Holidays",
+      "headline_kr": "보건부, 연휴 기간 건강을 고려한 선택 당부",
+      "summary_en": "Philstar reports that the Department of Health urged Filipinos to be health-conscious during the holidays. The headline does not list specific recommendations.",
+      "summary_kr": "필스타는 보건부가 필리핀 국민에게 연휴 동안 건강을 고려해 달라고 당부했다고 보도했습니다. 제목에는 구체적인 권고 사항이 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/25/2579046/doh-pinoys-be-health-conscious-during-holidays",
+      "image_seed": "news4-2026-12-25",
+      "image_query": "healthy holiday family meal",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions and required to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "Accountability means explaining whether a safety warning was followed.",
+    "example_kr": "책임성은 안전 경고가 지켜졌는지 설명하는 것을 뜻한다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "A community needs a way to ask who made a decision and who must explain it. Accountability names that duty.",
+      "rule_kr": "공동체에는 누가 결정을 내렸고 누가 설명해야 하는지 묻는 방법이 필요합니다. accountability는 그 설명 책임을 뜻합니다.",
+      "reality_en": "The value is trust: people can see who acted and ask what happened. Here, families need to know whether adults kept children away from firecrackers.",
+      "reality_kr": "이 단어가 지키는 가치는 신뢰입니다. 사람들은 누가 행동했는지 확인하고 무슨 일이 있었는지 물을 수 있습니다. 이번 기사에서는 어른들이 어린이를 폭죽에서 멀리했는지 살펴볼 수 있습니다.",
+      "sandcastle_en": "The rule becomes empty if nobody checks what happened after a warning or a notice. Then people cannot tell whether anyone took responsibility.",
+      "sandcastle_kr": "경고나 통지 뒤에 무슨 일이 있었는지 아무도 확인하지 않으면 규칙은 빈말이 됩니다. 그러면 누가 책임을 졌는지 알 수 없습니다.",
+      "new_axis_en": "A better standard is visible follow-through: protect children, explain actions clearly, and check what happened without claiming more than the evidence shows.",
+      "new_axis_kr": "더 나은 기준은 후속 조치를 눈에 보이게 하는 것입니다. 어린이를 보호하고, 행동을 분명히 설명하며, 근거가 보여 주는 것 이상을 단정하지 말아야 합니다.",
+      "kid_prompt_en": "The DOH urged parents to keep children away from firecrackers; what would accountability look like in your neighborhood, and why?",
+      "kid_prompt_kr": "보건부가 부모들에게 어린이를 폭죽에서 멀리하도록 당부했습니다. 우리 동네에서 책임성을 보여 주려면 어떤 행동이 필요할까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree that adults should be mainly responsible for keeping children away from firecrackers? Give your opinion and use accountability and one detail from today's story.",
+    "det_question_kr": "어린이를 폭죽에서 멀리하도록 하는 주된 책임은 어른에게 있다고 생각하나요? 자신의 의견을 말하고 accountability와 오늘 기사에 나온 세부 사항 하나를 활용하세요.",
+    "det_structure_en": "1. State your position. 2. Give a reason using accountability. 3. Refer to the reported injuries or the DOH warning. 4. End with a practical conclusion.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. accountability를 활용해 이유를 듭니다. 3. 보도된 부상이나 보건부의 당부를 언급합니다. 4. 실천할 수 있는 결론으로 마칩니다.",
+    "det_link_en": "Use the cover story's report of 14 injuries and the DOH appeal to parents as evidence.",
+    "det_link_kr": "커버 스토리에 나온 부상 14건과 부모를 향한 보건부의 당부를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the evidence available to the public shape what we can justifiably claim about safety and responsibility?",
+    "tok_question_kr": "대중이 접할 수 있는 근거는 안전과 책임에 관해 정당하게 주장할 수 있는 범위를 어떻게 정할까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A careful reader can claim that the DOH urged parents to keep children away from firecrackers after injuries were logged.",
+    "claim_kr": "신중한 독자는 부상이 집계된 뒤 보건부가 부모들에게 어린이를 폭죽에서 멀리하도록 당부했다고 주장할 수 있습니다.",
+    "counterclaim_en": "The headline alone does not tell us what caused the injuries or whether the warning changed anyone's behavior.",
+    "counterclaim_kr": "기사 제목만으로는 부상의 원인이나 경고가 사람들의 행동을 바꾸었는지 알 수 없습니다.",
+    "teded_keyword": "risk communication",
+    "teded_why_en": "Look for how public warnings communicate danger clearly and what evidence helps people judge a risk.",
+    "teded_why_kr": "공공 경고가 위험을 어떻게 분명히 전달하는지, 사람들이 위험을 판단할 때 어떤 근거가 필요한지 살펴보세요.",
+    "think_task_en": "Separate what the headline directly reports from what it does not establish about the injuries, their causes, or the effect of the warning.",
+    "think_task_kr": "제목이 직접 보도한 내용과 부상의 원인이나 경고의 효과에 관해 입증하지 못한 내용을 구분하세요.",
+    "dig_deeper_en": "Find the original Department of Health statement or report behind the appeal, then identify what it says about the injuries and recommended precautions.",
+    "dig_deeper_kr": "당부의 근거가 된 보건부의 원문 발표나 보고서를 찾아 부상과 권고된 예방 조치에 관해 무엇을 말하는지 확인하세요.",
+    "essay_task_en": "Write about 150 words on how public warnings can support responsible action without overstating what is known. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing.",
+    "essay_task_kr": "공공 경고가 알려진 사실을 과장하지 않으면서 어떻게 책임 있는 행동을 돕는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 이성과 언어를 활용하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The Department of Health has urged parents to keep children away from firecrackers after injuries were logged. Parents need to protect children, while adults who want to take part in holiday celebrations may want firecrackers to remain part of those celebrations. Five firecracker stores in Bulacan have received notices of violations, but the headline does not say what the violations were or what happens next. Imagine you are asked to design a response that respects the warning without treating an unspecified notice as a final finding. You must decide what to prioritize when attention, time and public trust are limited.",
+      "scenario_kr": "부상이 집계된 뒤 보건부는 부모들에게 어린이를 폭죽에서 멀리하도록 당부했습니다. 부모들은 어린이를 보호해야 하고, 연휴 행사에 참여하려는 어른들은 폭죽을 행사에 포함하고 싶을 수 있습니다. 불라칸의 폭죽 판매점 다섯 곳이 위반 통지서를 받았지만, 제목에는 위반 내용이나 후속 조치가 나오지 않습니다. 구체적으로 밝혀지지 않은 통지서를 최종 판정처럼 다루지 않으면서 경고를 존중하는 대응책을 설계한다고 생각해 보세요. 시간과 관심, 대중의 신뢰가 제한된 상황에서 무엇을 우선할지 결정해야 합니다.",
+      "constraints": [
+        {
+          "en": "Parents' need to keep children away from firecrackers conflicts with adults' wish to include firecrackers in holiday celebrations.",
+          "kr": "부모가 어린이를 폭죽에서 멀리해야 한다는 필요와 어른들이 연휴 행사에 폭죽을 포함하고 싶어 하는 바람이 충돌합니다."
+        },
+        {
+          "en": "Time and attention for explaining the DOH warning and checking what happens next are limited.",
+          "kr": "보건부 경고를 설명하고 후속 상황을 확인하는 데 쓸 시간과 관심은 한정돼 있습니다."
+        },
+        {
+          "en": "If a response treats the store notices as proof without details, the affected sellers bear the cost of an unsupported conclusion; if it ignores the notices, families may lose a chance to understand safety concerns.",
+          "kr": "통지서의 세부 내용을 모른 채 위반의 증거로 단정하면 판매점이 근거 없는 결론의 비용을 부담합니다. 반대로 통지서를 무시하면 가족들이 안전 문제를 이해할 기회를 놓칠 수 있습니다."
+        }
+      ],
+      "question_en": "Design a concrete response for families, sellers and authorities. Explain how you would balance child safety, holiday celebrations and fair treatment of stores, what limited effort you would spend first, and what you would sacrifice to protect accountability.",
+      "question_kr": "가족과 판매자, 당국을 위한 구체적인 대응책을 설계하세요. 어린이 안전과 연휴 행사, 판매점에 대한 공정한 대우를 어떻게 조정할지 설명하고, 제한된 노력을 어디에 먼저 쓸지, 책임성을 지키기 위해 무엇을 포기할지 밝혀 보세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility for actions and a duty to explain them.",
+          "meaning_kr": "행동에 대한 책임과 그 행동을 설명할 의무.",
+          "role_in_dilemma_en": "It asks authorities and adults to explain what they did after the DOH warning and what follows the stores' notices.",
+          "role_in_dilemma_kr": "보건부 경고 뒤 어른과 당국이 무엇을 했는지, 판매점 통지 뒤에는 어떤 조치가 이어지는지 설명하도록 합니다."
+        },
+        {
+          "word": "precaution",
+          "meaning_en": "An action taken in advance to reduce danger.",
+          "meaning_kr": "위험을 줄이기 위해 미리 취하는 조치.",
+          "role_in_dilemma_en": "It focuses attention on the parents' choice to keep children away from firecrackers before harm occurs.",
+          "role_in_dilemma_kr": "피해가 생기기 전에 부모가 어린이를 폭죽에서 멀리하는 선택에 주목하게 합니다."
+        },
+        {
+          "word": "evidence",
+          "meaning_en": "Information that supports or helps judge a claim.",
+          "meaning_kr": "주장을 뒷받침하거나 판단하는 데 도움이 되는 정보.",
+          "role_in_dilemma_en": "It marks the missing details about the stores' alleged violations and keeps a notice from being mistaken for a final finding.",
+          "role_in_dilemma_kr": "판매점의 위반 내용이 구체적으로 공개되지 않았다는 점을 드러내고, 통지서를 최종 판정으로 오해하지 않게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Precaution names the action that can protect children; evidence sets the limit on what we may claim about the store notices. Accountability is the duty to explain what adults and authorities do next.",
+          "body_kr": "precaution은 어린이를 보호하기 위해 취할 행동을 가리킵니다. evidence는 판매점 통지서에 관해 주장할 수 있는 범위를 정하고, accountability는 어른과 당국이 다음에 할 일을 설명할 책임을 뜻합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Parents' safety concern can conflict with adults' wish to include firecrackers in celebrations. The rule cracks when people either ignore the DOH warning or treat notices with unspecified violations as proof of guilt.",
+          "body_kr": "부모의 안전 우려는 폭죽을 행사에 포함하고 싶어 하는 어른들의 바람과 충돌할 수 있습니다. 보건부 경고를 무시하거나, 위반 내용이 밝혀지지 않은 통지서를 유죄의 증거로 취급하면 판단의 기준이 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF families prioritize precaution by keeping children away, THEN they protect children but may limit firecracker celebrations. IF authorities emphasize evidence before drawing conclusions about stores, THEN they protect fairness but must still explain how the safety warning will be followed.",
+          "body_kr": "IF 가족이 어린이를 폭죽에서 멀리하는 precaution을 우선하면, THEN 어린이를 보호하지만 폭죽을 사용하는 행사는 줄어들 수 있습니다. IF 당국이 판매점에 대해 결론을 내리기 전에 evidence를 우선하면, THEN 공정성을 지킬 수 있지만 안전 경고를 어떻게 따를지도 계속 설명해야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of visible protection with evidence-based accountability: keep children away from firecrackers, explain safety actions, and do not claim more about store notices than the facts establish. This protects children while preserving fair treatment and clear explanations.",
+          "body_kr": "근거에 기반한 책임성을 갖춘 ‘눈에 보이는 보호’를 기준으로 삼으세요. 어린이를 폭죽에서 멀리하고 안전 조치를 설명하되, 판매점 통지서에 관해서는 확인된 사실 이상을 주장하지 않는 방식입니다. 어린이를 보호하면서 공정한 대우와 분명한 설명도 지킬 수 있습니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-25",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which word best names the duty to explain what adults and authorities do after the safety warning?",
+          "question_kr": "안전 경고 뒤 어른과 당국이 한 일을 설명할 의무를 가장 잘 나타내는 단어는 무엇인가요?",
+          "options": [
+            {
+              "en": "accountability",
+              "kr": "accountability",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "celebration",
+              "kr": "celebration",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "celebrity",
+              "kr": "celebrity",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "Choosing accountability shows that the issue is not only taking action but also explaining it.",
+          "explain_kr": "accountability를 고르면 행동하는 것뿐 아니라 그 행동을 설명하는 일도 중요하다는 점을 알 수 있습니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the key gap that makes a confident conclusion about the store notices unsafe?",
+          "question_kr": "판매점 통지서에 대해 단정적인 결론을 내리기 어렵게 하는 핵심 정보의 공백은 무엇인가요?",
+          "options": [
+            {
+              "en": "The headline gives no details of the violations or what follows.",
+              "kr": "The headline gives no details of the violations or what follows.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The story says every store was cleared.",
+              "kr": "The story says every store was cleared.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline identifies the children involved.",
+              "kr": "The headline identifies the children involved.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The missing details limit what readers can responsibly infer from the notices.",
+          "explain_kr": "세부 내용이 없으므로 독자가 통지서에서 책임 있게 추론할 수 있는 범위도 제한됩니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which conditional branch accurately states a supported trade-off?",
+          "question_kr": "근거가 있는 상충 관계를 정확히 나타낸 조건문은 무엇인가요?",
+          "options": [
+            {
+              "en": "If families keep children away, they protect children but may limit firecracker celebrations.",
+              "kr": "If families keep children away, they protect children but may limit firecracker celebrations.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If families ignore the warning, every store will be cleared.",
+              "kr": "If families ignore the warning, every store will be cleared.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If authorities explain the notices, no one will need evidence.",
+              "kr": "If authorities explain the notices, no one will need evidence.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This branch connects a protective choice to a real possible cost without inventing an outcome.",
+          "explain_kr": "이 조건문은 보호를 위한 선택과 그에 따를 수 있는 비용을 연결하며, 확인되지 않은 결과를 꾸며내지 않습니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard balances child protection with fair conclusions about the notices?",
+          "question_kr": "어린이 보호와 통지서에 대한 공정한 판단을 함께 지키는 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Visible protection and evidence-based explanations",
+              "kr": "Visible protection and evidence-based explanations",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Celebration at any cost",
+              "kr": "Celebration at any cost",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "A conclusion before the details are known",
+              "kr": "A conclusion before the details are known",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard protects children while requiring claims about notices to stay within the evidence.",
+          "explain_kr": "이 기준은 어린이를 보호하면서 통지서에 관한 주장도 근거가 뒷받침하는 범위 안에 두도록 합니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 답할까요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Put child protection first",
+          "label_kr": "어린이 보호를 우선하기",
+          "summary_en": "Families should keep children away from firecrackers in response to the DOH appeal.",
+          "summary_kr": "보건부의 당부에 따라 가족은 어린이를 폭죽에서 멀리해야 합니다.",
+          "attack_en": "A strict approach could limit adults' firecracker celebrations even when the headline does not say that every use causes injury. Adults who want those celebrations bear that cost.",
+          "attack_kr": "엄격한 대응은 폭죽 사용이 모두 부상을 일으킨다고 제목에 나오지 않았는데도 어른들의 폭죽 행사를 제한할 수 있습니다. 그 비용은 행사를 원하는 어른들이 부담합니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Protect fair treatment of sellers",
+          "label_kr": "판매자의 공정한 대우를 지키기",
+          "summary_en": "Do not treat a notice with unspecified violations as a final finding.",
+          "summary_kr": "위반 내용이 공개되지 않은 통지서를 최종 판정처럼 다루지 않습니다.",
+          "attack_en": "Waiting for details could shift attention away from the DOH warning. Families who need clear guidance to keep children away from firecrackers could bear that cost.",
+          "attack_kr": "세부 내용을 기다리는 동안 보건부의 경고에 대한 관심이 옅어질 수 있습니다. 어린이를 폭죽에서 멀리하도록 분명한 안내가 필요한 가족들이 그 비용을 부담할 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "______ means explaining whether a safety warning was followed. The word is accountability.",
+        "sentence_kr": "______은 안전 경고를 따랐는지 설명하는 것을 뜻한다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because the sentence is about responsibility and explaining whether people acted.",
+        "explain_kr": "책임을 지고 사람들이 행동했는지 설명하는 문장이므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "How could you show accountability if you forget a promise to help your family today?",
+        "prompt_kr": "오늘 가족을 돕겠다는 약속을 잊었다면 어떻게 accountability를 보여 줄 수 있을까요?",
+        "example_en": "I can show accountability by admitting I forgot and explaining when I will help.",
+        "example_kr": "잊었다고 인정하고 언제 도울지 설명하면 책임성을 보여 줄 수 있습니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should explain their choices when those choices affect others? Use accountability in your answer.",
+        "prompt_kr": "자신의 선택이 다른 사람에게 영향을 줄 때 그 선택을 설명해야 한다는 데 동의하나요? 답에 accountability를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because accountability for …",
+            "hint_kr": "… 왜냐하면 …에 대한 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that people should explain choices that affect others because accountability builds trust; for this reason, we should give clear reasons for our actions."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "Department of Health",
+        "parents",
+        "firecrackers",
+        "14 injuries",
+        "Bulacan stores",
+        "notices of violations"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-24",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "Why do we kiss under mistletoe?",
+    "title_kr": "겨우살이 아래에서 왜 키스할까?",
+    "speaker": "Carlos Reif",
+    "summary_en": "The sight of mistletoe may either send you scurrying or, if you have your eye on someone, awaiting an opportunity beneath its snow-white berries. But how did the festive tradition of kissing under mistletoe come about? Carlos Reif explains how this long-lived custom intertwines the mythology and biology of this intriguing plant.",
+    "summary_kr": "겨우살이를 보면 슬쩍 피하고 싶을 수도 있고, 마음에 두고 있는 사람이 있다면 눈처럼 하얀 열매 아래에서 기회를 기다리고 싶을 수도 있습니다. 그렇다면 겨우살이 아래에서 키스하는 오래된 축제 풍습은 어떻게 생겨났을까요? 카를로스 레이프는 이 흥미로운 식물의 신화와 생물학이 어떻게 오랜 풍습에 얽혀 있는지 설명합니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=QtJqBiF6EF0",
+    "youtube_id": "QtJqBiF6EF0",
+    "thumbnail": "https://img.youtube.com/vi/QtJqBiF6EF0/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+        "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow each step from the plant's traits and stories to the custom people recognize today.",
+      "intro_kr": "식물의 특징과 옛이야기가 오늘날의 풍습으로 이어지는 과정을 단계별로 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+          "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "A striking winter plant",
+              "title_kr": "겨울에도 눈에 띄는 식물",
+              "text_en": "Mistletoe grows on the branches of other trees and often stays green through winter. Its pale berries make it stand out when many other plants look bare.",
+              "text_kr": "겨우살이는 다른 나무의 가지에서 자라며 겨울에도 푸른 모습을 유지하는 경우가 많습니다. 옅은 빛깔의 열매도 다른 식물이 앙상해지는 계절에 눈에 띕니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Stories gather around it",
+              "title_kr": "식물에 얽힌 이야기",
+              "text_en": "People connected mistletoe with myths and special meanings. These stories helped make the plant a memorable part of winter celebrations.",
+              "text_kr": "사람들은 겨우살이를 여러 신화와 특별한 의미에 연결했습니다. 이런 이야기들은 겨우살이를 겨울 축제에서 기억에 남는 식물로 만들었습니다."
+            },
+            {
+              "step": "03",
+              "title_en": "A custom takes shape",
+              "title_kr": "풍습으로 자리 잡다",
+              "text_en": "In Britain, a kissing custom beneath mistletoe became popular by the 18th century. Over time, the plant's winter presence and the custom became linked in festive tradition.",
+              "text_kr": "영국에서는 18세기 무렵 겨우살이 아래에서 키스하는 풍습이 널리 퍼졌습니다. 시간이 흐르며 겨울의 겨우살이와 이 풍습은 축제 전통으로 함께 기억되었습니다."
+            }
+          ],
+          "answer_en": "The festive tradition of kissing under mistletoe grew as wintertime stories and meanings around the plant became linked with a kissing custom that was popular in Britain by the 18th century.",
+          "answer_kr": "겨우살이 아래에서 키스하는 축제 풍습은 겨울철 겨우살이에 얽힌 이야기와 의미가 키스 풍습과 이어지면서 생겨났으며, 이 풍습은 18세기 무렵 영국에서 널리 퍼졌습니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Connect mistletoe's biology and its place in tradition to ideas from other subjects.",
+      "intro_kr": "겨우살이의 생물학적 특징과 전통 속 역할을 다른 교과의 개념과 연결해 보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "A plant with a host",
+          "title_kr": "숙주 나무와 함께 사는 식물",
+          "text_en": "Mistletoe is a hemiparasite: it makes some of its own food through photosynthesis, but takes water and minerals from a host tree. This is different from a plant that gets all its food from another organism.",
+          "text_kr": "겨우살이는 반기생식물입니다. 광합성으로 스스로 양분을 만들지만, 물과 무기질은 숙주 나무에서 얻습니다. 다른 생물에게서 양분을 전부 얻는 식물과는 다릅니다."
+        },
+        {
+          "tag_en": "ecology",
+          "tag_kr": "생태",
+          "title_en": "Birds can move seeds",
+          "title_kr": "씨앗을 옮기는 새",
+          "text_en": "Birds eat mistletoe berries, and seeds can be carried to other branches or trees. This is one way plants use animals to help spread their seeds.",
+          "text_kr": "새는 겨우살이 열매를 먹고, 씨앗은 다른 가지나 나무로 옮겨질 수 있습니다. 식물이 동물의 도움을 받아 씨앗을 퍼뜨리는 한 가지 방법입니다."
+        },
+        {
+          "tag_en": "social studies",
+          "tag_kr": "사회",
+          "title_en": "How customs change over time",
+          "title_kr": "시간에 따라 달라지는 풍습",
+          "text_en": "A tradition can combine stories, symbols, and repeated actions. Mistletoe's place in winter celebrations shows how a plant's meaning can become connected to a social custom.",
+          "text_kr": "전통은 이야기와 상징, 되풀이되는 행동이 어우러져 만들어질 수 있습니다. 겨울 축제 속 겨우살이는 식물에 부여된 의미가 사회적 풍습과 연결되는 모습을 보여 줍니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The state of being responsible for actions and required to explain them. Connect it with today’s cover story: DOH Urges Parents to Keep Children Away From Firecrackers",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태. 오늘의 커버 스토리와 연결해 보세요: 보건부, 어린이를 폭죽에서 멀리하도록 부모에 당부",
+        "word": "accountability",
+        "word_def_en": "The state of being responsible for actions and required to explain them.",
+        "word_def_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+        "cover_en": "DOH Urges Parents to Keep Children Away From Firecrackers",
+        "cover_kr": "보건부, 어린이를 폭죽에서 멀리하도록 부모에 당부",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Choose one question to investigate as you watch each related talk.",
+      "intro_kr": "관련 영상을 보며 각 질문 중 하나를 골라 더 탐구해 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "The science of snowflakes",
+          "url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
+          "youtube_id": "FwGH4gulLX4",
+          "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg",
+          "question_en": "How do temperature and water vapor help determine the shapes of snowflakes?",
+          "question_kr": "온도와 수증기는 눈송이의 모양을 어떻게 결정할까요?"
+        },
+        {
+          "index": 1,
+          "title": "What is a gift economy?",
+          "url": "https://www.youtube.com/watch?v=EaxjxICgahc",
+          "youtube_id": "EaxjxICgahc",
+          "thumbnail": "https://img.youtube.com/vi/EaxjxICgahc/maxresdefault.jpg",
+          "question_en": "How can giving and receiving without an immediate payment help a community work?",
+          "question_kr": "바로 대가를 주고받지 않는 선물 나눔은 공동체에 어떻게 도움이 될까요?"
+        },
+        {
+          "index": 2,
+          "title": "Winter got you feeling down? Watch this",
+          "url": "https://www.youtube.com/watch?v=0RiDPisQAzM",
+          "youtube_id": "0RiDPisQAzM",
+          "thumbnail": "https://img.youtube.com/vi/0RiDPisQAzM/maxresdefault.jpg",
+          "question_en": "How can changes in daylight during winter affect people's mood?",
+          "question_kr": "겨울철 낮의 길이 변화는 사람들의 기분에 어떤 영향을 줄 수 있을까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Use the concepts below to connect mistletoe's biology with the winter custom.",
+      "intro_kr": "아래 개념을 활용해 겨우살이의 생물학적 특징과 겨울 풍습을 연결해 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how mistletoe's biology and cultural meaning connect; include at least two concepts.",
+      "prompt_kr": "겨우살이의 생물학적 특징과 문화적 의미가 어떻게 연결되는지 영어로 2~3문장으로 쓰세요. 개념을 두 가지 이상 포함하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "hemiparasite",
+          "label_en": "hemiparasite",
+          "label_kr": "반기생식물",
+          "keywords": [
+            "hemiparasite",
+            "mistletoe",
+            "host tree",
+            "photosynthesis"
+          ]
+        },
+        {
+          "id": "seed_spread",
+          "label_en": "seed dispersal",
+          "label_kr": "씨앗 퍼뜨리기",
+          "keywords": [
+            "seed dispersal",
+            "birds",
+            "berries",
+            "spread"
+          ]
+        },
+        {
+          "id": "tradition",
+          "label_en": "tradition",
+          "label_kr": "전통",
+          "keywords": [
+            "tradition",
+            "custom",
+            "myth",
+            "winter"
+          ]
+        }
+      ],
+      "model_en": "Mistletoe is a hemiparasite that grows on a host tree, and birds can help spread its seeds. Its striking winter appearance and the stories around it became linked with a kissing custom.",
+      "model_kr": "겨우살이는 숙주 나무에서 자라는 반기생식물이며, 새가 씨앗을 퍼뜨리는 데 도움을 줄 수 있습니다. 겨울에도 눈에 띄는 모습과 겨우살이에 얽힌 이야기가 키스 풍습과 연결되었습니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-25",
+    "theme": {
+      "id": "exoplanets_life",
+      "icon": "🔭",
+      "en": "Exoplanets · Life",
+      "kr": "외계행성 · 생명",
+      "weekday_index": 4,
+      "weekday_en": "Friday",
+      "weekday_kr": "금요일"
+    },
+    "apod": {
+      "date": "2026-12-24",
+      "title": "A Christmas Tree Star Cluster in X-Rays",
+      "title_kr": "A Christmas Tree Star Cluster in X-Rays",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "X-ray: NASA/CXC/SAO; Optical: B. Meincke; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "credit_line": "NASA APOD · 2026.12.24 · Credit & Copyright: X-ray: NASA/CXC/SAO; Optical: B. Meincke; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "reference_credit": "NASA APOD · 2026.12.24 · X-ray: NASA/CXC/SAO; Optical: B. Meincke; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "Many lights on the Christmas Tree Star Cluster shine in X-rays. The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn. The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA's Chandra X-ray Observatory. (For a comparison, our Sun is about 4.5 billion years old.) The more massive and hotter a star is, the faster it evolves. Among the young stars in NGC 2264, there are B-type stars hotter than 10 thousand kelvins. Some of them change their brightness periodically over a few days in a pattern that can provide information about their internal composition or accretion from a companion star. These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights. Important Note: Yesterday's APOD has been updated to correctly attribute the work to Kalecgos He, Moqi Wang, and Venturing into the Stars. Tomorrow's image: a snow angel",
+      "explanation_kr": "Many lights on the Christmas Tree Star Cluster shine in X-rays. The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn. The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA's Chandra X-ray Observatory. (For a comparison, our Sun is about 4.5 billion years old.) The more massive and hotter a star is, the faster it evolves. Among the young stars in NGC 2264, there are B-type stars hotter than 10 thousand kelvins. Some of them change their brightness periodically over a few days in a pattern that can provide information about their internal composition or accretion from a companion star. These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights. Important Note: Yesterday's APOD has been updated to correctly attribute the work to Kalecgos He, Moqi Wang, and Venturing into the Stars. Tomorrow's image: a snow angel",
+      "page_url": "https://science.nasa.gov/image-article/apod-2025-december-25-unicorn-fox-fur-and-christmas-tree/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "Many lights on the Christmas Tree Star Cluster shine in X-rays. The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn.",
+      "summary_kr": "Many lights on the Christmas Tree Star Cluster shine in X-rays. The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "🔭",
+          "tag_en": "Exoplanets",
+          "tag_kr": "외계행성",
+          "title_en": "Finding worlds by their shadow",
+          "title_kr": "그림자로 다른 세계를 찾는다",
+          "text_en": "Most exoplanets are too faint to see directly. Astronomers watch a star’s light dip slightly when a planet crosses in front of it — and sometimes the spectrum reveals what the planet’s air is made of.",
+          "text_kr": "대부분의 외계행성은 직접 보기 어려울 만큼 희미합니다. 행성이 별 앞을 지날 때 별빛이 살짝 어두워지는 것을 관측하고, 스펙트럼으로 그 행성 대기의 성분을 알아내기도 합니다."
+        },
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "constellation",
+          "meaning_en": "a pattern of stars that people name in the sky",
+          "meaning_kr": "사람들이 하늘에서 이름 붙인 별의 무늬",
+          "example_en": "Astronomers used the idea of “constellation” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘constellation’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "telescope",
+          "meaning_en": "an instrument that collects light to see distant objects",
+          "meaning_kr": "멀리 있는 천체의 빛을 모아 보는 기구",
+          "example_en": "Astronomers used the idea of “telescope” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘telescope’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "star",
+          "meaning_en": "a huge ball of hot gas that makes its own light",
+          "meaning_kr": "스스로 빛을 내는 거대한 뜨거운 가스 덩어리",
+          "example_en": "Astronomers used the idea of “star” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘star’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "dust",
+          "meaning_en": "tiny solid grains floating in space",
+          "meaning_kr": "우주에 떠다니는 아주 작은 고체 알갱이",
+          "example_en": "Astronomers used the idea of “dust” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘dust’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “A Christmas Tree Star Cluster in X-Rays”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘A Christmas Tree Star Cluster in X-Rays’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of A Christmas Tree Star Cluster in X-Rays because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": []
+  }
+}

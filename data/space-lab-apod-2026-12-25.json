@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-12-25T08:25:35+08:00",
+  "apod": {
+    "date": "2026-12-24",
+    "title": "A Christmas Tree Star Cluster in X-Rays",
+    "explanation": "Many lights on the Christmas Tree Star Cluster shine in X-rays. The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264, in the constellation of Monoceros, the Unicorn. The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA's Chandra X-ray Observatory. (For a comparison, our Sun is about 4.5 billion years old.) The more massive and hotter a star is, the faster it evolves. Among the young stars in NGC 2264, there are B-type stars hotter than 10 thousand kelvins. Some of them change their brightness periodically over a few days in a pattern that can provide information about their internal composition or accretion from a companion star. These brightness variations can be detected by telescopes, but they are too subtle and slow to make for good blinking holiday lights. Important Note: Yesterday's APOD has been updated to correctly attribute the work to Kalecgos He, Moqi Wang, and Venturing into the Stars. Tomorrow's image: a snow angel",
+    "image_url": "",
+    "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+    "credit": "X-ray: NASA/CXC/SAO; Optical: B. Meincke; Image Processing: NASA/CXC/SAO/L. Frattare",
+    "page_url": "https://science.nasa.gov/image-article/apod-2025-december-25-unicorn-fox-fur-and-christmas-tree/",
+    "source": "NASA Astronomy Picture of the Day",
+    "media_type": "image",
+    "fetched_via": "apod-page",
+    "license_status": "copyrighted",
+    "license_basis": "individual copyright holder named",
+    "reuse_confirmed": false,
+    "fetched_at": "2026-12-25T08:24:06+08:00",
+    "image_mode": "link_only",
+    "local_image": "",
+    "ai_generated": false,
+    "ai_error": "dall-e-3 HTTP 400: The model 'dall-e-3' does not exist."
+  }
+}
