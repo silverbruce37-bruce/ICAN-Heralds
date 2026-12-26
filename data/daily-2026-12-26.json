@@ -1,0 +1,988 @@
+{
+  "edition_date": "2026-12-26",
+  "header_date_line": "SATURDAY, DECEMBER 26, 2026 | PHILIPPINES | VOL. 238",
+  "dashboard": {
+    "php_krw_rate": "20.80",
+    "weather_en": "28°C Clear",
+    "weather_kr": "28°C 맑음",
+    "date": "2026.12.26",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 25°",
+    "weather_range_kr": "최고 34° / 최저 25°",
+    "weather_pop": 83,
+    "date_iso": "2026-12-26",
+    "updated_at_pht": "2026-12-26 08:25 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Holiday road crashes put motorcycle safety in focus",
+    "headline_kr": "연휴 교통사고 집계, 오토바이 안전에 관심 집중",
+    "subtitle_en": "The Department of Health logged 500 road-crash injury cases since December 21, with most involving motorcycles. The figures make careful travel and clear safety information especially relevant during the holiday period.",
+    "subtitle_kr": "보건부는 12월 21일 이후 교통사고 부상 사례 500건을 집계했으며, 대부분 오토바이와 관련됐습니다. 연휴 기간에는 신중한 이동과 명확한 안전 정보가 특히 중요합니다.",
+    "body_en": [
+      "The Department of Health reported 500 road-crash injury cases since December 21, and said most involved motorcycles. Philstar separately reported 500 road-crash incidents recorded as of Christmas. These are the figures stated in the headlines; they do not explain the circumstances of each crash.",
+      "For Korean residents in the Philippines, the reports are a reminder to plan holiday journeys carefully and to take extra care when motorcycles are part of the trip. The headlines do not identify particular roads or give travel advice, so readers should check current local guidance rather than assume where the risks are greatest.",
+      "Safety depends on more than a number: people need reliable information they can act on. That is accountability—being clear about what has been counted and what remains unknown. Better reporting can help the public understand the pattern without treating every rider or journey as the same."
+    ],
+    "body_kr": [
+      "보건부는 12월 21일 이후 교통사고 부상 사례 500건을 집계했으며, 대부분 오토바이와 관련됐다고 밝혔습니다. 필스타는 크리스마스 현재 교통사고 500건이 기록됐다고 별도로 보도했습니다. 이는 헤드라인에 나온 수치이며, 각 사고가 어떤 상황에서 발생했는지는 설명하지 않습니다.",
+      "필리핀에 거주하는 한국인에게 이번 보도는 연휴 이동을 신중히 계획하고 오토바이를 이용할 때 각별히 주의하라는 신호입니다. 헤드라인에는 특정 도로나 구체적인 이동 지침이 나오지 않으므로, 위험이 큰 곳을 추측하기보다 현지의 최신 안내를 확인하는 편이 좋습니다.",
+      "안전은 숫자만으로 보장되지 않습니다. 사람들이 실제 행동에 옮길 수 있는 믿을 만한 정보도 필요합니다. 여기서 중요한 원칙은 책임성입니다. 무엇을 집계했고 무엇은 아직 모르는지 분명히 밝히는 것입니다. 정확한 보도는 모든 운전자와 여정을 똑같이 취급하지 않으면서 사고 양상을 이해하는 데 도움을 줄 수 있습니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013692/doh-logs-500-road-crash-injury-cases-since-dec-21-most-involve-motorcycles/story/",
+    "image_seed": "cover-2026-12-26",
+    "image_query": "motorcycle road safety Philippines",
+    "image_caption": "Illustration: A motorcyclist traveling on a Philippine road. Based on GMA News, December 25, 2026.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "More than 14,600 firecrackers seized in online-selling crackdown",
+    "headline_kr": "온라인 판매 단속으로 폭죽 14,600개 이상 압수",
+    "lead_en": "Philstar reports that authorities seized more than 14,600 firecrackers in a crackdown on online selling. The headline does not specify where the seizures took place or describe the items, so residents should rely on official local safety notices for practical guidance.",
+    "lead_kr": "필스타는 온라인 판매 단속 과정에서 폭죽 14,600개 이상이 압수됐다고 보도했습니다. 헤드라인에는 압수 장소나 물품의 종류가 나오지 않으므로, 구체적인 안전 지침은 현지 당국의 공식 안내를 확인해야 합니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/26/2579132/over-14600-firecrackers-seized-online-selling-crackdown",
+    "image_seed": "feat-2026-12-26",
+    "image_query": "firecracker safety enforcement",
+    "desk": "Safety Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "No fare hikes planned amid falling fuel-price trend",
+      "headline_kr": "연료 가격 하락세에도 운임 인상 계획 없어",
+      "summary_en": "Philstar reports that fare hikes are not planned amid a trend of falling fuel prices. The headline does not identify particular routes or transport services.",
+      "summary_kr": "필스타는 연료 가격 하락세 속에 운임 인상 계획이 없다고 보도했습니다. 헤드라인에는 해당되는 노선이나 교통수단이 구체적으로 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/26/2579131/no-fare-hikes-amid-falling-fuel-prices-trend",
+      "image_seed": "news1-2026-12-26",
+      "image_query": "Philippines public transport fares",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Sarah Geronimo and Matteo Guidicelli announce first child",
+      "headline_kr": "사라 헤로니모와 마테오 구이디첼리, 첫 아이 소식 발표",
+      "summary_en": "Rappler reports that the couple announced their first child on Christmas Eve. The headline gives no further details.",
+      "summary_kr": "래플러는 두 사람이 크리스마스이브에 첫 아이 소식을 발표했다고 보도했습니다. 헤드라인에는 그 밖의 세부 내용은 담기지 않았습니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/people/actors/sarah-geronimo-matteo-guidicelli-first-baby/",
+      "image_seed": "news2-2026-12-26",
+      "image_query": "Filipino celebrity family announcement",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "AFP chief visits West Philippine Sea bases on Christmas Eve",
+      "headline_kr": "AFP 참모총장, 크리스마스이브에 서필리핀해 기지 방문",
+      "summary_en": "Philstar reports that the Armed Forces of the Philippines chief visited bases in the West Philippine Sea on Christmas Eve. The headline does not give further details about the visit.",
+      "summary_kr": "필스타는 필리핀군 참모총장이 크리스마스이브에 서필리핀해 기지를 방문했다고 보도했습니다. 방문에 관한 추가 내용은 헤드라인에 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/26/2579126/afp-chief-visits-west-philippine-sea-bases-christmas-eve",
+      "image_seed": "news3-2026-12-26",
+      "image_query": "Philippine maritime base visit",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Kanlaon threat disrupts La Carlota City's Christmas",
+      "headline_kr": "칸라온 화산 위협에 라카를로타시 크리스마스 행사 차질",
+      "summary_en": "GMA News reports that the Kanlaon threat disrupted Christmas celebrations for residents of La Carlota City. The headline does not specify the nature of the threat or the measures taken.",
+      "summary_kr": "GMA 뉴스는 칸라온 화산 위협으로 라카를로타시 주민들의 크리스마스 기념행사에 차질이 생겼다고 보도했습니다. 위협의 구체적인 내용이나 대응 조치는 헤드라인에 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013735/kanlaon-threat-disrupts-istmas-celebrations-of-la-carlota-city-residents/story/",
+      "image_seed": "news4-2026-12-26",
+      "image_query": "Kanlaon volcano community safety",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The duty to explain your actions and accept responsibility for their results.",
+    "definition_kr": "자신의 행동을 설명하고 그 결과에 책임지는 의무.",
+    "example_en": "Clear reporting helps the public ask for accountability when road-safety decisions are made.",
+    "example_kr": "명확한 보도는 도로 안전에 관한 결정이 내려질 때 시민이 책임을 물을 수 있게 돕습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "When people share a road or make a public decision, they need a way to ask who did what and why. Accountability means that someone must explain the choice and its result.",
+      "rule_kr": "사람들이 도로를 함께 이용하거나 공공 결정을 내릴 때는 누가 무엇을 왜 했는지 물을 수 있어야 합니다. 책임성은 결정과 그 결과를 설명해야 한다는 뜻입니다.",
+      "reality_en": "That rule supports trust and safety. In real life, it means explaining what was counted, what is still unknown, and who is responsible for the next step.",
+      "reality_kr": "이 원칙은 신뢰와 안전을 뒷받침합니다. 실제로는 무엇을 집계했고 무엇을 아직 모르는지, 다음 조치를 누가 맡는지 설명하는 것입니다.",
+      "sandcastle_en": "The rule cracks when a number is shared without enough context to understand it, or when nobody explains what should happen next. Then the word sounds important but cannot help people make a safer choice.",
+      "sandcastle_kr": "수치만 공개하고 그 뜻을 이해할 맥락을 주지 않거나, 다음에 무엇을 할지 아무도 설명하지 않으면 원칙이 흔들립니다. 그러면 그럴듯한 말만 남고 사람들의 안전한 선택에는 도움이 되지 않습니다.",
+      "new_axis_en": "For today's road-crash story, ask for both clear evidence and a useful next step. A good safety decision should be explainable and help people act, without claiming that the headline tells us more than it does.",
+      "new_axis_kr": "오늘 교통사고 보도에서는 분명한 근거와 실제로 도움이 되는 다음 조치를 함께 요구해 보세요. 좋은 안전 결정은 설명할 수 있어야 하며, 헤드라인에 없는 사실까지 안다고 주장하지 않아야 합니다.",
+      "kid_prompt_en": "The report gives a road-crash count but not every detail; what would you ask officials to explain so people can travel more safely?",
+      "kid_prompt_kr": "보도에는 교통사고 집계가 있지만 모든 세부 내용은 없습니다. 사람들이 더 안전하게 이동하도록 당국에 무엇을 설명해 달라고 묻고 싶나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that public agencies should explain what a safety statistic does not tell us? Use today's road-crash report and your own reasons.",
+    "det_question_kr": "공공기관은 안전 통계가 알려주지 않는 내용도 설명해야 한다는 데 동의하나요, 동의하지 않나요? 오늘의 교통사고 보도와 자신의 이유를 활용해 답하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason using accountability. 3. Use the road-crash report as evidence. 4. End with the benefit of your approach.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. accountability를 활용해 이유를 하나 듭니다. 3. 교통사고 보도를 근거로 듭니다. 4. 그 접근법의 이점을 말하며 마무리합니다.",
+    "det_link_en": "Use the cover story's distinction between the reported crash figures and the details the headlines do not provide.",
+    "det_link_kr": "커버 스토리에서 보도된 사고 수치와 헤드라인에 나오지 않은 세부 내용을 구분한 부분을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the information a report leaves out affect what we can reasonably know from a public statistic?",
+    "tok_question_kr": "보도에서 빠진 정보는 공공 통계를 통해 합리적으로 알 수 있는 내용에 어떤 영향을 미칠까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A headline that reports a count but gives no circumstances can support awareness of a problem, but not a conclusion about why each case happened.",
+    "claim_kr": "수치는 전하지만 각 사례의 상황은 밝히지 않은 헤드라인은 문제를 알리는 근거가 될 수 있지만, 사고 원인을 단정하는 근거는 되기 어렵습니다.",
+    "counterclaim_en": "Even a brief count may be useful for drawing attention to a safety concern, although it cannot answer every question about individual cases.",
+    "counterclaim_kr": "간단한 집계도 안전 문제에 관심을 모으는 데 유용할 수 있습니다. 다만 개별 사례에 관한 모든 질문에 답해 주지는 못합니다.",
+    "teded_keyword": "interpreting statistics",
+    "teded_why_en": "Look for a lesson explaining how counts can inform us while leaving important context or causes unknown.",
+    "teded_why_kr": "집계 수치가 정보를 주면서도 중요한 맥락이나 원인은 밝혀주지 못할 수 있는 이유를 설명하는 수업을 찾아보세요.",
+    "think_task_en": "The cover reports road-crash injury cases and says most involved motorcycles, but gives no circumstances for individual crashes. Separate what the headline supports from what a reader would still need to know before proposing a specific cause.",
+    "think_task_kr": "커버 기사는 교통사고 부상 사례를 집계하고 대부분 오토바이와 관련됐다고 전하지만, 개별 사고의 상황은 설명하지 않습니다. 헤드라인으로 뒷받침되는 내용과 구체적인 원인을 제안하기 전에 더 알아야 할 내용을 나누어 보세요.",
+    "dig_deeper_en": "Find the original Department of Health statement or bulletin behind the reported injury-case count. Compare its definitions and time period with the headline, and note what it does not establish.",
+    "dig_deeper_kr": "보도된 부상 사례 집계의 바탕이 된 보건부 원문 발표나 공지를 찾아보세요. 원문의 정의와 집계 기간을 헤드라인과 비교하고, 그 자료만으로 확정할 수 없는 내용도 적어 보세요.",
+    "essay_task_en": "Write about 150 words on what a public statistic can and cannot establish. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing. Refer to the cover story and explain how missing context should shape a reader's confidence.",
+    "essay_task_kr": "공공 통계가 무엇을 입증할 수 있고 무엇은 입증할 수 없는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리, 인식 방법으로 이성과 언어를 활용하세요. 커버 기사를 언급하고, 맥락의 부재가 독자의 확신에 어떤 영향을 줘야 하는지 설명하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "The Department of Health has reported 500 road-crash injury cases since December 21, most involving motorcycles. Imagine local decision-makers planning a public response using only this information. Road users want clear guidance they can use, while motorcycle riders need not to be treated as if the headline explains every crash. Public officials must also explain what the figures do and do not show. With limited time and attention, the groups cannot all get every detail or every kind of response at once.",
+      "scenario_kr": "보건부는 12월 21일 이후 교통사고 부상 사례 500건을 집계했으며, 대부분 오토바이와 관련됐다고 밝혔습니다. 이 정보만으로 지역 의사결정자들이 대중 대응을 계획한다고 상상해 보세요. 도로 이용자는 실제로 활용할 수 있는 명확한 안내를 원하고, 오토바이 운전자는 헤드라인만으로 모든 사고가 설명되는 것처럼 취급받지 않기를 바랍니다. 공공기관은 수치가 보여주는 것과 보여주지 않는 것을 설명해야 합니다. 시간과 관심이 한정되어 있어 모든 집단이 원하는 세부 정보와 대응을 한꺼번에 제공할 수는 없습니다.",
+      "constraints": [
+        {
+          "en": "Road users need simple, timely guidance, while motorcycle riders need the report not to be treated as proof about every rider or crash.",
+          "kr": "도로 이용자는 간단하고 시의적절한 안내를 원하지만, 오토바이 운전자는 보도 내용을 모든 운전자나 사고에 대한 증거처럼 취급하지 않기를 바랍니다."
+        },
+        {
+          "en": "Officials have limited time and public attention for explaining the count and its limits.",
+          "kr": "당국이 집계와 그 한계를 설명하는 데 쓸 수 있는 시간과 대중의 관심은 한정되어 있습니다."
+        },
+        {
+          "en": "If officials focus only on a broad warning, people may not get the context needed to understand what the headline does not establish.",
+          "kr": "당국이 포괄적인 경고에만 집중하면, 헤드라인이 무엇을 입증하지 못하는지 이해하는 데 필요한 맥락을 사람들이 얻지 못할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a public response using the limited information and attention available. Explain how you would divide those resources, weigh road users' need for usable guidance against riders' need for fair treatment, and state what you would sacrifice and what you would safeguard first.",
+      "question_kr": "이용할 수 있는 정보와 관심이 한정된 상황에서 대중 대응 방안을 설계하세요. 자원을 어떻게 나눌지, 도로 이용자에게 필요한 실용적인 안내와 운전자에게 필요한 공정한 대우를 어떻게 저울질할지 설명하고, 무엇을 먼저 포기하고 무엇을 지킬지 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "The duty to explain actions and accept responsibility.",
+          "meaning_kr": "행동을 설명하고 책임지는 의무.",
+          "role_in_dilemma_en": "Accountability asks officials to explain both the reported count and what it cannot tell road users or riders.",
+          "role_in_dilemma_kr": "책임성은 당국이 집계 수치와 그 수치만으로 도로 이용자나 운전자에게 알려줄 수 없는 내용을 모두 설명하게 합니다."
+        },
+        {
+          "word": "context",
+          "meaning_en": "Information that helps explain the situation.",
+          "meaning_kr": "상황을 이해하는 데 도움이 되는 정보.",
+          "role_in_dilemma_en": "Context identifies what riders and the public would need beyond the headline before drawing conclusions about individual crashes.",
+          "role_in_dilemma_kr": "맥락은 개별 사고에 관해 결론을 내리기 전에 운전자와 대중이 헤드라인 외에 무엇을 더 알아야 하는지 보여줍니다."
+        },
+        {
+          "word": "equity",
+          "meaning_en": "Fairness that considers different needs and circumstances.",
+          "meaning_kr": "서로 다른 필요와 상황을 고려하는 공정성.",
+          "role_in_dilemma_en": "Equity helps weigh the public's need for usable guidance against riders' need not to be judged by an incomplete headline.",
+          "role_in_dilemma_kr": "형평성은 대중이 원하는 실용적인 안내와 불완전한 헤드라인만으로 평가받지 않으려는 운전자의 필요를 함께 고려하게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability is the duty to explain the count and its limits; context is the missing information needed to understand individual cases. Equity names the challenge of offering useful guidance without treating all riders as if the headline describes them.",
+          "body_kr": "accountability는 집계와 그 한계를 설명할 의무이고, context는 개별 사례를 이해하는 데 필요한 추가 정보입니다. equity는 헤드라인이 모든 운전자를 설명하는 것처럼 취급하지 않으면서 유용한 안내를 제공해야 하는 과제를 나타냅니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Road users want usable guidance, riders need fair treatment, and officials have only the reported count and limited time and attention in this scenario. The rule cracks if the headline is treated as enough context to explain why each crash happened.",
+          "body_kr": "도로 이용자는 실용적인 안내를 원하고, 운전자는 공정한 대우를 바라며, 이 상황에서 당국이 가진 것은 보도된 집계와 한정된 시간·관심뿐입니다. 헤드라인만으로 각 사고의 원인을 설명할 맥락이 충분하다고 여기는 순간 원칙이 흔들립니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF officials prioritize a short, broad warning, THEN road users get simple guidance, but riders may bear the cost of being judged without context. IF officials prioritize explaining the count's limits, THEN accountability and equity improve, but the guidance may be less immediate or simple.",
+          "body_kr": "IF 당국이 짧고 포괄적인 경고를 우선하면 THEN 도로 이용자는 간단한 안내를 얻지만, 운전자는 맥락 없이 평가받는 부담을 질 수 있습니다. IF 당국이 집계의 한계를 설명하는 일을 우선하면 THEN accountability와 equity는 강화되지만, 안내가 덜 즉각적이거나 덜 간단해질 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Use a standard of actionable guidance with visible limits: explain what people can do while stating what the reported count cannot establish. This protects public usefulness and fair treatment together, even if the message takes more care to prepare.",
+          "body_kr": "실행 가능한 안내와 분명한 한계를 함께 제시하는 기준을 세우세요. 사람들이 할 수 있는 일을 알려주면서 집계로 확정할 수 없는 내용도 밝혀야 합니다. 준비에 더 신중함이 필요하더라도 대중에게 유용한 정보와 공정한 대우를 함께 지킬 수 있습니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-26",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which word best names the duty officials face when sharing a count whose limits matter?",
+          "question_kr": "한계가 중요한 집계 수치를 공개할 때 당국이 지켜야 할 의무를 가장 잘 나타내는 단어는 무엇인가요?",
+          "options": [
+            {
+              "en": "Accountability",
+              "kr": "Accountability",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Speed",
+              "kr": "Speed",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Prediction",
+              "kr": "Prediction",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This identifies the duty to explain both what the report says and what it does not establish.",
+          "explain_kr": "이 답은 보도가 말해주는 내용과 입증하지 못하는 내용을 모두 설명할 의무를 짚습니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What most clearly makes a conclusion about each crash uncertain in this scenario?",
+          "question_kr": "이 상황에서 각 사고에 대한 결론을 불확실하게 만드는 가장 큰 이유는 무엇인가요?",
+          "options": [
+            {
+              "en": "The headline gives no circumstances for individual crashes",
+              "kr": "The headline gives no circumstances for individual crashes",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The report mentions motorcycles",
+              "kr": "The report mentions motorcycles",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The count was reported publicly",
+              "kr": "The count was reported publicly",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This spots the missing context instead of treating the reported pattern as a full explanation.",
+          "explain_kr": "이 답은 보도된 양상을 완전한 설명으로 여기지 않고 빠진 맥락을 알아봅니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch names a real trade-off in the proposed response?",
+          "question_kr": "제안된 대응에서 실제 상충 관계를 나타내는 선택지는 무엇인가요?",
+          "options": [
+            {
+              "en": "A broad warning may be simple, but riders may be judged without context",
+              "kr": "A broad warning may be simple, but riders may be judged without context",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "A detailed explanation guarantees every crash is prevented",
+              "kr": "A detailed explanation guarantees every crash is prevented",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "No public response means all groups get complete information",
+              "kr": "No public response means all groups get complete information",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This recognizes that a simple message can help one need while imposing a fairness cost on another group.",
+          "explain_kr": "간단한 메시지가 한쪽의 필요를 돕는 동시에 다른 집단에 공정성의 비용을 지울 수 있음을 알아보는 답입니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard offers a way to judge a response without reducing it to a yes-or-no vote?",
+          "question_kr": "대응을 찬반 투표로 줄이지 않고 평가할 기준으로 가장 알맞은 것은 무엇인가요?",
+          "options": [
+            {
+              "en": "Give usable guidance while clearly stating the evidence's limits",
+              "kr": "Give usable guidance while clearly stating the evidence's limits",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Choose the shortest message regardless of its limits",
+              "kr": "Choose the shortest message regardless of its limits",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Avoid explaining how the count was reported",
+              "kr": "Avoid explaining how the count was reported",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard balances usefulness with honest limits rather than choosing one goal blindly.",
+          "explain_kr": "이 기준은 한 가지 목표만 무조건 고르지 않고 실용성과 정직한 한계 설명을 함께 고려합니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Prioritize a short public warning",
+          "label_kr": "간결한 대중 경고를 우선한다",
+          "summary_en": "Make the reported safety concern easy to understand.",
+          "summary_kr": "보도된 안전 문제를 쉽게 이해하도록 알립니다.",
+          "attack_en": "A broad warning may leave out the context the headline does not provide. Motorcycle riders may bear the cost if readers treat the report as a judgment about every rider or crash.",
+          "attack_kr": "포괄적인 경고는 헤드라인에 없는 맥락을 빠뜨릴 수 있습니다. 독자가 보도를 모든 운전자나 사고에 대한 판단으로 받아들이면 오토바이 운전자가 그 비용을 질 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Prioritize explaining the report's limits",
+          "label_kr": "보도의 한계를 설명하는 일을 우선한다",
+          "summary_en": "Make clear what the count cannot tell readers.",
+          "summary_kr": "집계만으로 알 수 없는 내용을 분명히 합니다.",
+          "attack_en": "If officials focus too much on qualification, road users may not receive simple guidance they can act on. People seeking practical information bear the cost of a message that is careful but hard to use.",
+          "attack_kr": "당국이 단서를 설명하는 데 지나치게 집중하면 도로 이용자는 실천할 수 있는 간단한 안내를 받지 못할 수 있습니다. 신중하지만 활용하기 어려운 메시지의 부담은 실용적인 정보를 원하는 사람들이 질 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "Clear reporting helps the public ask for ______ when road-safety decisions are made.",
+        "sentence_kr": "명확한 보도는 도로 안전에 관한 결정이 내려질 때 시민이 ______을 요구할 수 있게 돕습니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability"
+        ],
+        "explain_en": "Accountability fits because the sentence is about asking decision-makers to explain and take responsibility.",
+        "explain_kr": "의사결정자에게 설명과 책임을 요구하는 문장이므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "When someone in your family makes a plan for your study time, what would accountability look like?",
+        "prompt_kr": "가족이 여러분의 공부 시간을 계획할 때 accountability는 어떤 모습일까요?",
+        "example_en": "Accountability would mean that we explain our plan and check whether we followed it.",
+        "example_kr": "accountability란 계획을 설명하고 우리가 그 계획을 지켰는지 확인하는 것이라고 생각합니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should explain how they use shared time or money? Use accountability in your answer.",
+        "prompt_kr": "사람들은 함께 쓰는 시간이나 돈을 어떻게 사용하는지 설명해야 한다는 데 동의하나요? 답변에 accountability를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because accountability for …",
+            "hint_kr": "… 왜냐하면 …에 대한 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that people should explain how they use shared money because accountability helps others understand a decision. For this reason, I would explain what I spent and why."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "Department of Health",
+        "road-crash injury cases",
+        "since December 21",
+        "most involved motorcycles",
+        "reported count",
+        "missing circumstances"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-24",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "Why do we kiss under mistletoe?",
+    "title_kr": "우리는 왜 겨우살이 아래에서 키스할까?",
+    "speaker": "Carlos Reif",
+    "summary_en": "The sight of mistletoe may either send you scurrying or, if you have your eye on someone, awaiting an opportunity beneath its snow-white berries. But how did the festive tradition of kissing under mistletoe come about? Carlos Reif explains how this long-lived custom intertwines the mythology and biology of this intriguing plant.",
+    "summary_kr": "겨우살이를 보면 자리를 피하고 싶을 수도 있고, 마음에 두고 있는 사람이 있다면 눈처럼 하얀 열매 아래에서 기회를 기다리고 싶을 수도 있습니다. 그렇다면 겨우살이 아래에서 키스하는 축제 전통은 어떻게 생겨났을까요? 카를로스 레이프는 이 오래된 풍습이 흥미로운 식물인 겨우살이의 신화와 생물학을 어떻게 엮고 있는지 설명합니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=QtJqBiF6EF0",
+    "youtube_id": "QtJqBiF6EF0",
+    "thumbnail": "https://img.youtube.com/vi/QtJqBiF6EF0/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+        "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 전통은 어떻게 생겨났을까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow the steps from the plant’s biology to the human custom, and notice where the historical story remains uncertain.",
+      "intro_kr": "식물의 생물학에서 사람들의 풍습으로 이어지는 단계를 따라가며, 역사적 기원이 확실하지 않은 부분도 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+          "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 전통은 어떻게 생겨났을까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "A plant that stands out",
+              "title_kr": "눈에 띄는 식물",
+              "text_en": "Mistletoe stays green and grows on the branches of other trees. Its pale berries can stand out in winter, when many surrounding trees have lost their leaves.",
+              "text_kr": "겨우살이는 다른 나무의 가지에서 자라며 겨울에도 초록빛을 띱니다. 주변 나무의 잎이 많이 떨어지는 계절에는 연한 색의 열매가 더욱 눈에 띌 수 있습니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Stories gather around it",
+              "title_kr": "식물에 얽힌 이야기",
+              "text_en": "Across time, people connected unusual plants with stories and customs. Mistletoe appears in different traditions and myths, but no single origin for the kissing custom is certain.",
+              "text_kr": "사람들은 오래전부터 특별해 보이는 식물에 이야기와 풍습을 연결해 왔습니다. 겨우살이도 여러 전통과 신화에 등장하지만, 키스 풍습의 기원이 하나로 확실히 밝혀진 것은 아닙니다."
+            },
+            {
+              "step": "03",
+              "title_en": "A custom takes shape",
+              "title_kr": "풍습으로 자리 잡다",
+              "text_en": "Over time, the plant’s place in seasonal stories became linked with a festive kissing custom. Seeing mistletoe at a celebration can now remind people of that tradition.",
+              "text_kr": "시간이 흐르면서 계절 이야기 속 겨우살이는 축제 때 키스하는 풍습과 연결되었습니다. 오늘날 축제에서 겨우살이를 보면 사람들은 이 전통을 떠올리곤 합니다."
+            }
+          ],
+          "answer_en": "The festive tradition of kissing under mistletoe grew from stories and customs attached to the plant, though its exact origin is uncertain.",
+          "answer_kr": "겨우살이 아래에서 키스하는 축제 전통은 이 식물에 얽힌 이야기와 풍습에서 비롯되었지만, 정확한 기원은 확실하지 않습니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Explore how plants, stories, and shared customs can connect biology with other subjects and everyday life.",
+      "intro_kr": "식물과 이야기, 사람들이 함께 이어 온 풍습이 생물학을 다른 교과와 일상에 어떻게 연결하는지 살펴보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "A plant living on another plant",
+          "title_kr": "다른 식물에 기대어 사는 식물",
+          "text_en": "Mistletoe is a hemiparasite: it takes water and minerals from a host tree, while it can make some of its own food through photosynthesis. This is one example of how living things can depend on one another in an ecosystem.",
+          "text_kr": "겨우살이는 반기생식물로, 숙주 나무에서 물과 무기질을 얻으면서 광합성으로 스스로 양분을 만들기도 합니다. 생태계에서 생물들이 서로 의존하는 한 가지 사례입니다."
+        },
+        {
+          "tag_en": "social studies",
+          "tag_kr": "사회",
+          "title_en": "How customs carry stories",
+          "title_kr": "이야기를 이어 주는 풍습",
+          "text_en": "A custom can survive even when people are unsure exactly how it began, because families and communities keep repeating it. Comparing different accounts helps us distinguish a documented fact from a popular explanation.",
+          "text_kr": "사람들은 풍습의 정확한 시작을 몰라도 가족이나 공동체 안에서 계속 이어 갈 수 있습니다. 서로 다른 설명을 비교하면 기록으로 확인된 사실과 널리 알려진 이야기를 구별하는 데 도움이 됩니다."
+        },
+        {
+          "tag_en": "civics",
+          "tag_kr": "시민 교육",
+          "title_en": "Traditions and responsibility",
+          "title_kr": "전통과 책임",
+          "text_en": "Shared customs work best when people respect one another’s choices and boundaries. In the same way, accountability means explaining your actions and accepting responsibility for their results, including choices that affect others’ safety.",
+          "text_kr": "함께하는 풍습은 서로의 선택과 경계를 존중할 때 더 바람직하게 이어집니다. 마찬가지로 책임성은 자신의 행동을 설명하고 그 결과를 받아들이는 것으로, 다른 사람의 안전에 영향을 주는 선택도 포함합니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The duty to explain your actions and accept responsibility for their results. Connect it with today’s cover story: Holiday road crashes put motorcycle safety in focus",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 자신의 행동을 설명하고 그 결과에 책임지는 의무. 오늘의 커버 스토리와 연결해 보세요: 연휴 교통사고 집계, 오토바이 안전에 관심 집중",
+        "word": "accountability",
+        "word_def_en": "The duty to explain your actions and accept responsibility for their results.",
+        "word_def_kr": "자신의 행동을 설명하고 그 결과에 책임지는 의무.",
+        "cover_en": "Holiday road crashes put motorcycle safety in focus",
+        "cover_kr": "연휴 교통사고 집계, 오토바이 안전에 관심 집중",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use each video to ask a new question about patterns, sharing, or how our surroundings affect us.",
+      "intro_kr": "각 영상을 보며 자연의 무늬, 나눔, 주변 환경이 우리에게 미치는 영향에 관한 질문을 탐구해 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "The science of snowflakes",
+          "url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
+          "youtube_id": "FwGH4gulLX4",
+          "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg",
+          "question_en": "How do temperature and water shape the patterns of snowflakes?",
+          "question_kr": "온도와 물은 눈송이의 무늬를 어떻게 만들어 낼까요?"
+        },
+        {
+          "index": 1,
+          "title": "What is a gift economy?",
+          "url": "https://www.youtube.com/watch?v=EaxjxICgahc",
+          "youtube_id": "EaxjxICgahc",
+          "thumbnail": "https://img.youtube.com/vi/EaxjxICgahc/maxresdefault.jpg",
+          "question_en": "How can people exchange gifts and build relationships without using money?",
+          "question_kr": "사람들은 돈을 쓰지 않고 어떻게 선물을 주고받으며 관계를 맺을 수 있을까요?"
+        },
+        {
+          "index": 2,
+          "title": "Winter got you feeling down? Watch this",
+          "url": "https://www.youtube.com/watch?v=0RiDPisQAzM",
+          "youtube_id": "0RiDPisQAzM",
+          "thumbnail": "https://img.youtube.com/vi/0RiDPisQAzM/maxresdefault.jpg",
+          "question_en": "How can shorter, darker winter days affect a person’s mood?",
+          "question_kr": "겨울의 짧고 어두운 낮은 사람의 기분에 어떤 영향을 줄 수 있을까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine the plant science, the custom, and a careful note about what we do not know for sure.",
+      "intro_kr": "식물의 과학적 특징과 풍습을 연결하고, 확실히 알 수 없는 점도 신중하게 써 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how mistletoe’s biology and human stories are linked to the kissing custom. Include one careful note about the custom’s uncertain origin.",
+      "prompt_kr": "겨우살이의 생물학적 특징과 사람들의 이야기가 키스 풍습에 어떻게 연결되는지 영어로 2~3문장 써 보세요. 풍습의 기원이 확실하지 않다는 점도 신중하게 덧붙이세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "hemiparasite",
+          "label_en": "Hemiparasite",
+          "label_kr": "반기생식물",
+          "keywords": [
+            "hemiparasite",
+            "host plant",
+            "partly self-feeding",
+            "photosynthesis"
+          ]
+        },
+        {
+          "id": "winter",
+          "label_en": "Winter appearance",
+          "label_kr": "겨울의 모습",
+          "keywords": [
+            "evergreen",
+            "winter",
+            "pale berries",
+            "stands out"
+          ]
+        },
+        {
+          "id": "tradition",
+          "label_en": "Custom and origin",
+          "label_kr": "풍습과 기원",
+          "keywords": [
+            "custom",
+            "tradition",
+            "stories",
+            "uncertain origin"
+          ]
+        }
+      ],
+      "model_en": "Mistletoe is a hemiparasite that stays green on host trees, so it can stand out in winter. Stories and customs linked to the plant became connected with festive kissing, but the custom’s exact origin is uncertain.",
+      "model_kr": "겨우살이는 숙주 나무에서 초록빛을 유지하는 반기생식물이라 겨울에 눈에 띌 수 있습니다. 이 식물에 얽힌 이야기와 풍습이 축제 때 키스하는 전통으로 이어졌지만, 그 정확한 기원은 확실하지 않습니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-26",
+    "theme": {
+      "id": "space_quiz",
+      "icon": "🧠",
+      "en": "Space Quiz Review",
+      "kr": "우주 퀴즈 복습",
+      "weekday_index": 5,
+      "weekday_en": "Saturday",
+      "weekday_kr": "토요일"
+    },
+    "apod": {
+      "date": "2026-12-25",
+      "title": "Star Forming Region S106: The Celestial Snow Angel",
+      "title_kr": "Star Forming Region S106: The Celestial Snow Angel",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "X-ray: NASA/CXC/SAO; Optical/Infrared: NASA/ESA/STScI/HST, NAOJ/Mauna Kea/Subaru; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "credit_line": "NASA APOD · 2026.12.25 · Credit & Copyright: X-ray: NASA/CXC/SAO; Optical/Infrared: NASA/ESA/STScI/HST, NAOJ/Mauna Kea/Subaru; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "reference_credit": "NASA APOD · 2026.12.25 · X-ray: NASA/CXC/SAO; Optical/Infrared: NASA/ESA/STScI/HST, NAOJ/Mauna Kea/Subaru; Image Processing: NASA/CXC/SAO/L. Frattare",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "How does an angel get its wings? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 (S106), observed in visible light by NASA’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory. At the center there is a massive, hot star called IRS4 (Infrared Source 4). It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and turn into a neutron star or a black hole. For now, the ultraviolet light of this star ionizes the gas around it, which shines as an emission nebula, shaping the wings of the Celestial Snow Angel. Tomorrow's image: nuit étoilée",
+      "explanation_kr": "How does an angel get its wings? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 (S106), observed in visible light by NASA’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory. At the center there is a massive, hot star called IRS4 (Infrared Source 4). It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and turn into a neutron star or a black hole. For now, the ultraviolet light of this star ionizes the gas around it, which shines as an emission nebula, shaping the wings of the Celestial Snow Angel. Tomorrow's image: nuit étoilée",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "How does an angel get its wings? In this case, it all starts with a star.",
+      "summary_kr": "How does an angel get its wings? In this case, it all starts with a star.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "black hole",
+          "meaning_en": "a place where gravity is so strong that not even light can escape",
+          "meaning_kr": "빛조차 빠져나오지 못할 만큼 중력이 센 곳",
+          "example_en": "Astronomers used the idea of “black hole” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘black hole’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "light-year",
+          "meaning_en": "the distance light travels in one year (about 9.46 trillion km)",
+          "meaning_kr": "빛이 1년 동안 가는 거리(약 9조 4,600억 km)",
+          "example_en": "Astronomers used the idea of “light-year” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘light-year’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "supernova",
+          "meaning_en": "the explosive death of a massive star",
+          "meaning_kr": "무거운 별이 폭발하며 끝나는 순간",
+          "example_en": "Astronomers used the idea of “supernova” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘supernova’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “Star Forming Region S106: The Celestial Snow Angel”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘Star Forming Region S106: The Celestial Snow Angel’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of Star Forming Region S106: The Celestial Snow Angel because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": [
+      {
+        "q_en": "How long does light from the Sun take to reach Earth?",
+        "q_kr": "태양의 빛이 지구에 도착하기까지 얼마나 걸릴까요?",
+        "options": [
+          {
+            "en": "About 8 minutes",
+            "kr": "약 8분"
+          },
+          {
+            "en": "About 8 seconds",
+            "kr": "약 8초"
+          },
+          {
+            "en": "About 8 hours",
+            "kr": "약 8시간"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Sunlight crosses about 150 million km at 300,000 km/s — roughly 8 minutes.",
+        "explain_kr": "햇빛은 약 1억 5천만 km를 초속 30만 km로 날아와 약 8분이 걸립니다."
+      },
+      {
+        "q_en": "Why does ice float on liquid water?",
+        "q_kr": "얼음은 왜 액체 물 위에 뜰까요?",
+        "options": [
+          {
+            "en": "Ice is less dense than liquid water",
+            "kr": "얼음이 액체 물보다 밀도가 작기 때문에"
+          },
+          {
+            "en": "Ice is colder, so it becomes lighter",
+            "kr": "얼음은 차가워서 가벼워지므로"
+          },
+          {
+            "en": "Water pushes ice upward by magnetism",
+            "kr": "물이 자력으로 얼음을 밀어 올리므로"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Hydrogen bonds hold ice in an open hexagonal structure, so the same mass takes more space and floats.",
+        "explain_kr": "수소 결합이 얼음을 열린 육각 구조로 잡아 주어 같은 질량이 더 큰 부피를 차지해 뜹니다."
+      },
+      {
+        "q_en": "What force keeps planets in orbit around the Sun?",
+        "q_kr": "행성이 태양 주위를 도는 것을 붙잡아 주는 힘은 무엇일까요?",
+        "options": [
+          {
+            "en": "Gravity",
+            "kr": "중력"
+          },
+          {
+            "en": "Friction",
+            "kr": "마찰력"
+          },
+          {
+            "en": "Magnetism",
+            "kr": "자력"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "The Sun’s gravity continuously pulls the planets inward, bending their straight-line motion into orbits.",
+        "explain_kr": "태양의 중력이 행성을 계속 안쪽으로 당겨, 직진하던 운동이 궤도로 휘어집니다."
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "title_kr": "우리는 왜 겨우살이 아래에서 키스할까?",
+  "summary_kr": "겨우살이를 보면 자리를 피하고 싶을 수도 있고, 마음에 두고 있는 사람이 있다면 눈처럼 하얀 열매 아래에서 기회를 기다리고 싶을 수도 있습니다. 그렇다면 겨우살이 아래에서 키스하는 축제 전통은 어떻게 생겨났을까요? 카를로스 레이프는 이 오래된 풍습이 흥미로운 식물인 겨우살이의 신화와 생물학을 어떻게 엮고 있는지 설명합니다.",
+  "question_kr": [
+    "그렇다면 겨우살이 아래에서 키스하는 축제 전통은 어떻게 생겨났을까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow the steps from the plant’s biology to the human custom, and notice where the historical story remains uncertain.",
+    "intro_kr": "식물의 생물학에서 사람들의 풍습으로 이어지는 단계를 따라가며, 역사적 기원이 확실하지 않은 부분도 살펴보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "A plant that stands out",
+            "title_kr": "눈에 띄는 식물",
+            "text_en": "Mistletoe stays green and grows on the branches of other trees. Its pale berries can stand out in winter, when many surrounding trees have lost their leaves.",
+            "text_kr": "겨우살이는 다른 나무의 가지에서 자라며 겨울에도 초록빛을 띱니다. 주변 나무의 잎이 많이 떨어지는 계절에는 연한 색의 열매가 더욱 눈에 띌 수 있습니다."
+          },
+          {
+            "step": "02",
+            "title_en": "Stories gather around it",
+            "title_kr": "식물에 얽힌 이야기",
+            "text_en": "Across time, people connected unusual plants with stories and customs. Mistletoe appears in different traditions and myths, but no single origin for the kissing custom is certain.",
+            "text_kr": "사람들은 오래전부터 특별해 보이는 식물에 이야기와 풍습을 연결해 왔습니다. 겨우살이도 여러 전통과 신화에 등장하지만, 키스 풍습의 기원이 하나로 확실히 밝혀진 것은 아닙니다."
+          },
+          {
+            "step": "03",
+            "title_en": "A custom takes shape",
+            "title_kr": "풍습으로 자리 잡다",
+            "text_en": "Over time, the plant’s place in seasonal stories became linked with a festive kissing custom. Seeing mistletoe at a celebration can now remind people of that tradition.",
+            "text_kr": "시간이 흐르면서 계절 이야기 속 겨우살이는 축제 때 키스하는 풍습과 연결되었습니다. 오늘날 축제에서 겨우살이를 보면 사람들은 이 전통을 떠올리곤 합니다."
+          }
+        ],
+        "answer_en": "The festive tradition of kissing under mistletoe grew from stories and customs attached to the plant, though its exact origin is uncertain.",
+        "answer_kr": "겨우살이 아래에서 키스하는 축제 전통은 이 식물에 얽힌 이야기와 풍습에서 비롯되었지만, 정확한 기원은 확실하지 않습니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "Explore how plants, stories, and shared customs can connect biology with other subjects and everyday life.",
+    "intro_kr": "식물과 이야기, 사람들이 함께 이어 온 풍습이 생물학을 다른 교과와 일상에 어떻게 연결하는지 살펴보세요.",
+    "crosslinks": [
+      {
+        "tag_en": "biology",
+        "tag_kr": "생물",
+        "title_en": "A plant living on another plant",
+        "title_kr": "다른 식물에 기대어 사는 식물",
+        "text_en": "Mistletoe is a hemiparasite: it takes water and minerals from a host tree, while it can make some of its own food through photosynthesis. This is one example of how living things can depend on one another in an ecosystem.",
+        "text_kr": "겨우살이는 반기생식물로, 숙주 나무에서 물과 무기질을 얻으면서 광합성으로 스스로 양분을 만들기도 합니다. 생태계에서 생물들이 서로 의존하는 한 가지 사례입니다."
+      },
+      {
+        "tag_en": "social studies",
+        "tag_kr": "사회",
+        "title_en": "How customs carry stories",
+        "title_kr": "이야기를 이어 주는 풍습",
+        "text_en": "A custom can survive even when people are unsure exactly how it began, because families and communities keep repeating it. Comparing different accounts helps us distinguish a documented fact from a popular explanation.",
+        "text_kr": "사람들은 풍습의 정확한 시작을 몰라도 가족이나 공동체 안에서 계속 이어 갈 수 있습니다. 서로 다른 설명을 비교하면 기록으로 확인된 사실과 널리 알려진 이야기를 구별하는 데 도움이 됩니다."
+      },
+      {
+        "tag_en": "civics",
+        "tag_kr": "시민 교육",
+        "title_en": "Traditions and responsibility",
+        "title_kr": "전통과 책임",
+        "text_en": "Shared customs work best when people respect one another’s choices and boundaries. In the same way, accountability means explaining your actions and accepting responsibility for their results, including choices that affect others’ safety.",
+        "text_kr": "함께하는 풍습은 서로의 선택과 경계를 존중할 때 더 바람직하게 이어집니다. 마찬가지로 책임성은 자신의 행동을 설명하고 그 결과를 받아들이는 것으로, 다른 사람의 안전에 영향을 주는 선택도 포함합니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Use each video to ask a new question about patterns, sharing, or how our surroundings affect us.",
+    "intro_kr": "각 영상을 보며 자연의 무늬, 나눔, 주변 환경이 우리에게 미치는 영향에 관한 질문을 탐구해 보세요.",
+    "items": [
+      {
+        "question_en": "How do temperature and water shape the patterns of snowflakes?",
+        "question_kr": "온도와 물은 눈송이의 무늬를 어떻게 만들어 낼까요?"
+      },
+      {
+        "question_en": "How can people exchange gifts and build relationships without using money?",
+        "question_kr": "사람들은 돈을 쓰지 않고 어떻게 선물을 주고받으며 관계를 맺을 수 있을까요?"
+      },
+      {
+        "question_en": "How can shorter, darker winter days affect a person’s mood?",
+        "question_kr": "겨울의 짧고 어두운 낮은 사람의 기분에 어떤 영향을 줄 수 있을까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Combine the plant science, the custom, and a careful note about what we do not know for sure.",
+    "intro_kr": "식물의 과학적 특징과 풍습을 연결하고, 확실히 알 수 없는 점도 신중하게 써 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining how mistletoe’s biology and human stories are linked to the kissing custom. Include one careful note about the custom’s uncertain origin.",
+    "prompt_kr": "겨우살이의 생물학적 특징과 사람들의 이야기가 키스 풍습에 어떻게 연결되는지 영어로 2~3문장 써 보세요. 풍습의 기원이 확실하지 않다는 점도 신중하게 덧붙이세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "hemiparasite",
+        "label_en": "Hemiparasite",
+        "label_kr": "반기생식물",
+        "keywords": [
+          "hemiparasite",
+          "host plant",
+          "partly self-feeding",
+          "photosynthesis"
+        ]
+      },
+      {
+        "id": "winter",
+        "label_en": "Winter appearance",
+        "label_kr": "겨울의 모습",
+        "keywords": [
+          "evergreen",
+          "winter",
+          "pale berries",
+          "stands out"
+        ]
+      },
+      {
+        "id": "tradition",
+        "label_en": "Custom and origin",
+        "label_kr": "풍습과 기원",
+        "keywords": [
+          "custom",
+          "tradition",
+          "stories",
+          "uncertain origin"
+        ]
+      }
+    ],
+    "model_en": "Mistletoe is a hemiparasite that stays green on host trees, so it can stand out in winter. Stories and customs linked to the plant became connected with festive kissing, but the custom’s exact origin is uncertain.",
+    "model_kr": "겨우살이는 숙주 나무에서 초록빛을 유지하는 반기생식물이라 겨울에 눈에 띌 수 있습니다. 이 식물에 얽힌 이야기와 풍습이 축제 때 키스하는 전통으로 이어졌지만, 그 정확한 기원은 확실하지 않습니다."
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T08:24:49.744044+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Hernando Perez, former justice secretary, dies at 87",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013746/hernando-perez-former-justice-secretary-dies-at-87/story/",
+      "summary": "Hernando \"Nani\" Perez, who served as justice secretary under the Arroyo administration, has passed away, the University of Batangas shared in a Facebook post on Christmas Day.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T07:34:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013745/finland-says-object-it-shot-down-was-highly-likely-russian-cruise-missile/story/",
+      "summary": "Finland said on Friday that an object it shot down in its airspace two days ago was \"highly likely\" to have been a Russian cruise missile, the first such reported intercept in the Nordic and Baltic region during the Ukraine war.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T07:01:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013743/ousted-bangladeshi-pm-sheikh-hasina-plans-to-return-on-monday-despite-risks/story/",
+      "summary": "NEW DELHI/DHAKA - Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, her party said, more than two years after she fled a popular uprising and despite facing a death sen",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T04:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013741/crowd-crush-kills-19-in-nigeria-after-false-report-of-istmas-food-handout/story/",
+      "summary": "YENAGOA, Nigeria - At least 19 people were killed and 12 injured during a crush in Nigeria's southern city of Calabar on Friday when crowds gathered after erroneous information circulated about a Christmas rice distribution.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T02:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "No Christmas break for some workers as they earn a living, serve others",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013738/no-istmas-break-for-some-workers-as-they-earn-a-living-serve-others/story/",
+      "summary": "While many Filipinos celebrated Christmas with their families, some workers spent the holiday on the job, prioritizing their livelihood and responsibilities over festivities.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T00:21:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ilang Pilipino na isinabak umano ng Russia sa giyera, hindi na makontak ng mga kaanak",
+      "link": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1013737/ilang-pilipino-na-isinabak-umano-ng-russia-sa-giyera-hindi-na-makontak-ng-mga-kaanak/story/",
+      "summary": "Nananawagan sa pamahalaan ng Pilipinas ang mga Pilipinong ni-recruit umano upang magtrabaho sa Russia pero ginawang sundalo, na tulungan silang makauwi na sa bansa. Ngunit ang iba sa kanila na dinala na sa frontline ng digmaan ng Russia at ",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T00:07:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Expert warns vs complacency over super El Niño",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579125/expert-warns-vs-complacency-over-superel-nio",
+      "summary": "An expert from the University of the Philippines Resilience Institute (UPRI) warned against “becoming the proverbial boiling frog, failing to act until conditions become critical,” amid the threat of a super El Niño.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "AFP chief visits West Philippine Sea bases on Christmas Eve",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579126/afp-chief-visits-west-philippine-sea-bases-christmas-eve",
+      "summary": "Boosting troop morale, Armed Forces of the Philippines chief Gen. Antonio Nafarrete visited two military bases in the West Philippine Sea (WPS) on Christmas Eve.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Watchdog urges reuse to curb holiday trash",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579127/watchdog-urges-reuse-curb-holiday-trash",
+      "summary": "To reduce “holitrash,” or holiday trash, environmental watchdog Ecowaste Coalition urged the public on Thursday to save, reuse and repurpose Christmas gift supplies.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Government performance-based bonuses to spill into 2027",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579128/government-performance-based-bonuses-spill-2027",
+      "summary": "The release of the remaining 2024 performance-based bonus or PBB for government employees may extend into next year, according to the Department of Budget and Management (DBM), as the payment depends on agencies’ compliance with documentary",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Christmas marks beginning of better versions of ourselves’",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579129/christmas-marks-beginning-better-versions-ourselves",
+      "summary": "Cebu Archbishop Alberto Uy urged Filipinos to make Christmas the beginning of personal transformation, calling on the faithful to become more honest, generous and compassionate as they celebrate the birth of Jesus Christ.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "500 road crash incidents recorded as of Christmas",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579130/500-road-crash-incidents-recorded-christmas",
+      "summary": "The number of road crashes during Christmas week went up this year, with 500 incidents recorded from Dec. 21 until early morning of Dec. 25, the Department of Health (DOH) said.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "No fare hikes amid falling fuel prices trend",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579131/no-fare-hikes-amid-falling-fuel-prices-trend",
+      "summary": "There will be no fare hikes amid the downward trend of fuel prices, Transportation Secretary Vince Dizon said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Over 14,600 firecrackers seized in online selling crackdown",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579132/over-14600-firecrackers-seized-online-selling-crackdown",
+      "summary": "Over 14,600 pieces of assorted firecrackers and pyrotechnic devices being sold online have been confiscated in nationwide police operations since Monday, the Philippine National Police Anti-Cybercrime Group reported.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sotto tackling OVP personnel issues on first day",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579133/sotto-tackling-ovp-personnel-issues-first-day",
+      "summary": "Vice President Vicente Sotto III will get down to business today after spending Christmas with his family, with the resolution of personnel issues of his office topping the agenda.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DBM decluttering GAB to make room for infrastructure",
+      "link": "https://www.philstar.com/headlines/2026/12/26/2579134/dbm-decluttering-gab-make-room-infrastructure",
+      "summary": "The Department of Budget and Management (DBM) is reviewing non-essential expenditures that may be trimmed without disrupting public services to free up more space for infrastructure spending.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-26T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Kanlaon threat disrupts Christmas celebrations of La Carlota City residents",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013735/kanlaon-threat-disrupts-istmas-celebrations-of-la-carlota-city-residents/story/",
+      "summary": "Hundreds of residents in La Carlota City, Negros Occidental spent Christmas in evacuation centers as Kanlaon Volcano continued to show signs of unrest.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-25T23:24:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "Liwanag ang isa't isa, ngunit may mga pusong nangungulila ngayong Pasko",
+      "link": "https://www.gmanetwork.com/news/topstories/opinion/1013734/liwanag-ang-isa-t-isa-ngunit-may-mga-pusong-nangungulila-ngayong-pasko/story/",
+      "summary": "Mahirap ang buhay ngayon.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-25T23:05:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Dambuhalang black marlin na kasinglaki ng bangka, nahuli ng mangingisda sa Magsingal, Ilocos Sur",
+      "link": "https://www.gmanetwork.com/news/balitambayan/umg/1013733/dambuhalang-black-marlin-na-kasinglaki-ng-bangka-nahuli-ng-mangingisda-sa-magsingal-ilocos-sur/story/",
+      "summary": "Isang dambuhalang black marlin na sumakto na ang laki sa bangka ang nahuli ng isang mangingisda sa karagatan ng Masingal, Ilocos Sur.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-25T23:03:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of P500M Ultra Lotto jackpot on Dec. 25, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013732/pcso-lotto-results-no-winner-of-p500m-ultra-lotto-jackpot-on-dec-25-2026/story/",
+      "summary": "No bettor won the P500-million jackpot in the Ultra Lotto 6/58 draw on Christmas Day, December 25, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-25T22:47:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos speaks hope, Duterte rejects reconciliation | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-25-2026/",
+      "summary": "Today's headlines: Bongbong & Sara, Pope Leo, Sarah & Matteo",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T21:52:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCG: Over 94,000 passengers recorded in ports as of 6 p.m. on Dec. 25, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013723/pcg-over-94-000-passengers-recorded-in-ports-as-of-6-p-m-on-dec-25-2026/story/",
+      "summary": "More than 94,000 passengers have been recorded in ports across the country from 12 noon to 6 p.m. on Friday, December 25, 2026, according to the Philippine Coast Guard (PCG).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T20:28:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte trying to revive tarnished reputation --Palace",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013721/sara-duterte-trying-to-revive-tarnished-reputation-palace/story/",
+      "summary": "Former vice president Sara Duterte is attempting to “resuscitate her dying reputation” using fake news after she was ousted from her post, Malacañang said Friday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T19:47:31+08:00",
+      "cite": true
+    },
+    {
+      "title": "In the language of home: Palanca Awards winners keep regional voices alive",
+      "link": "https://www.rappler.com/people/artists/palanca-awards-literature-winners-keep-regional-voices-languages-alive/",
+      "summary": "Four Palanca winners show how writing in native languages preserves regional culture, captures untranslatable nuances, and passes wisdom to future generations",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T17:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sarah Geronimo, Matteo Guidicelli announce their first child on Christmas Eve",
+      "link": "https://www.rappler.com/people/actors/sarah-geronimo-matteo-guidicelli-first-baby/",
+      "summary": "They call their baby their ‘greatest blessing’",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T16:00:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte takes swipe at Tito Sotto for accepting VP post",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013705/sara-duterte-takes-swipe-at-tito-sotto-for-accepting-vp-post/story/",
+      "summary": "Former vice president Sara Duterte on Friday took a swipe at her successor, newly sworn-in Vice President Vicente Sotto III, for accepting the second-highest government post despite serving as a senator-judge in her impeachment trial.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T15:59:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sotto positions himself as bridge between executive, legislative",
+      "link": "https://www.rappler.com/philippines/vice-president-tito-sotto-liaison-palace-congress/",
+      "summary": "(1st UPDATE) Vice President Tito Sotto says he will study what to do with around 100 employees whose appointments are coterminous with his ousted predecessor, Sara Duterte",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T14:09:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte: No plans on mending ties with Bongbong Marcos",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013694/sara-duterte-no-plans-on-mending-ties-with-bongbong-marcos/story/",
+      "summary": "Former Vice President Sara Duterte on Friday stood firm that she has no intention to reconcile with President Ferdinand “Bongbong” Marcos Jr.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T13:43:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH logs 500 road crash injury cases since Dec. 21; most involve motorcycles",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013692/doh-logs-500-road-crash-injury-cases-since-dec-21-most-involve-motorcycles/story/",
+      "summary": "The Department of Health (DOH) reported Friday that it has recorded 500 road crash injury cases since December 21, 2026, most of them involving motorcycles.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T13:21:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto on 2028 elections: 'I'm not thinking about that'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013690/tito-sotto-on-2028-elections-i-m-not-thinking-about-that/story/",
+      "summary": "Vice President Vicente “Tito” Sotto III on Friday said that he is not yet thinking about the upcoming 2028 national elections, stressing that he will remain focused on his new role first.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T13:06:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "On Christmas, Marcos preaches kindness, while Sara shuts door on reconciliation",
+      "link": "https://www.rappler.com/philippines/christmas-day-2026-messages-marcos-jr-sara-duterte-tito-sotto/",
+      "summary": "'I cannot be friends with a corrupt president, and I cannot be friends with a president who, to this day, still refuses to take a drug test,' Sara Duterte says of Marcos",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T12:59:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOTr probes surge pricing of ride-hailing services amid holiday season",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013688/dotr-probes-surge-pricing-of-ride-hailing-services-amid-holiday-season/story/",
+      "summary": "The Department of Transportation (DOTr) on Friday said it is investigating surge pricing of transport network vehicle services (TNVS) this holiday season, as it confirmed reports that a number of passengers experienced steep increases in th",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T12:45:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fides Cuyugan-Asensio: A new twinkling star in the heavens",
+      "link": "https://www.rappler.com/people/obituary/fides-cuyugan-asensio-tribute/",
+      "summary": "Mentees and loved ones of Asensio look back on the late National Artist for Music's steady presence in their lives",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T11:44:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "A Negrense teacher turns family home into a training ground for athletes",
+      "link": "https://www.rappler.com/people/human-interest/negros-occidental-teacher-family-home-training-ground-athletes/",
+      "summary": "A public school teacher in Kabankalan City makes space in his home for more than 30 young athletes' ambitions",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T11:35:42+08:00",
+      "cite": true
+    },
+    {
+      "title": "NCRPO strengthens police presence for safe, secure Christmas 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013681/ncrpo-strengthens-police-presence-for-safe-secure-istmas-2026/story/",
+      "summary": "The National Capital Region Police Office (NCRPO) has intensified efforts to ensure the safety and security of Filipino families celebrating Christmas in the region.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T11:23:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "FACT CHECK: Rodrigo Duterte did not announce election bid after Sara’s ouster",
+      "link": "https://www.rappler.com/newsbreak/fact-check/rodrigo-duterte-no-announcement-election-bid-after-sara-ouster/",
+      "summary": "The news clip showing the elder Duterte saying he would be ‘forced’ to run for public office if his daughter Sara were impeached dates to 2023, not a recent news report",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T11:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCG: Over 33,000 passengers recorded in ports as of 6 a.m., Dec. 25, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013679/pcg-over-33-000-passengers-recorded-in-ports-as-of-6-a-m-dec-25-2026/story/",
+      "summary": "More than 33,000 passengers have traveled through ports in the country as of 6 a.m. Friday, December 25, 2026, according to the Philippine Coast Guard (PCG).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T10:58:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "Japan takes brewing to the stars with ‘space beer​‌’",
+      "link": "https://www.rappler.com/science/earth-space/japan-takes-brewing-stars-space-beer/",
+      "summary": "The project is the brainchild of Nagoya-based Takasago Electric, which teamed up with craft brewery Isekado to send key ingredients for beers to the ISS",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T10:51:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Market Rider] The big question on San Miguel-led group’s Semirara bid",
+      "link": "https://www.rappler.com/business/market-rider-big-question-san-miguel-ramon-ang-group-semirara-coal-mine-bid/",
+      "summary": "For Ramon Ang's San Miguel, while the strategic upsides for his group's takeover of the Semirara coal mine looks substantial, it faces steep financial commitments and operational risks",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-25T10:48:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos family, gov't officials to Filipinos: Extend love this Christmas",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013677/marcos-family-gov-t-officials-to-filipinos-extend-love-this-istmas/story/",
+      "summary": "The family of President Ferdinand \"Bongbong\" Marcos Jr. on Friday called on Filipinos to extend love this Christmas not just to their own families, but to the entire nation.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T10:44:07+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Amihan’ to bring rains over parts of PH",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CMEpldi1fZUR2RF96NldLZWl6TzhtMUpOaFBfbXZ4cmVfVUZpSXEyVGl0OExyYjBNQjdVQ2FUeDktSVRaT3FENFJZSWwzQXZoNE5QOWMxbWtvOURud1dYdzU0dlhlU1NqTTNhNTBKNFdqTDJydnEtZQ?oc=5",
+      "summary": "‘Amihan’ to bring rains over parts of PH Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-25T22:39:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "All of the Korean Celebrities Who Visited the Philippines in 2026",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRERyR0hOTkZERldCN0hQZXdCc0Q1cml1RFpsNTJOZ1R0dVFWOHVia041UlJjWVlZYm1KbW9VNTJUOVo4VkpYMHlMUmVOb3MySWtGWXVmd1lKVWt3UGVwRWdEUzJRT1ptYVhlQ3Y0SlZCUmxuZjNEUFlNeU9GbEFNbkRBOGJ4MnBBX2hN?oc=5",
+      "summary": "All of the Korean Celebrities Who Visited the Philippines in 2026 L'Officiel Philippines",
+      "source": "L'Officiel Philippines",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-25T22:03:41+00:00",
+      "cite": false
+    },
+    {
+      "title": "Fireworks makers’ appeal: Regulate, don’t ban",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdXJWaUJrc1o3MWswR3pLNmtBbEtScU8zZU1KUHVReGpqcVl0N3JiYnNENkZ5VDhsd2ZobUw3TXpPaU1IYmZNM01zak1kQjRHQnJDNnR5eVR4bGdfdjZhd3hXakdTbVhPSXNLYVdrMkY4bTZkc1BEM25razh3RXlfZ1FuMThHQdIBiwFBVV95cUxNTjRFZlBjUEtTTUdqaENNc2FzejR2X0R6SzQydDd6X0pPYVF4MzdkaG9RaW92XzV5ZGZFTW15Rk01SmFFWXFQalZpYzVJV2JwSk9kSUd3OUU2NGg5QS1HQXlmcEZ1Um42SUtwLWQ5UnlPTHp6WWY2UFJ5MWJWdHFveUNQdFlfWWJLN05V?oc=5",
+      "summary": "Fireworks makers’ appeal: Regulate, don’t ban Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-25T21:41:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Ogilvy Manila, IKEA Philippines bag bronze at ONE Asia Creative Awards",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXdORnJXb0xaZWpUQXRmT2dJeXE2dG1RcWF3ckhsa0JVZVpyaGFmSFRlVEx6czkySUZfT1l2YVFCWHFjamFMdGhjWmphRW5vRDJSdThENTltVDZFMlhlOG5EemRtMExFeTByM19DajVXQ2VrS052cHdlbDJ2ZXluMi00dllwenJVSG1Ba1hCczR3d1g5bVFTRC12STIta2t6bERuaVBn?oc=5",
+      "summary": "Ogilvy Manila, IKEA Philippines bag bronze at ONE Asia Creative Awards Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-25T19:23:19+00:00",
+      "cite": false
+    },
+    {
+      "title": "The 52nd Metro Manila Film Festival",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2xFcl92R0JRMnRjLV9Tak5fc0lXMVljczVkRzRTb21KQ1haWENtSWZuVlc2bmxuSFdnRTRQR2ZqSkpnY2RVSUd2WDlwX2t1Z25CdjloWjA2UUJSUkNtQ2pkc29wenBzRDMyNF90d29YdFdxazlZTG1WMmpHVGJUb0xJUQ?oc=5",
+      "summary": "The 52nd Metro Manila Film Festival BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-25T16:58:00+00:00",
+      "cite": false
+    }
+  ]
+}

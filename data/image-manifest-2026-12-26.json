@@ -1,0 +1,169 @@
+{
+ "version": 1,
+ "date": "2026-12-26",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-26/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "motorcycle road safety Philippines",
+   "prompt": "Subject: motorcycle road safety Philippines. Story context: The Department of Health logged 500 road-crash injury cases since December 21, with most involving motorcycles. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013692/doh-logs-500-road-crash-injury-cases-since-dec-21-most-involve-motorcycles/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2023/06/doh_building_2023_06_07_17_21_20.jpg",
+   "bytes": 150679,
+   "width": 1440,
+   "height": 960,
+   "luma": 86.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.7s]"
+    }
+   ],
+   "created_at": "2026-12-26T00:29:46Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-26/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "firecracker safety enforcement",
+   "prompt": "Subject: firecracker safety enforcement. Story context: Philstar reports that authorities seized more than 14,600 firecrackers in a crackdown on online selling. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/26/2579132/over-14600-firecrackers-seized-online-selling-crackdown",
+   "image_url": "https://media.philstar.com/photos/2026/12/25/4_2026-12-25_21-45-47.jpg",
+   "bytes": 243300,
+   "width": 1200,
+   "height": 800,
+   "luma": 129.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-26T00:29:46Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-26/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippines public transport fares",
+   "prompt": "Subject: Philippines public transport fares. Story context: Philstar reports that fare hikes are not planned amid a trend of falling fuel prices. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/26/2579131/no-fare-hikes-amid-falling-fuel-prices-trend",
+   "image_url": "https://media.philstar.com/photos/2026/12/25/5_2026-12-25_21-44-21.jpg",
+   "bytes": 51624,
+   "width": 960,
+   "height": 720,
+   "luma": 94.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-26T00:29:48Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-26/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Filipino celebrity family announcement",
+   "prompt": "Subject: Filipino celebrity family announcement. Story context: Rappler reports that the couple announced their first child on Christmas Eve. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/people/actors/sarah-geronimo-matteo-guidicelli-first-baby/",
+   "image_url": "https://www.rappler.com/tachyon/2026/12/Screenshot-2026-12-25-at-3.02.58-PM-compressed-1.png",
+   "bytes": 72684,
+   "width": 960,
+   "height": 720,
+   "luma": 109.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.1s]"
+    }
+   ],
+   "created_at": "2026-12-26T00:29:49Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-26/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine maritime base visit",
+   "prompt": "Subject: Philippine maritime base visit. Story context: Philstar reports that the Armed Forces of the Philippines chief visited bases in the West Philippine Sea on Christmas Eve. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/26/2579126/afp-chief-visits-west-philippine-sea-bases-christmas-eve",
+   "image_url": "https://media.philstar.com/photos/2026/12/25/10_2026-12-25_21-33-20.jpg",
+   "bytes": 179205,
+   "width": 960,
+   "height": 720,
+   "luma": 148.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-26T00:29:49Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-26/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Kanlaon volcano community safety",
+   "prompt": "Subject: Kanlaon volcano community safety. Story context: GMA News reports that the Kanlaon threat disrupted Christmas celebrations for residents of La Carlota City. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013735/kanlaon-threat-disrupts-istmas-celebrations-of-la-carlota-city-residents/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/Screenshot_(1587)_2026_12_25_23_20_13.jpg",
+   "bytes": 67227,
+   "width": 960,
+   "height": 720,
+   "luma": 135.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2026-12-26T00:29:50Z"
+  }
+ },
+ "generated_at": "2026-12-26T00:29:50Z"
+}

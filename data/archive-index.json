@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-26",
+    "vol": 238,
+    "cover_en": "Holiday road crashes put motorcycle safety in focus",
+    "cover_kr": "연휴 교통사고 집계, 오토바이 안전에 관심 집중",
+    "headlines_en": [
+      "More than 14,600 firecrackers seized in online-selling crackdown",
+      "No fare hikes planned amid falling fuel-price trend",
+      "Sarah Geronimo and Matteo Guidicelli announce first child",
+      "AFP chief visits West Philippine Sea bases on Christmas Eve",
+      "Kanlaon threat disrupts La Carlota City's Christmas"
+    ],
+    "headlines_kr": [
+      "온라인 판매 단속으로 폭죽 14,600개 이상 압수",
+      "연료 가격 하락세에도 운임 인상 계획 없어",
+      "사라 헤로니모와 마테오 구이디첼리, 첫 아이 소식 발표",
+      "AFP 참모총장, 크리스마스이브에 서필리핀해 기지 방문",
+      "칸라온 화산 위협에 라카를로타시 크리스마스 행사 차질"
+    ],
+    "tags": [
+      "Cooperation",
+      "Economy",
+      "Safety",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-25",
     "vol": 237,
     "cover_en": "DOH Urges Parents to Keep Children Away From Firecrackers",

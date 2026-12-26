@@ -1,0 +1,956 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding Road-Crash Reports",
+        "title_kr": "교통사고 통계 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>road crash</span> is an event in which vehicles collide or a vehicle hits something. The Department of Health logged 500 road-crash injury cases since December 21. Most of the reported cases involved motorcycles, but the figure does not tell us every detail about each crash.",
+        "text_kr": "<span class=kw>교통사고</span>는 차량끼리 부딪치거나 차량이 다른 물체와 충돌하는 일입니다. 보건부는 12월 21일 이후 교통사고 부상 사례 500건을 기록했습니다. 보고된 사례의 대부분은 오토바이와 관련됐지만, 이 숫자만으로 사고마다 어떤 일이 있었는지 모두 알 수는 없습니다.",
+        "bilingual_en": "A crash count tells us how many cases were logged, not the full story of each case.",
+        "bilingual_kr": "사고 건수는 기록된 사례 수를 알려 줄 뿐, 사고 하나하나의 전체 상황까지 알려 주지는 않습니다.",
+        "speaking_en": "Explain in one sentence what the reported number of 500 tells us.",
+        "speaking_kr": "보고된 500건이라는 숫자가 알려 주는 점을 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence distinguishing a crash case from an injury case.",
+        "writing_kr": "사고 사례와 부상 사례의 차이를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "road crash",
+            "kr": "교통사고"
+          },
+          {
+            "en": "injury",
+            "kr": "부상"
+          },
+          {
+            "en": "case",
+            "kr": "사례"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Motorcycle Safety Matters",
+        "title_kr": "오토바이 안전이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The report says most of the logged injury cases involved motorcycles. This makes motorcycle safety a useful focus, especially when many people are travelling during the holidays. A count alone cannot show why crashes happened, so clear safety information and careful travel matter. The article does not provide a breakdown by cause or location.",
+        "text_kr": "보도에 따르면 기록된 부상 사례의 대부분은 오토바이와 관련됐습니다. 휴일에 이동하는 사람이 많을 때 오토바이 안전에 주의를 기울이는 것은 중요합니다. 하지만 사고 건수만으로는 사고가 왜 일어났는지 알 수 없으므로, 명확한 안전 정보와 신중한 이동이 필요합니다. 기사에는 사고 원인이나 장소별 통계가 제시되지 않았습니다.",
+        "bilingual_en": "A safety concern can guide attention, but more evidence is needed to explain causes.",
+        "bilingual_kr": "안전 문제는 주의를 기울일 곳을 알려 주지만, 원인을 설명하려면 더 많은 근거가 필요합니다.",
+        "speaking_en": "Name one reason the holiday period makes careful travel especially relevant.",
+        "speaking_kr": "휴일 기간에 신중한 이동이 특히 중요한 이유 한 가지를 말해 봅시다.",
+        "writing_en": "Write one question you would ask to learn what caused the reported crashes.",
+        "writing_kr": "보고된 사고의 원인을 알아보기 위해 물어볼 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "safety",
+            "kr": "안전"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "cause",
+            "kr": "원인"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say about most of the logged injury cases?",
+          "q_kr": "기록된 부상 사례 대부분에 대해 보도는 무엇이라고 하나요?",
+          "opts": [
+            {
+              "en": "They involved motorcycles.",
+              "kr": "오토바이와 관련됐습니다.",
+              "correct": true
+            },
+            {
+              "en": "They happened on one named route.",
+              "kr": "이름이 밝혀진 한 노선에서 일어났습니다.",
+              "correct": false
+            },
+            {
+              "en": "They were all caused by speeding.",
+              "kr": "모두 과속 때문에 발생했습니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Road Safety for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 교통안전",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may travel during local holidays, too. They can use the report as a reminder to check official local safety information and plan trips carefully, especially if motorcycles are part of their journey. The article does not identify particular roads or explain individual crashes, so it should not be used to judge a specific area. Sharing clear, verified safety information can help families make informed choices.",
+        "text_kr": "필리핀에 사는 한인 가정도 현지 휴일에 이동할 수 있습니다. 이 보도는 특히 이동 중 오토바이를 이용한다면 현지의 공식 안전 정보를 확인하고 일정을 신중하게 세우라는 알림으로 활용할 수 있습니다. 기사에는 특정 도로나 개별 사고의 원인이 나오지 않으므로, 이 내용만으로 특정 지역을 판단해서는 안 됩니다. 확인된 안전 정보를 서로 나누면 가족이 더 잘 판단하는 데 도움이 됩니다.",
+        "bilingual_en": "For families, a useful safety reminder should lead to checking local, reliable information.",
+        "bilingual_kr": "가족에게 도움이 되는 안전 알림은 현지의 믿을 만한 정보를 확인하는 행동으로 이어져야 합니다.",
+        "speaking_en": "Tell a family member one practical step to take before a holiday trip in the Philippines.",
+        "speaking_kr": "필리핀에서 휴일 여행을 떠나기 전 가족에게 권할 실천 방법 한 가지를 말해 봅시다.",
+        "writing_en": "Write a two-step travel-safety reminder for a Korean family living in the Philippines.",
+        "writing_kr": "필리핀에 사는 한인 가족을 위한 두 단계 여행 안전 알림을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official information",
+            "kr": "공식 정보"
+          },
+          {
+            "en": "local",
+            "kr": "현지의"
+          },
+          {
+            "en": "verify",
+            "kr": "확인하다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Counting Crashes: What Should We Conclude?",
+        "title_kr": "사고 통계로 어디까지 결론 내릴 수 있을까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "The report gives a total number and says most cases involved motorcycles, but it does not provide a comparison with other travel periods or details about exposure, such as how many people travelled by each type of vehicle. Without that context, we cannot calculate which mode has the highest risk per journey. The figures can still support attention to safety, while further data would be needed for stronger conclusions.",
+        "text_kr": "보도는 전체 건수와 오토바이 관련 사례가 대부분이라는 점을 전하지만, 다른 이동 시기와의 비교나 교통수단별 이용자 수 같은 정보는 제시하지 않습니다. 이런 맥락이 없으면 이동 한 번당 어떤 교통수단의 위험이 더 큰지 계산할 수 없습니다. 통계는 안전에 주의를 기울이게 할 수 있지만, 더 강한 결론을 내리려면 추가 자료가 필요합니다.",
+        "bilingual_en": "A large count matters, but a fair risk comparison needs a denominator, such as trips taken.",
+        "bilingual_kr": "큰 건수도 중요하지만, 위험을 공정하게 비교하려면 이동 횟수 같은 분모가 필요합니다.",
+        "speaking_en": "State whether the reported figures alone prove that motorcycles are riskier per trip, and give one reason.",
+        "speaking_kr": "이 통계만으로 오토바이가 이동 한 번당 더 위험하다고 증명할 수 있는지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what additional data would make the report more informative.",
+        "writing_kr": "보도를 더 유익하게 만들 추가 자료가 무엇인지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should holiday road-safety campaigns focus mainly on motorcycles when most reported injury cases involve them, even if the report does not show risk per trip?",
+        "debate_kr": "부상 사례 대부분이 오토바이와 관련됐더라도 이동당 위험은 제시되지 않았다면, 휴일 교통안전 캠페인은 오토바이에 주로 초점을 맞춰야 할까요?",
+        "vocab": [
+          {
+            "en": "risk",
+            "kr": "위험"
+          },
+          {
+            "en": "comparison",
+            "kr": "비교"
+          },
+          {
+            "en": "denominator",
+            "kr": "분모"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the figure of 500 injury cases tell us?",
+      "What extra information would help explain why crashes happened?",
+      "How can a family check reliable local travel-safety advice?"
+    ],
+    "suggestions_kr": [
+      "부상 사례 500건이라는 수치는 무엇을 알려 주나요?",
+      "사고가 왜 일어났는지 설명하려면 어떤 정보가 더 필요할까요?",
+      "가족은 믿을 만한 현지 교통안전 정보를 어떻게 확인할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether a reported number of crash injuries shows a high risk, rather than simply a high number of journeys?",
+      "question_kr": "보고된 교통사고 부상 건수가 단순히 이동 횟수가 많아서가 아니라 높은 위험을 보여 준다는 것을 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that motorcycles are especially risky using the article's figures, then identify one missing comparison that could challenge or support the claim.",
+      "task_kr": "기사의 수치를 이용해 오토바이가 특히 위험하다는 주장을 검토한 뒤, 그 주장을 반박하거나 뒷받침할 수 있는 빠진 비교 자료 한 가지를 찾아봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Does a Seizure Mean?",
+        "title_kr": "압수는 무엇을 뜻할까?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Authorities reported seizing more than 14,600 firecrackers in a crackdown on online selling. To <span class=kw>seize</span> something means officials take it into their control, often as part of an enforcement action. The headline does not say where the items were seized or describe them. It also does not tell readers which specific rules applied.",
+        "text_kr": "당국은 온라인 판매 단속에서 폭죽 14,600개 이상을 압수했다고 밝혔습니다. <span class=kw>압수하다</span>는 단속 등의 과정에서 당국이 물건을 확보한다는 뜻입니다. 기사 제목에는 물건을 어디서 압수했는지, 어떤 종류였는지 나오지 않습니다. 어떤 규정이 적용됐는지도 구체적으로 알려 주지 않습니다.",
+        "bilingual_en": "A seizure report gives a count, but not necessarily the location or details of the items.",
+        "bilingual_kr": "압수 보도는 수량을 알려 줄 수 있지만, 장소나 물건의 세부 정보까지 알려 주는 것은 아닙니다.",
+        "speaking_en": "Say one fact the headline gives and one detail it leaves unknown.",
+        "speaking_kr": "기사 제목이 알려 주는 사실 한 가지와 아직 알 수 없는 세부 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence explaining why readers should not guess where the seizure happened.",
+        "writing_kr": "압수가 어디서 일어났는지 짐작해서는 안 되는 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "seize",
+            "kr": "압수하다"
+          },
+          {
+            "en": "authority",
+            "kr": "당국"
+          },
+          {
+            "en": "crackdown",
+            "kr": "단속"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Online Sales and Public Safety",
+        "title_kr": "온라인 판매와 공공 안전",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Online marketplaces can make goods easier to find, while enforcement actions can help authorities respond to sales they consider a concern. Firecrackers can pose safety risks if handled or used carelessly, but this headline gives no details about the seized items or the rules involved. Residents should rely on official local safety notices for practical guidance rather than assume that every firecracker or seller is the same.",
+        "text_kr": "온라인 장터에서는 물건을 쉽게 찾을 수 있고, 단속은 당국이 우려하는 판매에 대응하는 방법이 될 수 있습니다. 폭죽은 부주의하게 다루거나 사용하면 안전에 위험을 줄 수 있지만, 이 기사 제목에는 압수된 물건의 종류나 적용 규정이 나오지 않습니다. 주민은 폭죽이나 판매자가 모두 같다고 단정하지 말고, 실용적인 안내는 현지의 공식 안전 공지를 확인해야 합니다.",
+        "bilingual_en": "When an article lacks practical details, official local notices are a better guide than guesses.",
+        "bilingual_kr": "기사에 실용적인 세부 정보가 없다면 추측보다 현지의 공식 공지를 참고하는 편이 낫습니다.",
+        "speaking_en": "Explain why an official local notice may be more useful than a headline for safety decisions.",
+        "speaking_kr": "안전과 관련해 기사 제목보다 현지의 공식 공지가 더 유용할 수 있는 이유를 말해 봅시다.",
+        "writing_en": "Write a question you would check with an official local safety notice.",
+        "writing_kr": "현지의 공식 안전 공지에서 확인하고 싶은 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "marketplace",
+            "kr": "장터"
+          },
+          {
+            "en": "enforcement",
+            "kr": "법 집행"
+          },
+          {
+            "en": "notice",
+            "kr": "공지"
+          }
+        ],
+        "quiz": {
+          "q_en": "What practical guidance does the article recommend residents rely on?",
+          "q_kr": "기사는 주민이 어떤 실용적인 안내를 참고하라고 권하나요?",
+          "opts": [
+            {
+              "en": "Official local safety notices.",
+              "kr": "현지의 공식 안전 공지",
+              "correct": true
+            },
+            {
+              "en": "Guesses about where the seizure happened.",
+              "kr": "압수 장소에 대한 추측",
+              "correct": false
+            },
+            {
+              "en": "Unverified descriptions of the seized items.",
+              "kr": "확인되지 않은 압수 물품 설명",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Guidance for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회를 위한 안전 정보",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may encounter local notices about firecrackers, especially around holiday periods. Because this report does not name a location or describe the seized items, it cannot answer what rules apply in a particular town or neighborhood. Families can check official local announcements and share only confirmed guidance with children and neighbors. This helps avoid turning an incomplete headline into a rumor.",
+        "text_kr": "필리핀에 사는 한인 주민은 특히 휴일 무렵 폭죽 관련 현지 공지를 접할 수 있습니다. 이 보도는 장소를 밝히거나 압수 물품을 설명하지 않으므로, 특정 시나 동네에 어떤 규정이 적용되는지 알려 주지 않습니다. 가정에서는 현지의 공식 안내를 확인하고, 확인된 내용만 자녀나 이웃과 나눌 수 있습니다. 이렇게 하면 정보가 부족한 기사 제목이 소문으로 번지는 일을 막는 데 도움이 됩니다.",
+        "bilingual_en": "Local rules should be checked locally; an incomplete report cannot settle every neighborhood's situation.",
+        "bilingual_kr": "현지 규정은 해당 지역에서 확인해야 하며, 정보가 부족한 보도만으로 모든 동네의 상황을 알 수는 없습니다.",
+        "speaking_en": "Describe how you would help a Korean-speaking neighbor find reliable local guidance.",
+        "speaking_kr": "한국어를 쓰는 이웃이 믿을 만한 현지 안내를 찾도록 돕는 방법을 말해 봅시다.",
+        "writing_en": "Write a short message reminding a Korean family in the Philippines to verify local firecracker guidance.",
+        "writing_kr": "필리핀에 사는 한인 가족에게 폭죽 관련 현지 안내를 확인하라고 알리는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "neighborhood",
+            "kr": "동네"
+          },
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          },
+          {
+            "en": "rumor",
+            "kr": "소문"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Enforcement, Evidence, and Trust",
+        "title_kr": "단속과 근거, 신뢰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A seizure count may show the scale of an enforcement action, but it does not by itself show how widespread online selling is, what danger a particular item poses, or whether the action changed public safety. Those questions need additional evidence, such as verified details about the items and reliable information about the relevant rules. Careful reporting separates confirmed facts from unanswered questions, helping the public stay informed without spreading unsupported claims.",
+        "text_kr": "압수 수량은 단속의 규모를 보여 줄 수 있지만, 그것만으로 온라인 판매가 얼마나 널리 퍼졌는지, 특정 물건이 어떤 위험을 주는지, 단속으로 공공 안전이 달라졌는지까지 알 수는 없습니다. 이런 질문에는 물건에 대한 확인된 설명과 관련 규정에 관한 신뢰할 만한 정보가 더 필요합니다. 정확한 보도는 확인된 사실과 아직 답이 없는 질문을 구분해, 근거 없는 주장을 퍼뜨리지 않으면서 사람들에게 필요한 정보를 전합니다.",
+        "bilingual_en": "A striking number can attract attention, but it cannot answer every question about risk or impact.",
+        "bilingual_kr": "눈에 띄는 숫자는 관심을 끌 수 있지만, 위험이나 영향에 관한 모든 질문에 답해 주지는 않습니다.",
+        "speaking_en": "State what the seizure count can support and one claim it cannot prove on its own.",
+        "speaking_kr": "압수 수량으로 뒷받침할 수 있는 내용과 그 수치만으로 증명할 수 없는 주장 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what details a follow-up report should include.",
+        "writing_kr": "후속 보도에 어떤 세부 정보가 들어가야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should authorities publish more details about seized firecrackers to inform the public, or could some details make unsafe behavior easier?",
+        "debate_kr": "주민에게 정보를 제공하기 위해 당국은 압수한 폭죽의 세부 정보를 더 공개해야 할까요, 아니면 일부 정보가 위험한 행동을 더 쉽게 만들 수도 있을까요?",
+        "vocab": [
+          {
+            "en": "impact",
+            "kr": "영향"
+          },
+          {
+            "en": "verified",
+            "kr": "검증된"
+          },
+          {
+            "en": "claim",
+            "kr": "주장"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the seizure count tell us, and what does it leave unknown?",
+      "Why should residents check official local safety notices?",
+      "What evidence would help evaluate the effect of the crackdown?"
+    ],
+    "suggestions_kr": [
+      "압수 수량은 무엇을 알려 주며, 무엇은 알 수 없게 하나요?",
+      "주민은 왜 현지의 공식 안전 공지를 확인해야 할까요?",
+      "단속의 효과를 판단하려면 어떤 근거가 더 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a reported seizure count tells us about a broad public-safety problem or only one enforcement action?",
+      "question_kr": "보도된 압수 수량이 넓은 범위의 공공 안전 문제를 보여 주는지, 아니면 한 번의 단속만을 보여 주는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the seizure shows online firecracker selling is widespread; name one fact from the article and one kind of evidence still needed.",
+      "task_kr": "이번 압수가 온라인 폭죽 판매가 널리 퍼졌다는 점을 보여 준다는 주장을 검토해 봅시다. 기사에서 확인되는 사실 한 가지와 여전히 필요한 근거의 종류 한 가지를 찾아봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Fares and Fuel Prices",
+        "title_kr": "운임과 연료 가격",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>fare</span> is the amount a passenger pays for a trip on a transport service. Fuel is one cost that can affect transport businesses. Philstar reports that fare hikes are not planned while fuel prices are trending down. The headline does not identify particular routes or transport services.",
+        "text_kr": "<span class=kw>운임</span>은 교통수단을 이용할 때 승객이 내는 요금입니다. 연료비는 교통 서비스 운영에 영향을 줄 수 있는 비용 중 하나입니다. Philstar는 연료 가격이 내려가는 추세인 가운데 운임 인상 계획이 없다고 보도했습니다. 기사 제목에는 특정 노선이나 교통 서비스가 나오지 않습니다.",
+        "bilingual_en": "A falling fuel-price trend is reported, but the headline does not name which routes or services are involved.",
+        "bilingual_kr": "연료 가격이 내려가는 추세라고 보도됐지만, 어떤 노선이나 서비스에 해당하는지는 제목에 나오지 않습니다.",
+        "speaking_en": "Explain in one sentence what a fare is and how fuel might relate to it.",
+        "speaking_kr": "운임이 무엇인지, 연료가 운임과 어떤 관련이 있을 수 있는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence summarizing what the report says about planned fare hikes.",
+        "writing_kr": "예정된 운임 인상에 대해 보도가 전하는 내용을 한 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "fare",
+            "kr": "운임"
+          },
+          {
+            "en": "fuel",
+            "kr": "연료"
+          },
+          {
+            "en": "trend",
+            "kr": "추세"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "How Fuel Costs Can Affect Transport",
+        "title_kr": "연료비는 교통요금에 어떻게 영향을 줄까?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Transport operators consider several costs when deciding fares, and fuel can be one of them. A falling fuel-price trend may ease some cost pressure, but it does not automatically mean every fare will change. Other costs and decisions can matter, and the headline gives no route-by-route information. So the report should be read as a general update, not a promise about every service.",
+        "text_kr": "교통 운영자는 요금을 정할 때 여러 비용을 고려하며, 연료비도 그중 하나일 수 있습니다. 연료 가격이 내려가는 추세라면 일부 비용 부담이 줄 수 있지만, 그렇다고 모든 운임이 자동으로 바뀌는 것은 아닙니다. 다른 비용과 결정도 영향을 줄 수 있고, 기사 제목에는 노선별 정보가 없습니다. 따라서 이 보도는 모든 서비스에 대한 약속이 아니라 일반적인 소식으로 읽어야 합니다.",
+        "bilingual_en": "Fuel prices can influence fares, but they are not the only factor in every fare decision.",
+        "bilingual_kr": "연료 가격은 운임에 영향을 줄 수 있지만, 모든 운임 결정의 유일한 요인은 아닙니다.",
+        "speaking_en": "Name one reason falling fuel prices might not change every fare immediately.",
+        "speaking_kr": "연료 가격이 내려가도 모든 운임이 바로 바뀌지 않을 수 있는 이유 한 가지를 말해 봅시다.",
+        "writing_en": "Write one question you would ask before deciding whether a particular route's fare will change.",
+        "writing_kr": "특정 노선의 운임이 바뀔지 판단하기 전에 물어볼 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "operator",
+            "kr": "운영자"
+          },
+          {
+            "en": "cost",
+            "kr": "비용"
+          },
+          {
+            "en": "pressure",
+            "kr": "부담"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline report about fare hikes?",
+          "q_kr": "기사 제목은 운임 인상에 대해 무엇이라고 보도하나요?",
+          "opts": [
+            {
+              "en": "No fare hikes are planned amid a falling fuel-price trend.",
+              "kr": "연료 가격 하락 추세 속에서 운임 인상 계획은 없습니다.",
+              "correct": true
+            },
+            {
+              "en": "Every transport service has reduced its fares.",
+              "kr": "모든 교통 서비스가 운임을 내렸습니다.",
+              "correct": false
+            },
+            {
+              "en": "A specific route will raise its fares.",
+              "kr": "특정 노선이 운임을 올릴 예정입니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What It Means for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 주는 의미",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may use different transport services for school, work, or errands. This report can help them notice the general connection between fuel prices and transport fares, but it does not say whether the fare on their own route will change. Families should check current information from the relevant transport provider or local authorities before making travel plans. They should avoid assuming that every service has the same fare policy.",
+        "text_kr": "필리핀에 사는 한인 주민은 학교나 직장, 볼일을 위해 여러 교통 서비스를 이용할 수 있습니다. 이 보도는 연료 가격과 교통 운임 사이의 일반적인 관계를 이해하는 데 도움이 되지만, 자신이 이용하는 노선의 운임이 바뀌는지는 알려 주지 않습니다. 가족은 이동 계획을 세우기 전에 해당 교통 서비스 운영자나 현지 당국의 최신 정보를 확인할 수 있습니다. 모든 서비스의 요금 정책이 같다고 생각하지 않는 것이 좋습니다.",
+        "bilingual_en": "A general fare report is useful context, but your own route needs its own current information.",
+        "bilingual_kr": "일반적인 운임 소식은 참고가 되지만, 내가 이용하는 노선은 그 노선의 최신 정보를 확인해야 합니다.",
+        "speaking_en": "Tell a family member how to check whether a fare update applies to a route they use.",
+        "speaking_kr": "가족이 이용하는 노선에 운임 변경이 적용되는지 확인하는 방법을 말해 봅시다.",
+        "writing_en": "Write a short travel-planning note reminding a Korean family in the Philippines to verify route-specific fares.",
+        "writing_kr": "필리핀에 사는 한인 가족에게 노선별 운임을 확인하라고 알리는 짧은 여행 계획 메모를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "provider",
+            "kr": "서비스 운영자"
+          },
+          {
+            "en": "route",
+            "kr": "노선"
+          },
+          {
+            "en": "current",
+            "kr": "최신의"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Who Benefits When Fuel Prices Fall?",
+        "title_kr": "연료 가격이 내려가면 누가 혜택을 볼까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Lower fuel prices may reduce one operating cost, but they do not prove that operators have lower total costs or that passengers will pay less. To evaluate fare decisions, we would need information about other expenses, the timing of price changes, and the policies for each service. The article reports that hikes are not planned; it does not say fares have been reduced. Distinguishing a plan from an actual fare change prevents overreading the news.",
+        "text_kr": "연료 가격이 낮아지면 운영 비용 한 가지가 줄 수 있지만, 운영자의 전체 비용이 줄었다거나 승객이 더 적은 요금을 내게 된다는 점까지 증명하지는 않습니다. 운임 결정을 평가하려면 다른 지출, 가격 변동 시점, 서비스별 정책에 대한 정보가 필요합니다. 기사는 인상 계획이 없다고 전할 뿐, 운임이 인하됐다고 말하지 않습니다. 계획과 실제 운임 변경을 구분해야 보도를 지나치게 해석하지 않을 수 있습니다.",
+        "bilingual_en": "“No increase is planned” is not the same claim as “fares have been reduced.”",
+        "bilingual_kr": "“인상 계획이 없다”는 말은 “운임을 내렸다”는 말과 다릅니다.",
+        "speaking_en": "Explain the difference between a decision not to raise fares and a decision to reduce them.",
+        "speaking_kr": "운임을 올리지 않기로 한 것과 운임을 내리기로 한 것의 차이를 설명해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on what evidence passengers would need to judge whether lower fuel prices benefit them.",
+        "writing_kr": "연료 가격 하락이 승객에게 이익이 되는지 판단하려면 어떤 근거가 필요한지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "If fuel prices fall, should transport operators be expected to reduce fares, or is it reasonable to keep fares unchanged when other costs may remain?",
+        "debate_kr": "연료 가격이 내려가면 교통 운영자는 운임도 인하해야 할까요, 아니면 다른 비용이 그대로일 수 있으므로 운임을 유지해도 합리적일까요?",
+        "vocab": [
+          {
+            "en": "total cost",
+            "kr": "총비용"
+          },
+          {
+            "en": "policy",
+            "kr": "정책"
+          },
+          {
+            "en": "benefit",
+            "kr": "혜택"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why might fuel prices influence transport fares?",
+      "What information would you need to check fares on a particular route?",
+      "How is not raising a fare different from reducing it?"
+    ],
+    "suggestions_kr": [
+      "연료 가격은 왜 교통 운임에 영향을 줄 수 있을까요?",
+      "특정 노선의 운임을 확인하려면 어떤 정보가 필요할까요?",
+      "운임을 올리지 않는 것과 운임을 내리는 것은 어떻게 다른가요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a falling fuel-price trend caused a fare decision, rather than simply occurring at the same time?",
+      "question_kr": "연료 가격 하락 추세가 운임 결정의 원인이었는지, 단지 같은 시기에 일어났을 뿐인지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Mathematics",
+      "aok_kr": "인간과학, 수학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that falling fuel prices explain why fare hikes are not planned; identify one supporting fact and one other possible factor that would need checking.",
+      "task_kr": "연료 가격 하락이 운임 인상 계획이 없는 이유라는 주장을 검토해 봅시다. 이를 뒷받침하는 사실 한 가지와 추가로 확인해야 할 다른 요인 한 가지를 찾아봅시다."
+    }
+  },
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Family Announcement",
+        "title_kr": "새로운 가족 소식",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Sarah Geronimo and Matteo Guidicelli announced on Christmas Eve that they are expecting their first child. A public <span class=kw>announcement</span> shares news with many people at once. The report does not give further details, so we should not guess them. Christmas Eve is the day before Christmas Day.",
+        "text_kr": "사라 헤로니모와 마테오 구이디첼리는 크리스마스이브에 첫 아이를 기다리고 있다고 알렸습니다. 공개 <span class=kw>발표</span>는 많은 사람에게 소식을 한꺼번에 전하는 방법입니다. 기사에는 자세한 내용이 없으므로 내용을 짐작해서는 안 됩니다. 크리스마스이브는 크리스마스 전날입니다.",
+        "bilingual_en": "A short announcement can share a big change, even when many details are not yet public.",
+        "bilingual_kr": "짧은 발표도 큰 변화를 알릴 수 있지만, 자세한 내용이 모두 공개된 것은 아닐 수 있어요.",
+        "speaking_en": "In one sentence, retell what the couple announced and when.",
+        "speaking_kr": "두 사람이 언제 어떤 소식을 알렸는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one factual sentence about the announcement without adding details the report does not provide.",
+        "writing_kr": "기사에 나온 사실만 사용해 발표 내용을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "announcement",
+            "kr": "발표"
+          },
+          {
+            "en": "expecting a child",
+            "kr": "아이를 기다리는"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Public News, Private Lives",
+        "title_kr": "공개된 소식과 사생활",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "People may share personal news publicly while keeping other details private. A news report can confirm what was announced, but it may not explain every part of a person's life. Readers should separate confirmed information from guesses. Respecting privacy means not treating unreported details as facts.",
+        "text_kr": "사람들은 개인적인 소식을 공개하면서도 다른 자세한 내용은 사생활로 남겨 둘 수 있습니다. 뉴스는 발표된 사실을 전할 수 있지만 한 사람의 삶을 모두 설명하지는 않습니다. 독자는 확인된 정보와 추측을 구분해야 합니다. 사생활을 존중한다는 것은 기사에 나오지 않은 내용을 사실처럼 다루지 않는 것입니다.",
+        "bilingual_en": "A report can tell us what was announced without giving us permission to invent the missing details.",
+        "bilingual_kr": "기사는 발표된 사실을 알려 줄 뿐, 빠진 내용을 지어내도 된다는 뜻은 아니에요.",
+        "speaking_en": "Explain aloud which information is confirmed and which details remain unknown.",
+        "speaking_kr": "확인된 정보와 아직 알 수 없는 내용을 나누어 말해 봅시다.",
+        "writing_en": "Write two brief notes: one confirmed fact and one detail the report does not tell us.",
+        "writing_kr": "확인된 사실 한 가지와 기사에서 알 수 없는 내용 한 가지를 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          },
+          {
+            "en": "privacy",
+            "kr": "사생활"
+          }
+        ],
+        "quiz": {
+          "q_en": "What can we safely say based on this report?",
+          "q_kr": "이 기사만을 바탕으로 확실하게 말할 수 있는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The couple announced their first child on Christmas Eve.",
+              "kr": "두 사람은 크리스마스이브에 첫 아이 소식을 알렸다.",
+              "correct": true
+            },
+            {
+              "en": "The report gives the child's name.",
+              "kr": "기사에는 아이의 이름이 나와 있다.",
+              "correct": false
+            },
+            {
+              "en": "The report describes every detail of their family plans.",
+              "kr": "기사에는 두 사람의 가족 계획이 모두 자세히 나와 있다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Sharing News Across Communities",
+        "title_kr": "공동체 안에서 소식 나누기",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families and learners living in the Philippines may encounter this story through Philippine media and conversations with local friends. It can be a chance to discuss how people celebrate family news in different communities. No single reaction represents all Koreans or all Filipinos. A considerate conversation leaves room for different customs and personal choices.",
+        "text_kr": "필리핀에 사는 한인 가정과 학생들은 필리핀 언론이나 현지 친구들과의 대화를 통해 이 소식을 접할 수 있습니다. 공동체마다 가족의 기쁜 소식을 나누는 방식이 어떻게 다른지 이야기해 볼 기회가 될 수 있습니다. 모든 한국인이나 필리핀 사람이 똑같이 반응한다고 볼 수는 없습니다. 서로 다른 관습과 개인의 선택을 존중하며 대화하는 것이 중요합니다.",
+        "bilingual_en": "Living between cultures can help us compare customs, but it should not lead us to assume everyone celebrates the same way.",
+        "bilingual_kr": "두 문화 사이에서 생활하면 관습을 비교할 수 있지만, 모두가 같은 방식으로 기뻐한다고 단정해서는 안 돼요.",
+        "speaking_en": "Describe one respectful question a Korean learner in the Philippines could ask about how people share family news.",
+        "speaking_kr": "필리핀에 사는 한인 학생이 가족 소식을 나누는 방식에 관해 예의 있게 물어볼 질문을 하나 말해 봅시다.",
+        "writing_en": "Write a short message congratulating someone while respecting their privacy.",
+        "writing_kr": "축하의 마음을 전하면서 사생활도 존중하는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "community",
+            "kr": "공동체"
+          },
+          {
+            "en": "custom",
+            "kr": "관습"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Who Owns a Personal Story?",
+        "title_kr": "개인적인 이야기는 누구의 것일까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "When public figures share personal news, audiences may feel curious, but curiosity does not make every detail public property. Media can report what people choose to announce while avoiding unsupported claims. Readers also shape the discussion by sharing, questioning, or resisting rumors. This story invites us to consider where public interest ends and personal boundaries begin.",
+        "text_kr": "유명인이 개인적인 소식을 알리면 사람들이 궁금해할 수 있지만, 궁금하다고 해서 모든 세부 정보가 모두의 것이 되는 것은 아닙니다. 언론은 당사자가 알린 내용을 전하되 근거 없는 주장은 피할 수 있습니다. 독자 역시 소식을 공유하거나 의문을 제기하거나 소문을 퍼뜨리지 않는 방식으로 대화에 영향을 줍니다. 이 이야기는 공적인 관심과 개인의 경계가 어디에서 나뉘는지 생각하게 합니다.",
+        "bilingual_en": "Being interested in public news does not cancel a person's right to privacy.",
+        "bilingual_kr": "공개된 소식에 관심을 가지더라도 당사자의 사생활을 존중해야 해요.",
+        "speaking_en": "State aloud where you think the boundary between public interest and privacy should be in this story.",
+        "speaking_kr": "이 이야기에서 대중의 관심과 사생활 보호의 경계를 어디에 두어야 할지 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on whether news outlets should report only the details people choose to share.",
+        "writing_kr": "언론은 당사자가 공개하기로 한 내용만 보도해야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should public figures be expected to share more details about major personal news than other people?",
+        "debate_kr": "유명인은 중요한 개인 소식에 대해 일반인보다 더 많은 내용을 공개해야 할까요?",
+        "vocab": [
+          {
+            "en": "public interest",
+            "kr": "공익적 관심"
+          },
+          {
+            "en": "boundary",
+            "kr": "경계"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why might a couple choose to announce family news publicly?",
+      "How can readers distinguish a confirmed fact from a rumor?",
+      "What makes a congratulatory message respectful?"
+    ],
+    "suggestions_kr": [
+      "부부가 가족 소식을 공개적으로 알리는 이유는 무엇일까요?",
+      "독자는 확인된 사실과 소문을 어떻게 구분할 수 있을까요?",
+      "축하 메시지를 예의 있게 쓰려면 무엇을 고려해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know which parts of a public figure's personal story are reliable facts when a report gives only limited details?",
+      "question_kr": "기사에 제한된 정보만 있을 때, 유명인의 개인적인 이야기 중 무엇이 믿을 만한 사실인지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the report describes the couple's full family plans against the counter-example that it only confirms their announcement and gives no further details.",
+      "task_kr": "기사가 두 사람의 가족 계획을 모두 설명한다는 주장을, 실제로는 발표 사실만 확인하고 추가 정보를 주지 않는다는 반례와 비교해 검토해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Visit to Sea Bases",
+        "title_kr": "해상 기지 방문",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The chief of the Armed Forces of the Philippines visited bases in the West Philippine Sea on Christmas Eve. A <span class=kw>base</span> is a place used to support military activities. A visit by a military leader is an event, but the headline does not explain its purpose or what happened there. We should avoid adding details that the report does not provide.",
+        "text_kr": "필리핀군 참모총장이 크리스마스이브에 서필리핀해의 기지들을 방문했습니다. <span class=kw>기지</span>는 군사 활동을 지원하기 위해 사용하는 장소입니다. 군 지도자의 방문은 하나의 사건이지만, 제목만으로는 방문 목적이나 현장에서 있었던 일을 알 수 없습니다. 기사에 없는 내용을 덧붙여 짐작하지 않도록 합시다.",
+        "bilingual_en": "We know a visit took place, but the headline alone does not tell us why.",
+        "bilingual_kr": "방문이 있었다는 사실은 알지만, 제목만으로는 이유를 알 수 없어요.",
+        "speaking_en": "Say who visited the bases, where they were, and when the visit took place.",
+        "speaking_kr": "누가 어디에 있는 기지들을 언제 방문했는지 말해 봅시다.",
+        "writing_en": "Write one sentence stating the reported visit without guessing its purpose.",
+        "writing_kr": "방문 목적을 짐작하지 말고 기사에 나온 방문 사실을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "base",
+            "kr": "기지"
+          },
+          {
+            "en": "visit",
+            "kr": "방문"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Location and Context Matter",
+        "title_kr": "장소와 맥락이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The West Philippine Sea is the name used by the Philippines for parts of the South China Sea within its maritime claims. Maritime areas can matter for fishing, travel, resources, and security. A military leader's visit may draw attention because of the location, but this headline does not state the visit's purpose. Careful readers keep the known facts separate from possible explanations.",
+        "text_kr": "서필리핀해는 필리핀이 남중국해의 자국 해양 권리 주장과 관련된 일부 해역을 부르는 이름입니다. 바다는 어업, 이동, 자원, 안보와 관련이 있어 중요할 수 있습니다. 군 지도자가 방문한 장소 때문에 관심이 모일 수 있지만, 제목에는 방문 목적이 적혀 있지 않습니다. 신중한 독자는 알려진 사실과 가능한 해석을 구분합니다.",
+        "bilingual_en": "A location can make an event important, but it does not prove what the event was meant to achieve.",
+        "bilingual_kr": "장소가 사건을 중요하게 만들 수는 있지만, 그 사건의 목적까지 증명해 주지는 않아요.",
+        "speaking_en": "Explain why the location may matter, then name one thing the headline does not tell us.",
+        "speaking_kr": "방문 장소가 왜 중요할 수 있는지 설명하고, 제목만으로 알 수 없는 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write one known fact and one unanswered question about the visit.",
+        "writing_kr": "방문에 관해 확인된 사실 한 가지와 아직 답을 모르는 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "maritime",
+            "kr": "해양의"
+          },
+          {
+            "en": "security",
+            "kr": "안보"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline tell us about the visit?",
+          "q_kr": "제목에서 방문에 관해 알 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The AFP chief visited bases in the West Philippine Sea on Christmas Eve.",
+              "kr": "필리핀군 참모총장이 크리스마스이브에 서필리핀해의 기지들을 방문했다.",
+              "correct": true
+            },
+            {
+              "en": "The headline explains every goal of the visit.",
+              "kr": "제목에 방문의 모든 목적이 설명되어 있다.",
+              "correct": false
+            },
+            {
+              "en": "The headline reports exactly what happened at each base.",
+              "kr": "제목에 각 기지에서 있었던 일이 정확히 나와 있다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What It Means for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 연결",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may follow news about the country's military and maritime areas as part of understanding their local home. The story can prompt families to discuss how to check updates and distinguish confirmed information from speculation. It does not, by itself, establish a change in safety for residents or travelers. For practical decisions, people should consult reliable, current official guidance.",
+        "text_kr": "필리핀에 사는 한인들은 자신이 살아가는 지역을 이해하기 위해 필리핀의 군사·해양 관련 뉴스를 살펴볼 수 있습니다. 이 소식은 가족끼리 최신 정보를 확인하는 방법과 확인된 사실을 추측과 구분하는 방법을 이야기할 계기가 될 수 있습니다. 이 기사만으로 주민이나 여행자의 안전 상황이 달라졌다고 단정할 수는 없습니다. 실제 행동을 결정할 때는 신뢰할 수 있는 최신 공식 안내를 확인해야 합니다.",
+        "bilingual_en": "For people living in the Philippines, understanding local news matters, but one headline is not a safety advisory.",
+        "bilingual_kr": "필리핀에 사는 사람에게 현지 뉴스는 중요하지만, 기사 제목 하나가 안전 안내를 대신하지는 않아요.",
+        "speaking_en": "Tell a Korean family in the Philippines one reliable way to check for current information before making a decision.",
+        "speaking_kr": "필리핀에 사는 한인 가족에게 중요한 결정을 내리기 전 최신 정보를 확인할 방법 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short note explaining why residents should check official updates rather than draw safety conclusions from this headline.",
+        "writing_kr": "이 제목만 보고 안전을 판단하지 말고 공식 최신 정보를 확인해야 하는 이유를 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official guidance",
+            "kr": "공식 안내"
+          },
+          {
+            "en": "speculation",
+            "kr": "추측"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "What Can a Military Visit Signal?",
+        "title_kr": "군 지도자의 방문은 무엇을 의미할까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A visit by a military chief can attract public attention, especially when it takes place in a strategically important sea area. Yet the same visible action can have different possible explanations, and the headline does not establish which one applies. Responsible analysis compares official statements and independent reporting rather than treating a guess as proof. The story raises a broader question about how news framing shapes interpretations of security events.",
+        "text_kr": "군 참모총장의 방문은 전략적으로 중요한 해역에서 이뤄졌을 때 대중의 관심을 끌 수 있습니다. 그러나 겉으로 드러난 같은 행동에도 여러 설명이 가능하며, 제목만으로는 어떤 설명이 맞는지 알 수 없습니다. 책임 있는 분석은 추측을 증거처럼 다루지 않고 공식 발표와 독립적인 보도를 비교합니다. 이 소식은 뉴스의 표현 방식이 안보 관련 사건의 해석에 어떤 영향을 주는지 생각하게 합니다.",
+        "bilingual_en": "A security-related event can invite interpretation, but interpretation should be tested against evidence.",
+        "bilingual_kr": "안보 관련 사건에는 여러 해석이 따를 수 있지만, 해석은 증거로 확인해야 해요.",
+        "speaking_en": "State aloud one possible interpretation of the visit and explain what evidence you would need to support it.",
+        "speaking_kr": "방문에 대한 가능한 해석 한 가지를 말하고, 그 해석을 뒷받침하려면 어떤 증거가 필요한지 설명해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how journalists should report a military visit when its purpose is not stated.",
+        "writing_kr": "방문 목적이 밝혀지지 않았을 때 언론이 이를 어떻게 보도해야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When a military leader visits a strategically important area, should news reports emphasize possible security concerns even if the purpose has not been stated?",
+        "debate_kr": "군 지도자가 전략적으로 중요한 지역을 방문했을 때, 목적이 밝혀지지 않아도 언론은 안보 우려 가능성을 강조해야 할까요?",
+        "vocab": [
+          {
+            "en": "interpretation",
+            "kr": "해석"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What information would help explain the purpose of the visit?",
+      "How can readers separate a reported fact from a possible explanation?",
+      "Why should people check current official guidance before making safety decisions?"
+    ],
+    "suggestions_kr": [
+      "방문 목적을 설명하려면 어떤 정보가 더 필요할까요?",
+      "독자는 보도된 사실과 가능한 해석을 어떻게 구분할 수 있을까요?",
+      "안전과 관련된 결정을 내리기 전에 최신 공식 안내를 확인해야 하는 이유는 무엇일까요?"
+    ],
+    "tok": {
+      "question_en": "When a headline reports a military visit but not its purpose, how can we know whether an explanation is evidence-based or merely an inference?",
+      "question_kr": "군 지도자의 방문을 보도한 제목에 목적이 나오지 않을 때, 어떤 설명이 증거에 근거하고 어떤 설명이 단순한 추론인지 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the visit proves an immediate change in security against the counter-example that the headline confirms a visit but gives no details about its purpose or effects.",
+      "task_kr": "이번 방문이 안보 상황의 즉각적인 변화를 증명한다는 주장을, 제목은 방문 사실만 확인하고 목적이나 영향을 밝히지 않는다는 반례와 비교해 검토해 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Disrupted Christmas",
+        "title_kr": "달라진 크리스마스",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "GMA News reports that the Kanlaon threat disrupted Christmas celebrations for residents of La Carlota City. To <span class=kw>disrupt</span> an event means to interrupt or change what people planned to do. The headline does not say exactly what the threat was or what actions were taken. We should not guess those missing details.",
+        "text_kr": "GMA 뉴스는 칸라온의 위협으로 라 카를로타 시 주민들의 크리스마스 행사가 차질을 빚었다고 보도했습니다. 행사를 <span class=kw>방해하다</span> 또는 차질을 빚게 하다는 사람들이 계획한 일을 중단시키거나 바꾸게 한다는 뜻입니다. 제목에는 위협의 구체적인 내용이나 취해진 조치가 나오지 않습니다. 빠진 내용을 짐작해서 채우지 않도록 합시다.",
+        "bilingual_en": "The report says celebrations were disrupted, but it does not explain the exact threat or response.",
+        "bilingual_kr": "행사에 차질이 있었다는 사실은 알지만, 위협의 구체적인 내용과 대응은 알 수 없어요.",
+        "speaking_en": "Retell what happened to the city's Christmas celebrations using only details in the report.",
+        "speaking_kr": "기사에 나온 내용만 사용해 도시의 크리스마스 행사에 어떤 일이 있었는지 말해 봅시다.",
+        "writing_en": "Write one sentence about what was disrupted and one thing the headline leaves unclear.",
+        "writing_kr": "무엇에 차질이 생겼는지 한 문장으로 쓰고, 제목만으로 알 수 없는 점도 하나 적어 봅시다.",
+        "vocab": [
+          {
+            "en": "disrupt",
+            "kr": "차질을 빚게 하다"
+          },
+          {
+            "en": "celebration",
+            "kr": "축하 행사"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Threats and Community Decisions",
+        "title_kr": "위협과 공동체의 판단",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "When a possible threat affects a community event, residents and local authorities may need to make decisions with public safety in mind. A response could depend on what the threat is and how serious it appears, but this report summary does not specify those details. We should not assume which precautions were taken. Clear updates can help people understand changing plans and follow reliable guidance.",
+        "text_kr": "가능한 위협이 지역 행사의 진행에 영향을 주면 주민과 지방 당국은 공공 안전을 고려해 판단해야 할 수 있습니다. 대응은 위협의 종류와 심각성에 따라 달라질 수 있지만, 이 기사 요약에는 그런 정보가 없습니다. 어떤 예방 조치가 취해졌는지 함부로 단정해서는 안 됩니다. 명확한 최신 안내가 있으면 주민들은 바뀐 계획을 이해하고 신뢰할 수 있는 지침을 따르는 데 도움을 받을 수 있습니다.",
+        "bilingual_en": "A safety response depends on the specific threat, so missing details matter.",
+        "bilingual_kr": "안전 대응은 위협의 구체적인 내용에 따라 달라지므로, 빠진 정보가 중요해요.",
+        "speaking_en": "Explain why people should seek reliable updates before deciding what a reported threat means.",
+        "speaking_kr": "보도된 위협이 무엇을 뜻하는지 판단하기 전에 신뢰할 수 있는 최신 안내를 확인해야 하는 이유를 설명해 봅시다.",
+        "writing_en": "Write one question a resident might ask and one source they could check for a reliable answer.",
+        "writing_kr": "주민이 궁금해할 질문 한 가지와 믿을 만한 답을 얻기 위해 확인할 정보원 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "precaution",
+            "kr": "예방 조치"
+          },
+          {
+            "en": "reliable update",
+            "kr": "신뢰할 수 있는 최신 안내"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report summary tell us?",
+          "q_kr": "기사 요약에서 알 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "A Kanlaon threat disrupted Christmas celebrations in La Carlota City.",
+              "kr": "칸라온의 위협으로 라 카를로타 시의 크리스마스 행사에 차질이 생겼다.",
+              "correct": true
+            },
+            {
+              "en": "It names the exact threat and every measure taken.",
+              "kr": "위협의 정확한 내용과 취해진 모든 조치를 알려 준다.",
+              "correct": false
+            },
+            {
+              "en": "It says that no residents were affected.",
+              "kr": "영향을 받은 주민이 없었다고 말한다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Preparing Korean Families in the Philippines",
+        "title_kr": "필리핀 한인 가족의 안전 준비",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may want to understand local safety updates and community announcements, especially when plans change. This headline alone does not tell them what the Kanlaon threat involved or what they should do. Families can discuss how to find current guidance from appropriate local authorities and how to make a simple communication plan. They should follow reliable instructions rather than rumors or assumptions.",
+        "text_kr": "필리핀에 사는 한인 가족은 특히 계획이 바뀔 때 현지 안전 안내와 지역 공지를 알아둘 필요가 있습니다. 이 제목만으로는 칸라온의 위협이 무엇이었는지, 주민이 어떻게 해야 하는지 알 수 없습니다. 가족끼리 관할 기관의 최신 안내를 찾는 방법과 간단한 연락 계획을 의논해 볼 수 있습니다. 소문이나 짐작이 아니라 신뢰할 수 있는 지침을 따라야 합니다.",
+        "bilingual_en": "For Korean residents in the Philippines, useful preparation starts with reliable local information, not assumptions from a headline.",
+        "bilingual_kr": "필리핀에 사는 한인의 안전 준비는 기사 제목만으로 짐작하는 것이 아니라 신뢰할 수 있는 현지 정보를 확인하는 데서 시작해요.",
+        "speaking_en": "Describe one way a Korean family in the Philippines could make sure all members receive a verified local safety update.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 모든 가족 구성원에게 확인된 현지 안전 안내를 전할 방법 한 가지를 말해 봅시다.",
+        "writing_en": "Write a two-step family plan for checking a reliable update and sharing it with one another.",
+        "writing_kr": "신뢰할 수 있는 안내를 확인하고 가족끼리 공유하는 두 단계 계획을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "verified",
+            "kr": "확인된"
+          },
+          {
+            "en": "communication plan",
+            "kr": "연락 계획"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Safety, Celebration, and Fair Decisions",
+        "title_kr": "안전과 축하, 공정한 판단",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A threat that disrupts a holiday can affect more than schedules: it may shape people's sense of safety and their connection to community traditions. Authorities and residents may have to weigh the value of gathering against possible risks, using the best information available. The headline does not tell us what decision-makers knew or which steps they chose. Judging their choices fairly requires fuller evidence and attention to both safety and community life.",
+        "text_kr": "휴일 행사를 방해하는 위협은 일정뿐 아니라 사람들의 안전감과 지역 전통을 이어 가는 방식에도 영향을 줄 수 있습니다. 당국과 주민은 가능한 위험과 함께 모이는 일의 가치를 저울질하며, 이용할 수 있는 가장 정확한 정보를 바탕으로 판단해야 할 수 있습니다. 이 제목만으로는 결정권자가 무엇을 알고 있었는지, 어떤 조치를 선택했는지 알 수 없습니다. 그들의 판단을 공정하게 평가하려면 더 충분한 증거와 안전·공동체 생활 모두에 대한 고려가 필요합니다.",
+        "bilingual_en": "Fairly judging a safety decision means asking what people knew at the time, not only looking at the outcome.",
+        "bilingual_kr": "안전 관련 판단을 공정하게 평가하려면 결과뿐 아니라 당시 사람들이 무엇을 알고 있었는지도 살펴야 해요.",
+        "speaking_en": "State aloud how you would balance protecting residents with preserving a community celebration when the threat is unclear.",
+        "speaking_kr": "위협이 분명하지 않을 때 주민 보호와 지역 축하 행사의 유지 사이에서 어떻게 균형을 잡을지 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what information authorities should share when a threat disrupts a public celebration.",
+        "writing_kr": "위협으로 공공 행사가 중단될 때 당국이 어떤 정보를 알려야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When details about a threat are uncertain, should local authorities cancel a public celebration as a precaution, or wait for clearer information?",
+        "debate_kr": "위협의 세부 내용이 불확실할 때 지방 당국은 예방 차원에서 공공 축하 행사를 취소해야 할까요, 아니면 더 명확한 정보를 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "public safety",
+            "kr": "공공 안전"
+          },
+          {
+            "en": "weigh",
+            "kr": "저울질하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What details would help residents understand why Christmas celebrations were disrupted?",
+      "How can families check whether a safety update is reliable?",
+      "How should decision-makers balance public safety with community traditions?"
+    ],
+    "suggestions_kr": [
+      "주민들이 크리스마스 행사에 차질이 생긴 이유를 이해하려면 어떤 정보가 더 필요할까요?",
+      "가족은 안전 안내가 믿을 만한지 어떻게 확인할 수 있을까요?",
+      "결정권자는 공공 안전과 지역 전통 사이에서 어떻게 균형을 잡아야 할까요?"
+    ],
+    "tok": {
+      "question_en": "When a report says a threat disrupted a celebration but does not describe the threat, what evidence would let us know whether the response was justified?",
+      "question_kr": "위협의 내용을 설명하지 않은 채 행사에 차질이 생겼다고 보도할 때, 대응이 타당했는지 알려면 어떤 증거가 필요할까요?",
+      "aok_en": "Natural Sciences, Ethics",
+      "aok_kr": "자연과학, 윤리",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that the celebration was disrupted because officials took a particular precaution against the counter-example that the summary does not identify either the threat or the measures taken.",
+      "task_kr": "당국이 특정 예방 조치를 취해 행사가 차질을 빚었다는 주장을, 요약에는 위협의 내용이나 취해진 조치가 나오지 않는다는 반례와 비교해 검토해 봅시다."
+    }
+  }
+}
