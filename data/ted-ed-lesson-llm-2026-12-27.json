@@ -1,0 +1,143 @@
+{
+  "title_kr": "겨우살이 아래에서 왜 키스할까?",
+  "summary_kr": "겨우살이를 보면 슬쩍 자리를 피하고 싶을 수도 있고, 마음에 둔 사람이 있다면 하얀 열매 아래에서 기회를 기다릴 수도 있습니다. 그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요? 카를로스 레이프가 이 오래된 풍습에 얽힌 신화와 흥미로운 식물의 생물학을 설명합니다.",
+  "question_kr": [
+    "그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow the steps from mistletoe's biology and stories to the custom people know today.",
+    "intro_kr": "겨우살이의 생물학과 옛이야기에서 오늘날의 풍습까지, 단계별로 따라가 보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "A plant that stands out",
+            "title_kr": "눈에 띄는 식물",
+            "text_en": "Mistletoe stays green on the branches of other trees, even in winter. Its pale berries make it easy to notice when many other plants look bare.",
+            "text_kr": "겨우살이는 겨울에도 다른 나뭇가지 위에서 푸르게 남아 있습니다. 다른 식물들이 앙상해 보일 때도 연한 색 열매가 눈에 띕니다."
+          },
+          {
+            "step": "02",
+            "title_en": "Nature and stories give it meaning",
+            "title_kr": "자연과 이야기가 의미를 더하다",
+            "text_en": "Its unusual winter appearance helped make mistletoe seem special, and old European stories linked it with powerful or sacred ideas. One Norse story connects mistletoe with the death of Baldr, though versions and interpretations vary.",
+            "text_kr": "겨울에도 독특한 모습을 보이는 겨우살이는 특별한 식물로 여겨졌고, 유럽의 옛이야기들은 겨우살이를 신비롭거나 신성한 생각과 연결했습니다. 북유럽 신화의 한 이야기에서는 겨우살이가 발드르의 죽음과 관련되지만, 이야기와 해석은 여러 가지입니다."
+          },
+          {
+            "step": "03",
+            "title_en": "A custom takes shape",
+            "title_kr": "풍습으로 자리 잡다",
+            "text_en": "Over time, mistletoe became part of festive customs in Britain, including kissing beneath it. The exact path from old beliefs to this kissing custom is uncertain.",
+            "text_kr": "시간이 흐르면서 겨우살이는 영국의 축제 풍습에 들어왔고, 그중에는 겨우살이 아래에서 키스하는 풍습도 있습니다. 옛 믿음이 어떻게 이 키스 풍습으로 이어졌는지는 정확히 밝혀져 있지 않습니다."
+          }
+        ],
+        "answer_en": "The festive tradition of kissing under mistletoe grew from the plant's striking winter presence and stories and customs associated with it, though its exact origin is uncertain.",
+        "answer_kr": "겨우살이 아래에서 키스하는 축제 풍습은 겨울에도 눈에 띄는 식물의 모습과 그에 얽힌 이야기와 풍습에서 발전했지만, 정확한 기원은 확실하지 않습니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "See how a striking feature in nature can connect biology with human ideas and traditions.",
+    "intro_kr": "자연의 눈에 띄는 특징이 생물학뿐 아니라 사람들의 생각과 풍습에도 어떻게 이어지는지 살펴보세요.",
+    "crosslinks": [
+      {
+        "tag_en": "biology",
+        "tag_kr": "생물",
+        "title_en": "A plant living on a host",
+        "title_kr": "다른 나무에 기대어 사는 식물",
+        "text_en": "Mistletoe is a hemiparasite: it makes some of its own food by photosynthesis but draws water and minerals from a host tree. This helps explain why it grows on branches rather than in the soil.",
+        "text_kr": "겨우살이는 반기생식물입니다. 광합성으로 스스로 양분을 만들기도 하지만, 숙주 나무에서 물과 무기질을 얻습니다. 그래서 땅이 아니라 나뭇가지에서 자랍니다."
+      },
+      {
+        "tag_en": "ecology",
+        "tag_kr": "생태",
+        "title_en": "Birds help spread the seeds",
+        "title_kr": "새가 돕는 씨앗 퍼뜨리기",
+        "text_en": "Some birds eat mistletoe berries, and the seeds can be carried to other branches. This is one way a plant's relationship with animals helps shape where it grows.",
+        "text_kr": "일부 새는 겨우살이 열매를 먹고, 씨앗은 다른 나뭇가지로 옮겨질 수 있습니다. 식물과 동물의 관계가 식물이 자라는 장소에 영향을 주는 한 가지 예입니다."
+      },
+      {
+        "tag_en": "history",
+        "tag_kr": "역사",
+        "title_en": "How customs change over time",
+        "title_kr": "시간에 따라 달라지는 풍습",
+        "text_en": "A custom can gather new meanings as people pass it from one generation to the next. Mistletoe's winter appearance and old stories may help explain its place in festive traditions, even though the custom's exact history is uncertain.",
+        "text_kr": "풍습은 여러 세대에 걸쳐 전해지면서 새로운 의미를 얻을 수 있습니다. 겨우살이의 겨울철 모습과 옛이야기는 축제 풍습에서 겨우살이가 차지하는 자리를 이해하는 데 도움이 되지만, 그 풍습의 정확한 역사는 확실하지 않습니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Choose a question for each video and look for the science or idea behind it.",
+    "intro_kr": "각 영상과 연결된 질문을 하나씩 살펴보며 그 바탕에 있는 과학이나 생각을 찾아보세요.",
+    "items": [
+      {
+        "question_en": "How do temperature and water vapor shape the patterns of snowflakes?",
+        "question_kr": "기온과 수증기는 눈송이의 무늬를 어떻게 만들어 낼까요?"
+      },
+      {
+        "question_en": "How does a gift economy work, and what keeps people giving and sharing?",
+        "question_kr": "선물 경제는 어떻게 작동하며, 사람들은 무엇 때문에 주고 나눌까요?"
+      },
+      {
+        "question_en": "How can changes in daylight affect mood during winter?",
+        "question_kr": "겨울철 햇빛을 받는 시간의 변화는 기분에 어떤 영향을 줄 수 있을까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Combine a biology fact, a cultural idea, and a careful note about what is uncertain.",
+    "intro_kr": "생물학적 사실, 문화적 생각, 그리고 확실하지 않은 점을 조심스럽게 짚는 내용을 함께 써 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining one biological feature of mistletoe and how stories or customs may have given it cultural meaning. Include a careful note if the custom's exact origin is uncertain.",
+    "prompt_kr": "겨우살이의 생물학적 특징 하나와 이야기나 풍습이 어떻게 문화적 의미를 더했을지 설명하는 영어 문장 2~3개를 쓰세요. 풍습의 정확한 기원이 확실하지 않다면 그 점도 조심스럽게 덧붙이세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "mistletoe_biology",
+        "label_en": "Mistletoe biology",
+        "label_kr": "겨우살이의 생물학",
+        "keywords": [
+          "hemiparasite",
+          "host",
+          "branch",
+          "plant"
+        ]
+      },
+      {
+        "id": "seed_spread",
+        "label_en": "Seed dispersal",
+        "label_kr": "씨앗 퍼뜨리기",
+        "keywords": [
+          "seed dispersal",
+          "bird",
+          "berry",
+          "spread"
+        ]
+      },
+      {
+        "id": "custom_and_meaning",
+        "label_en": "Custom and cultural meaning",
+        "label_kr": "풍습과 문화적 의미",
+        "keywords": [
+          "custom",
+          "tradition",
+          "story",
+          "origin"
+        ]
+      }
+    ],
+    "model_en": "Mistletoe is a hemiparasite that grows on a host tree, and birds can help spread its seeds. Its striking winter appearance and old stories may have shaped festive customs, but the exact origin of kissing beneath it is uncertain.",
+    "model_kr": "겨우살이는 숙주 나무에서 자라는 반기생식물이며, 새들이 씨앗을 퍼뜨리는 데 도움을 줄 수 있습니다. 겨울에도 눈에 띄는 모습과 옛이야기가 축제 풍습에 영향을 주었을 수 있지만, 겨우살이 아래에서 키스하는 풍습의 정확한 기원은 확실하지 않습니다."
+  }
+}

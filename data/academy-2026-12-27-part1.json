@@ -1,0 +1,503 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Happens at a Bus Terminal?",
+        "title_kr": "버스터미널에서는 어떤 일이 일어날까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>bus terminal</span> is a place where buses pick up and drop off passengers. A regulator checks whether transport services follow rules. The LTFRB has summoned a terminal operator to answer questions about alleged overcrowding and inadequate facilities. The report does not identify the terminal or say what action may follow.",
+        "text_kr": "<span class=kw>버스터미널</span>은 버스가 승객을 태우고 내려 주는 곳입니다. 교통 규제 기관은 운송 서비스가 규칙을 따르는지 살펴봅니다. LTFRB는 혼잡과 시설 부족 의혹에 관해 설명을 듣기 위해 터미널 운영자를 불렀습니다. 보도에는 터미널 이름이나 이후 조치가 나와 있지 않습니다.",
+        "bilingual_en": "A summons asks for answers; it does not by itself prove that a rule was broken.",
+        "bilingual_kr": "소환은 설명을 요구하는 절차이지, 그 자체로 규칙 위반을 증명하지는 않습니다.",
+        "speaking_en": "Explain in one sentence what the LTFRB wants the operator to do.",
+        "speaking_kr": "LTFRB가 운영자에게 무엇을 요구하는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence distinguishing an allegation from a confirmed fact in this report.",
+        "writing_kr": "이 보도에서 의혹과 확인된 사실의 차이를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "terminal",
+            "kr": "터미널"
+          },
+          {
+            "en": "regulator",
+            "kr": "규제 기관"
+          },
+          {
+            "en": "allegation",
+            "kr": "의혹"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Crowding and Facilities Matter",
+        "title_kr": "혼잡과 시설이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A crowded terminal can make it harder for passengers to move, find information, or board safely. Facilities such as waiting areas and toilets can affect comfort, especially when people must wait. Regulators may ask operators for information to understand whether services meet required standards. This report says a summons was issued, but does not explain the evidence or outcome.",
+        "text_kr": "터미널이 혼잡하면 승객이 이동하거나 안내를 찾고 안전하게 버스에 타기 어려울 수 있습니다. 대기 공간이나 화장실 같은 시설은 기다리는 사람들의 편의에 영향을 줍니다. 규제 기관은 운영 기준이 지켜졌는지 파악하기 위해 운영자에게 자료나 설명을 요청할 수 있습니다. 이 보도에는 소환 사실만 나와 있으며, 근거나 결과는 밝혀져 있지 않습니다.",
+        "bilingual_en": "Good oversight depends on checking evidence, not treating an allegation as a verdict.",
+        "bilingual_kr": "올바른 감독은 의혹을 판결처럼 여기지 않고 근거를 확인하는 데서 시작합니다.",
+        "speaking_en": "Name one way crowding could affect a passenger and explain why.",
+        "speaking_kr": "혼잡이 승객에게 미칠 수 있는 영향 한 가지를 이유와 함께 말해 봅시다.",
+        "writing_en": "Write two questions the regulator could ask to learn more about the alleged conditions.",
+        "writing_kr": "의혹이 제기된 상황을 더 알아보기 위해 규제 기관이 할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "oversight",
+            "kr": "감독"
+          },
+          {
+            "en": "standard",
+            "kr": "기준"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report confirm?",
+          "q_kr": "이 보도에서 확인된 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The operator was summoned to answer questions.",
+              "kr": "운영자가 설명을 하도록 소환되었다.",
+              "correct": true
+            },
+            {
+              "en": "The operator was found guilty of breaking a rule.",
+              "kr": "운영자가 규칙 위반으로 유죄 판정을 받았다.",
+              "correct": false
+            },
+            {
+              "en": "The terminal's identity and the final action are known.",
+              "kr": "터미널의 이름과 최종 조치가 알려져 있다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Getting Around in the Philippines",
+        "title_kr": "필리핀에서 이동하는 한인 사회",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may use bus terminals when traveling between cities or visiting relatives. Clear signs, orderly queues, and suitable waiting facilities can make a journey easier for newcomers and local passengers alike. The report does not say that any particular Korean community or traveler was affected. It does, however, raise practical questions about what passengers can check when choosing a terminal.",
+        "text_kr": "필리핀에 사는 한인 가정은 도시 간 이동이나 친지 방문을 위해 버스터미널을 이용할 수 있습니다. 알아보기 쉬운 표지판과 질서 있는 줄, 적절한 대기 시설은 현지 승객뿐 아니라 처음 이용하는 사람에게도 도움이 됩니다. 이 보도는 특정 한인이나 여행자가 피해를 입었다고 말하지 않습니다. 다만 승객이 터미널을 이용할 때 무엇을 살펴볼 수 있는지 생각하게 합니다.",
+        "bilingual_en": "A useful safety habit is to notice conditions without assuming that a report describes every terminal.",
+        "bilingual_kr": "기사를 모든 터미널에 일반화하지 않으면서, 이용 환경을 살펴보는 습관이 중요합니다.",
+        "speaking_en": "Tell a partner what two things a Korean family might check before waiting at a bus terminal.",
+        "speaking_kr": "한인 가족이 버스터미널에서 기다리기 전에 살펴볼 점 두 가지를 짝에게 말해 봅시다.",
+        "writing_en": "Write a short travel tip for a Korean newcomer using a bus terminal in the Philippines.",
+        "writing_kr": "필리핀 버스터미널을 처음 이용하는 한인에게 줄 짧은 여행 안내를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "passenger",
+            "kr": "승객"
+          },
+          {
+            "en": "signage",
+            "kr": "안내 표지"
+          },
+          {
+            "en": "queue",
+            "kr": "줄"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Accountability Without Jumping to Conclusions",
+        "title_kr": "성급한 판단 없이 책임 묻기",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A regulator has to balance two goals: protecting passengers and treating an operator fairly. A summons can help gather information, but deciding whether standards were breached requires evidence and a process for hearing the operator's response. Public reporting can encourage accountability, while careful wording helps avoid presenting an allegation as proven. The available report leaves the final outcome open.",
+        "text_kr": "규제 기관은 승객을 보호하는 일과 운영자를 공정하게 대하는 일을 함께 고려해야 합니다. 소환은 정보를 모으는 데 도움이 될 수 있지만, 기준 위반 여부를 판단하려면 근거를 확인하고 운영자의 설명을 듣는 절차가 필요합니다. 보도는 책임 있는 운영을 촉진할 수 있고, 신중한 표현은 의혹을 사실로 단정하지 않도록 돕습니다. 현재 보도만으로는 최종 결과를 알 수 없습니다.",
+        "bilingual_en": "Accountability is strongest when public concern is matched with fair evidence-checking.",
+        "bilingual_kr": "공공의 관심이 공정한 사실 확인과 함께할 때 책임성은 더욱 탄탄해집니다.",
+        "speaking_en": "State whether you think a regulator should publish findings after a summons, and give one reason.",
+        "speaking_kr": "소환 뒤 규제 기관이 조사 결과를 공개해야 하는지 입장을 정하고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how regulators can protect passengers while treating operators fairly.",
+        "writing_kr": "승객을 보호하면서 운영자도 공정하게 대하는 방법에 관한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should regulators publicly explain the evidence behind a summons, or wait until an investigation is complete?",
+        "debate_kr": "규제 기관은 소환의 근거를 바로 공개해야 할까요, 아니면 조사가 끝날 때까지 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          },
+          {
+            "en": "due process",
+            "kr": "적법 절차"
+          },
+          {
+            "en": "finding",
+            "kr": "조사 결과"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What information would help determine whether the terminal was overcrowded?",
+      "Why is a summons different from a finding of wrongdoing?",
+      "What facilities make waiting at a terminal safer and more comfortable?"
+    ],
+    "suggestions_kr": [
+      "터미널이 실제로 혼잡했는지 판단하려면 어떤 정보가 필요할까요?",
+      "소환은 위반 판정과 어떻게 다를까요?",
+      "터미널에서 더 안전하고 편하게 기다리려면 어떤 시설이 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a terminal was overcrowded if a report gives an allegation but not the underlying evidence?",
+      "question_kr": "보도에 의혹만 있고 근거 자료가 없다면, 터미널이 혼잡했는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that the terminal was overcrowded against a counter-example: a busy terminal at peak time that still manages passenger flow safely. What evidence would help distinguish the cases?",
+      "task_kr": "터미널이 혼잡했다는 주장을, 붐비는 시간에도 승객 흐름을 안전하게 관리하는 터미널이라는 반례와 비교해 봅시다. 두 상황을 구분하려면 어떤 근거가 필요할까요?"
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Drone and a Border",
+        "title_kr": "드론과 국경",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>drone</span> is an aircraft that can fly without a pilot sitting inside it. Poland says a Russian drone crashed on Polish territory, according to the report. A crash near or across a national border can raise questions about safety and responsibility. The headline gives no further details about the crash or any response.",
+        "text_kr": "<span class=kw>드론</span>은 기체 안에 조종사가 타지 않고도 날 수 있는 항공기입니다. 보도에 따르면 폴란드는 러시아 드론이 자국 영토에 추락했다고 밝혔습니다. 국경 주변이나 국경을 넘은 곳에서 발생한 추락은 안전과 책임에 관한 질문을 낳을 수 있습니다. 제목에는 추락에 대한 자세한 내용이나 대응이 나오지 않습니다.",
+        "bilingual_en": "The report tells us what Poland says, but it does not provide enough detail to explain how the crash happened.",
+        "bilingual_kr": "보도는 폴란드의 발표를 전하지만, 추락 원인을 설명할 만큼 자세한 정보는 제공하지 않습니다.",
+        "speaking_en": "Say what the report states and name one detail it does not provide.",
+        "speaking_kr": "보도에서 밝힌 내용 한 가지와 나오지 않은 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write one careful sentence reporting the claim without adding details that are not given.",
+        "writing_kr": "보도에 없는 내용을 덧붙이지 않고 발표 내용을 신중하게 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "drone",
+            "kr": "드론"
+          },
+          {
+            "en": "territory",
+            "kr": "영토"
+          },
+          {
+            "en": "border",
+            "kr": "국경"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why a Border Incident Matters",
+        "title_kr": "국경 사건이 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A drone crash on another country's territory may prompt questions about airspace, safety, and how governments verify what happened. A country's statement is important evidence of its position, but more information may be needed to establish the flight path or cause. The short report does not describe the drone, the crash site, or any official response. Those missing details limit what readers can conclude.",
+        "text_kr": "다른 나라 영토에서 드론이 추락했다면 영공과 안전, 정부가 사건을 어떻게 확인하는지에 관한 질문이 생길 수 있습니다. 한 나라의 발표는 그 나라의 입장을 보여 주는 중요한 자료지만, 비행 경로나 원인을 확인하려면 추가 정보가 필요할 수 있습니다. 짧은 보도에는 드론의 종류, 추락 지점, 공식 대응이 설명되어 있지 않습니다. 이런 정보가 없으면 독자가 내릴 수 있는 결론도 제한됩니다.",
+        "bilingual_en": "In an international incident, a statement is a starting point for inquiry, not the whole inquiry.",
+        "bilingual_kr": "국제 사건에서 한쪽의 발표는 조사의 출발점이지, 조사 전체를 대신하지는 않습니다.",
+        "speaking_en": "Name two kinds of information that could help verify a reported drone crash.",
+        "speaking_kr": "드론 추락 보도를 확인하는 데 도움이 될 정보 두 가지를 말해 봅시다.",
+        "writing_en": "Write two questions a careful reader should ask before deciding what caused the crash.",
+        "writing_kr": "추락 원인을 판단하기 전에 신중한 독자가 던져야 할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "airspace",
+            "kr": "영공"
+          },
+          {
+            "en": "verify",
+            "kr": "확인하다"
+          },
+          {
+            "en": "flight path",
+            "kr": "비행 경로"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the short report say about the crash?",
+          "q_kr": "짧은 보도는 추락에 관해 무엇을 말하나요?",
+          "opts": [
+            {
+              "en": "Poland says a Russian drone crashed on its territory.",
+              "kr": "폴란드는 러시아 드론이 자국 영토에 추락했다고 밝혔습니다.",
+              "correct": true
+            },
+            {
+              "en": "The report explains exactly why the drone crashed.",
+              "kr": "보도는 드론이 추락한 정확한 이유를 설명합니다.",
+              "correct": false
+            },
+            {
+              "en": "The report describes the full response by both countries.",
+              "kr": "보도는 양국의 대응 전체를 설명합니다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Following International News in the Philippines",
+        "title_kr": "필리핀 한인 사회와 국제 뉴스",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may follow this story because events involving borders and drones can affect international relations and public debate. The report does not say that the incident has affected the Korean community in the Philippines. Readers can still use the story to practise separating a country's stated claim from confirmed details. Checking reliable updates before sharing a dramatic headline can help prevent confusion.",
+        "text_kr": "필리핀에 사는 한인들은 국경과 드론을 둘러싼 사건이 국제 관계와 여론에 영향을 줄 수 있어 이 소식에 관심을 가질 수 있습니다. 이 보도는 해당 사건이 필리핀 한인 사회에 영향을 미쳤다고 말하지 않습니다. 그래도 한 나라가 밝힌 주장과 확인된 세부 정보를 구별하는 연습을 할 수 있습니다. 강한 인상을 주는 제목을 공유하기 전에 믿을 만한 후속 보도를 확인하면 혼란을 줄이는 데 도움이 됩니다.",
+        "bilingual_en": "For readers far from the event, careful source-checking matters more than guessing from a headline.",
+        "bilingual_kr": "사건 현장에서 먼 독자일수록 제목만으로 추측하기보다 출처와 후속 보도를 확인해야 합니다.",
+        "speaking_en": "Tell a partner how a Korean resident in the Philippines could check for reliable updates about this story.",
+        "speaking_kr": "필리핀에 사는 한인이 이 사건의 믿을 만한 후속 정보를 확인하는 방법을 짝에게 말해 봅시다.",
+        "writing_en": "Write a brief message advising a friend not to share unverified claims about the crash.",
+        "writing_kr": "추락에 관한 확인되지 않은 주장을 공유하지 말라고 친구에게 전하는 짧은 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "source",
+            "kr": "출처"
+          },
+          {
+            "en": "update",
+            "kr": "후속 정보"
+          },
+          {
+            "en": "unverified",
+            "kr": "확인되지 않은"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Claims, Evidence, and International Response",
+        "title_kr": "주장과 근거, 국제적 대응",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "When governments describe a cross-border incident, the public may hear competing accounts or see incomplete information. A measured response can depend on evidence about location, flight path, and circumstances, but this short report does not provide those facts or describe any response. Readers should distinguish the reported statement from conclusions about intent or responsibility. This caution does not mean the claim is unimportant; it means that strong conclusions need strong support.",
+        "text_kr": "정부가 국경을 넘는 사건을 설명할 때 대중은 서로 다른 주장이나 불완전한 정보를 접할 수 있습니다. 신중한 대응을 하려면 위치와 비행 경로, 당시 상황에 관한 근거가 필요할 수 있지만, 이 짧은 보도에는 그런 사실이나 대응 내용이 나오지 않습니다. 독자는 보도된 발표와 의도나 책임에 관한 결론을 구분해야 합니다. 신중하게 판단한다고 해서 주장이 중요하지 않다는 뜻은 아니며, 확실한 결론에는 충분한 근거가 필요하다는 뜻입니다.",
+        "bilingual_en": "Responsible judgment keeps the seriousness of an allegation separate from certainty about its cause or intent.",
+        "bilingual_kr": "책임 있는 판단은 사건의 심각성과 원인·의도에 대한 확실성을 구분합니다.",
+        "speaking_en": "State what evidence you would want before judging who was responsible for the crash.",
+        "speaking_kr": "추락의 책임이 누구에게 있는지 판단하기 전에 어떤 근거가 필요한지 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how leaders should communicate when facts about a border incident are incomplete.",
+        "writing_kr": "국경 사건의 사실관계가 불완전할 때 지도자들이 어떻게 소통해야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When a country reports that a foreign drone crashed on its territory, should it make a public accusation immediately or wait for more verification?",
+        "debate_kr": "한 나라가 외국 드론이 자국 영토에 추락했다고 발표했을 때, 즉시 공개적으로 책임을 물어야 할까요, 아니면 더 확인할 때까지 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "attribution",
+            "kr": "책임 귀속"
+          },
+          {
+            "en": "verification",
+            "kr": "검증"
+          },
+          {
+            "en": "intent",
+            "kr": "의도"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Which facts would help establish where the drone flew and where it crashed?",
+      "Why should readers separate a reported statement from a confirmed conclusion?",
+      "How can people in the Philippines check international news before sharing it?"
+    ],
+    "suggestions_kr": [
+      "드론이 어디를 지나 어디에 추락했는지 확인하려면 어떤 사실이 필요할까요?",
+      "보도된 발표와 확인된 결론을 구분해야 하는 이유는 무엇일까요?",
+      "필리핀에 있는 사람들은 국제 뉴스를 공유하기 전에 어떻게 확인할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When a government says a foreign drone crashed on its territory, what kinds of evidence allow us to know whether the claim is accurate?",
+      "question_kr": "정부가 외국 드론이 자국 영토에 추락했다고 말할 때, 어떤 근거를 통해 그 주장이 정확한지 알 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that the drone crashed on Polish territory against a counter-example: a drone is detected nearby but its final location is unknown. What evidence would distinguish these situations?",
+      "task_kr": "드론이 폴란드 영토에 추락했다는 주장을, 근처에서 드론이 감지됐지만 최종 위치를 모르는 상황이라는 반례와 비교해 봅시다. 두 상황을 구분할 근거는 무엇일까요?"
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is Surge Pricing?",
+        "title_kr": "수요가 몰릴 때 요금은 왜 오를까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Surge pricing</span> means that a ride's price can rise when many people want rides at the same time. TNVS are transport network vehicle services, such as app-based ride services. The Department of Transportation is looking at adding more TNVS to address surge pricing, according to the report. It gives no timing or number of vehicles.",
+        "text_kr": "<span class=kw>수요 급증 요금</span>은 한꺼번에 많은 사람이 이동 수단을 찾을 때 요금이 오를 수 있는 방식입니다. TNVS는 앱 기반 차량 호출 서비스 같은 운송 네트워크 차량 서비스입니다. 보도에 따르면 교통부는 수요 급증 요금 문제에 대응하기 위해 TNVS를 더 늘리는 방안을 살펴보고 있습니다. 시행 시기나 차량 대수는 보도에 나오지 않습니다.",
+        "bilingual_en": "The department is considering more services; the report does not say that the change has already happened.",
+        "bilingual_kr": "교통부는 서비스 확대를 검토 중이며, 보도는 이미 시행됐다고 말하지 않습니다.",
+        "speaking_en": "Explain in one sentence how more ride services might relate to surge pricing.",
+        "speaking_kr": "차량 호출 서비스를 늘리는 방안이 수요 급증 요금과 어떻게 관련되는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence describing what the Department of Transportation is considering.",
+        "writing_kr": "교통부가 검토 중인 방안을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "surge pricing",
+            "kr": "수요 급증 요금"
+          },
+          {
+            "en": "TNVS",
+            "kr": "운송 네트워크 차량 서비스"
+          },
+          {
+            "en": "transport",
+            "kr": "교통"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Supply, Demand, and Ride Prices",
+        "title_kr": "공급과 수요, 차량 호출 요금",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Prices for app-based rides can change when demand rises faster than the available supply of vehicles. Adding more TNVS could give passengers more options, but the report does not say how many would be added or when. More vehicles might help address a shortage at busy times, yet other factors could also affect fares. The article describes a plan under consideration, not a confirmed result.",
+        "text_kr": "앱 기반 차량 호출 서비스는 수요가 운행 가능한 차량의 공급보다 빠르게 늘 때 요금이 변할 수 있습니다. TNVS를 더 늘리면 승객의 선택지가 많아질 수 있지만, 보도에는 차량 대수나 시행 시기가 나와 있지 않습니다. 차량이 늘면 붐비는 시간대의 부족 문제를 완화할 수도 있지만, 요금에는 다른 요인도 영향을 줄 수 있습니다. 이 기사는 검토 중인 방안을 다루며, 확정된 결과를 전하지 않습니다.",
+        "bilingual_en": "More vehicles may ease a supply shortage, but the report does not prove that fares will fall.",
+        "bilingual_kr": "차량 증가는 공급 부족을 줄일 수 있지만, 요금이 내려간다고 보도가 증명한 것은 아닙니다.",
+        "speaking_en": "Describe one reason adding TNVS could help passengers and one uncertainty that remains.",
+        "speaking_kr": "TNVS를 늘리면 승객에게 도움이 될 수 있는 이유 한 가지와 아직 불확실한 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write two questions you would ask before deciding whether the plan will reduce surge pricing.",
+        "writing_kr": "이 방안이 수요 급증 요금을 낮출지 판단하기 전에 확인할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "supply",
+            "kr": "공급"
+          },
+          {
+            "en": "demand",
+            "kr": "수요"
+          },
+          {
+            "en": "fare",
+            "kr": "요금"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say the department is considering?",
+          "q_kr": "보도에 따르면 교통부는 무엇을 검토하고 있나요?",
+          "opts": [
+            {
+              "en": "Adding more TNVS to address surge pricing.",
+              "kr": "수요 급증 요금에 대응하기 위해 TNVS를 더 늘리는 방안.",
+              "correct": true
+            },
+            {
+              "en": "Removing every app-based ride service.",
+              "kr": "모든 앱 기반 차량 호출 서비스를 없애는 방안.",
+              "correct": false
+            },
+            {
+              "en": "Setting a confirmed date and number of new vehicles.",
+              "kr": "새 차량의 대수와 시행 날짜를 확정하는 방안.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Ride Services and Korean Residents in the Philippines",
+        "title_kr": "필리핀 한인 사회와 차량 호출 서비스",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may use app-based rides for school trips, work, or errands. During busy periods, changing prices can make it harder to plan a travel budget. The report does not say how the proposal would affect Korean residents or whether it will be adopted. They can compare prices and travel options while watching for reliable updates about any policy change.",
+        "text_kr": "필리핀에 사는 한인들은 등하교나 출퇴근, 용무를 위해 앱 기반 차량 호출 서비스를 이용할 수 있습니다. 붐비는 시간대에 요금이 달라지면 교통비를 계획하기 어려울 수 있습니다. 이 보도는 제안이 한인 주민에게 어떤 영향을 줄지, 실제로 채택될지 밝히지 않습니다. 정책 변경에 관한 믿을 만한 소식을 확인하면서 요금과 이동 수단을 비교해 볼 수 있습니다.",
+        "bilingual_en": "A proposed transport change matters to riders, but its actual effect must be checked after implementation.",
+        "bilingual_kr": "교통 정책 제안은 이용자와 관련이 있지만, 실제 효과는 시행 뒤 확인해야 합니다.",
+        "speaking_en": "Explain how a Korean student in the Philippines could plan a trip if ride prices change at busy times.",
+        "speaking_kr": "붐비는 시간에 차량 호출 요금이 달라질 때 필리핀에 사는 한인 학생이 이동을 어떻게 계획할지 말해 봅시다.",
+        "writing_en": "Write a short tip for a Korean family in the Philippines about comparing ride options during a busy period.",
+        "writing_kr": "붐비는 시간대에 이동 수단을 비교하는 방법을 필리핀 한인 가족에게 짧게 안내하는 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "commute",
+            "kr": "통근·통학"
+          },
+          {
+            "en": "budget",
+            "kr": "예산"
+          },
+          {
+            "en": "option",
+            "kr": "선택지"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Will More Vehicles Make Rides Fairer?",
+        "title_kr": "차량이 늘면 요금이 더 공정해질까요?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Increasing the number of available vehicles could help match supply with demand, but the result depends on how the service is organized and when vehicles are available. A lower price is not guaranteed simply because the fleet grows. Policymakers could assess changes by comparing fares, waiting times, and vehicle availability before and after a policy, while considering whether passengers can access the service fairly. The report does not provide enough details to judge the proposal's likely effect.",
+        "text_kr": "운행 가능한 차량을 늘리면 공급과 수요를 맞추는 데 도움이 될 수 있지만, 결과는 서비스를 어떻게 운영하고 차량을 언제 이용할 수 있는지에 달려 있습니다. 차량 수가 늘었다고 요금이 반드시 낮아지는 것은 아닙니다. 정책 담당자는 시행 전후의 요금과 대기 시간, 차량 이용 가능성을 비교하고 승객이 서비스를 공정하게 이용할 수 있는지도 살펴볼 수 있습니다. 보도에 나온 정보만으로는 제안의 효과를 판단하기 어렵습니다.",
+        "bilingual_en": "A policy should be judged by measured outcomes, not by the promise of more vehicles alone.",
+        "bilingual_kr": "정책은 차량 증가라는 약속만이 아니라 측정된 결과로 평가해야 합니다.",
+        "speaking_en": "State whether you support adding TNVS to address surge pricing, and name one measure you would use to judge success.",
+        "speaking_kr": "수요 급증 요금에 대응하기 위한 TNVS 확대에 찬성하는지 밝히고, 효과를 평가할 지표 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining how officials should check whether adding TNVS has helped passengers.",
+        "writing_kr": "TNVS 확대가 승객에게 도움이 되었는지 당국이 어떻게 확인해야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should the government focus on adding more TNVS to address surge pricing, or should it first consider other ways to help passengers manage high fares?",
+        "debate_kr": "정부는 수요 급증 요금에 대응하기 위해 TNVS 확대에 집중해야 할까요, 아니면 먼저 승객의 높은 요금 부담을 줄일 다른 방법을 살펴야 할까요?",
+        "vocab": [
+          {
+            "en": "outcome",
+            "kr": "결과"
+          },
+          {
+            "en": "availability",
+            "kr": "이용 가능성"
+          },
+          {
+            "en": "measure",
+            "kr": "평가 지표"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "How could adding more vehicles affect the balance between ride supply and demand?",
+      "What information would show whether surge pricing has changed?",
+      "How might changing ride prices affect a family's travel budget?"
+    ],
+    "suggestions_kr": [
+      "차량을 더 늘리면 차량 공급과 이동 수요의 균형에 어떤 영향을 줄 수 있을까요?",
+      "수요 급증 요금이 달라졌는지 보여 주는 정보는 무엇일까요?",
+      "차량 호출 요금의 변화는 가족의 교통 예산에 어떤 영향을 줄 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether adding more TNVS actually reduces surge pricing rather than merely changing how many vehicles are available?",
+      "question_kr": "TNVS를 늘리는 것이 이용 가능한 차량 수만 바꾸는 데 그치지 않고 실제로 수요 급증 요금을 낮추는지 어떻게 알 수 있을까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Memory",
+      "wok_kr": "이성, 기억",
+      "task_en": "Test the claim that adding TNVS reduces surge pricing against a counter-example: more vehicles are available, but demand rises even faster during a major event. What data would help compare the two situations?",
+      "task_kr": "TNVS를 늘리면 수요 급증 요금이 낮아진다는 주장을, 대형 행사 때 차량은 늘었지만 수요가 더 빠르게 증가하는 반례와 비교해 봅시다. 두 상황을 비교하려면 어떤 자료가 필요할까요?"
+    }
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T08:21:26.213650+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Bus terminal operator summoned by LTFRB for alleged overcrowding, inadequate facilities",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013807/bus-terminal-operator-summoned-by-ltfrb-for-alleged-overcrowding-inadequate-facilities/story/",
+      "summary": "A video shared online has prompted the Land Transportation Franchising and Regulatory Board (LTFRB) to summon a terminal operator over alleged violations of terminal regulations and failure to comply with the off-street terminal requirement",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-27T07:38:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Poland says Russian drone crashed on its territory",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013805/poland-says-russian-drone-crashed-on-its-territory/story/",
+      "summary": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on NATO's eastern flank after a series of similar incidents.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-27T06:17:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Israeli military says it struck Hezbollah's chief of staff",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013804/israeli-military-says-it-struck-hezbollah-s-chief-of-staff/story/",
+      "summary": "The Israeli military said it struck Hezbollah's chief of staff south of Beirut on Saturday, the first such strike on a senior Hezbollah figure under Israel's new leadership.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-27T06:05:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "3 children, 1 adult killed in Florida mass stabbing",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013803/3-children-1-adult-killed-in-florida-mass-stabbing/story/",
+      "summary": "Three children and a woman were found stabbed to death in an apartment on Saturday morning (Sunday in the Philippines) in St. Petersburg, Florida, after a man called 911 emergency to report that he had killed his family, police said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-27T05:54:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Several motorcycle crashes leave riders dead, injured during Christmas holidays",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013801/several-motorcycle-crashes-leave-riders-dead-injured-during-istmas-holidays/story/",
+      "summary": "Several motorcycle crashes have been reported across the country over the Christmas holidays, leaving at least two riders dead and several others injured, according to a report by Gabriel Gonzales on 24 Oras Weekend.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-27T01:25:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fire hits stores in Southern Leyte on Christmas Day",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013800/fire-hits-stores-in-southern-leyte-on-istmas-day/story/",
+      "summary": "Several stores in Sogod, Southern Leyte were razed by a fire on Christmas Day.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-27T00:30:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "Angara: A simple ‘how are you’ makes a difference",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579382/angara-simple-how-are-you-makes-difference",
+      "summary": "Education Secretary Sonny Angara said a simple “how are you” will make a difference.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DILG: All LGUs to get fire trucks",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579383/dilg-all-lgus-get-fire-trucks",
+      "summary": "The emergency response capabilities of local government units in the country are expected to get a boost in the remainder of President Marcos’ term as the government is set to roll out 1,500 fire trucks from South Korea next year.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Church leaders call for genuine dialogue, accountability",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579384/church-leaders-call-genuine-dialogue-accountability",
+      "summary": "Church leaders are pushing for genuine dialogue, accountable governance, ecological protection and responsible use of technology in building a peaceful and just nation as the country welcomes 2027 in a few days.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines secures new investment pledges, industries in 2026",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579385/philippines-secures-new-investment-pledges-industries-2026",
+      "summary": "The Philippines secured billions of dollars in investment pledges and prospective projects during President Marcos’ foreign trips this year, the Presidential Communications Office said in its year-end report.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hontiveros welcomes law creating hospital for elderly",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579386/hontiveros-welcomes-law-creating-hospital-elderly",
+      "summary": "Calling it a timely Christmas gift for senior citizens and their caregivers, Sen. Risa Hontiveros welcomed the signing into law of a measure creating a national specialty hospital for the elderly.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Keep kids safe from fireworks – DOH",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579387/keep-kids-safe-fireworks-doh",
+      "summary": "The Department of Health is urging parents to keep their children safe from any type of fireworks after reporting nearly 100 cases of fireworks-related injury five days before New Year’s Eve.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Trial at The Hague: Duterte faces ICC charges",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579388/trial-hague-duterte-faces-icc-charges",
+      "summary": "Former president Rodrigo Duterte made history this year as the first Asian former head of state to stand trial before the International Criminal Court.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOTr eyes additional TNVS to address surge pricing",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579389/dotr-eyes-additional-tnvs-address-surge-pricing",
+      "summary": "To address reports of unauthorized fare increases among transport network vehicle services, Secretary Vince Dizon on Friday said the Department of Transportation is eyeing additional fleets to increase transport supply.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines makes Vogue 2027 travel destination list",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579390/philippines-makes-vogue-2027-travel-destination-list",
+      "summary": "Global culture magazine Vogue has named the Philippines among the best places to travel in 2027, citing its vibrant food culture, world-class beaches and growing accessibility.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Slight increase in pump prices seen",
+      "link": "https://www.philstar.com/headlines/2026/12/27/2579391/slight-increase-pump-prices-seen",
+      "summary": "After two weeks of getting a reprieve, motorists should expect a slight increase in pump prices on the final Tuesday of the year.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-27T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Christmas Day fires hit Taguig, QC; 1 dead, 90 families displaced",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1013799/istmas-day-fires-hit-taguig-qc-1-dead-90-families-displaced/story/",
+      "summary": "A person with disability (PWD) died in a house fire in Taguig City on Christmas Day.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T23:18:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bocaue fireworks shops packed as buyers prepare for New Year",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013798/bocaue-fireworks-shops-packed-as-buyers-prepare-for-new-year/story/",
+      "summary": "With New Year\"s Eve around the corner, buyers are flocking to fireworks stores in Bocaue, Bulacan, despite government efforts to encourage alternative activities to celebrate the holiday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T22:52:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "Japan agrees record $10 billion in US troop hosting payment",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013786/japan-agrees-record-10-billion-in-us-troop-hosting-payment/story/",
+      "summary": "TOKYO - Japan will increase its contribution to the cost of hosting US troops by more than 50% to a record 1.66 trillion yen ($10.25 billion) over five years, the government said on Friday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T21:15:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Drew Arellano, sinubukan ang paggawa ng food replica sa Japan",
+      "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013793/drew-arellano-sinubukan-ang-paggawa-ng-food-replica-sa-japan/story/",
+      "summary": "Isa sa mga natatangi at lumang sining sa Japan ang paggawa ng food replica o “shokuhin sampuru.” Pumasa naman kaya si Drew Arellano sa paggawa nito?",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-26T21:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "National Artist for Music Alfredo Buenaventura dies at 98",
+      "link": "https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/",
+      "summary": "The composer and conductor's passing comes just weeks after the conferment of the Order of National Artists",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T20:36:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sarah Geronimo, Matteo Guidicelli celebrate first Christmas as parents",
+      "link": "https://www.rappler.com/people/sarah-geronimo-matteo-guidicelli-celebrate-first-christmas-parents/",
+      "summary": "The couple shares their first Christmas photos with their newborn",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T20:06:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOTr investigates holiday fare surges on ride-hailing apps",
+      "link": "https://www.rappler.com/philippines/dotr-investigates-fare-surges-ride-hailing-apps-december-2026/",
+      "summary": "To address the high demand for rides and help bring down fares, Transportation Secretary Vince Dizon says the government is considering increasing the allowable fleet size for transport network vehicle services",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T17:25:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "2027 education budget equivalent to 4.05% of GDP -- Win Gatchalian",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013780/2027-education-budget-equivalent-to-4-05-of-gdp-win-gatchalian/story/",
+      "summary": "Senate President Sherwin Gatchalian on Saturday said the 2027 education budget is expected to account for 4.05% of the country's gross domestic product (GDP).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T17:22:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "Family of detained Fil-Am Christina Pasion seeks release, calls complaint 'baseless'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013777/family-of-detained-fil-am-istina-pasion-seeks-release-calls-complaint-baseless/story/",
+      "summary": "The family of a Filipino-American woman detained over alleged links to insurgents has called for her release, describing the government's criminal complaint against her as “baseless.”",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T16:33:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte 'grasping at straws' in possible challenge to impeachment conviction - Ridon",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013773/sara-duterte-grasping-at-straws-in-possible-challenge-to-impeachment-conviction-ridon/story/",
+      "summary": "A House lawmaker on Saturday said former Vice President Sara Duterte had already accepted her conviction and its legal and political consequences, even as she considers challenging the Senate impeachment court's decision.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T15:39:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "Most Filipinos prefer working with US to defend PH territorial seas -- Pulse Asia",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013771/most-filipinos-prefer-working-with-us-to-defend-ph-territorial-seas-pulse-asia/story/",
+      "summary": "Three of four Filipinos favor working with the United States (US) to defend its waters, according to a survey from Pulse Asia.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T14:41:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "PH water supply sufficient in 2027 despite very strong El Niño -- NWRB",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013767/ph-water-supply-sufficient-in-2027-despite-very-strong-el-ni-o-nwrb/story/",
+      "summary": "The National Water Resources Board (NWRB) assured Saturday the country's water supply will remain adequate next year despite a very strong El Niño.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T14:03:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Priest’s sexist remarks during Simbang Gabi spark outcry, prompt suspension",
+      "link": "https://www.rappler.com/philippines/filipino-priest-sexist-remarks-simbang-gabi-draw-scrutiny/",
+      "summary": "'Father Alex Rubio needs to understand the harm caused by what he said and be held accountable. Concrete steps also need to be ensured so that the harassment and belittling of women won't happen again,' a lawmaker says",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T13:51:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte must be the one to practice delicadeza — Castro",
+      "link": "https://www.rappler.com/philippines/sara-duterte-must-practice-delicadeza-claire-castro/",
+      "summary": "(1st UPDATE) Palace press officer Undersecretary Claire Castro also reacts to former vice president Sara Duterte’s rejection of reconciliation, saying President Marcos is not offering friendship anyway",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T13:37:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH logs 94 fireworks-related injuries after Christmas Day 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013764/doh-logs-94-fireworks-related-injuries-after-istmas-day-2026/story/",
+      "summary": "The Department of Health (DOH) has recorded 94 fireworks-related injuries this week until the early hours after Christmas Day, with children and young teenagers making up all of the cases so far.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T13:29:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "Filipinos pick US, Japan as top allies in defending PH waters – Pulse survey",
+      "link": "https://www.rappler.com/philippines/united-states-japan-top-allies-defending-waters-pulse-asia-december-2026-survey/",
+      "summary": "China ranks a low 9th in the Pulse Asia survey, with the highest support coming from respondents in Mindanao at 28% compared to only 8% in Balance Luzon",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T12:21:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Remembering Myca Ulpina, the 3-year-old killed in buy-bust under Duterte",
+      "link": "https://www.rappler.com/people/newsmakers/memory-myca-ulpina-child-killed-duterte-drug-war/",
+      "summary": "More than seven years after 3-year-old Kateleen Myca Ulpina was killed in Rodriguez, Rizal, her mother Lee wants people to remember her daughter beyond the circumstances of her death.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T11:56:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ex-justice secretary Hernando Perez dies at 87",
+      "link": "https://www.rappler.com/people/obituary/former-justice-secretary-hernando-perez-dies/",
+      "summary": "(1st UPDATE) Perez was a former justice chief under the Arroyo administration, and a seasoned lawmaker from Batangas",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T10:42:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Vantage Point] JG Summit petrochem, Ayala’s IMI exits: PH industrial ambitions unravel",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-jg-summit-petrochem-ayala-imi-exits-ph-industrial-ambitions-unravel/",
+      "summary": "When two conglomerates decide to step away, their choices warrant scrutiny as a referendum on the Philippines' manufacturing ambitions",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T09:50:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "In my close-knit Aklan town, live coverage of drug raid raises questions",
+      "link": "https://www.rappler.com/people/neighbors/ibajay-aklan-close-knit-town-questions-live-coverage-drug-raid/",
+      "summary": "A face on a screen may be recognized by neighbors, classmates, or employers — long after the feed ends",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-26T09:26:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "BFP placed under Code Red status ahead of New Year 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013749/bfp-placed-under-code-red-status-ahead-of-new-year-2027/story/",
+      "summary": "The Bureau of Fire Protection (BFP) has been placed under Code Red alert status ahead of the traditional New Year 2027 revelry across the country.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T09:18:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hernando Perez, former justice secretary, dies at 87",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013746/hernando-perez-former-justice-secretary-dies-at-87/story/",
+      "summary": "Hernando \"Nani\" Perez, who served as justice secretary under the Arroyo administration, has passed away, the University of Batangas shared in a Facebook post on Christmas Day.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T07:34:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "No Christmas break for some workers as they earn a living, serve others",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013738/no-istmas-break-for-some-workers-as-they-earn-a-living-serve-others/story/",
+      "summary": "While many Filipinos celebrated Christmas with their families, some workers spent the holiday on the job, prioritizing their livelihood and responsibilities over festivities.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-26T00:21:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of P500M Ultra Lotto jackpot on Dec. 25, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013732/pcso-lotto-results-no-winner-of-p500m-ultra-lotto-jackpot-on-dec-25-2026/story/",
+      "summary": "No bettor won the P500-million jackpot in the Ultra Lotto 6/58 draw on Christmas Day, December 25, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-25T22:47:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Amihan,' easterlies to drench parts of PH",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1VWl6MWlCZE9sZEppV3JIZTQ1LU9mVkhvczk2THI3WXpJQ1p2TlFVTEZfOE5hQWhjc3V2ZFkzY3EzV0ZkQ29laFg2S18zbUFOb1ZoeHlyZ25yOGZJMkVJSVNjUUU5V2xqaldEMWhhYVQwM2dkNG56Zk5n?oc=5",
+      "summary": "'Amihan,' easterlies to drench parts of PH Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-26T23:43:50+00:00",
+      "cite": false
+    },
+    {
+      "title": "Yearender: Philippines completes 14 of 19 ASEAN economic priorities under 2026 chairship",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMmZqdlVyVnRxUXllTkprcU1reExOaGVCdm5RMkRfc2V1WWtwU3Q2Y2lZcy1SRUp0NHB1Qzhmd0dyUGpUQkNuOUFTWC1sVFVlVGtNcXpkdkJ4VGUxeTNtSms5WFdXdWdraUNHSWwxT2YxSHJtZlRfdEVUQ1V0RU1MbEMtM1pjYlJoa0hKXy1wd2Vlcl9KYkx5QjM5bEYxWmRKZDNpVWdfeDBhdzYwc2l4R2k0d09oT3c?oc=5",
+      "summary": "Yearender: Philippines completes 14 of 19 ASEAN economic priorities under 2026 chairship Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-26T23:07:04+00:00",
+      "cite": false
+    },
+    {
+      "title": "New law calls for setup of Philippine Geriatric Center",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWm9fMzMxYnByVFhOM3JtTERpQWVrUDQyUVdIcGM3QkNtRlRiNUUxdXNtckdzaTczd2ZnamlxN2R0dmU1WDBfVmhHT3lyNzIwR0tkTTRneTVCeXFxVklKc2g3MTZCWlpBSlpna1BiaW04TUpIeUtldUhfdUFtNTNHazFZTGMwYWVDRmN3SVFFblU3MXhVOC1v0gGcAUFVX3lxTE9XcFZlVmpPd2xtcXZpV3BVa3kzOFFVaV9jQnFCbkVic3lXc18wR0VzaE5kTEVXclJKQkI3VWN1eXlndF9XWmV5My0xNE9wOWoza29hZlBFdnAyMDVDX2gxTXZLZVRTTUhHR3VUbGhVU1BMNGR2QjRLMThqYjNZc1p2OU5kR2JHemdSb05MN1BOWEl2Y0xoaWVqbHJkUw?oc=5",
+      "summary": "New law calls for setup of Philippine Geriatric Center Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-26T21:30:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Leyte space rock recognized as 8th PH meteorite",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnhUTWZ3aE9YVUdPbE5FNEFXN3hrdWQtX1hNR21ybC1lUUJqUl9rdG9YNHRkRDNSTXFjdkZZOTAxUEg1Vk5kRWlzM1p0YWZTSjBFZXJhVlZoeVNTZDZoYi1tR0c4R0xHZG5zNXU3czB3TGgtNGFHSFQ1N21FRUhUU1BYQ1RpTVBwRDFLNXp30gGTAUFVX3lxTE15eE5MbjI5Q1VrMEtDaVJLR2t5YlpNcXRyaVdmUG9oTEhRWUtTSEVhS1lvU0VmT08taEIyaUY5TXQ0c3YzV0Z0TVZCamdSR01XWnZObTBtRmpTcWpDT1BETUdNSXlRaTdfXzZfN2lsMmJYZV9sb1VJWHU1MGFJM2kyZlUzMFNUTFJYNERwQTFTUEtIWQ?oc=5",
+      "summary": "Leyte space rock recognized as 8th PH meteorite Inquirer.net",
+      "source": "Inquirer.net",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-26T21:20:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "South Korea begins work on a nuclear-powered submarine, with US fuel still unresolved",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50ejF2blhhNXBtbVJRcFlNTzlYYWJKOVJ0WDFiYkJaa0djT2hhUFdHZWxtMlR3OHp1S211WFVuZVMtNVhTVTk3YmRKVF96V3Faa3lVMUFlNklOZmxtVEZRRTFKMVZ5MHlZU2JpcktaTkowbHlXVFFr?oc=5",
+      "summary": "South Korea begins work on a nuclear-powered submarine, with US fuel still unresolved astig.ph",
+      "source": "astig.ph",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-26T19:09:22+00:00",
+      "cite": false
+    }
+  ]
+}

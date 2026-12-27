@@ -1,0 +1,177 @@
+{
+ "version": 1,
+ "date": "2026-12-27",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-27/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "crowded bus terminal passengers",
+   "prompt": "Subject: crowded bus terminal passengers. Story context: The regulator is seeking answers about alleged overcrowding and inadequate facilities at a bus terminal. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013807/bus-terminal-operator-summoned-by-ltfrb-for-alleged-overcrowding-inadequate-facilities/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/ltfrb_secreenshot_122726_2026_12_27_07_36_28.jpg",
+   "bytes": 48312,
+   "width": 1440,
+   "height": 960,
+   "luma": 100.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.1s]"
+    }
+   ],
+   "created_at": "2026-12-27T00:26:16Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-27/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "drone over Polish countryside",
+   "prompt": "Subject: drone over Polish countryside. Story context: Poland says a Russian drone crashed on its territory, GMA News reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1013805/poland-says-russian-drone-crashed-on-its-territory/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/tank_barrier_poland_russia_border_122726_2026_12_27_06_14_24.jpg",
+   "bytes": 129108,
+   "width": 1200,
+   "height": 800,
+   "luma": 86.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.0s]"
+    }
+   ],
+   "created_at": "2026-12-27T00:26:17Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-27/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "ride hailing car city",
+   "prompt": "Subject: ride hailing car city. Story context: The Department of Transportation is looking at adding transport network vehicle services to address surge pricing, Philstar reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/27/2579389/dotr-eyes-additional-tnvs-address-surge-pricing",
+   "image_url": "https://media.philstar.com/photos/2026/12/26/5_2026-12-26_23-40-21.jpg",
+   "bytes": 106098,
+   "width": 960,
+   "height": 720,
+   "luma": 122.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-27T00:26:18Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-27/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Filipino composer music score",
+   "prompt": "Subject: Filipino composer music score. Story context: Rappler reports the death of National Artist for Music Alfredo Buenaventura at the age of 98. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "REM (rembcc)",
+   "source_url": "https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/",
+   "image_url": "https://live.staticflickr.com/3507/3802038945_cf02e9e3e1_b.jpg",
+   "bytes": 131082,
+   "width": 960,
+   "height": 720,
+   "luma": 154.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.8s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.3s]"
+    }
+   ],
+   "created_at": "2026-12-27T00:26:21Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-27/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "business investment meeting",
+   "prompt": "Subject: business investment meeting. Story context: Philstar reports that the Philippines secured new investment pledges across industries in 2026. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/27/2579385/philippines-secures-new-investment-pledges-industries-2026",
+   "image_url": "https://media.philstar.com/photos/2026/12/26/9_2026-12-26_23-23-18.jpg",
+   "bytes": 60378,
+   "width": 960,
+   "height": 720,
+   "luma": 162.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.5s]"
+    }
+   ],
+   "created_at": "2026-12-27T00:26:20Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-27/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "family fireworks safety",
+   "prompt": "Subject: family fireworks safety. Story context: The Department of Health is urging people to keep children safe from fireworks, Philstar reported. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/27/2579387/keep-kids-safe-fireworks-doh",
+   "image_url": "https://media.philstar.com/photos/2026/12/26/7_2026-12-26_23-30-17.jpg",
+   "bytes": 77705,
+   "width": 960,
+   "height": 720,
+   "luma": 74.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2026-12-27T00:26:21Z"
+  }
+ },
+ "generated_at": "2026-12-27T00:26:21Z"
+}

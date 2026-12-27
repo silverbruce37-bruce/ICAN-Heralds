@@ -1,0 +1,982 @@
+{
+  "edition_date": "2026-12-27",
+  "header_date_line": "SUNDAY, DECEMBER 27, 2026 | PHILIPPINES | VOL. 239",
+  "dashboard": {
+    "php_krw_rate": "20.79",
+    "weather_en": "27°C Cloudy",
+    "weather_kr": "27°C 흐림",
+    "date": "2026.12.27",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:3",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 31° / Low 26°",
+    "weather_range_kr": "최고 31° / 최저 26°",
+    "weather_pop": 74,
+    "date_iso": "2026-12-27",
+    "updated_at_pht": "2026-12-27 08:22 PHT"
+  },
+  "cover_story": {
+    "headline_en": "LTFRB summons bus terminal operator over alleged overcrowding",
+    "headline_kr": "LTFRB, 혼잡·시설 미비 의혹으로 버스터미널 운영사 소환",
+    "subtitle_en": "The regulator is seeking answers about alleged overcrowding and inadequate facilities at a bus terminal. The report does not identify the terminal or say what action may follow.",
+    "subtitle_kr": "규제 당국이 버스터미널의 혼잡과 시설 미비 의혹에 관해 운영사에 설명을 요구했습니다. 보도에는 터미널 이름이나 후속 조치가 나오지 않았습니다.",
+    "body_en": [
+      "The Land Transportation Franchising and Regulatory Board has summoned a bus terminal operator over alleged overcrowding and inadequate facilities, GMA News reported. The headline does not name the operator or terminal, and it does not establish whether the allegations have been confirmed.",
+      "For Korean residents in the Philippines, bus terminals are part of everyday travel for people heading to work, school or other parts of the country. The report is a reminder to allow time for a busy terminal and to pay attention to available facilities, while avoiding assumptions about which location is involved.",
+      "A summons asks the operator to answer the regulator; it is not, by itself, a finding that the allegations are true. In this story, accountability means making the concerns clear and explaining what can be done. That matters because passengers need safe, usable facilities, and any response should be based on verified information."
+    ],
+    "body_kr": [
+      "GMA 뉴스에 따르면 육상교통가맹규제위원회(LTFRB)가 혼잡과 시설 미비 의혹을 이유로 버스터미널 운영사를 소환했습니다. 기사 제목에는 운영사나 터미널의 이름이 없으며, 의혹이 확인됐다는 내용도 없습니다.",
+      "필리핀에 거주하는 한국인에게 버스터미널은 출근이나 통학, 국내 다른 지역으로 이동할 때 이용하는 일상적인 교통시설입니다. 이번 보도는 터미널 이용 시 혼잡에 대비해 여유 있게 움직이고 이용 가능한 시설을 살펴볼 필요를 일깨우지만, 어느 장소에서 문제가 생겼는지는 단정할 수 없습니다.",
+      "소환은 운영사에 규제 당국의 질문에 답하도록 하는 절차이지, 그 자체로 의혹이 사실이라고 판정하는 것은 아닙니다. 이번 사안에서 책임성은 우려 사항을 분명히 밝히고 가능한 조치를 설명하는 데서 시작됩니다. 승객에게는 안전하고 이용 가능한 시설이 필요하며, 대응은 확인된 정보에 바탕을 둬야 합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013807/bus-terminal-operator-summoned-by-ltfrb-for-alleged-overcrowding-inadequate-facilities/story/",
+    "image_seed": "cover-2026-12-27",
+    "image_query": "crowded bus terminal passengers",
+    "image_caption": "Photo: Illustrative image of passengers at a bus terminal (AI-generated, December 27, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Poland says Russian drone crashed on its territory",
+    "headline_kr": "폴란드, 러시아 드론 자국 영토에 추락했다고 밝혀",
+    "lead_en": "Poland says a Russian drone crashed on its territory, GMA News reported. The headline provides no further details about the crash or any response.",
+    "lead_kr": "GMA 뉴스에 따르면 폴란드는 러시아 드론이 자국 영토에 추락했다고 밝혔습니다. 보도 제목에는 추락 경위나 대응에 관한 추가 내용은 없습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1013805/poland-says-russian-drone-crashed-on-its-territory/story/",
+    "image_seed": "feat-2026-12-27",
+    "image_query": "drone over Polish countryside",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "DOTr eyes more TNVS to address surge pricing",
+      "headline_kr": "DOTr, 호출형 차량 급등 요금 대응 위해 차량 추가 검토",
+      "summary_en": "The Department of Transportation is looking at adding transport network vehicle services to address surge pricing, Philstar reported. The headline gives no details on timing or the number of vehicles.",
+      "summary_kr": "필스타에 따르면 교통부(DOTr)는 급등 요금에 대응하기 위해 교통 네트워크 차량 서비스(TNVS)를 추가하는 방안을 검토하고 있습니다. 제목에는 시행 시점이나 차량 수가 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/27/2579389/dotr-eyes-additional-tnvs-address-surge-pricing",
+      "image_seed": "news1-2026-12-27",
+      "image_query": "ride hailing car city",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "National Artist Alfredo Buenaventura dies at 98",
+      "headline_kr": "국가예술가 알프레도 부에나벤투라 별세…향년 98세",
+      "summary_en": "Rappler reports the death of National Artist for Music Alfredo Buenaventura at the age of 98. The headline identifies his recognition in music and his age.",
+      "summary_kr": "래플러는 음악 분야 국가예술가 알프레도 부에나벤투라가 향년 98세로 별세했다고 보도했습니다. 제목에는 음악 분야의 국가예술가라는 점과 나이가 담겼습니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/people/obituary/alfredo-buenaventura-dies/",
+      "image_seed": "news2-2026-12-27",
+      "image_query": "Filipino composer music score",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Philippines secures new investment pledges in 2026",
+      "headline_kr": "필리핀, 2026년 신규 투자 약속 확보",
+      "summary_en": "Philstar reports that the Philippines secured new investment pledges across industries in 2026. The headline does not specify the industries or pledge amounts.",
+      "summary_kr": "필스타는 필리핀이 2026년 여러 산업 분야에서 신규 투자 약속을 확보했다고 보도했습니다. 제목에는 해당 산업이나 투자 약속의 규모가 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/27/2579385/philippines-secures-new-investment-pledges-industries-2026",
+      "image_seed": "news3-2026-12-27",
+      "image_query": "business investment meeting",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "DOH urges families to keep children safe from fireworks",
+      "headline_kr": "보건부, 어린이 불꽃놀이 안전 당부",
+      "summary_en": "The Department of Health is urging people to keep children safe from fireworks, Philstar reported. The headline does not provide specific safety instructions.",
+      "summary_kr": "필스타에 따르면 보건부는 불꽃놀이로부터 어린이를 안전하게 보호하라고 당부했습니다. 제목에는 구체적인 안전 수칙은 실리지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/27/2579387/keep-kids-safe-fireworks-doh",
+      "image_seed": "news4-2026-12-27",
+      "image_query": "family fireworks safety",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The duty to explain your actions and accept responsibility for their results.",
+    "definition_kr": "자신의 행동을 설명하고 그 결과에 책임지는 의무.",
+    "example_en": "The terminal operator was summoned to answer the regulator's concerns.",
+    "example_kr": "터미널 운영사는 규제 당국의 우려에 답하기 위해 소환됐습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "When people share a place or service, they need a clear way to ask who made a decision and who must explain it. Accountability names that duty.",
+      "rule_kr": "사람들이 장소나 서비스를 함께 이용할 때, 누가 결정했고 누가 설명해야 하는지 물을 수 있어야 합니다. accountability는 그 설명 의무를 가리킵니다.",
+      "reality_en": "That rule can build trust: people can see that concerns are heard and someone answers for a decision. In real life, a regulator asking an operator to respond is one visible step.",
+      "reality_kr": "이 원칙은 우려가 전달되고 누군가 결정에 답한다는 것을 보여 줘 신뢰를 키울 수 있습니다. 규제 당국이 운영사에 답변을 요구하는 것은 현실에서 볼 수 있는 한 단계입니다.",
+      "sandcastle_en": "The rule cracks if people are asked to trust a claim without a clear answer or evidence. Then accountability is only a word, like a sandcastle washed away before anyone can check it.",
+      "sandcastle_kr": "분명한 답이나 근거 없이 주장을 믿으라고만 하면 원칙이 무너집니다. 그때 accountability는 확인받기도 전에 파도에 쓸리는 모래성처럼 빈말이 됩니다.",
+      "new_axis_en": "For this terminal story, a stronger standard is accountability that passengers can check: explain the concerns, respond with evidence, and show what changes, if any, follow.",
+      "new_axis_kr": "이번 터미널 보도에서 필요한 더 나은 기준은 승객이 확인할 수 있는 책임성입니다. 우려를 설명하고 근거를 들어 답하며, 후속 조치가 있다면 무엇인지 보여 줘야 합니다.",
+      "kid_prompt_en": "A regulator has asked a terminal operator to answer concerns; write one line about what accountability should look like for passengers—what would you want to see?",
+      "kid_prompt_kr": "규제 당국이 터미널 운영사에 우려에 답하라고 했습니다. 승객에게 책임성이 어떤 모습이어야 할지, 무엇을 보고 싶은지 한 문장으로 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that a transport operator should have to explain concerns about overcrowding before passengers can trust its service? Use today's story and the word accountability to support your answer.",
+    "det_question_kr": "승객이 교통 서비스를 신뢰하기 전에 운영사가 혼잡 우려에 대해 설명해야 한다는 데 동의하나요, 동의하지 않나요? 오늘 기사와 accountability라는 단어를 활용해 답하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use the terminal story as evidence. 4. Conclude with what accountability should require.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 듭니다. 3. 터미널 기사를 근거로 활용합니다. 4. 책임성에 필요한 기준을 제시하며 마무리합니다.",
+    "det_link_en": "Use the cover report's distinction between a summons and a confirmed finding, and explain why an answer matters to passengers.",
+    "det_link_kr": "커버 기사에서 소환과 사실 확인은 다르다는 점을 활용하고, 승객에게 답변이 왜 중요한지 설명하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the distinction between an allegation and a confirmed finding shape what we can responsibly claim about a public service?",
+    "tok_question_kr": "의혹과 확인된 사실을 구별하는 일은 공공서비스에 관해 우리가 책임 있게 주장할 수 있는 범위를 어떻게 바꾸는가?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A summons shows that a regulator has asked an operator to answer concerns, but the headline alone does not establish that the allegations are true.",
+    "claim_kr": "소환은 규제 당국이 운영사에 우려에 답하라고 했음을 보여 주지만, 기사 제목만으로 의혹이 사실이라고 확정할 수는 없습니다.",
+    "counterclaim_en": "Even without a confirmed finding, a reported summons can still be relevant evidence that a public concern has reached a regulator and deserves attention.",
+    "counterclaim_kr": "사실 확인이 끝나지 않았더라도 소환 보도는 공공의 우려가 규제 당국에 전달돼 주목을 받고 있음을 보여 주는 관련 정보일 수 있습니다.",
+    "teded_keyword": "evidence and claims",
+    "teded_why_en": "Look for how a lesson distinguishes evidence from a claim and explains why the distinction matters before drawing conclusions.",
+    "teded_why_kr": "강의에서 근거와 주장을 어떻게 구별하는지, 결론을 내리기 전에 그 차이가 왜 중요한지 살펴보세요.",
+    "think_task_en": "Separate what the headline states from what it leaves unconfirmed, then write one cautious sentence about what a reader can conclude.",
+    "think_task_kr": "기사 제목에 명시된 내용과 확인되지 않은 내용을 나눈 뒤, 독자가 내릴 수 있는 결론을 신중한 한 문장으로 써 보세요.",
+    "dig_deeper_en": "Find the original LTFRB notice or summons, if publicly available, and compare its stated concerns with the GMA News headline; cite the primary source you find.",
+    "dig_deeper_kr": "공개돼 있다면 LTFRB의 원본 공지나 소환 문서를 찾아, 거기에 적힌 우려를 GMA 뉴스 제목과 비교하고 찾은 1차 자료를 인용하세요.",
+    "essay_task_en": "Write about 150 words on how readers should judge a report about an alleged public-service problem before the facts are settled. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Refer to the terminal story and address both what a summons can show and what it cannot prove.",
+    "essay_task_kr": "의혹이 제기된 공공서비스 문제의 사실관계가 정리되기 전에 독자가 보도를 어떻게 판단해야 하는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 터미널 보도를 언급하고, 소환이 보여 줄 수 있는 것과 증명하지 못하는 것을 모두 다루세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "LTFRB has summoned a bus terminal operator over alleged overcrowding and inadequate facilities. Passengers need a terminal they can use safely and practically, while the operator needs a fair chance to answer allegations that have not been confirmed in the headline. The regulator needs an answer that addresses the concerns without treating an allegation as a finding. If time and attention are limited, deciding what to check first can leave other needs waiting.",
+      "scenario_kr": "LTFRB는 혼잡과 시설 미비 의혹과 관련해 버스터미널 운영사를 소환했습니다. 승객에게는 안전하고 편리하게 이용할 수 있는 터미널이 필요하고, 운영사에게는 기사 제목만으로 사실이 확인되지 않은 의혹에 답할 공정한 기회가 필요합니다. 규제 당국은 의혹을 확정된 사실처럼 다루지 않으면서도 우려에 답해야 합니다. 시간과 관심이 한정돼 있다면 무엇을 먼저 확인하느냐에 따라 다른 요구는 기다려야 할 수 있습니다.",
+      "constraints": [
+        {
+          "en": "Passengers need concerns about crowding and facilities addressed, while the operator must not be treated as guilty on the basis of an allegation alone.",
+          "kr": "승객은 혼잡과 시설 문제에 대한 대응을 원하지만, 운영사는 의혹만으로 잘못이 확정된 것처럼 취급받아서는 안 됩니다."
+        },
+        {
+          "en": "Time and attention are limited, so checking the concerns and hearing the operator cannot necessarily happen all at once.",
+          "kr": "시간과 관심은 한정돼 있어 우려를 확인하는 일과 운영사의 설명을 듣는 일을 언제나 동시에 진행할 수는 없습니다."
+        },
+        {
+          "en": "If the response prioritizes only the operator's chance to answer, passengers may feel their concerns are being set aside; prioritizing only immediate passenger demands can weaken fair fact-checking.",
+          "kr": "운영사의 답변 기회만 우선하면 승객은 우려가 뒷전이라고 느낄 수 있고, 승객의 즉각적인 요구만 우선하면 공정한 사실 확인이 약해질 수 있습니다."
+        }
+      ],
+      "question_en": "Design a practical response plan for the regulator, operator and passengers: what would you check and communicate first, what would you delay under limited time, and what would you sacrifice to protect both fair fact-checking and passenger safety?",
+      "question_kr": "규제 당국, 운영사, 승객을 위한 실용적인 대응 계획을 설계하세요. 제한된 시간에 무엇을 먼저 확인하고 알릴지, 무엇을 미룰지, 공정한 사실 확인과 승객 안전을 지키기 위해 무엇을 양보할지 근거와 함께 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "The duty to explain actions and accept responsibility.",
+          "meaning_kr": "행동을 설명하고 책임지는 의무.",
+          "role_in_dilemma_en": "It asks the operator and regulator to explain how they respond to the reported concerns and who answers for the next decision.",
+          "role_in_dilemma_kr": "운영사와 규제 당국이 보도된 우려에 어떻게 대응하는지, 다음 결정에 누가 답할지를 보게 합니다."
+        },
+        {
+          "word": "evidence",
+          "meaning_en": "Information that supports a claim.",
+          "meaning_kr": "주장을 뒷받침하는 정보나 근거.",
+          "role_in_dilemma_en": "It marks what the regulator needs to check before treating alleged overcrowding or inadequate facilities as established facts.",
+          "role_in_dilemma_kr": "규제 당국이 혼잡이나 시설 미비 의혹을 확인된 사실로 보기 전에 무엇을 살펴야 하는지 짚어 줍니다."
+        },
+        {
+          "word": "fairness",
+          "meaning_en": "Just and impartial treatment.",
+          "meaning_kr": "공정하고 치우치지 않게 대하는 것.",
+          "role_in_dilemma_en": "It highlights the operator's need for a chance to answer while passengers' concerns are still taken seriously.",
+          "role_in_dilemma_kr": "승객의 우려를 중요하게 다루면서도 운영사에 답변 기회를 주는 문제를 보여 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability means someone must explain the response; evidence is needed to check the allegation; fairness means passengers are heard without treating the operator as already at fault. These words name the competing duties.",
+          "body_kr": "accountability는 누군가 대응을 설명해야 한다는 뜻이고, evidence는 의혹을 확인하는 근거이며, fairness는 운영사의 잘못을 미리 단정하지 않으면서 승객의 목소리도 듣는 공정함입니다. 이 단어들이 서로 부딪치는 의무를 보여 줍니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Passengers want their concerns addressed, the operator needs a chance to answer, and LTFRB needs to check the allegation; limited time makes sequencing matter. The headline does not settle whether the concerns are confirmed or what action should follow.",
+          "body_kr": "승객은 우려에 대한 대응을 원하고, 운영사는 답변 기회를 필요로 하며, LTFRB는 의혹을 확인해야 합니다. 시간이 한정돼 있어 순서가 중요하지만, 기사 제목만으로는 의혹이 확인됐는지 또는 어떤 조치가 뒤따라야 하는지 알 수 없습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the regulator first checks evidence and invites the operator's answer, THEN fairness improves but passengers may wait longer for a response. IF it communicates passenger concerns first, THEN they are heard sooner but the message must preserve accountability without presenting allegations as confirmed.",
+          "body_kr": "IF 규제 당국이 먼저 근거를 확인하고 운영사의 답변을 들으면 THEN 공정성은 높아지지만 승객은 대응을 더 오래 기다릴 수 있습니다. IF 승객의 우려를 먼저 알리면 THEN 목소리는 더 빨리 전달되지만 의혹을 확정된 사실로 표현하지 않도록 책임 있게 알려야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of verifiable responsiveness: communicate what is known and unknown, check the concerns, and give both passengers and the operator a clear route to be heard. Protect safety and fair fact-checking together, judging progress by evidence rather than speed alone.",
+          "body_kr": "확인 가능한 대응성을 기준으로 삼으세요. 확인된 내용과 미확인 내용을 알리고 우려를 점검하며, 승객과 운영사 모두가 의견을 전할 수 있는 분명한 절차를 마련해야 합니다. 속도만이 아니라 근거를 기준으로 진행 상황을 판단하면서 안전과 공정한 사실 확인을 함께 지키세요."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-27",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which word best names the duty to explain a response while still checking what is true?",
+          "question_kr": "무엇이 사실인지 확인하면서 대응을 설명해야 하는 의무를 가장 잘 나타내는 단어는 무엇인가요?",
+          "options": [
+            {
+              "en": "accountability",
+              "kr": "accountability",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "crowding",
+              "kr": "crowding",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "facility",
+              "kr": "facility",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "Choosing accountability shows that you see the need for someone to explain a decision, not just the reported problem.",
+          "explain_kr": "accountability를 고르면 보도된 문제뿐 아니라 누군가 결정과 대응을 설명해야 한다는 점을 파악한 것입니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the central crack in relying on the headline alone?",
+          "question_kr": "기사 제목만으로 판단할 때 생기는 핵심적인 빈틈은 무엇인가요?",
+          "options": [
+            {
+              "en": "It does not establish whether the allegations are confirmed.",
+              "kr": "It does not establish whether the allegations are confirmed.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "It names the terminal and confirms the outcome.",
+              "kr": "It names the terminal and confirms the outcome.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "It proves the operator has already changed the facilities.",
+              "kr": "It proves the operator has already changed the facilities.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This choice notices the evidence gap: the headline reports a summons over allegations, not a final finding.",
+          "explain_kr": "이 선택은 근거의 공백을 짚습니다. 제목은 의혹과 관련한 소환을 전할 뿐 최종 판단을 내리지 않습니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch names a real trade-off in the response plan?",
+          "question_kr": "대응 방안에서 실제로 생기는 상충 관계를 나타내는 선택은 무엇인가요?",
+          "options": [
+            {
+              "en": "Checking evidence and hearing the operator may improve fairness but delay a response to passengers.",
+              "kr": "Checking evidence and hearing the operator may improve fairness but delay a response to passengers.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "A summons proves every allegation and removes the need to check.",
+              "kr": "A summons proves every allegation and removes the need to check.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Limited time means passengers and the operator have no interests to consider.",
+              "kr": "Limited time means passengers and the operator have no interests to consider.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This answer sees how a fair check can take time, leaving a real cost for passengers waiting for a response.",
+          "explain_kr": "공정한 확인에는 시간이 걸릴 수 있고, 그동안 답변을 기다리는 승객이 비용을 부담할 수 있음을 짚은 답입니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard offers a way to judge the response without turning the decision into a yes-or-no vote?",
+          "question_kr": "결정을 찬반으로만 나누지 않고 대응을 평가할 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Checkable responsiveness that protects safety and fair fact-finding.",
+              "kr": "Checkable responsiveness that protects safety and fair fact-finding.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Always act fastest, regardless of evidence.",
+              "kr": "Always act fastest, regardless of evidence.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Treat every allegation as already proven.",
+              "kr": "Treat every allegation as already proven.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard asks whether people can check the response and whether it protects both safety and a fair process.",
+          "explain_kr": "이 기준은 사람들이 대응을 확인할 수 있는지, 안전과 공정한 절차를 모두 지키는지 살펴봅니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Check the allegations before announcing changes",
+          "label_kr": "변경을 알리기 전에 의혹부터 확인한다",
+          "summary_en": "Give the operator a fair chance to answer and verify the concerns first.",
+          "summary_kr": "운영사에 공정한 답변 기회를 주고 우려부터 확인합니다.",
+          "attack_en": "A slow check could leave passengers waiting for answers about alleged overcrowding and inadequate facilities. Passengers bear that delay.",
+          "attack_kr": "확인이 늦어지면 승객은 혼잡과 시설 미비 의혹에 대한 답을 기다려야 합니다. 그 지연의 부담은 승객에게 돌아갑니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Communicate passenger concerns early",
+          "label_kr": "승객의 우려를 먼저 알린다",
+          "summary_en": "Make clear that the concerns are being addressed without waiting for every check to finish.",
+          "summary_kr": "모든 확인이 끝나기 전에도 우려가 다뤄지고 있음을 알립니다.",
+          "attack_en": "If concerns are communicated as though they were confirmed, the operator bears the cost of an unfair judgment and the public may mistake an allegation for a finding.",
+          "attack_kr": "우려를 확인된 사실처럼 알리면 운영사가 부당한 판단의 부담을 지고, 대중은 의혹을 확정된 사실로 오해할 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "In this story, ______ means explaining a response and accepting responsibility for it.",
+        "sentence_kr": "이번 기사에서 ______은 대응을 설명하고 그에 대한 책임을 지는 것을 뜻합니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because the story concerns an operator being summoned to answer a regulator's concerns.",
+        "explain_kr": "운영사가 규제 당국의 우려에 답하기 위해 소환된 이야기이므로 accountability가 들어맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "When you make a mistake in school or at home, what would accountability look like for you?",
+        "prompt_kr": "학교나 집에서 실수했을 때, 당신이 accountability를 실천한다면 어떤 모습일까요?",
+        "example_en": "Accountability for me would mean explaining my mistake and doing my part to fix it.",
+        "example_kr": "나에게 accountability는 실수를 설명하고 바로잡는 데 내 몫을 하는 것입니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should explain their choices when those choices affect others? Use accountability in your one-minute answer.",
+        "prompt_kr": "자신의 선택이 다른 사람에게 영향을 준다면 그 선택을 설명해야 한다는 데 동의하나요? 1분 답변에 accountability를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability of …",
+            "hint_kr": "… 왜냐하면 …의 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that people should explain choices that affect others. Accountability helps people understand who made a decision and why. For this reason, clear explanations can build trust."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "LTFRB",
+        "bus terminal",
+        "operator",
+        "summoned",
+        "overcrowding",
+        "facilities"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-24",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "",
+    "title": "Why do we kiss under mistletoe?",
+    "title_kr": "겨우살이 아래에서 왜 키스할까?",
+    "speaker": "Carlos Reif",
+    "summary_en": "The sight of mistletoe may either send you scurrying or, if you have your eye on someone, awaiting an opportunity beneath its snow-white berries. But how did the festive tradition of kissing under mistletoe come about? Carlos Reif explains how this long-lived custom intertwines the mythology and biology of this intriguing plant.",
+    "summary_kr": "겨우살이를 보면 슬쩍 자리를 피하고 싶을 수도 있고, 마음에 둔 사람이 있다면 하얀 열매 아래에서 기회를 기다릴 수도 있습니다. 그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요? 카를로스 레이프가 이 오래된 풍습에 얽힌 신화와 흥미로운 식물의 생물학을 설명합니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=QtJqBiF6EF0",
+    "youtube_id": "QtJqBiF6EF0",
+    "thumbnail": "https://img.youtube.com/vi/QtJqBiF6EF0/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+        "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow the steps from mistletoe's biology and stories to the custom people know today.",
+      "intro_kr": "겨우살이의 생물학과 옛이야기에서 오늘날의 풍습까지, 단계별로 따라가 보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "But how did the festive tradition of kissing under mistletoe come about?",
+          "q_kr": "그렇다면 겨우살이 아래에서 키스하는 축제 풍습은 어떻게 생겨났을까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "A plant that stands out",
+              "title_kr": "눈에 띄는 식물",
+              "text_en": "Mistletoe stays green on the branches of other trees, even in winter. Its pale berries make it easy to notice when many other plants look bare.",
+              "text_kr": "겨우살이는 겨울에도 다른 나뭇가지 위에서 푸르게 남아 있습니다. 다른 식물들이 앙상해 보일 때도 연한 색 열매가 눈에 띕니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Nature and stories give it meaning",
+              "title_kr": "자연과 이야기가 의미를 더하다",
+              "text_en": "Its unusual winter appearance helped make mistletoe seem special, and old European stories linked it with powerful or sacred ideas. One Norse story connects mistletoe with the death of Baldr, though versions and interpretations vary.",
+              "text_kr": "겨울에도 독특한 모습을 보이는 겨우살이는 특별한 식물로 여겨졌고, 유럽의 옛이야기들은 겨우살이를 신비롭거나 신성한 생각과 연결했습니다. 북유럽 신화의 한 이야기에서는 겨우살이가 발드르의 죽음과 관련되지만, 이야기와 해석은 여러 가지입니다."
+            },
+            {
+              "step": "03",
+              "title_en": "A custom takes shape",
+              "title_kr": "풍습으로 자리 잡다",
+              "text_en": "Over time, mistletoe became part of festive customs in Britain, including kissing beneath it. The exact path from old beliefs to this kissing custom is uncertain.",
+              "text_kr": "시간이 흐르면서 겨우살이는 영국의 축제 풍습에 들어왔고, 그중에는 겨우살이 아래에서 키스하는 풍습도 있습니다. 옛 믿음이 어떻게 이 키스 풍습으로 이어졌는지는 정확히 밝혀져 있지 않습니다."
+            }
+          ],
+          "answer_en": "The festive tradition of kissing under mistletoe grew from the plant's striking winter presence and stories and customs associated with it, though its exact origin is uncertain.",
+          "answer_kr": "겨우살이 아래에서 키스하는 축제 풍습은 겨울에도 눈에 띄는 식물의 모습과 그에 얽힌 이야기와 풍습에서 발전했지만, 정확한 기원은 확실하지 않습니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "See how a striking feature in nature can connect biology with human ideas and traditions.",
+      "intro_kr": "자연의 눈에 띄는 특징이 생물학뿐 아니라 사람들의 생각과 풍습에도 어떻게 이어지는지 살펴보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "A plant living on a host",
+          "title_kr": "다른 나무에 기대어 사는 식물",
+          "text_en": "Mistletoe is a hemiparasite: it makes some of its own food by photosynthesis but draws water and minerals from a host tree. This helps explain why it grows on branches rather than in the soil.",
+          "text_kr": "겨우살이는 반기생식물입니다. 광합성으로 스스로 양분을 만들기도 하지만, 숙주 나무에서 물과 무기질을 얻습니다. 그래서 땅이 아니라 나뭇가지에서 자랍니다."
+        },
+        {
+          "tag_en": "ecology",
+          "tag_kr": "생태",
+          "title_en": "Birds help spread the seeds",
+          "title_kr": "새가 돕는 씨앗 퍼뜨리기",
+          "text_en": "Some birds eat mistletoe berries, and the seeds can be carried to other branches. This is one way a plant's relationship with animals helps shape where it grows.",
+          "text_kr": "일부 새는 겨우살이 열매를 먹고, 씨앗은 다른 나뭇가지로 옮겨질 수 있습니다. 식물과 동물의 관계가 식물이 자라는 장소에 영향을 주는 한 가지 예입니다."
+        },
+        {
+          "tag_en": "history",
+          "tag_kr": "역사",
+          "title_en": "How customs change over time",
+          "title_kr": "시간에 따라 달라지는 풍습",
+          "text_en": "A custom can gather new meanings as people pass it from one generation to the next. Mistletoe's winter appearance and old stories may help explain its place in festive traditions, even though the custom's exact history is uncertain.",
+          "text_kr": "풍습은 여러 세대에 걸쳐 전해지면서 새로운 의미를 얻을 수 있습니다. 겨우살이의 겨울철 모습과 옛이야기는 축제 풍습에서 겨우살이가 차지하는 자리를 이해하는 데 도움이 되지만, 그 풍습의 정확한 역사는 확실하지 않습니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The duty to explain your actions and accept responsibility for their results. Connect it with today’s cover story: LTFRB summons bus terminal operator over alleged overcrowding",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 자신의 행동을 설명하고 그 결과에 책임지는 의무. 오늘의 커버 스토리와 연결해 보세요: LTFRB, 혼잡·시설 미비 의혹으로 버스터미널 운영사 소환",
+        "word": "accountability",
+        "word_def_en": "The duty to explain your actions and accept responsibility for their results.",
+        "word_def_kr": "자신의 행동을 설명하고 그 결과에 책임지는 의무.",
+        "cover_en": "LTFRB summons bus terminal operator over alleged overcrowding",
+        "cover_kr": "LTFRB, 혼잡·시설 미비 의혹으로 버스터미널 운영사 소환",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Choose a question for each video and look for the science or idea behind it.",
+      "intro_kr": "각 영상과 연결된 질문을 하나씩 살펴보며 그 바탕에 있는 과학이나 생각을 찾아보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "The science of snowflakes",
+          "url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
+          "youtube_id": "FwGH4gulLX4",
+          "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg",
+          "question_en": "How do temperature and water vapor shape the patterns of snowflakes?",
+          "question_kr": "기온과 수증기는 눈송이의 무늬를 어떻게 만들어 낼까요?"
+        },
+        {
+          "index": 1,
+          "title": "What is a gift economy?",
+          "url": "https://www.youtube.com/watch?v=EaxjxICgahc",
+          "youtube_id": "EaxjxICgahc",
+          "thumbnail": "https://img.youtube.com/vi/EaxjxICgahc/maxresdefault.jpg",
+          "question_en": "How does a gift economy work, and what keeps people giving and sharing?",
+          "question_kr": "선물 경제는 어떻게 작동하며, 사람들은 무엇 때문에 주고 나눌까요?"
+        },
+        {
+          "index": 2,
+          "title": "Winter got you feeling down? Watch this",
+          "url": "https://www.youtube.com/watch?v=0RiDPisQAzM",
+          "youtube_id": "0RiDPisQAzM",
+          "thumbnail": "https://img.youtube.com/vi/0RiDPisQAzM/maxresdefault.jpg",
+          "question_en": "How can changes in daylight affect mood during winter?",
+          "question_kr": "겨울철 햇빛을 받는 시간의 변화는 기분에 어떤 영향을 줄 수 있을까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine a biology fact, a cultural idea, and a careful note about what is uncertain.",
+      "intro_kr": "생물학적 사실, 문화적 생각, 그리고 확실하지 않은 점을 조심스럽게 짚는 내용을 함께 써 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining one biological feature of mistletoe and how stories or customs may have given it cultural meaning. Include a careful note if the custom's exact origin is uncertain.",
+      "prompt_kr": "겨우살이의 생물학적 특징 하나와 이야기나 풍습이 어떻게 문화적 의미를 더했을지 설명하는 영어 문장 2~3개를 쓰세요. 풍습의 정확한 기원이 확실하지 않다면 그 점도 조심스럽게 덧붙이세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "mistletoe_biology",
+          "label_en": "Mistletoe biology",
+          "label_kr": "겨우살이의 생물학",
+          "keywords": [
+            "hemiparasite",
+            "host",
+            "branch",
+            "plant"
+          ]
+        },
+        {
+          "id": "seed_spread",
+          "label_en": "Seed dispersal",
+          "label_kr": "씨앗 퍼뜨리기",
+          "keywords": [
+            "seed dispersal",
+            "bird",
+            "berry",
+            "spread"
+          ]
+        },
+        {
+          "id": "custom_and_meaning",
+          "label_en": "Custom and cultural meaning",
+          "label_kr": "풍습과 문화적 의미",
+          "keywords": [
+            "custom",
+            "tradition",
+            "story",
+            "origin"
+          ]
+        }
+      ],
+      "model_en": "Mistletoe is a hemiparasite that grows on a host tree, and birds can help spread its seeds. Its striking winter appearance and old stories may have shaped festive customs, but the exact origin of kissing beneath it is uncertain.",
+      "model_kr": "겨우살이는 숙주 나무에서 자라는 반기생식물이며, 새들이 씨앗을 퍼뜨리는 데 도움을 줄 수 있습니다. 겨울에도 눈에 띄는 모습과 옛이야기가 축제 풍습에 영향을 주었을 수 있지만, 겨우살이 아래에서 키스하는 풍습의 정확한 기원은 확실하지 않습니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-27",
+    "theme": {
+      "id": "space_quiz",
+      "icon": "🧠",
+      "en": "Space Quiz Review",
+      "kr": "우주 퀴즈 복습",
+      "weekday_index": 6,
+      "weekday_en": "Sunday",
+      "weekday_kr": "일요일"
+    },
+    "apod": {
+      "date": "2026-12-26",
+      "title": "Starry Night by Jean-François Millet",
+      "title_kr": "Starry Night by Jean-François Millet",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell",
+      "credit_line": "NASA APOD · 2026.12.26 · Credit & Copyright: Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell",
+      "reference_credit": "NASA APOD · 2026.12.26 · Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His Starry Night was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century light pollution from Paris, the original City of Light. Millet wrote to his brother, \"If only you knew how beautiful the night is... the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed.\" Later, Dutch artist Vincent van Gogh, an admirer of Millet's work, painted two moving starry nights.",
+      "explanation_kr": "An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left. Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside. The path leads toward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. His Starry Night was painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th century light pollution from Paris, the original City of Light. Millet wrote to his brother, \"If only you knew how beautiful the night is... the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed.\" Later, Dutch artist Vincent van Gogh, an admirer of Millet's work, painted two moving starry nights.",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left.",
+      "summary_kr": "An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "constellation",
+          "meaning_en": "a pattern of stars that people name in the sky",
+          "meaning_kr": "사람들이 하늘에서 이름 붙인 별의 무늬",
+          "example_en": "Astronomers used the idea of “constellation” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘constellation’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "star",
+          "meaning_en": "a huge ball of hot gas that makes its own light",
+          "meaning_kr": "스스로 빛을 내는 거대한 뜨거운 가스 덩어리",
+          "example_en": "Astronomers used the idea of “star” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘star’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “Starry Night by Jean-François Millet”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘Starry Night by Jean-François Millet’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of Starry Night by Jean-François Millet because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": [
+      {
+        "q_en": "How long does light from the Sun take to reach Earth?",
+        "q_kr": "태양의 빛이 지구에 도착하기까지 얼마나 걸릴까요?",
+        "options": [
+          {
+            "en": "About 8 minutes",
+            "kr": "약 8분"
+          },
+          {
+            "en": "About 8 seconds",
+            "kr": "약 8초"
+          },
+          {
+            "en": "About 8 hours",
+            "kr": "약 8시간"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Sunlight crosses about 150 million km at 300,000 km/s — roughly 8 minutes.",
+        "explain_kr": "햇빛은 약 1억 5천만 km를 초속 30만 km로 날아와 약 8분이 걸립니다."
+      },
+      {
+        "q_en": "Why does ice float on liquid water?",
+        "q_kr": "얼음은 왜 액체 물 위에 뜰까요?",
+        "options": [
+          {
+            "en": "Ice is less dense than liquid water",
+            "kr": "얼음이 액체 물보다 밀도가 작기 때문에"
+          },
+          {
+            "en": "Ice is colder, so it becomes lighter",
+            "kr": "얼음은 차가워서 가벼워지므로"
+          },
+          {
+            "en": "Water pushes ice upward by magnetism",
+            "kr": "물이 자력으로 얼음을 밀어 올리므로"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Hydrogen bonds hold ice in an open hexagonal structure, so the same mass takes more space and floats.",
+        "explain_kr": "수소 결합이 얼음을 열린 육각 구조로 잡아 주어 같은 질량이 더 큰 부피를 차지해 뜹니다."
+      },
+      {
+        "q_en": "What force keeps planets in orbit around the Sun?",
+        "q_kr": "행성이 태양 주위를 도는 것을 붙잡아 주는 힘은 무엇일까요?",
+        "options": [
+          {
+            "en": "Gravity",
+            "kr": "중력"
+          },
+          {
+            "en": "Friction",
+            "kr": "마찰력"
+          },
+          {
+            "en": "Magnetism",
+            "kr": "자력"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "The Sun’s gravity continuously pulls the planets inward, bending their straight-line motion into orbits.",
+        "explain_kr": "태양의 중력이 행성을 계속 안쪽으로 당겨, 직진하던 운동이 궤도로 휘어집니다."
+      }
+    ]
+  }
+}
