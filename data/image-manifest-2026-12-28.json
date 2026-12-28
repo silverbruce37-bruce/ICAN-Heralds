@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-28",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-28/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Kanlaon volcano monitoring team",
+   "prompt": "Subject: Kanlaon volcano monitoring team. Story context: PHIVOLCS is considering a possible move to Alert Level 4 for Kanlaon Volcano. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "aiba.boxing",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013879/phivolcs-eyes-possible-alert-level-4-for-kanlaon-volcano/story/",
+   "image_url": "https://live.staticflickr.com/5649/22038320635_c6bb3569a8_b.jpg",
+   "bytes": 107895,
+   "width": 1440,
+   "height": 960,
+   "luma": 115.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.7s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [2.1s]"
+    }
+   ],
+   "created_at": "2026-12-28T00:32:10Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-28/feat.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "tanker at sea projectile impact",
+   "prompt": "Subject: tanker at sea projectile impact. Story context: The UKMTO reported that a tanker was struck by an unknown projectile off Khasab, Oman, GMA News reports. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "J. Tewell",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/",
+   "image_url": "https://live.staticflickr.com/5178/5478487108_3926d6d34e_b.jpg",
+   "bytes": 127874,
+   "width": 1200,
+   "height": 800,
+   "luma": 121.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.5s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.6s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [2.8s]"
+    }
+   ],
+   "created_at": "2026-12-28T00:32:10Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-28/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "housing fund financial documents",
+   "prompt": "Subject: housing fund financial documents. Story context: Philstar reports that Pag-IBIG Fund assets have reached P1.365 trillion. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/28/2579469/pag-ibig-fund-assets-reach-p1365-trillion",
+   "image_url": "https://media.philstar.com/photos/2026/12/27/10_2026-12-27_21-18-39.jpg",
+   "bytes": 81926,
+   "width": 960,
+   "height": 720,
+   "luma": 111.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2026-12-28T00:32:12Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-28/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "young person writing online",
+   "prompt": "Subject: young person writing online. Story context: A Rappler blog psychology piece considers safe writing spaces as a way to support young people's mental health, without requiring them to log off. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Rappler",
+   "source_url": "https://www.rappler.com/science/life-health/blog-psychology-youth-writing-safe-spaces/",
+   "image_url": "http://www.rappler.com/tachyon/2026/12/Blog-psychologY.jpg",
+   "bytes": 185913,
+   "width": 960,
+   "height": 720,
+   "luma": 144.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [2.5s]"
+    }
+   ],
+   "created_at": "2026-12-28T00:32:13Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-28/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "diplomats mediation discussion",
+   "prompt": "Subject: diplomats mediation discussion. Story context: GMA News reports that a Caribbean bloc has offered to mediate between Cuba and the United States. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1013867/caribbean-bloc-offers-to-mediate-between-cuba-and-the-us/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/2026-12-17T222447Z_933186975_RC291PALBY3X_RTRMADP_3_CUBA-ASSEMBLY_2026_12_28_00_44_47.jpg",
+   "bytes": 97898,
+   "width": 960,
+   "height": 720,
+   "luma": 93.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.4s]"
+    }
+   ],
+   "created_at": "2026-12-28T00:32:14Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-28/news4.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "sea turtle coastal conservation",
+   "prompt": "Subject: sea turtle coastal conservation. Story context: GMA News reports that the number of dead sea turtles in Romblon has reached 272. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013868/pawikan-death-toll-in-romblon-reaches-272/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/romblon_pawikan_remains_found_121526_2026_12_15_15_18_40.jpg",
+   "bytes": 106099,
+   "width": 960,
+   "height": 720,
+   "luma": 101.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.9s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.6s]"
+    }
+   ],
+   "created_at": "2026-12-28T00:32:16Z"
+  }
+ },
+ "generated_at": "2026-12-28T00:32:16Z"
+}

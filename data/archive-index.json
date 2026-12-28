@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-28",
+    "vol": 240,
+    "cover_en": "PHIVOLCS weighs possible Alert Level 4 for Kanlaon",
+    "cover_kr": "PHIVOLCS, 칸라온 화산 경보 4단계 상향 가능성 검토",
+    "headlines_en": [
+      "Tanker hit by unknown projectile off Oman's Khasab",
+      "Pag-IBIG Fund assets reach P1.365 trillion",
+      "Writing safely online may support young people's mental health",
+      "Caribbean bloc offers to mediate between Cuba and US",
+      "Romblon sea turtle death toll reaches 272"
+    ],
+    "headlines_kr": [
+      "오만 카사브 앞바다서 유조선, 정체불명 발사체에 맞아",
+      "Pag-IBIG 기금 자산 1조 3,650억 페소 기록",
+      "안전한 온라인 글쓰기가 청소년 정신 건강에 도움이 될 수 있다는 제안",
+      "카리브해 국가 연합, 쿠바와 미국 간 중재 제안",
+      "롬블론 바다거북 폐사 272마리로 늘어"
+    ],
+    "tags": [
+      "Security",
+      "Economy",
+      "Culture",
+      "Safety",
+      "Cooperation"
+    ]
+  },
+  {
     "date": "2026-12-27",
     "vol": 239,
     "cover_en": "LTFRB summons bus terminal operator over alleged overcrowding",

@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:25:39.187127+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "PHIVOLCS eyes possible Alert Level 4 for Kanlaon Volcano",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013879/phivolcs-eyes-possible-alert-level-4-for-kanlaon-volcano/story/",
+      "summary": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) said on Monday it is monitoring the possibility of raising Kanlaon Volcano's alert status to Level 4 if its volcanic activity intensifies further.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T08:20:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "Trump won't sign China AI chip bill but will let it become law",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013878/trump-won-t-sign-china-ai-chip-bill-but-will-let-it-become-law/story/",
+      "summary": "US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing a pledge three days earlier to sign it and warning that it would harm relations ",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T07:13:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/",
+      "summary": "A tanker was struck by an unknown projectile 18 nautical miles northeast of Oman's Khasab, the United Kingdom Maritime Trade Operations (UKMTO) said on Sunday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T05:52:07+08:00",
+      "cite": true
+    },
+    {
+      "title": "Multicab na nag-aabang ng mga pasahero, nabagsakan ng poste; 1, patay",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013875/multicab-na-nag-aabang-ng-mga-pasahero-nabagsakan-ng-poste-1-patay/story/",
+      "summary": "Isang multicab na naghihintay ng mga pasahero ang nabagsakan ng isang poste sa Bacolod City. Sa kasamaang-palad, isang pasahero ang nasawi.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T04:35:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lalaking isusugod sa ospital sakay ng motorsiklo, nabangga ng isa pang motorsiklo; pasyente, nasawi kalaunan",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013873/lalaking-isusugod-sa-ospital-sakay-ng-motorsiklo-nabangga-ng-isa-pang-motorsiklo-pasyente-nasawi/story/",
+      "summary": "Naantala ang pagsugod sa ospital ng isang lalaki na nakasakay sa motorsiklo nang masangkot sa aksidente nang may makabanggaan na isa pang motorsiklo sa Cainta, Rizal. Ang lalaking pasyente, pumanaw kalaunan sa ospital.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T03:37:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "Austrian man fined 150 euros over loud alarm clock",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013871/austrian-man-fined-150-euros-over-loud-alarm-clock/story/",
+      "summary": "VIENNA, Austria - A man in rural Austria was fined 150 euros ($160) because his loud alarm clock repeatedly disturbed the neighbors, local authorities said Wednesday, December 23, 2026.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T03:17:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "TRAFFIC ADVISORY: NLEX update as of 10:55 p.m. on Sunday, December 27, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013869/traffic-advisory-nlex-update-as-of-10-55-p-m-on-sunday-december-27-2026/story/",
+      "summary": "The traffic situation along NLEX shows mostly light traffic and heavy build up in Balagtas up to the Bocaue Interchange Southbound as of Sunday, December 27, 2026 at 10:55 p.m., the NLEX Corporation reported.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T01:29:58+08:00",
+      "cite": true
+    },
+    {
+      "title": "Caribbean bloc offers to mediate between Cuba and the US",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013867/caribbean-bloc-offers-to-mediate-between-cuba-and-the-us/story/",
+      "summary": "CARICOM offered to mediate talks between Cuba and the US, as speculation grew that Washington could take military action to oust the communist island government, the regional bloc said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T00:50:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pawikan death toll in Romblon reaches 272",
+      "link": "https://www.gmanetwork.com/news/topstories/regions/1013868/pawikan-death-toll-in-romblon-reaches-272/story/",
+      "summary": "The number of dead turtles recorded in various towns in the province of Romblon has reached 272, based on the report posted on Sunday, December 27, 2026 at 5:00 p.m, the Romblon Provincial Information Office reported.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T00:36:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1013865/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/story/",
+      "summary": "Ukrainian forces hit a Russian missile components plant overnight using only domestic missile technology, Zelenskiy said, praising the first such operation in the almost five-year war.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-28T00:14:16+08:00",
+      "cite": true
+    },
+    {
+      "title": "Charges vs Sara to proceed – Palace",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579465/charges-vs-sara-proceed-palace",
+      "summary": "The filing of charges against ousted vice president Sara Duterte would continue despite plans to reconcile her with President Marcos to ease political tensions, Malacañang said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace denies President Marcos suffered a stroke",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579466/palace-denies-president-marcos-suffered-stroke",
+      "summary": "Malacañang yesterday denied rumors that President Marcos has suffered a stroke and maintained that he remains in good condition.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sea turtle deaths in Romblon up for Senate inquiry",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579467/sea-turtle-deaths-romblon-senate-inquiry",
+      "summary": "The Senate is poised to investigate the mass mortality of endangered sea turtles in Romblon and adjacent waters, where the death toll has reached 272, Sen. Erwin Tulfo said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate to tackle removal of system loss charges",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579468/senate-tackle-removal-system-loss-charges",
+      "summary": "The Senate is set to prioritize removing non-technical system-loss charges from consumers’ electricity bills after the measures were sidelined by the impeachment process and the 2027 national budget bill, Senate President Sherwin Gatchalian",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pag-IBIG Fund assets reach P1.365 trillion",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579469/pag-ibig-fund-assets-reach-p1365-trillion",
+      "summary": "Total assets of Pag-IBIG Fund have reached P1.365 trillion as of October amid record-high members’ savings and strong growth in loan releases during the year.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace: P8 billion given to scholars, programs in 40,263 barangays",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579470/palace-p8-billion-given-scholars-programs-40263-barangays",
+      "summary": "The government has distributed P8 billion to support the development programs and scholars of more than 40,000 barangays, Malacañang said yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara does not speak for entire opposition – Sotto",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579471/sara-does-not-speak-entire-opposition-sotto",
+      "summary": "Sara Duterte may not want reconciliation with President Marcos, but she does not speak for the entire opposition, according to Vice President Vicente Sotto III.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lacson to Sotto: Focus on work, not distractions",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579472/lacson-sotto-focus-work-not-distractions",
+      "summary": "As Vice President Vicente Sotto III begins his new role in government, Sen. Panfilo Lacson has urged him to pay no attention to detractors who only wish to sow discord.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Anti-dynasty people’s initiative starts this January",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579473/anti-dynasty-peoples-initiative-starts-january",
+      "summary": "A group pushing for a stronger law versus political dynasties is aiming to gather an estimated 7.5 million signatures starting in the new year.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "President Marcos, NGCP officials discuss lower power costs",
+      "link": "https://www.philstar.com/headlines/2026/12/28/2579475/president-marcos-ngcp-officials-discuss-lower-power-costs",
+      "summary": "President Marcos met with National Grid Corp. of the Philippines vice chairman Henry Sy Jr. and NGCP president and CEO Anthony Almeda to discuss initiatives aimed at strengthening the country’s power grid and reducing electricity costs, inc",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-28T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Sunday, December 27, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013860/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-sunday-december-27-2026/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Sunday, December 27, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T21:49:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "EcoWaste warns of firecracker dangers to humans, animals",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013858/ecowaste-warns-of-firecracker-dangers-to-humans-animals/story/",
+      "summary": "The EcoWaste Coalition on Sunday warned against the use of firecrackers ahead of New Year\"s Eve, citing the risks they pose to human health, public safety, animals and the environment.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T21:28:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Blog psychology: For youth’s mental health, no need to log off, just write safely",
+      "link": "https://www.rappler.com/science/life-health/blog-psychology-youth-writing-safe-spaces/",
+      "summary": "Writing honestly online is a cheap source of resilience. Schools and NGOs should teach it, and teach it safely.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T20:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sotto seeks smaller vice presidential security detail",
+      "link": "https://www.rappler.com/philippines/tito-sotto-vice-president-security/",
+      "summary": "Vice President Tito Sotto prefers a smaller security detail than Sara Duterte, who faced criticism over the size of her contingent",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T17:06:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Beyond the Dutertes: Mindanao belongs to diverse people, not one family",
+      "link": "https://www.rappler.com/philippines/mindanao/beyond-duterte-family-regional-identity/",
+      "summary": "To insist that being Mindanaoan means standing with one political family is to deny the very diversity that makes the region what it is",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T17:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sotto: Ex-OVP admin must answer for P70.2-million disallowances",
+      "link": "https://www.rappler.com/philippines/tito-sotto-says-ex-ovp-admin-must-answer-disallowances/",
+      "summary": "Vice President Tito Sotto says disallowed funds and other issues must be addressed so his new office can start on a clean slate",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T16:22:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos signs measure creating specialty hospital for seniors",
+      "link": "https://www.rappler.com/philippines/marcos-signs-geriatric-center-act/",
+      "summary": "The Philippine Geriatric Center Act establishes the Philippine Geriatric Center under the Department of Health's supervision",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T15:14:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace: Marcos had slight fever, not stroke",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013841/palace-marcos-had-slight-fever-not-stroke/story/",
+      "summary": "Castro did not identify whom she was referring to, but reports of Marcos allegedly suffering a stroke had also circulated on social media through vloggers identified with or supportive of former Vice President Sara Duterte.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T14:54:45+08:00",
+      "cite": true
+    },
+    {
+      "title": "Tito Sotto: OVP satellite offices, 300 staff, P70.2M unliquidated funds under review",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013832/tito-sotto-ovp-satellite-offices-300-staff-p70-2m-unliquidated-funds-under-review/story/",
+      "summary": "Newly sworn-in Vice President Vicente “Tito” Sotto III on Sunday said he is reviewing the regional satellite offices, the current 300-member staff of the Office of the Vice President (OVP) to assess whether they are necessary to address gov",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T14:23:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "VP Sotto unfazed by delay in Marcos' signing of 2027 budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013840/vp-sotto-unfazed-by-delay-in-marcos-signing-of-2027-budget/story/",
+      "summary": "Vice President Vicente “Tito” Sotto III said he was unfazed by the delay in President Ferdinand Marcos Jr.\"s signing of the 2027 national budget, saying the 2026 budget that would be reenacted in the meantime was “clean” under his watch as ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T14:22:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace: Reconciliation talks won't affect cases vs. Sara Duterte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013834/palace-reconciliation-talks-won-t-affect-cases-vs-sara-duterte/story/",
+      "summary": "The cases against former Vice President Sara Duterte will proceed and remain unaffected by possible reconciliation talks with President Ferdinand Marcos Jr., Palace Press Officer Undersecretary Claire Castro said Sunday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T13:20:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "Senate urged to pass measure abolishing travel tax",
+      "link": "https://www.rappler.com/philippines/senate-pressed-pass-measure-scrapping-travel-tax/",
+      "summary": "Tax reform advocate Mon Abrea questions the delay in passing the proposed legislation, and urges senators to honor their commitment to scrap the travel tax",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T13:20:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Not my problem: Tito Sotto brushes off Sara Duterte's remarks on accepting VP post",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013833/not-my-problem-tito-sotto-brushes-off-sara-duterte-s-remarks-on-accepting-vp-post/story/",
+      "summary": "Newly sworn-in Vice President Vicente “Tito” Sotto III has brushed off his predecessor Sara Duterte\"s criticism of his assumption of the post, saying it is not his problem.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T13:18:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Analysts warn Sara ouster doesn’t extinguish Duterte base",
+      "link": "https://www.rappler.com/philippines/analysts-warn-sara-ouster-does-not-extinguish-duterte-base-map-scenarios-2028/",
+      "summary": "'Sara Duterte’s conviction resolves a potential constitutional crisis in the Senate, but it does nothing to heal the deep cleavages between Imperial Manila and the south,' academics Julio Teehankee and Mark Thompson write",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T12:47:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "2026: The year that was, in photos",
+      "link": "https://www.rappler.com/world/2026-biggest-news-in-photos/",
+      "summary": "A recap of news, sports, lifestyle, entertainment, and human interest images from the Philippines and around the globe",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T12:23:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Two Pronged] Did releasing my sexual urges help me overcome my depression?",
+      "link": "https://www.rappler.com/people/human-interest/two-pronged-mental-health-sexually-active/",
+      "summary": "A letter sender's coping mechanism was to be sexually active. But can it actually improve your mental health?",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T11:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Until when do we pay the price of resilience?",
+      "link": "https://www.rappler.com/people/neighbors/stop-exploiting-filipinos-resilience-deliver-better-services/",
+      "summary": "Let us picture a Philippines where we do not need to adjust ourselves to a rotten system that always asks for more, yet doesn't give us what we deserve",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-27T11:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Delicadeza call should not come from Sara Duterte - political analyst",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013820/delicadeza-call-should-not-come-from-sara-duterte-political-analyst/story/",
+      "summary": "The call for \"delicadeza,\" or a sense of propriety, should not come from former vice president Sara Duterte in connection with her newly sworn-in replacement, Vice President Vicente Sotto III, a political analyst said Sunday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T10:58:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Clergy for Good Governance saddened by Tito Sotto appointment as VP",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013810/clergy-for-good-governance-saddened-by-tito-sotto-appointment-as-vp/story/",
+      "summary": "The Clergy for Good Governance on Sunday said it is saddened by the appointment of senate pro tempore Vicente \"Tito\" Sotto as the new vice president, saying he belongs to another political dynasty.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T10:05:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Clergy group raises alarm over 'soft pork' in 2027 budget",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1013809/clergy-group-raises-alarm-over-soft-pork-in-2027-budget/story/",
+      "summary": "The Clergy for Good Governance on Sunday raised concerns over alleged “soft pork” in the proposed P7.2-trillion 2027 national budget, saying that it will examine the issue following its ratification by Congress.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-27T09:24:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "TELUS Digital logs 21,000 volunteers",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnZXFaZDZNdVFhZnNMZ3c3ZHhGWTl3aUhRSDdhSVM5akV1MFJ5M1BEbWNybi1hdm9fLTE1ZThOLWk3OG95aElkWGppU0paSEVudFNRbmNodm9Ia2J1SmdUUllQYXFVTlNtdUFWYlFLNDRLQklVVUxEdQ?oc=5",
+      "summary": "TELUS Digital logs 21,000 volunteers Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-27T22:50:51+00:00",
+      "cite": false
+    },
+    {
+      "title": "Rains over most of PH due to 'amihan', easterlies",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYzNHOVhCamtKcjVQOXI2UGI5N3NLZVBORGlyWXI1TG0ybk1UdnM1emJpa2NSWk1qVjJ6V3BEbElNRHR6YlpEUk9vb0h6Q0pZMTdoUTJvZFNTc2dtVjgzMGF5b01rN1VaeC1pQjRsR2NMckMtTm05cThRcVZlcUpkdGVMOA?oc=5",
+      "summary": "Rains over most of PH due to 'amihan', easterlies Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-27T22:33:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "How Much Does It Cost to Move a Central Bank? ECB's Move Nears $1.5B, Philippines' $750M",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNjJhekJ1QzdwcnU2NkxrckI3Z2tYbUtzSVh2TEphaXRmT1pDZWlSTUw2d0VIU0RSWE1xLVRzUjhVVHN0NWtxZ1pZTlJTT1F3WVRtZg?oc=5",
+      "summary": "How Much Does It Cost to Move a Central Bank? ECB's Move Nears $1.5B, Philippines' $750M 뉴스1",
+      "source": "뉴스1",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-27T21:48:27+00:00",
+      "cite": false
+    },
+    {
+      "title": "RAINFALL ADVISORY: Light to moderate rains over Metro Manila, 3 other areas (December 28, 2026 at 2 a.m.)",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY3ljMVJYQlN6RTlLVWw1SXFFTVE2S3BSekI0VHBEQm41WEpxNHRqYlU1TU9XeDBWQkJWWkdQSG1rcDU5aldWa1BJamU4czJUUXJPaDBaYzR5cHMwV3Bfb0R6VDVPQ3BVakppdnlrNlZ1LWV1QnNaaW5la2RVa3ZSc1h1QVJYcXh4WUlwa3JUTE1ZUnFfUVlTbXhaeGZvM2Z3eGU5c0s0aTZ4V3VyMGNjX0Y4Q1JYbk1VSE9DU1E3Ukp3YTF3R3ZlZEpwTnR5WlRFa19lbUVKUkl3cy1mbG16T0V4NUltbmFkTFpXRmt6RGlvVmhT0gH6AUFVX3lxTE56VllPbVpYTHFJYS13QTdzWUg0WWRpdG0tV2VYMnBjR0t6VG5paUNUU1RiTTUxQ3YwTXVnSjhXYUxTaldFd3NDbkgyOFg1Tlh0REtud2lHU01Xa29GWHpvZGRxMndoUmhGWmtiYzVwdEMtaVd3c2FtNTVBY2c1bWk5TVJZUk5tS3NXenpuSkFldXo3OWpJeG1hUEhWeENjUDd6OFZkaTdyeWJITTFmeFdsQndpZVBmbE0tU0tEQWRkUlBlemZNY251UTNyRlZIei03aEtramRBcTBTZHlFUm85SFFkSnQ4UnFhMFhZLXY0cjl4VE82Wk5aeHc?oc=5",
+      "summary": "RAINFALL ADVISORY: Light to moderate rains over Metro Manila, 3 other areas (December 28, 2026 at 2 a.m.) GMA Network",
+      "source": "GMA Network",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-27T18:22:16+00:00",
+      "cite": false
+    },
+    {
+      "title": "Globe expands 5G coverage in Metro Manila",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzA1R0d0MXhvVEZHdExpS1FYempLY2dKSDEzS1BCay1xMHRQTzlJdzNqUnR3dHRoUWU0clFNbm9BOHNnZnEzeWhoZjNaTFhXb2ZheWtYMjBlOTZjOGdfcTBYcExobU05Rjh2Snpfa3F5OEViMUEzaDA0OVdvWDdodV9kWTc?oc=5",
+      "summary": "Globe expands 5G coverage in Metro Manila Manila Standard",
+      "source": "Manila Standard",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-27T16:29:00+00:00",
+      "cite": false
+    }
+  ]
+}

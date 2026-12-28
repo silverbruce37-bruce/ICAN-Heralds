@@ -1,0 +1,504 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Does an Alert Level Mean?",
+        "title_kr": "경보 단계란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Kanlaon is a <span class=kw>volcano</span> on the island of Negros in the Philippines. PHIVOLCS is the agency that monitors volcanoes and earthquakes in the country. It is considering whether to move Kanlaon to <span class=kw>Alert Level 4</span>, but the headline does not say that the level has changed. An alert level is a way to communicate a hazard situation and guide attention to safety.",
+        "text_kr": "칸라온은 필리핀 네그로스섬에 있는 <span class=kw>화산</span>입니다. PHIVOLCS는 필리핀의 화산과 지진을 관측하는 기관입니다. PHIVOLCS는 칸라온의 <span class=kw>경보 4단계</span> 상향을 검토하고 있지만, 기사 제목은 단계가 실제로 바뀌었다고 말하지 않습니다. 경보 단계는 위험 상황을 알리고 안전에 주의를 기울이게 하는 기준입니다.",
+        "bilingual_en": "Considering a higher alert is not the same as announcing that it has been raised.",
+        "bilingual_kr": "경보 상향을 검토하는 것과 실제로 상향을 발표하는 것은 다릅니다.",
+        "speaking_en": "Explain aloud what the headline says PHIVOLCS is considering.",
+        "speaking_kr": "제목에서 PHIVOLCS가 무엇을 검토하고 있는지 말해 봅시다.",
+        "writing_en": "Write one sentence distinguishing a possible alert change from a confirmed one.",
+        "writing_kr": "경보 단계의 상향 검토와 확정된 상향의 차이를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "volcano",
+            "kr": "화산"
+          },
+          {
+            "en": "alert level",
+            "kr": "경보 단계"
+          },
+          {
+            "en": "consider",
+            "kr": "검토하다"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "How Volcano Alerts Help",
+        "title_kr": "화산 경보는 어떻게 도움이 될까요?",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A volcano alert system helps officials share their assessment of volcanic activity. Scientists study observations and measurements, then authorities use the information to communicate possible hazards. A higher alert can signal a more serious situation, but people should check the official notice for the exact meaning and instructions. Here, the report says a move to Level 4 is being considered, not confirmed.",
+        "text_kr": "화산 경보 체계는 당국이 화산 활동에 대한 판단을 알리는 데 도움을 줍니다. 과학자들은 관측과 측정 자료를 살펴보고, 당국은 그 정보를 바탕으로 가능한 위험을 전달합니다. 더 높은 경보 단계는 상황이 더 심각할 수 있음을 알리지만, 정확한 의미와 행동 요령은 공식 공지를 확인해야 합니다. 이 기사에는 4단계 상향이 검토 중이라고 나올 뿐, 확정됐다고 나오지는 않습니다.",
+        "bilingual_en": "A warning system is useful only when people understand both its level and its instructions.",
+        "bilingual_kr": "경보 체계가 도움이 되려면 사람들은 단계와 행동 요령을 모두 이해해야 합니다.",
+        "speaking_en": "Explain why a reader should check an official notice before acting on a headline.",
+        "speaking_kr": "제목만 읽지 말고 공식 공지를 확인해야 하는 이유를 설명해 봅시다.",
+        "writing_en": "Write one question you would ask when checking an official volcano alert.",
+        "writing_kr": "화산 경보 공지를 확인할 때 할 질문 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "observation",
+            "kr": "관측"
+          },
+          {
+            "en": "official notice",
+            "kr": "공식 공지"
+          },
+          {
+            "en": "hazard",
+            "kr": "위험 요소"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline say about Alert Level 4?",
+          "q_kr": "기사 제목은 경보 4단계에 대해 무엇이라고 말하나요?",
+          "opts": [
+            {
+              "en": "It has definitely been raised.",
+              "kr": "이미 상향됐다고 확정했다.",
+              "correct": false
+            },
+            {
+              "en": "PHIVOLCS is considering a possible move to it.",
+              "kr": "PHIVOLCS가 상향 가능성을 검토하고 있다.",
+              "correct": true
+            },
+            {
+              "en": "It has been cancelled.",
+              "kr": "경보가 취소됐다고 했다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What Korean Residents in the Philippines Can Do",
+        "title_kr": "필리핀에 사는 한인 사회가 할 수 있는 일",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean families living in the Philippines, a volcano alert is a reason to follow reliable local information rather than rely on a headline alone. Families near an affected area can identify official updates and learn the local authorities’ instructions. Korean-speaking adults can help children understand unfamiliar alert terms, while checking that translations match the original notice. The article itself does not specify who must evacuate or what restrictions apply, so those details should come from current official guidance.",
+        "text_kr": "필리핀에 사는 한인 가정은 화산 경보를 접하면 제목만 믿기보다 신뢰할 수 있는 현지 정보를 확인해야 합니다. 영향을 받을 수 있는 지역의 가족은 공식 발표를 찾아보고 현지 당국의 안내를 익혀 둘 수 있습니다. 한국어를 아는 어른은 아이들이 낯선 경보 용어를 이해하도록 돕되, 번역 내용이 원문과 일치하는지도 살펴야 합니다. 이 기사에는 대피 대상이나 제한 조치가 구체적으로 나오지 않으므로 최신 공식 안내에서 확인해야 합니다.",
+        "bilingual_en": "For families, the practical next step is to verify local instructions, not guess them from a headline.",
+        "bilingual_kr": "가족이 실제로 할 일은 제목만 보고 추측하는 것이 아니라 현지 안내를 확인하는 것입니다.",
+        "speaking_en": "Tell a family member how you would find reliable information about a volcano alert.",
+        "speaking_kr": "화산 경보에 관한 믿을 만한 정보를 어디서 확인할지 가족에게 설명해 봅시다.",
+        "writing_en": "Write two checks a Korean family could make before sharing a volcano-alert message.",
+        "writing_kr": "화산 경보 소식을 공유하기 전에 한인 가정이 확인할 점 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reliable",
+            "kr": "신뢰할 수 있는"
+          },
+          {
+            "en": "local guidance",
+            "kr": "현지 안내"
+          },
+          {
+            "en": "translation",
+            "kr": "번역"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Speed, Evidence, and Public Safety",
+        "title_kr": "신속한 알림, 근거, 공공 안전",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Volcano communication has to balance speed with accuracy. A message that is too vague may leave people unsure what to do, while an unconfirmed claim can cause unnecessary fear. In this story, the distinction between “considering” Level 4 and “raising” it matters because each phrase describes a different stage of decision-making. Good reporting preserves that distinction and directs readers toward verified instructions.",
+        "text_kr": "화산 정보를 알릴 때는 신속성과 정확성의 균형이 중요합니다. 내용이 너무 모호하면 사람들이 무엇을 해야 할지 알기 어렵고, 확인되지 않은 주장은 불필요한 불안을 만들 수 있습니다. 이 기사에서 ‘4단계를 검토한다’와 ‘4단계로 상향했다’의 차이는 의사 결정의 서로 다른 시점을 나타내므로 중요합니다. 좋은 보도는 이 차이를 그대로 전하고 확인된 행동 요령을 안내합니다.",
+        "bilingual_en": "Careful wording can protect both public safety and public understanding.",
+        "bilingual_kr": "정확한 표현은 사람들의 안전과 올바른 이해를 함께 지킬 수 있습니다.",
+        "speaking_en": "State whether headlines about possible danger should prioritize speed, precision, or both, and explain why.",
+        "speaking_kr": "위험 가능성을 다루는 제목에서 신속성과 정확성 중 무엇이 중요한지, 또는 둘 다 중요한지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how news outlets should report an alert that is still under consideration.",
+        "writing_kr": "아직 검토 중인 경보를 언론이 어떻게 보도해야 할지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When a volcano alert is being considered but has not been announced, should news reports emphasize the possible danger or the fact that no change is confirmed?",
+        "debate_kr": "화산 경보 상향이 검토 중일 뿐 발표되지 않았다면, 언론은 위험 가능성을 강조해야 할까요, 아니면 아직 변경이 확정되지 않았다는 점을 강조해야 할까요?",
+        "vocab": [
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          },
+          {
+            "en": "decision-making",
+            "kr": "의사 결정"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does it mean when an alert change is being considered?",
+      "Why should people check official volcano updates?",
+      "How can families explain alerts clearly to children?"
+    ],
+    "suggestions_kr": [
+      "경보 단계의 변경을 검토한다는 것은 무슨 뜻인가요?",
+      "사람들은 왜 공식 화산 정보를 확인해야 할까요?",
+      "가족은 아이들에게 경보를 어떻게 알기 쉽게 설명할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do observations and official communication help us know whether a possible volcano alert change is justified?",
+      "question_kr": "관측 자료와 공식 발표는 화산 경보의 상향 가능성이 타당한지 우리가 아는 데 어떻게 도움이 될까요?",
+      "aok_en": "Natural Sciences",
+      "aok_kr": "자연과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim “Kanlaon has been raised to Alert Level 4” against the counter-example that PHIVOLCS is only considering a possible move; identify what evidence would settle the question.",
+      "task_kr": "‘칸라온이 경보 4단계로 상향됐다’는 주장을 ‘PHIVOLCS가 상향 가능성을 검토 중일 뿐이다’라는 반례와 비교해 봅시다. 어느 쪽이 맞는지 판단하려면 어떤 근거가 필요한지 찾아봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Tanker and an Unknown Projectile",
+        "title_kr": "유조선과 정체를 알 수 없는 발사체",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>tanker</span> is a ship designed to carry liquid cargo, such as oil or other products. UKMTO reported that a tanker was struck by an <span class=kw>unknown projectile</span> off Khasab, Oman. “Unknown” means the report does not identify what the object was. The headline also does not say who was responsible.",
+        "text_kr": "<span class=kw>유조선</span>은 석유 같은 액체 화물을 운반하도록 만든 배입니다. UKMTO는 오만 카사브 앞바다에서 유조선이 <span class=kw>정체를 알 수 없는 발사체</span>에 맞았다고 전했습니다. ‘정체를 알 수 없다’는 것은 보도 내용만으로 그 물체가 무엇인지 밝혀지지 않았다는 뜻입니다. 제목은 누가 책임자인지도 말하지 않습니다.",
+        "bilingual_en": "The report confirms a strike, but it does not identify the projectile or the responsible party.",
+        "bilingual_kr": "보도는 피격 사실을 전하지만, 발사체의 정체나 책임자는 밝히지 않습니다.",
+        "speaking_en": "Summarize what is known and unknown from the headline.",
+        "speaking_kr": "기사 제목에서 확인된 내용과 아직 모르는 내용을 나누어 말해 봅시다.",
+        "writing_en": "Write one sentence about the incident without guessing who caused it.",
+        "writing_kr": "누가 일으켰는지 추측하지 않고 사건을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "tanker",
+            "kr": "유조선"
+          },
+          {
+            "en": "projectile",
+            "kr": "발사체"
+          },
+          {
+            "en": "responsible",
+            "kr": "책임이 있는"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Why Location and Attribution Matter",
+        "title_kr": "위치와 책임 주체가 중요한 이유",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Khasab is in Oman, near the Strait of Hormuz, an important passage for maritime traffic. A report of damage to a ship in a busy sea area can raise questions about safety and shipping. However, the headline gives no details about the projectile, the extent of damage, or who was behind the incident. Separating confirmed information from unanswered questions helps readers avoid turning uncertainty into accusation.",
+        "text_kr": "카사브는 해상 교통의 주요 통로인 호르무즈 해협과 가까운 오만에 있습니다. 선박이 많이 오가는 바다에서 배가 손상됐다는 소식은 안전과 해운에 관한 질문을 불러일으킬 수 있습니다. 그러나 제목에는 발사체의 정체, 피해 규모, 사건의 배후가 구체적으로 나오지 않습니다. 확인된 사실과 아직 풀리지 않은 질문을 구분하면 불확실한 내용을 근거 없는 비난으로 바꾸는 일을 막을 수 있습니다.",
+        "bilingual_en": "A location can explain why an event matters, but it does not prove who caused it.",
+        "bilingual_kr": "장소는 사건의 중요성을 설명할 수 있지만, 책임자가 누구인지를 증명하지는 않습니다.",
+        "speaking_en": "Explain why knowing the location is useful but not enough to identify the attacker.",
+        "speaking_kr": "사건의 장소를 아는 것이 왜 유용한지, 또 왜 공격자를 밝히기에는 부족한지 설명해 봅시다.",
+        "writing_en": "List one confirmed detail and one unanswered question from the report.",
+        "writing_kr": "보도에서 확인된 사실 하나와 아직 답을 모르는 질문 하나를 적어 봅시다.",
+        "vocab": [
+          {
+            "en": "maritime",
+            "kr": "해상의"
+          },
+          {
+            "en": "attribution",
+            "kr": "책임 주체의 규명"
+          },
+          {
+            "en": "uncertainty",
+            "kr": "불확실성"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline identify about the projectile?",
+          "q_kr": "기사 제목은 발사체에 대해 무엇을 밝혀 주나요?",
+          "opts": [
+            {
+              "en": "Its exact type and origin.",
+              "kr": "정확한 종류와 발사 장소.",
+              "correct": false
+            },
+            {
+              "en": "It was unknown in the report.",
+              "kr": "보도 당시 정체가 밝혀지지 않았다.",
+              "correct": true
+            },
+            {
+              "en": "The group that launched it.",
+              "kr": "발사한 단체.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Relevance for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와의 관련성",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may encounter this story through news about shipping, fuel, or regional security. The report alone does not establish whether the incident will affect prices, deliveries, or anyone’s travel plans. Families and businesses can follow verified updates and avoid sharing claims that name a culprit without evidence. If a person has travel or work plans connected to the area, they should check current official travel and safety advice rather than infer danger from the headline.",
+        "text_kr": "필리핀에 사는 한인들은 해운, 연료, 지역 안보와 관련한 뉴스에서 이 사건을 접할 수 있습니다. 하지만 이 보도만으로 물가나 물품 배송, 개인의 여행 계획에 영향이 있을지 단정할 수는 없습니다. 가정과 사업체는 확인된 소식을 살펴보고, 근거 없이 책임자를 지목하는 주장을 퍼뜨리지 않는 것이 좋습니다. 해당 지역과 관련된 여행이나 업무 계획이 있다면 제목만으로 위험을 추측하지 말고 최신 공식 여행·안전 안내를 확인해야 합니다.",
+        "bilingual_en": "A regional incident may matter to readers, but its local effects need evidence.",
+        "bilingual_kr": "해외 사건도 독자에게 중요할 수 있지만, 필리핀에 미칠 영향은 근거를 확인해야 합니다.",
+        "speaking_en": "Tell a classmate how a family in the Philippines could follow this story responsibly.",
+        "speaking_kr": "필리핀에 사는 가족이 이 소식을 책임감 있게 확인하는 방법을 친구에게 말해 봅시다.",
+        "writing_en": "Write two questions a Korean resident in the Philippines could ask before concluding that the incident affects them.",
+        "writing_kr": "이 사건이 자신에게 영향을 준다고 결론 내리기 전에 필리핀 한인이 확인할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "verified update",
+            "kr": "확인된 최신 정보"
+          },
+          {
+            "en": "regional security",
+            "kr": "지역 안보"
+          },
+          {
+            "en": "inference",
+            "kr": "추론"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Reporting an Incident Without Guessing",
+        "title_kr": "추측 없이 사건을 보도하기",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "In a developing security story, early information may be incomplete. Reporters and readers have to distinguish what a source says happened from what remains unknown. Naming a responsible party before evidence is available can mislead the public and unfairly blame people or groups. At the same time, clearly reporting a confirmed strike can help audiences understand a genuine safety concern without pretending that every question has been answered.",
+        "text_kr": "안보 관련 사건이 진행 중일 때는 초기 정보가 불완전할 수 있습니다. 기자와 독자는 출처가 실제로 일어났다고 전한 내용과 아직 밝혀지지 않은 내용을 구분해야 합니다. 근거가 나오기 전에 책임자를 지목하면 대중을 오도하거나 사람과 단체를 부당하게 비난할 수 있습니다. 한편 피격 사실을 명확히 보도하면 모든 의문이 풀린 것처럼 꾸미지 않으면서도 실제 안전 문제를 알릴 수 있습니다.",
+        "bilingual_en": "Responsible reporting can describe a serious event while leaving unanswered questions open.",
+        "bilingual_kr": "책임 있는 보도는 심각한 사건을 전하면서도 아직 답을 모르는 부분을 그대로 남겨 둡니다.",
+        "speaking_en": "State your view on whether a report should name a suspected attacker before confirmation, and give a reason.",
+        "speaking_kr": "공식 확인 전에 보도에서 의심되는 공격자를 지목해도 되는지 입장을 밝히고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how news should handle unknown responsibility in this tanker incident.",
+        "writing_kr": "이 유조선 사건에서 책임자가 밝혀지지 않은 상황을 언론이 어떻게 다뤄야 할지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should news reports name a suspected actor quickly to inform the public, or wait for stronger evidence to avoid misattribution?",
+        "debate_kr": "대중에게 빨리 알리기 위해 의심되는 주체를 보도해야 할까요, 아니면 책임을 잘못 돌리지 않도록 더 강한 근거를 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "source",
+            "kr": "출처"
+          },
+          {
+            "en": "mislead",
+            "kr": "오도하다"
+          },
+          {
+            "en": "evidence",
+            "kr": "증거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What do we know and not know about the tanker incident?",
+      "Why does the location matter without proving responsibility?",
+      "How can readers avoid spreading unsupported accusations?"
+    ],
+    "suggestions_kr": [
+      "유조선 사건에 대해 무엇을 알고 무엇을 모르나요?",
+      "사건의 장소는 왜 중요하지만 책임자를 증명하지는 못할까요?",
+      "독자는 근거 없는 비난이 퍼지는 것을 어떻게 막을 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When a report says a tanker was struck by an unknown projectile, what evidence would justify knowing who was responsible?",
+      "question_kr": "유조선이 정체불명의 발사체에 맞았다는 보도에서 책임자가 누구인지 안다고 말하려면 어떤 근거가 필요할까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim “a particular group was responsible” against the counter-example that the projectile and its origin are still unknown; name what reliable evidence would be needed.",
+      "task_kr": "‘특정 단체가 책임자다’라는 주장을 발사체와 발사 장소가 아직 밝혀지지 않았다는 반례와 비교해 봅시다. 책임을 판단하려면 어떤 신뢰할 만한 근거가 필요한지 적어 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding an Asset Figure",
+        "title_kr": "자산 규모 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Pag-IBIG Fund is a Philippine fund connected with member savings and housing services. <span class=kw>Assets</span> are valuable resources held by an organization, such as money or investments. Philstar reports that Pag-IBIG Fund assets have reached <span class=kw>P1.365 trillion</span>. The headline does not explain exactly what the fund holds or what the total means for each member.",
+        "text_kr": "Pag-IBIG Fund는 필리핀에서 회원 저축과 주택 관련 서비스를 제공하는 기금입니다. <span class=kw>자산</span>은 돈이나 투자 상품처럼 기관이 보유한 가치 있는 자원을 뜻합니다. Philstar는 Pag-IBIG Fund의 자산이 <span class=kw>1조 3,650억 페소</span>에 이르렀다고 보도했습니다. 제목만으로는 자산의 구체적인 구성이나 회원 한 사람에게 이 수치가 어떤 의미인지 알 수 없습니다.",
+        "bilingual_en": "A fund’s total assets describe the organization, not automatically each member’s personal balance.",
+        "bilingual_kr": "기금의 총자산은 기관 전체의 규모를 보여 주며, 회원 개인의 잔액을 뜻하지는 않습니다.",
+        "speaking_en": "Explain in your own words what the reported asset figure describes.",
+        "speaking_kr": "보도된 자산 규모가 무엇을 나타내는지 자기 말로 설명해 봅시다.",
+        "writing_en": "Write one sentence explaining why a fund’s total assets are not the same as one member’s savings.",
+        "writing_kr": "기금의 총자산과 회원 한 사람의 저축액이 같지 않은 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "asset",
+            "kr": "자산"
+          },
+          {
+            "en": "fund",
+            "kr": "기금"
+          },
+          {
+            "en": "member",
+            "kr": "회원"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "What a Large Total Can—and Cannot—Tell Us",
+        "title_kr": "큰 자산 규모가 알려 주는 것과 알려 주지 않는 것",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "An organization’s assets can include different kinds of resources, so the total is only one part of its financial picture. To understand what a reported increase or total means, readers would need details such as what is included and how the figure compares with an earlier period. A large total by itself does not show how much an individual member has saved or what benefits they may receive. The headline reports the amount but does not supply those extra details.",
+        "text_kr": "기관의 자산에는 여러 종류의 자원이 포함될 수 있으므로 총액은 재정 상황의 한 부분일 뿐입니다. 보도된 규모가 무엇을 뜻하는지 알려면 어떤 항목이 포함됐는지, 이전 시기와 비교하면 어떤지 같은 세부 정보가 필요합니다. 총액이 크다는 사실만으로 회원 개인의 저축액이나 받을 수 있는 혜택을 알 수는 없습니다. 기사 제목은 금액을 전하지만 이런 추가 설명은 제공하지 않습니다.",
+        "bilingual_en": "A headline number is a starting point for questions, not a full explanation of members’ finances.",
+        "bilingual_kr": "제목의 숫자는 회원의 재정 상황에 대한 완전한 설명이 아니라 더 알아볼 출발점입니다.",
+        "speaking_en": "Name one detail you would need to understand what the asset total includes.",
+        "speaking_kr": "자산 총액에 무엇이 포함됐는지 이해하려면 필요한 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write one question that would help you interpret the reported total more carefully.",
+        "writing_kr": "보도된 총액을 더 정확히 이해하는 데 도움이 될 질문 하나를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "financial picture",
+            "kr": "재정 상황"
+          },
+          {
+            "en": "total",
+            "kr": "총액"
+          },
+          {
+            "en": "period",
+            "kr": "기간"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline’s P1.365 trillion figure refer to?",
+          "q_kr": "기사 제목의 1조 3,650억 페소는 무엇을 가리키나요?",
+          "opts": [
+            {
+              "en": "The personal savings of every member added together, as confirmed by the headline.",
+              "kr": "제목에서 확인된 모든 회원의 개인 저축액 합계.",
+              "correct": false
+            },
+            {
+              "en": "The reported assets of Pag-IBIG Fund.",
+              "kr": "보도된 Pag-IBIG Fund의 자산.",
+              "correct": true
+            },
+            {
+              "en": "The amount received by each member.",
+              "kr": "회원 한 명이 받는 금액.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Questions for Korean Residents in the Philippines",
+        "title_kr": "필리핀에 사는 한인이 확인할 점",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may see Pag-IBIG in discussions about local savings or housing. This headline alone does not show whether a particular person is a member, qualifies for a service, or will receive a specific benefit. Anyone considering a financial decision can check official information about eligibility, account details, and terms that apply to their own situation. It is sensible to use the headline as a prompt to ask questions, not as personal financial advice.",
+        "text_kr": "필리핀에 사는 한인들은 현지 저축이나 주택 관련 정보를 찾다가 Pag-IBIG에 관한 소식을 접할 수 있습니다. 하지만 이 제목만으로는 특정인이 회원인지, 어떤 서비스를 이용할 자격이 있는지, 구체적인 혜택을 받게 될지 알 수 없습니다. 금융 결정을 생각하는 사람은 자격 요건과 계좌 정보, 자신에게 적용되는 조건을 공식 자료로 확인해야 합니다. 제목은 개인별 금융 조언이 아니라 더 알아볼 질문의 출발점으로 보는 것이 좋습니다.",
+        "bilingual_en": "A national fund’s headline figure cannot replace checking the rules that apply to your own account.",
+        "bilingual_kr": "기금 전체의 수치만으로는 내 계좌에 적용되는 조건을 알 수 없으므로 따로 확인해야 합니다.",
+        "speaking_en": "Explain what a Korean resident should check before assuming this news changes their own benefits.",
+        "speaking_kr": "이 소식이 자신의 혜택을 바꾼다고 단정하기 전에 한인이 확인할 점을 설명해 봅시다.",
+        "writing_en": "Write two questions a Korean resident could ask an official source about personal eligibility or account details.",
+        "writing_kr": "개인의 자격이나 계좌 정보를 공식 기관에 확인할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "eligibility",
+            "kr": "자격 요건"
+          },
+          {
+            "en": "account details",
+            "kr": "계좌 정보"
+          },
+          {
+            "en": "official information",
+            "kr": "공식 정보"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Reading Financial Headlines Critically",
+        "title_kr": "경제 기사 제목을 비판적으로 읽기",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A large number can attract attention, but its meaning depends on how it was calculated and what it includes. Readers should distinguish a fund’s total assets from income, profit, available cash, or an individual member’s balance; these are not interchangeable measures. To judge the significance of P1.365 trillion, readers would need reliable details about the fund’s holdings and comparisons over time. Careful interpretation avoids turning an impressive headline into a claim the article has not established.",
+        "text_kr": "큰 숫자는 눈길을 끌지만, 그 의미는 어떻게 계산했고 무엇을 포함했는지에 따라 달라집니다. 기금의 총자산은 수입, 이익, 사용 가능한 현금, 회원 개인의 잔액과 구분해야 하며 이 수치들은 서로 바꿔 쓸 수 없습니다. 1조 3,650억 페소의 의미를 판단하려면 기금이 보유한 자산의 세부 내용과 시간에 따른 비교 자료가 필요합니다. 신중하게 해석하면 인상적인 제목을 기사에서 확인하지 않은 주장으로 부풀리지 않을 수 있습니다.",
+        "text_kr": "큰 숫자는 눈길을 끌지만, 그 의미는 어떻게 계산했고 무엇을 포함했는지에 따라 달라집니다. 기금의 총자산은 수입, 이익, 사용 가능한 현금, 회원 개인의 잔액과 구분해야 하며 이 수치들은 서로 바꿔 쓸 수 없습니다. 1조 3,650억 페소의 의미를 판단하려면 기금이 보유한 자산의 세부 내용과 시간에 따른 비교 자료가 필요합니다. 신중하게 해석하면 인상적인 제목을 기사에서 확인하지 않은 주장으로 부풀리지 않을 수 있습니다.",
+        "bilingual_en": "A number becomes meaningful when we know what it measures and what it leaves out.",
+        "bilingual_kr": "숫자가 무엇을 측정하고 무엇을 포함하지 않는지 알아야 그 의미를 제대로 이해할 수 있습니다.",
+        "speaking_en": "State your position on whether a large asset total alone proves that members are financially better off.",
+        "speaking_kr": "큰 자산 총액만으로 회원들의 재정 상황이 나아졌다고 볼 수 있는지 입장을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining what evidence is needed to judge the meaning of Pag-IBIG Fund’s asset total.",
+        "writing_kr": "Pag-IBIG Fund의 자산 총액이 무엇을 의미하는지 판단하려면 어떤 근거가 필요한지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Does a growing asset total show that a fund is serving its members well, or do we need evidence about services, holdings, and member outcomes?",
+        "debate_kr": "자산 총액이 커지면 기금이 회원에게 잘 기여하고 있다고 볼 수 있을까요, 아니면 서비스와 자산 구성, 회원에게 돌아가는 결과에 관한 근거가 더 필요할까요?",
+        "vocab": [
+          {
+            "en": "measure",
+            "kr": "측정하다"
+          },
+          {
+            "en": "holdings",
+            "kr": "보유 자산"
+          },
+          {
+            "en": "interpret",
+            "kr": "해석하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the reported asset total tell us?",
+      "Why is a fund’s total not the same as a member’s savings?",
+      "What information would help explain the figure’s significance?"
+    ],
+    "suggestions_kr": [
+      "보도된 자산 총액은 무엇을 알려 주나요?",
+      "기금의 총액은 왜 회원 개인의 저축액과 다를까요?",
+      "이 수치의 의미를 설명하려면 어떤 정보가 더 필요할까요?"
+    ],
+    "tok": {
+      "question_en": "How do definitions and measurement choices shape what we know when an organization reports a total asset figure?",
+      "question_kr": "기관이 총자산을 발표할 때 자산의 정의와 측정 방식은 우리가 아는 내용에 어떤 영향을 줄까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim “P1.365 trillion in assets means every member has more money” against the counter-example that total assets describe the fund, not individual balances; identify what member-level evidence would be needed.",
+      "task_kr": "‘자산이 1조 3,650억 페소이므로 모든 회원이 더 많은 돈을 갖게 된다’는 주장을 총자산은 기금 전체를 나타내며 개인별 잔액은 아니라는 반례와 비교해 봅시다. 회원 개인에게 미친 영향을 판단하려면 어떤 자료가 필요한지 적어 봅시다."
+    }
+  }
+}
