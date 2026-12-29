@@ -1,38 +1,38 @@
 {
   "_schema": "ican-heralds/ted-ed-daily/v1",
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "TED-Ed Daily <education@ted.com>",
-  "message_id": "",
-  "subject": "Why do we kiss under mistletoe?",
-  "title": "Why do we kiss under mistletoe?",
-  "speaker": "Carlos Reif",
-  "summary": "The sight of mistletoe may either send you scurrying or, if you have your eye on someone, awaiting an opportunity beneath its snow-white berries. But how did the festive tradition of kissing under mistletoe come about? Carlos Reif explains how this long-lived custom intertwines the mythology and biology of this intriguing plant.",
+  "message_id": "1a2bd6dfcb9b508f",
+  "subject": "How to make your stress work for you",
+  "title": "How to make your stress work for you",
+  "speaker": "Shannon Odell",
+  "summary": "An upcoming project deadline, a fight with a family member, or even an embarrassing moment can easily trigger our body’s stress response. While we can’t always control what life throws at us, there are ways to better prepare for stressful events we may experience. So, how can we train our minds and bodies to manage our stress response? Shannon Odell shares best practices for dealing with stress.",
   "core_questions": [
-    "But how did the festive tradition of kissing under mistletoe come about?"
+    "So, how can we train our minds and bodies to manage our stress response?"
   ],
-  "youtube_url": "https://www.youtube.com/watch?v=QtJqBiF6EF0",
-  "youtube_id": "QtJqBiF6EF0",
-  "thumbnail": "https://img.youtube.com/vi/QtJqBiF6EF0/maxresdefault.jpg",
+  "youtube_url": "https://www.youtube.com/watch?v=awhOrqGb-TU",
+  "youtube_id": "awhOrqGb-TU",
+  "thumbnail": "https://img.youtube.com/vi/awhOrqGb-TU/maxresdefault.jpg",
   "dig_deeper": [
     {
-      "title": "The science of snowflakes",
-      "url": "https://www.youtube.com/watch?v=FwGH4gulLX4",
-      "youtube_id": "FwGH4gulLX4",
-      "thumbnail": "https://img.youtube.com/vi/FwGH4gulLX4/maxresdefault.jpg"
+      "title": "Does stress cause pimples?",
+      "url": "https://www.youtube.com/watch?v=qz1FKi6z4Fc",
+      "youtube_id": "qz1FKi6z4Fc",
+      "thumbnail": "https://img.youtube.com/vi/qz1FKi6z4Fc/maxresdefault.jpg"
     },
     {
-      "title": "What is a gift economy?",
-      "url": "https://www.youtube.com/watch?v=EaxjxICgahc",
-      "youtube_id": "EaxjxICgahc",
-      "thumbnail": "https://img.youtube.com/vi/EaxjxICgahc/maxresdefault.jpg"
+      "title": "How stress affects your brain",
+      "url": "https://www.youtube.com/watch?v=WuyPuH9ojCE",
+      "youtube_id": "WuyPuH9ojCE",
+      "thumbnail": "https://img.youtube.com/vi/WuyPuH9ojCE/maxresdefault.jpg"
     },
     {
-      "title": "Winter got you feeling down? Watch this",
-      "url": "https://www.youtube.com/watch?v=0RiDPisQAzM",
-      "youtube_id": "0RiDPisQAzM",
-      "thumbnail": "https://img.youtube.com/vi/0RiDPisQAzM/maxresdefault.jpg"
+      "title": "How stress affects your body",
+      "url": "https://www.youtube.com/watch?v=v-t1Z5-oPtU",
+      "youtube_id": "v-t1Z5-oPtU",
+      "thumbnail": "https://img.youtube.com/vi/v-t1Z5-oPtU/maxresdefault.jpg"
     }
   ],
-  "email_date": "",
-  "parsed_at": "2026-12-24T08:17:25+08:00"
+  "email_date": "Mon, 28 Dec 2026 11:13:50 -0500 (EST)",
+  "parsed_at": "2026-12-29T08:20:09+08:00"
 }
