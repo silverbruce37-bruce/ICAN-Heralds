@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-29/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "religious procession safety signs",
+   "prompt": "Subject: religious procession safety signs. Story context: GMA News reports that replicas and banners will not be allowed at Traslacion 2027 over safety concerns. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1013984/replicas-banners-prohibited-at-traslacion-2027-over-safety-concerns/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2026/12/981720937_1151684034301281_7773139544256146623_n_2026_12_29_08_13_06.jpg",
+   "bytes": 224594,
+   "width": 1440,
+   "height": 960,
+   "luma": 95.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2026-12-29T00:25:59Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-29/feat.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "police safety patrol street",
+   "prompt": "Subject: police safety patrol street. Story context: GMA News reports that the Philippine National Police recorded 10 incidents of indiscriminate firing, with five people injured. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "JLaw45",
+   "source_url": "https://www.gmanetwork.com/news/balitambayan/balita/1013971/pnp-nakapagtala-ng-10-insidente-ng-indiscriminate-firing-5-sugatan/story/",
+   "image_url": "https://live.staticflickr.com/8254/8614465545_5fc73fb3c5_b.jpg",
+   "bytes": 125944,
+   "width": 1200,
+   "height": 800,
+   "luma": 122.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [1.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.8s]"
+    }
+   ],
+   "created_at": "2026-12-29T00:26:02Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-29/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "gas station fuel pumps",
+   "prompt": "Subject: gas station fuel pumps. Story context: Philstar reports that gasoline and diesel prices are rising today. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/29/2579751/gasoline-diesel-prices-rise-today",
+   "image_url": "https://media.philstar.com/photos/2026/12/28/7_2026-12-28_22-31-25.jpg",
+   "bytes": 104467,
+   "width": 960,
+   "height": 720,
+   "luma": 116.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-29T00:26:00Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-29/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "film festival award stage",
+   "prompt": "Subject: film festival award stage. Story context: Philstar reports that ‘Los Salvajes Bravos’ won Best Picture at the Metro Manila Film Festival. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/29/2579764/los-salvajes-bravos-wins-mmff-best-picture",
+   "image_url": "https://media.philstar.com/photos/2026/12/28/5_2026-12-28_22-40-34.jpg",
+   "bytes": 66389,
+   "width": 960,
+   "height": 720,
+   "luma": 101.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-29T00:26:01Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-29/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine diplomacy press briefing",
+   "prompt": "Subject: Philippine diplomacy press briefing. Story context: GMA News reports that the Philippines expressed concern over developments in Cuba following US strikes and warned of a possible regional impact. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1013963/ph-expresses-concern-over-cuba-developments-after-us-strikes-warns-of-regional-impact/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2025/04/dfa_building_2025_04_10_14_16_43.jpg",
+   "bytes": 134131,
+   "width": 960,
+   "height": 720,
+   "luma": 106.9,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-29T00:26:02Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-29/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "sea turtle conservation coast",
+   "prompt": "Subject: sea turtle conservation coast. Story context: GMA News reports that the pawikan death toll in Romblon has reached 282. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "MyFWC Florida Fish and Wildlife",
+   "source_url": "https://www.gmanetwork.com/news/topstories/regions/1013975/pawikan-death-toll-in-romblon-reaches-282/story/",
+   "image_url": "https://live.staticflickr.com/7433/8721072882_c30d7d3a9f_b.jpg",
+   "bytes": 99955,
+   "width": 960,
+   "height": 720,
+   "luma": 144.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.2s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2026-12-29T00:26:04Z"
+  }
+ },
+ "generated_at": "2026-12-29T00:26:04Z"
+}

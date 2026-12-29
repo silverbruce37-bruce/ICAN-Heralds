@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-29",
+    "vol": 241,
+    "cover_en": "Replicas and banners prohibited at Traslacion 2027",
+    "cover_kr": "안전 우려로 2027년 트라슬라시온 복제품·현수막 금지",
+    "headlines_en": [
+      "PNP records 10 indiscriminate firing incidents; five injured",
+      "Gasoline and diesel prices rise today",
+      "‘Los Salvajes Bravos’ wins MMFF Best Picture",
+      "Philippines voices concern over Cuba developments after US strikes",
+      "282 pawikan deaths recorded in Romblon"
+    ],
+    "headlines_kr": [
+      "경찰, 무차별 발포 10건 기록…5명 부상",
+      "오늘 휘발유·경유 가격 인상",
+      "‘로스 살바헤스 브라보스’, MMFF 작품상 수상",
+      "필리핀, 미국의 공격 이후 쿠바 상황에 우려 표명",
+      "롬블론에서 바다거북 282마리 폐사"
+    ],
+    "tags": [
+      "Safety",
+      "Culture",
+      "Security",
+      "Economy",
+      "Cooperation"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "vol": 240,
     "cover_en": "PHIVOLCS weighs possible Alert Level 4 for Kanlaon",
