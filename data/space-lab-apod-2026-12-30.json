@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2026-12-30T08:28:34+08:00",
+  "apod": {
+    "date": "2026-12-29",
+    "title": "The Rings and Moons of Uranus",
+    "explanation": "“O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light. Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope. The moons around Uranus, our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion. These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe’s observations of the motion of Solar System planets, and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?",
+    "image_url": "",
+    "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+    "credit": "NASA, ESA, CSA, STScI",
+    "page_url": "https://science.nasa.gov/image-article/apod-2025-october-4-the-rotating-moon/",
+    "source": "NASA Astronomy Picture of the Day",
+    "media_type": "image",
+    "fetched_via": "apod-page",
+    "license_status": "copyrighted",
+    "license_basis": "individual copyright holder named",
+    "reuse_confirmed": false,
+    "fetched_at": "2026-12-30T08:27:28+08:00",
+    "image_mode": "link_only",
+    "local_image": "",
+    "ai_generated": false,
+    "ai_error": "dall-e-3 HTTP 400: The model 'dall-e-3' does not exist."
+  }
+}

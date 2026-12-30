@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:26:07.922954+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Marcos: Honor Rizal's legacy through honest service, collective action",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014088/marcos-honor-rizal-s-legacy-through-honest-service-collective-action/story/",
+      "summary": "President Ferdinand Marcos Jr. on Wednesday called on Filipinos to honor Dr. Jose Rizal's life and principles through honest service and collective action as the country commemorates the 130th anniversary of his martyrdom.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T08:08:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte says she is still VP, leaves her 2028 presidential run to God",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014085/sara-duterte-says-she-is-still-vp-leaves-her-2028-presidential-run-to-god/story/",
+      "summary": "Ousted Vice President Sara Duterte insisted that she remains the country\"s vice president, adding that she is leaving her plans for the 2028 presidential election to God.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T07:29:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014084/two-arizona-air-national-guard-fighter-jets-collide-on-tucson-tarmac/story/",
+      "summary": "Two F-16 fighter jets collided on the taxiway at Tucson International Airport in Arizona on Tuesday, but both pilots escaped with no apparent injuries, a US Air Force spokesperson said.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T06:31:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "US takes heat at UN Security Council over strikes on Cuba",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014079/us-takes-heat-at-un-security-council-over-strikes-on-cuba/story/",
+      "summary": "The United States faced broad criticism Tuesday at an emergency UN Security Council meeting, with both Russia and China denouncing Washington's Cuba strikes while the US envoy defended the bombing.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T03:12:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "Estrada files appeal over denial of bail petition",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014078/estrada-files-appeal-over-denial-of-bail-petition/story/",
+      "summary": "Senator Jinggoy Estrada has appealed the Sandiganbayan\"s decision denying his petition for bail in the P573-million plunder case filed against him over his alleged links to a flood control kickback scheme.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T01:52:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "2 batang magkapatid at 1 nilang kaibigan, nalunod sa dagat sa N. Samar; 1 pa, nawawala",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014077/2-batang-magkapatid-at-1-nilang-kaibigan-nalunod-sa-dagat-sa-n-samar-1-pa-nawawala/story/",
+      "summary": "Nauwi sa trahediya ang pagligo sa dagat ng limang magkakaibigan na nasa 12 hanggang 14 sa Mondragon, Northern Samar. Nalunod ang tatlo sa kanila, kabilang ang magkapatid, habang nawawala ang isa pa.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T01:06:49+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hirap na dinadanas ng mga Pinoy na ni-recruit upang lumaban sa giyera para sa Russia, ipinakita",
+      "link": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1014076/hirap-na-dinadanas-ng-mga-pinoy-na-ni-recruit-upang-lumaban-sa-giyera-para-sa-russia-ipinakita/story/",
+      "summary": "Sa video footage, ipinakita ang hirap na dinaranas umano ng mga Pilipino na umano'y ni-recruit upang lumaban para sa Russia sa giyera nito sa Ukraine. Marami umano sa kanila ang nakararanas ng kakulangan sa pagkain at malinis na inuming tub",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T00:49:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pulis na tumatawid sa pedestrian lane, patay nang mabangga ng van sa Pangasinan; kasama niya, sugatan",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014075/pulis-na-tumatawid-sa-pedestrian-lane-patay-nang-mabangga-ng-van-sa-pangasinan-kasama-niya-sugat/story/",
+      "summary": "Nasawi ang isang pulis, habang sugatan ang kaniyang kinakasama nang mabangga sila ng isang van habang tumawid sa pedestrian lane sa Urdaneta City, Pangasinan noong araw ng Pasko.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T00:20:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fire hits residential area in Tondo, Manila",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1014074/fire-hits-residential-area-in-tondo-manila/story/",
+      "summary": "A fire hit a residential area along Kagitingan Street in Tondo, Manila late Tuesday evening, the Manila City DRRM Department posted.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-30T00:13:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "DepEd shifts focus to school-level reforms after PISA gains",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579897/deped-shifts-focus-school-level-reforms-after-pisa-gains",
+      "summary": "The Department of Education is shifting its focus to translating improved international assessment scores into school-level interventions following significant improvements in Filipino students’ scores in the 2025 Program for International ",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Monsoon weakens as year-end nears",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579898/monsoon-weakens-year-end-nears",
+      "summary": "The northeast monsoon has weakened as the year-end draws near, according to the Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Go receives overwhelming welcome from OFWs in Hong Kong",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579899/go-receives-overwhelming-welcome-ofws-hong-kong",
+      "summary": "Sen. Bong Go was greeted with cheers from overseas Filipino workers during a recent visit to Central, Hong Kong, where a simple stop for his favorite spaghetti turned into a two-hour gathering with fellow Filipinos celebrating the holiday s",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP urges revelers: Use torotot",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579901/pnp-urges-revelers-use-torotot",
+      "summary": "After the Department of Health reported that the latest fireworks-related injuries in the country have climbed to 176, the Philippine National Police urged people to use torotot or horns as noisemakers to celebrate the New Year.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace: Promoting unity not meant to weaken DDS camp",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579905/palace-promoting-unity-not-meant-weaken-dds-camp",
+      "summary": "Malacañang has disputed the claim that the administration is seeking to reconcile with its critics to weaken the Duterte-aligned opposition, maintaining that President Marcos would not abandon efforts to promote accountability for the sake ",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DMW: 200 Pinoys at US naval base safe after strikes",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579926/dmw-200-pinoys-us-naval-base-safe-after-strikes",
+      "summary": "Around 200 Filipino migrant workers employed by contractors at the United States naval base in Guantanamo Bay, Cuba are safe amid heightened tensions following US military strikes in the Caribbean nation, the Department of Migrant Workers s",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "35 frat men, UP execs may face hazing raps",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579927/35-frat-men-execs-may-face-hazing-raps",
+      "summary": "At least 35 people, most of whom are senior and junior members of the Upsilon Sigma Phi fraternity, and University of the Philippines officials are facing criminal complaints in connection with the death of UP-Diliman student Nico Sebastian",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rizal’s last gambit: His P7.8 million chess set unveiled today",
+      "link": "https://www.philstar.com/headlines/2026/12/30/2579931/rizals-last-gambit-his-p78-million-chess-set-unveiled-today",
+      "summary": "Jose Rizal’s personal chess set, composed of 32 ivory discs he painstakingly hand-painted, will be unveiled to the public today, Dec. 30, at the National Museum of the Philippines at T.M. Kalaw Street, Ermita.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-30T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sanggol na isinilang sa eroplano habang nasa himpapawid, niregaluhan ng airline ng hanggang 25 libreng biyahe",
+      "link": "https://www.gmanetwork.com/news/balitambayan/umg/1014071/sanggol-na-isinilang-sa-eroplano-habang-nasa-himpapawid-niregaluhan-ng-airline-ng-hanggang-25-li/story/",
+      "summary": "Isang sanggol na lalaki na isinilang sakay ng isang trans-Atlantic flight mula Guadeloupe patungong Paris, France ang nakatanggap ng espesyal na regalo mula sa airline: mga libreng biyahe sa eroplano,",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-29T23:46:42+08:00",
+      "cite": true
+    },
+    {
+      "title": "EXPLAINER: Why did the US launch a precision strike against Cuba?",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014068/explainer-why-did-the-us-launch-a-precision-strike-against-cuba/story/",
+      "summary": "While US President Donald Trump called the precision strike against Cuba 'completely successful\", Cuban President Miguel Diaz-Canel denounced the attack, calling it a 'genocide\".",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T23:00:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "SC: Corporations may be deemed public figures in libel cases of public interest",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014067/sc-corporations-may-be-deemed-public-figures-in-libel-cases-of-public-interest/story/",
+      "summary": "The Supreme Court (SC) said that corporations may be deemed public figures in libel cases involving matters of public interest and concern, adding that liability for defamatory statements requires proof of actual malice.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T22:02:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Philippines pushes for ‘maximum restraint’ amid US-Cuba tensions | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-29-2026/",
+      "summary": "Today’s headlines: US-Cuba relations, Russia, Alex Eala",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PhilHealth warns vs smishing scam on medical assistance program",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014047/philhealth-warns-vs-smishing-scam-on-medical-assistance-program/story/",
+      "summary": "The Philippine Health Insurance Corporation (PhilHealth) has no 2026 Medical Assistance Program. The state-run health insurance corporation said this as it warned the public not to click links in messages they receive.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T21:51:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Vantage Point] The company behind Brittany BGC’s shuttered doors",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-dusit-company-behind-villar-brittany-bgc-shuttered-doors/",
+      "summary": "(1st UPDATE) Corporate disclosures throughout 2025 and 2026 reveal mounting liquidity pressures across the Villar Group, against the backdrop of a high-profile retreat from hospitality marked by the December 2026 closure of Brittany Hotel B",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T21:01:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "The Year of Accountability: Unpacking politics and justice in 2026",
+      "link": "https://www.rappler.com/voices/thought-leaders/year-accountability-unpacking-politics-justice-2026/",
+      "summary": "Here's some real talk from our reporters about the year that saw some of the country's most powerful people answer for their alleged crimes",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T19:58:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Villars’ Brittany Hotel BGC shuts down",
+      "link": "https://www.rappler.com/business/villar-brittany-hotel-bgc-shuts-down-december-29-2026/",
+      "summary": "(1st UPDATE) Opened just two and a half years ago, the closure of the Villar family's Brittany Hotel in upscale BGC is another sign of the troubles facing the Villars' property empire",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T19:54:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Holy Chow! Pope Leo welcomes new puppy Max into his household",
+      "link": "https://www.rappler.com/world/europe/pope-leo-xiv-welcomes-new-puppy-household/",
+      "summary": "Max was born on June 19, the anniversary of Leo's ordination as a priest, while his name was inspired by the Latin title Pontifex Maximus, traditionally associated with the papacy",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T19:23:58+08:00",
+      "cite": true
+    },
+    {
+      "title": "89% of Filipinos face New Year with hope, unchanged from 2025 - SWS",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014055/89-of-filipinos-face-new-year-with-hope-unchanged-from-2025-sws/story/",
+      "summary": "At least 89% of Filipinos are facing the New Year with hope rather than fear, according to the latest Social Weather Stations (SWS) survey.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T19:14:06+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOLE chief Tolentino takes jurisdiction over AirAsia labor dispute",
+      "link": "https://www.rappler.com/business/labor-secretary-francis-tolentino-jurisdiction-airasia-labor-dispute/",
+      "summary": "Labor Secretary Francis Tolentino steps in as the AirAsia Philippines Pilots Union plans a strike over the retrenchment of 96 of the airline's pilots",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T18:55:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "Bong Go: Time to reconcile is when Rodrigo Duterte's back in PH",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014053/bong-go-time-to-reconcile-is-when-rodrigo-duterte-s-back-in-ph/story/",
+      "summary": "Senator Christopher Lawrence \"Bong\" Go believes that the proper time for opposing parties to reconcile following the conviction of former vice president Sara Duterte is when her detained father, former president Rodrigo Duterte, is brought ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T18:50:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP logs 1,100 firecracker-related incidents ahead of New Year 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014050/pnp-logs-1-100-firecracker-related-incidents-ahead-of-new-year-2027/story/",
+      "summary": "More than 1,000 firecracker- and pyrotechnic-related incidents have been recorded as of December 28, 2026, just days before the New Year celebrations, the Philippine National Police (PNP) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T18:38:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque case: Upsilon says CIDG's recommended hazing raps do not mean guilt",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014049/basti-roque-case-upsilon-says-cidg-s-recommended-hazing-raps-do-not-mean-guilt/story/",
+      "summary": "Individuals linked to the death of University of the Philippines (UP) student Nico Sebastian \"Basti\" Roque should be presumed innocent and given due process even after the Criminal Investigation and Detection Group (CIDG) recommended hazing",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T18:23:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "NAPOLCOM to implement four-day workweek starting Jan. 4, 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014048/napolcom-to-implement-four-day-workweek-starting-jan-4-2027/story/",
+      "summary": "The National Police Commission (NAPOLCOM) on Tuesday announced that it will implement a four-day compressed workweek at its Central and Regional Offices starting January 4, 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T18:09:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ayuda released reached over P45B, says Office of Executive Secretary",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014045/ayuda-released-reached-over-p45b-says-office-of-executive-secretary/story/",
+      "summary": "The government has so far distributed over P46 billion in financial assistance in 2026, the Office of the Executive Secretary said on Tuesday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T17:55:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "CIDG refers hazing raps vs 35 individuals over over Basti Roque's death",
+      "link": "https://www.philstar.com/headlines/2026/12/29/2579845/cidg-refers-hazing-raps-vs-35-individuals-over-over-basti-roques-death",
+      "summary": "According to a OneNews report, CIDG Director Alexander Morico II on Tuesday, December 29, said that individuals who may face charges include members of the Upsilon Sigma Phi fraternity.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-29T17:49:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DTI tells consumers to check PS mark before buying fireworks",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014044/dti-tells-consumers-to-check-ps-mark-before-buying-fireworks/story/",
+      "summary": "With the New Year around the corner, the Department of Trade and Industry (DTI) urged consumers to refrain from buying fireworks that do not bear the Philippine Standard (PS) mark.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-29T17:38:25+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOJ to appeal murder, terrorism financing acquittals on Teves",
+      "link": "https://www.philstar.com/headlines/2026/12/29/2579840/doj-appeal-murder-terrorism-financing-acquittals-teves",
+      "summary": "The three Teves acquittals are to be taken before the Court of Appeals.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-29T17:19:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cuba strikes underline a Trump return to quasi‑feudal imperialism in Latin America",
+      "link": "https://www.rappler.com/world/latin-america/cuba-strikes-trump-quasi-feudal-imperialism-latin-america/",
+      "summary": "So if a Cuban attack is not the real reason for the December 28 strikes, what is?",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T17:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "‘Patay ang hanapbuhay’: Pamarawan fishers hit by Super El Niño, bay projects",
+      "link": "https://www.rappler.com/people/human-interest/bulacan-isla-pamarawan-fishers-super-el-nino-bay-projects/",
+      "summary": "With Super El Niño shrinking their daily catch to 1.5 kilograms and infrastructure projects wiping out oyster beds, Isla Pamarawan fishers in Bulacan fight to keep their livelihoods afloat",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T16:15:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "TAPOS NA; SIMULA NA | Ang boto ng Bangsamoro",
+      "link": "https://www.rappler.com/video/documentaries/bangsamoro-parliamentary-elections-barmm-2026/",
+      "summary": "Dokumentaryo ng kauna-unahang parliamentary elections ng Bangsamoro",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T15:57:30+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cavite town remembers fallen 200-year-old landmark",
+      "link": "https://www.rappler.com/people/human-interest/mendez-cavite-200-year-old-balite-tree-landmark/",
+      "summary": "For centuries, the balite tree stood tall as a witness to the town’s life, becoming a symbol of protection and a cherished part of the identity of Mendez, Cavite",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-29T15:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "AXA Philippines earns 2026 honors",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90TlNhVXNvVDJ4Yld0QU9JRG82UXU1RmI0aXk1R3MzRzN3djNqR3lxWHBHMWpHQm9nWjdIOERUdnVIQVFTTVh4bzQwZnFJT3pfdmE4SWI0a2p0WDFGSHBwQ3ZBcEV3TXVjRFBBZ050a1kwQ3lRUVE?oc=5",
+      "summary": "AXA Philippines earns 2026 honors Daily Tribune",
+      "source": "Daily Tribune",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-29T22:52:13+00:00",
+      "cite": false
+    },
+    {
+      "title": "PH to experience warmer weather as ‘amihan’ weakens",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTExQaGw1bXVQbDd6cFpuMDFsTjIzQ2ZDLWo1YllpTkNUc3pmY3RCdmN3ak9MUGNvbFVzX09YNE9PNXk0WkY0allybnhuQWJUZEtzZU9fYTA5LU9URThLVEdEaWJHS0c5bGUwb0VXbU9yWGZLN1JLOVNPbjV4UFQ2WDNLb0E1SWs?oc=5",
+      "summary": "PH to experience warmer weather as ‘amihan’ weakens Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-29T22:34:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Tennis: Tickets to Philippine Women's Open now on sale",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWNDdmhrVTNGRUprQTgtekZkMGZCV2xFZG81cVpFVkFzazdvX2lsbVg3SzdCWVBMMXBkekJpMGRBZUh5Sk9YYXVuV18xTG55aGF6bTExWXB4dTZrMDJxNFZpeHF4WXhYb3E5SjlkdmdRUTZVZWQ2Vk5kZEZwNGR2ZzV0QmNQa1g3UWlFQXo0REhvUHRfLTFGOVlyNXNBbnVsZENXOElXNmc5ZHBLR2tGRzN3?oc=5",
+      "summary": "Tennis: Tickets to Philippine Women's Open now on sale ABS-CBN",
+      "source": "ABS-CBN",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-29T22:06:45+00:00",
+      "cite": false
+    },
+    {
+      "title": "Dato’ Abdul Malik Melvin Castelino / Ambassador of Malaysia to the Philippines",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZWE4Z08zdGxJU2hMbmoxd1JLaWYzVFU0SGpUN1hhWnBpcWo5STl2bWo3TWdiZVpuSW9QdTBGYmdxNXhlaE9nVGRlOFNaeE8tYTdFVHBEUlFOZ0lKQUhUVi1qM0lMUnBvRV9wWWpDS2h6UTZLQUo5Ry1iNHA1LU82cjE3bXJDWXZ0QkFkY1JJbkNUN1Etbk1sSy1ZTDY5Y1ozd0F4T0ZzZVNpUFg0U2R1RFZ2bw?oc=5",
+      "summary": "Dato’ Abdul Malik Melvin Castelino / Ambassador of Malaysia to the Philippines BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-29T16:12:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Easing fuel costs slow down retail price growth in NCR",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaEFKc2dBd2tWdlh2T1I3UkFENE9kZE5PTTNlMUhJZEl3R2ZVZUhiY1NVQk9lcWxUWnVvNlNkaXlsWWc2UDZBYS1BSUQ5M25TT0N4SU1JWDNseEs4YXJSamxJUTRIeEM1YXRpMUw2bGdKZVljd2tTOEhhaE5VY2liTUFHM2ZNVXVQYVB4UmlIaTJ2eEF3cDh6NnZXWjk?oc=5",
+      "summary": "Easing fuel costs slow down retail price growth in NCR BusinessMirror",
+      "source": "BusinessMirror",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-29T16:12:00+00:00",
+      "cite": false
+    }
+  ]
+}

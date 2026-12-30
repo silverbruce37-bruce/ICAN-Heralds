@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "date": "2026-12-30",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2026-12-30/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Philippine classroom teacher students",
+   "prompt": "Subject: Philippine classroom teacher students. Story context: The Department of Education is shifting its focus to reforms at the school level after gains in PISA. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/30/2579897/deped-shifts-focus-school-level-reforms-after-pisa-gains",
+   "image_url": "https://media.philstar.com/photos/2026/12/29/9_2026-12-29_21-21-44.jpg",
+   "bytes": 143778,
+   "width": 1440,
+   "height": 960,
+   "luma": 172.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2026-12-30T00:29:53Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2026-12-30/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "New Year party horn celebration",
+   "prompt": "Subject: New Year party horn celebration. Story context: The Philippine National Police is urging revelers to use torotot, a party horn, for New Year celebrations. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/30/2579901/pnp-urges-revelers-use-torotot",
+   "image_url": "https://media.philstar.com/photos/2026/12/29/5_2026-12-29_21-34-43.jpg",
+   "bytes": 182207,
+   "width": 1200,
+   "height": 800,
+   "luma": 157.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-30T00:29:53Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2026-12-30/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Rizal chess set display",
+   "prompt": "Subject: Rizal chess set display. Story context: Philstar reports that a chess set associated with Rizal's last gambit is being unveiled today. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Daniel Y. Go",
+   "source_url": "https://www.philstar.com/headlines/2026/12/30/2579931/rizals-last-gambit-his-p78-million-chess-set-unveiled-today",
+   "image_url": "https://live.staticflickr.com/1089/5103425259_28f092517d_b.jpg",
+   "bytes": 69648,
+   "width": 960,
+   "height": 720,
+   "luma": 110.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [7.0s]"
+    }
+   ],
+   "created_at": "2026-12-30T00:30:01Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2026-12-30/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "naval base safety briefing",
+   "prompt": "Subject: naval base safety briefing. Story context: The Department of Migrant Workers says 200 Filipinos at a US naval base are safe after strikes. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/30/2579926/dmw-200-pinoys-us-naval-base-safe-after-strikes",
+   "image_url": "https://media.philstar.com/photos/2026/12/29/3_2026-12-29_21-55-45.jpg",
+   "bytes": 75705,
+   "width": 960,
+   "height": 720,
+   "luma": 93.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-30T00:29:54Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2026-12-30/news3.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "clouds clearing over Philippines",
+   "prompt": "Subject: clouds clearing over Philippines. Story context: Philstar reports that the monsoon is weakening as the year-end nears. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2026/12/30/2579898/monsoon-weakens-year-end-nears",
+   "image_url": "https://media.philstar.com/photos/2026/12/29/8_2026-12-29_21-23-14.jpg",
+   "bytes": 95007,
+   "width": 960,
+   "height": 720,
+   "luma": 69.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.3s]"
+    }
+   ],
+   "created_at": "2026-12-30T00:29:55Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2026-12-30/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Manila residential fire response",
+   "prompt": "Subject: Manila residential fire response. Story context: GMA News reports a fire in a residential area in Tondo, Manila. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "DVIDSHUB",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014074/fire-hits-residential-area-in-tondo-manila/story/",
+   "image_url": "https://live.staticflickr.com/3184/3099727505_b36335dd6e_b.jpg",
+   "bytes": 88350,
+   "width": 960,
+   "height": 720,
+   "luma": 126.2,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [2.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.6s]"
+    }
+   ],
+   "created_at": "2026-12-30T00:29:59Z"
+  }
+ },
+ "generated_at": "2026-12-30T00:30:01Z"
+}

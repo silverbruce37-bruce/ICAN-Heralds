@@ -1,0 +1,143 @@
+{
+  "title_kr": "유행 다이어트를 알아보는 법",
+  "summary_kr": "식단에 관한 일반적인 생각과 정부의 건강 권고는 계속 바뀌는 것처럼 보입니다. 그런데 광고는 우리가 무엇을 먹어야 하는지에 대한 ‘정답’을 찾았다고 자주 주장하죠. 실제로 건강에 좋은 식단과 광고주가 좋다고 믿게 만들려는 식단을 어떻게 구별할 수 있을까요? 미아 나카물리는 유행 다이어트에 관한 사실을 알려 줍니다.",
+  "question_kr": [
+    "실제로 건강에 좋은 식단과 광고주가 좋다고 믿게 만들려는 식단을 어떻게 구별할 수 있을까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow the steps from a diet claim to the clues that help you judge it.",
+    "intro_kr": "식단에 관한 주장에서 출발해, 그 주장을 판단하는 단서까지 단계별로 살펴보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "Notice the promise",
+            "title_kr": "먼저 약속을 살펴보기",
+            "text_en": "A diet advertisement may promise a quick, simple fix. Such a bold promise is a reason to pause, not proof that the diet works.",
+            "text_kr": "다이어트 광고는 빠르고 간단한 해결책을 약속할 수 있어요. 이렇게 강한 주장은 효과의 증거가 아니라, 잠시 멈춰 살펴보라는 신호예요."
+          },
+          {
+            "step": "02",
+            "title_en": "Check the evidence",
+            "title_kr": "근거 확인하기",
+            "text_en": "Look for reliable evidence about the whole eating pattern, not just a personal success story. Ask whether the claim is supported by trustworthy health information.",
+            "text_kr": "한 사람의 성공담만 보지 말고 식단 전체에 관한 믿을 만한 근거를 찾아보세요. 신뢰할 수 있는 건강 정보가 그 주장을 뒷받침하는지 확인해요."
+          },
+          {
+            "step": "03",
+            "title_en": "Think about the whole diet",
+            "title_kr": "식단 전체를 생각하기",
+            "text_en": "A useful diet should be considered in terms of nourishment and whether it can fit into everyday life. You can then judge the claim more carefully than you could from an advertisement alone.",
+            "text_kr": "좋은 식단인지 살필 때는 몸에 필요한 영양을 주는지, 일상에서 이어 갈 수 있는지도 생각해야 해요. 그러면 광고만 보고 판단할 때보다 주장을 더 신중하게 평가할 수 있어요."
+          }
+        ],
+        "answer_en": "We can distinguish healthy eating from advertising claims by checking reliable evidence and considering whether a diet is nourishing and realistic to follow.",
+        "answer_kr": "실제로 건강에 좋은 식단과 광고 주장을 구별하려면 믿을 만한 근거를 확인하고, 식단이 영양을 제공하며 현실적으로 이어 갈 수 있는지 살펴보면 돼요."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "The habit of checking evidence can help you make sense of ideas in other subjects and everyday life.",
+    "intro_kr": "근거를 확인하는 습관은 다른 과목과 일상에서 만나는 주장도 이해하는 데 도움이 돼요.",
+    "crosslinks": [
+      {
+        "tag_en": "biology",
+        "tag_kr": "생명과학",
+        "title_en": "Food supports many body functions",
+        "title_kr": "음식은 몸의 여러 기능을 돕는다",
+        "text_en": "The body needs nutrients to support growth and everyday functions. When a diet makes a claim, ask whether it considers nourishment overall, rather than focusing on one food or nutrient.",
+        "text_kr": "우리 몸은 성장과 일상적인 기능을 위해 영양소를 필요로 해요. 어떤 식단의 주장을 들으면 한 가지 음식이나 영양소만 강조하는지, 몸에 필요한 영양을 전반적으로 고려하는지 물어보세요."
+      },
+      {
+        "tag_en": "media literacy",
+        "tag_kr": "미디어 리터러시",
+        "title_en": "A persuasive message is not proof",
+        "title_kr": "설득력 있는 말이 곧 증거는 아니다",
+        "text_en": "An advertisement is designed to get attention and influence choices. Separate its persuasive language from the evidence that would help you check whether its health claim is trustworthy.",
+        "text_kr": "광고는 사람들의 관심을 끌고 선택에 영향을 주도록 만들어져요. 광고의 설득력 있는 표현과 건강 주장이 믿을 만한지 확인해 줄 근거를 구분해 보세요."
+      },
+      {
+        "tag_en": "civics",
+        "tag_kr": "시민 교육",
+        "title_en": "Accountability means explaining a claim",
+        "title_kr": "책임 있게 주장하고 설명하기",
+        "text_en": "Accountability means being responsible for actions and able to explain them. When someone promotes a diet, asking what supports the claim is one way to expect a clear explanation instead of accepting a promise at face value.",
+        "text_kr": "책임을 진다는 것은 자신의 행동을 설명할 수 있다는 뜻이에요. 누군가 식단을 홍보할 때 주장을 뒷받침하는 근거가 무엇인지 묻는 것은, 약속을 그대로 믿기보다 분명한 설명을 요구하는 방법이에요."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Use each question to connect the main talk with a related health topic.",
+    "intro_kr": "각 질문을 바탕으로 오늘의 강연을 관련 건강 주제와 이어서 생각해 보세요.",
+    "items": [
+      {
+        "question_en": "What can make fast weight-loss claims difficult to judge fairly?",
+        "question_kr": "빠른 체중 감량 주장을 공정하게 판단하기 어려운 이유는 무엇일까요?"
+      },
+      {
+        "question_en": "Why might eating disorders need more than a simple diet change to treat?",
+        "question_kr": "섭식 장애를 치료할 때 단순히 식단을 바꾸는 것만으로는 부족할 수 있는 이유는 무엇일까요?"
+      },
+      {
+        "question_en": "How can different factors affect cholesterol levels, and why should we check the evidence?",
+        "question_kr": "여러 요인이 콜레스테롤 수치에 어떤 영향을 줄 수 있으며, 근거를 확인해야 하는 이유는 무엇일까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Connect the science, the evidence-checking habit, and accountability in your own short response.",
+    "intro_kr": "과학 개념과 근거를 확인하는 습관, 책임의 의미를 짧은 글로 연결해 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining how to judge a diet claim. Include a science idea, a way to check evidence, and why accountability matters.",
+    "prompt_kr": "식단에 관한 주장을 어떻게 판단할 수 있는지 영어로 2~3문장 써 보세요. 과학 개념, 근거를 확인하는 방법, 책임이 중요한 이유를 담아 보세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "nutrients",
+        "label_en": "Nourishment",
+        "label_kr": "영양",
+        "keywords": [
+          "nutrients",
+          "nourishment",
+          "food",
+          "growth"
+        ]
+      },
+      {
+        "id": "evidence",
+        "label_en": "Evidence check",
+        "label_kr": "근거 확인",
+        "keywords": [
+          "evidence",
+          "research",
+          "reliable",
+          "claim"
+        ]
+      },
+      {
+        "id": "accountability",
+        "label_en": "Accountability",
+        "label_kr": "책임",
+        "keywords": [
+          "accountability",
+          "responsible",
+          "explain",
+          "promise"
+        ]
+      }
+    ],
+    "model_en": "A healthy diet should provide nourishment, so I would check reliable evidence before trusting a bold claim. Accountability matters because people promoting a diet should be able to explain what supports their promise.",
+    "model_kr": "건강한 식단은 몸에 필요한 영양을 제공해야 하므로, 강한 주장을 믿기 전에 믿을 만한 근거를 확인하겠어요. 식단을 홍보하는 사람이 자신의 약속을 뒷받침하는 내용을 설명할 수 있어야 하므로 책임이 중요해요."
+  }
+}

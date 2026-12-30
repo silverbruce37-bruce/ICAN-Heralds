@@ -1,0 +1,144 @@
+{
+  "apod": {
+    "title_kr": "천왕성의 고리와 위성들"
+  },
+  "explanation_kr": "줄리엣은 변덕스러운 달을 두고 맹세하지 말라고 로미오에게 부탁하지만, 달은 지구 주위를 돌며 위상이 바뀌어도 궤도 운동은 규칙적입니다. 제임스 웹 우주망원경이 적외선으로 촬영한 이 장면에는 고리가 세로로 보이는 천왕성과 천왕성의 위성 29개 가운데 9개가 담겨 있습니다. 천왕성의 위성 대부분은 셰익스피어와 알렉산더 포프의 작품 속 인물 이름을 따왔습니다. 천왕성의 위성, 지구의 달, 별 주위를 도는 행성은 모두 케플러의 세 가지 행성 운동 법칙에 따라 움직입니다. 이 법칙은 안정적인 궤도의 모양과 궤도 속도 및 주기가 천체 사이의 거리에 따라 어떻게 달라지는지 설명합니다. 요하네스 케플러는 티코 브라헤가 관측한 행성 운동을 바탕으로 법칙을 세웠고, 아이작 뉴턴은 그 법칙들이 중력에서 자연스럽게 나온다는 것을 보였습니다.",
+  "observe": {
+    "summary_en": "Picture Uranus with its rings appearing upright and nine of its moons visible in infrared light. The moons and rings move around the planet in a gravitational dance.",
+    "summary_kr": "고리가 세로로 보이는 천왕성 주위에 적외선으로 관측한 위성 아홉 개가 함께 있는 모습을 떠올려 보세요. 위성과 고리는 중력의 영향을 받으며 천왕성 주위를 돕니다."
+  },
+  "decode": {
+    "intro_en": "Uranus and its moons help us explore how light, distance, and gravity shape motion in space.",
+    "intro_kr": "천왕성과 그 위성들을 살펴보면 빛, 거리, 중력이 우주에서의 운동을 어떻게 만드는지 알아볼 수 있어요.",
+    "principles": [
+      {
+        "icon": "💡",
+        "tag_en": "Light",
+        "tag_kr": "빛",
+        "title_en": "Infrared reveals a different view",
+        "title_kr": "적외선은 다른 모습을 보여 줘요",
+        "text_en": "Webb observes infrared light, which our eyes cannot see, much like a special camera can reveal details in the dark. The image lets us study Uranus and its moons using light beyond the colors people can see.",
+        "text_kr": "웹 망원경은 우리 눈에 보이지 않는 적외선을 관측해요. 특별한 카메라가 어두운 곳의 모습을 보여 주듯, 적외선은 사람이 볼 수 있는 색 너머의 빛으로 천왕성과 위성들을 살펴보게 해 줍니다."
+      },
+      {
+        "icon": "🧭",
+        "tag_en": "Distance",
+        "tag_kr": "거리",
+        "title_en": "Orbits depend on distance",
+        "title_kr": "궤도는 거리에 따라 달라져요",
+        "text_en": "Kepler's laws describe how orbital speed and period depend on distance. Think of runners on different-sized tracks: the route they follow affects how long a lap takes.",
+        "text_kr": "케플러의 법칙은 궤도 속도와 한 바퀴 도는 데 걸리는 시간이 거리에 따라 어떻게 달라지는지 설명해요. 크기가 다른 트랙을 도는 주자를 떠올려 보세요. 달리는 길의 크기에 따라 한 바퀴 도는 데 걸리는 시간이 달라집니다."
+      },
+      {
+        "icon": "🧲",
+        "tag_en": "Gravity",
+        "tag_kr": "중력",
+        "title_en": "Gravity guides the orbit",
+        "title_kr": "중력이 궤도를 이끌어요",
+        "text_en": "Gravity keeps moons moving around Uranus, just as a tether can guide a ball swung in a circle. Newton showed that Kepler's rules for planetary motion follow naturally from gravity.",
+        "text_kr": "중력은 위성들이 천왕성 주위를 돌도록 이끌어요. 줄에 매달린 공을 빙빙 돌리면 줄이 공의 움직임을 이끄는 것과 비슷해요. 뉴턴은 행성 운동에 관한 케플러의 법칙이 중력에서 자연스럽게 나온다는 것을 보였습니다."
+      }
+    ]
+  },
+  "scale": {
+    "intro_en": "A few numbers help put Uranus and its moons in perspective.",
+    "intro_kr": "몇 가지 숫자를 살펴보면 천왕성과 위성들의 규모를 가늠할 수 있어요.",
+    "facts": [
+      {
+        "label_en": "Moons shown",
+        "label_kr": "사진에 담긴 위성",
+        "value": "9 moons",
+        "note_en": "That is 9 of Uranus's 29 known moons—like seeing 9 members of a group of 29.",
+        "note_kr": "천왕성의 위성 29개 가운데 9개예요. 29명으로 이루어진 모임에서 9명을 보는 것과 같아요."
+      },
+      {
+        "label_en": "Uranus's diameter",
+        "label_kr": "천왕성의 지름",
+        "value": "about 4 Earth diameters",
+        "note_en": "Uranus is about four times as wide as Earth, like placing four Earths side by side across its diameter.",
+        "note_kr": "천왕성의 지름은 지구의 약 4배예요. 지구 네 개를 나란히 놓은 길이와 비슷합니다."
+      },
+      {
+        "label_en": "Sunlight travel time",
+        "label_kr": "햇빛이 도착하는 시간",
+        "value": "about 2 hours 40 minutes",
+        "note_en": "Sunlight takes about 8 minutes 20 seconds to reach Earth, so the trip to Uranus takes much longer.",
+        "note_kr": "햇빛은 지구까지 약 8분 20초 걸리지만, 천왕성까지는 약 2시간 40분이 걸려요."
+      }
+    ],
+    "vocab": [
+      {
+        "word": "ring",
+        "meaning_en": "A band of material that circles a planet.",
+        "meaning_kr": "행성 주위를 둘러싼 띠 모양의 물질.",
+        "example_en": "Uranus has rings around it.",
+        "example_kr": "천왕성 주위에는 고리가 있어요."
+      },
+      {
+        "word": "moon",
+        "meaning_en": "A natural object that orbits a planet.",
+        "meaning_kr": "행성 주위를 도는 자연 위성.",
+        "example_en": "A moon can orbit Uranus.",
+        "example_kr": "위성은 천왕성 주위를 돌 수 있어요."
+      },
+      {
+        "word": "orbit",
+        "meaning_en": "The path an object follows around another object in space.",
+        "meaning_kr": "우주에서 한 천체가 다른 천체 주위를 도는 길.",
+        "example_en": "The moons follow orbits around Uranus.",
+        "example_kr": "위성들은 천왕성 주위를 도는 궤도를 따라 움직여요."
+      },
+      {
+        "word": "gravity",
+        "meaning_en": "The force that attracts objects with mass toward one another.",
+        "meaning_kr": "질량을 가진 물체끼리 서로 끌어당기는 힘.",
+        "example_en": "Gravity helps keep moons in orbit.",
+        "example_kr": "중력은 위성들이 궤도를 돌도록 도와줘요."
+      }
+    ]
+  },
+  "think": {
+    "question_en": "How does gravity help Uranus's moons stay in orbit, and what might a black hole's gravity do to nearby objects?",
+    "question_kr": "중력은 천왕성의 위성들이 궤도를 유지하도록 어떻게 돕고, 블랙홀의 중력은 주변 천체에 어떤 영향을 줄까요?",
+    "hint_en": "Gravity keeps the moons..., while a black hole...",
+    "hint_kr": "중력은 위성들을 궤도에 머물게 하고, 블랙홀은...",
+    "min_sentences": 1,
+    "max_sentences": 2,
+    "min_words": 8,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "gravity",
+        "label_en": "Gravity",
+        "label_kr": "중력",
+        "keywords": [
+          "gravity",
+          "pull",
+          "attract"
+        ]
+      },
+      {
+        "id": "orbit",
+        "label_en": "Orbit",
+        "label_kr": "궤도",
+        "keywords": [
+          "orbit",
+          "moons",
+          "around"
+        ]
+      },
+      {
+        "id": "black_hole",
+        "label_en": "Black hole",
+        "label_kr": "블랙홀",
+        "keywords": [
+          "black hole",
+          "nearby",
+          "objects"
+        ]
+      }
+    ],
+    "model_en": "Gravity pulls Uranus's moons toward the planet and helps keep them in orbit. A black hole's strong gravity can affect the motion of nearby objects.",
+    "model_kr": "중력은 천왕성의 위성들을 행성 쪽으로 끌어당겨 궤도를 유지하도록 돕습니다. 블랙홀의 강한 중력은 가까이 있는 천체의 움직임에 영향을 줄 수 있어요."
+  }
+}

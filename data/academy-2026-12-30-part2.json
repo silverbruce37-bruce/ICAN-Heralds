@@ -1,0 +1,503 @@
+{
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Safety and a News Update",
+        "title_kr": "안전과 뉴스 확인",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The Department of Migrant Workers, or DMW, says 200 Filipinos at a US naval base are safe after strikes. A <span class=kw>naval base</span> is a place used by a country's navy. Here, “safe” is the information the DMW has shared; the report gives no further details about the people or their situation.",
+        "text_kr": "필리핀 이주노동자부(DMW)는 미 해군 기지에 있는 필리핀인 200명이 공격 이후 안전하다고 밝혔습니다. <span class=kw>해군 기지</span>는 한 나라의 해군이 사용하는 시설입니다. 여기서 ‘안전하다’는 말은 DMW가 전한 내용이며, 기사에는 이들의 상황에 관한 자세한 정보가 없습니다.",
+        "bilingual_en": "A report can tell us what an official agency says without telling us every detail.",
+        "bilingual_kr": "뉴스는 기관이 밝힌 내용을 전할 수 있지만, 모든 상황까지 알려 주는 것은 아닙니다.",
+        "speaking_en": "In one sentence, say who reported the safety update and who it concerns.",
+        "speaking_kr": "누가 어떤 사람들의 안전 소식을 전했는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence that separates what the report says from what it does not explain.",
+        "writing_kr": "기사에서 확인되는 내용과 설명되지 않은 내용을 나누어 한 문장씩 써 봅시다.",
+        "vocab": [
+          {
+            "en": "naval base",
+            "kr": "해군 기지"
+          },
+          {
+            "en": "strike",
+            "kr": "공격"
+          },
+          {
+            "en": "report",
+            "kr": "보도"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The DMW is a Philippine government agency concerned with Filipino workers overseas. Its statement is relevant because the people mentioned are Filipinos at a US naval base. The report does not say what kind of strikes occurred, where they happened, or how the agency confirmed the group was safe. Those missing details matter when readers assess the scope and reliability of an update.",
+        "text_kr": "DMW는 해외에 있는 필리핀 노동자와 관련된 필리핀 정부 기관입니다. 기사에 나온 사람들이 미 해군 기지에 있는 필리핀인이므로 DMW의 발표는 중요한 정보가 됩니다. 다만 어떤 공격이 있었는지, 어디에서 일어났는지, 기관이 안전 여부를 어떻게 확인했는지는 기사에 나오지 않습니다. 독자는 이런 정보의 빈틈을 살펴야 보도의 범위와 신뢰성을 판단할 수 있습니다.",
+        "bilingual_en": "Knowing who issued an update helps us understand its role, but does not answer every question about the event.",
+        "bilingual_kr": "소식을 전한 기관을 알면 그 역할을 이해할 수 있지만, 사건에 관한 모든 의문이 풀리는 것은 아닙니다.",
+        "speaking_en": "Name one fact the report gives and one important detail it leaves unclear.",
+        "speaking_kr": "기사에 나온 사실 한 가지와 아직 분명하지 않은 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write two questions you would ask before drawing conclusions about the strikes.",
+        "writing_kr": "공격에 대해 결론을 내리기 전에 확인하고 싶은 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "agency",
+            "kr": "기관"
+          },
+          {
+            "en": "confirm",
+            "kr": "확인하다"
+          },
+          {
+            "en": "reliability",
+            "kr": "신뢰성"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which detail does the report provide?",
+          "q_kr": "기사에서 확인할 수 있는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The exact location of the strikes",
+              "kr": "공격이 일어난 정확한 장소",
+              "correct": false
+            },
+            {
+              "en": "The DMW says 200 Filipinos at a US naval base are safe",
+              "kr": "DMW는 미 해군 기지의 필리핀인 200명이 안전하다고 밝혔습니다",
+              "correct": true
+            },
+            {
+              "en": "The cause of the strikes",
+              "kr": "공격의 원인",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Koreans living in the Philippines, this report is a reminder to check where a safety update comes from and exactly whom it covers. It does not state that Korean residents are affected, or that they are in danger. If a similar alert concerns a place or people relevant to them, they can compare official updates with trusted news and avoid sharing unconfirmed claims.",
+        "text_kr": "필리핀에 사는 한인에게 이 기사는 안전 소식의 출처와 대상이 누구인지 확인하는 태도가 중요하다는 점을 보여 줍니다. 기사에는 한인 주민이 영향을 받거나 위험에 처했다는 내용이 없습니다. 비슷한 소식이 자신과 관련된 장소나 사람에 관한 것이라면, 공식 안내와 신뢰할 만한 보도를 대조하고 확인되지 않은 주장은 퍼뜨리지 않는 것이 좋습니다.",
+        "bilingual_en": "A safety update matters most when we check whether it applies to the people and place we care about.",
+        "bilingual_kr": "안전 소식은 내가 관심 있는 사람과 장소에 실제로 해당하는지 확인할 때 더 정확히 이해할 수 있습니다.",
+        "speaking_en": "Explain how a Korean resident in the Philippines could check whether a safety update concerns them.",
+        "speaking_kr": "필리핀에 사는 한인이 안전 소식이 자신과 관련 있는지 어떻게 확인할지 설명해 봅시다.",
+        "writing_en": "Write a short checklist for checking an overseas safety update without spreading rumors.",
+        "writing_kr": "해외 안전 소식을 확인하고 소문을 퍼뜨리지 않기 위한 짧은 점검 목록을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official update",
+            "kr": "공식 안내"
+          },
+          {
+            "en": "relevant",
+            "kr": "관련 있는"
+          },
+          {
+            "en": "unconfirmed",
+            "kr": "확인되지 않은"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A public statement that people are safe can offer reassurance, but readers may still need details to understand what “safe” means and how the information was checked. At the same time, releasing personal or sensitive information could create other risks. Good reporting must balance useful detail, verification, and people’s privacy.",
+        "text_kr": "사람들이 안전하다는 공식 발표는 안심을 줄 수 있지만, ‘안전하다’는 말의 의미와 확인 방법을 이해하려면 추가 정보가 필요할 수 있습니다. 한편 개인 정보나 민감한 정보를 공개하면 또 다른 위험이 생길 수도 있습니다. 좋은 보도는 유용한 정보, 사실 확인, 개인의 사생활 보호 사이에서 균형을 찾아야 합니다.",
+        "bilingual_en": "More detail can improve understanding, but responsible reporting must also protect people.",
+        "bilingual_kr": "자세한 정보는 이해를 도울 수 있지만, 책임 있는 보도는 사람들의 보호도 고려해야 합니다.",
+        "speaking_en": "State whether you think the public needs more details about this safety update, and give one reason.",
+        "speaking_kr": "이 안전 소식에 더 자세한 정보가 필요하다고 생각하는지, 이유 한 가지와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how much detail a safety update should include.",
+        "writing_kr": "안전 소식에 어느 정도의 정보를 담아야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should agencies share more details about people’s safety after strikes, even when some details may be sensitive?",
+        "debate_kr": "공격 이후 사람들의 안전에 관한 자세한 정보가 민감할 수 있어도 기관은 더 많이 공개해야 할까요?",
+        "vocab": [
+          {
+            "en": "verification",
+            "kr": "사실 확인"
+          },
+          {
+            "en": "privacy",
+            "kr": "사생활"
+          },
+          {
+            "en": "reassurance",
+            "kr": "안심"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What facts are confirmed in this report?",
+      "What would you want to know before judging the situation?",
+      "How can readers avoid spreading unverified safety claims?"
+    ],
+    "suggestions_kr": [
+      "이 기사에서 확인된 사실은 무엇인가요?",
+      "상황을 판단하기 전에 어떤 점을 더 알고 싶나요?",
+      "확인되지 않은 안전 관련 주장을 퍼뜨리지 않으려면 어떻게 해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "When an agency says a group is safe, what evidence would help us know whether that claim is reliable?",
+      "question_kr": "기관이 한 집단이 안전하다고 밝힐 때, 그 주장이 믿을 만한지 알려면 어떤 증거가 필요할까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the 200 Filipinos are safe against a counter-example: an official update that is later corrected. Name one piece of evidence you would seek.",
+      "task_kr": "‘필리핀인 200명이 안전하다’는 주장을 나중에 정정된 공식 발표라는 반례와 비교해 봅시다. 확인하고 싶은 증거 한 가지를 써 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Monsoon?",
+        "title_kr": "몬순이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>monsoon</span> is a seasonal pattern of winds that can bring changes in rainfall. The report says the monsoon is weakening as the year-end approaches. “Weakening” describes a change in the weather pattern, but it does not tell us exactly what the weather will be in every place. Local forecasts are needed for specific locations.",
+        "text_kr": "<span class=kw>몬순</span>은 계절에 따라 바람의 흐름이 달라지며 강수량에도 변화를 가져올 수 있는 기후 현상입니다. 기사에 따르면 연말이 가까워지면서 몬순이 약해지고 있습니다. ‘약해진다’는 말은 기상 패턴의 변화를 뜻하지만, 모든 지역의 날씨를 정확히 알려 주지는 않습니다. 특정 지역의 날씨는 현지 예보를 확인해야 합니다.",
+        "bilingual_en": "A changing seasonal pattern is not the same as a forecast for every town.",
+        "bilingual_kr": "계절 기상 패턴의 변화가 모든 지역의 날씨 예보와 같은 뜻은 아닙니다.",
+        "speaking_en": "Explain in one sentence what the report says about the monsoon and what it does not specify.",
+        "speaking_kr": "몬순에 대해 기사가 전한 내용과 밝히지 않은 점을 한 문장씩 말해 봅시다.",
+        "writing_en": "Write one sentence explaining why a local forecast is still useful.",
+        "writing_kr": "지역별 예보가 여전히 필요한 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "monsoon",
+            "kr": "몬순"
+          },
+          {
+            "en": "seasonal",
+            "kr": "계절의"
+          },
+          {
+            "en": "forecast",
+            "kr": "예보"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Monsoon conditions can influence rainfall over broad areas, while the amount and timing of rain can vary from place to place. A report that the monsoon is weakening gives a general signal, not a promise that rain will stop or that every area will be dry. Weather agencies use observations and forecasting tools to make more specific predictions. For practical decisions, people should check forecasts for their own location.",
+        "text_kr": "몬순은 넓은 지역의 강수에 영향을 줄 수 있지만, 비의 양과 시기는 장소마다 다를 수 있습니다. 몬순이 약해진다는 보도는 전반적인 변화를 알려 주는 것이지, 비가 그치거나 모든 지역이 건조해진다는 뜻은 아닙니다. 기상 기관은 관측 자료와 예측 도구를 이용해 더 구체적인 전망을 내놓습니다. 생활에 필요한 판단을 할 때는 자신이 있는 지역의 예보를 확인해야 합니다.",
+        "bilingual_en": "A broad weather trend can guide attention, but local observations guide local decisions.",
+        "bilingual_kr": "넓은 지역의 기상 흐름은 참고가 되지만, 지역별 판단에는 현지 관측과 예보가 필요합니다.",
+        "speaking_en": "Give one reason why a weakening monsoon does not guarantee dry weather everywhere.",
+        "speaking_kr": "몬순이 약해져도 모든 곳에서 비가 그친다고 장담할 수 없는 이유를 한 가지 말해 봅시다.",
+        "writing_en": "Write a short note advising a friend how to use this broad weather update.",
+        "writing_kr": "이 전반적인 기상 소식을 어떻게 활용하면 좋을지 친구에게 짧은 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "rainfall",
+            "kr": "강수량"
+          },
+          {
+            "en": "observation",
+            "kr": "관측"
+          },
+          {
+            "en": "prediction",
+            "kr": "예측"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report say about the monsoon?",
+          "q_kr": "기사에서는 몬순에 대해 무엇이라고 전하나요?",
+          "opts": [
+            {
+              "en": "It is weakening as the year-end approaches",
+              "kr": "연말이 가까워지면서 약해지고 있습니다",
+              "correct": true
+            },
+            {
+              "en": "Rain will stop in every location",
+              "kr": "모든 지역에서 비가 그칠 것입니다",
+              "correct": false
+            },
+            {
+              "en": "A specific city will have dry weather",
+              "kr": "특정 도시에 건조한 날씨가 이어질 것입니다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Koreans living in the Philippines, a broad report about the monsoon can be useful background, but it cannot replace a forecast for their city or province. Families, schools, and businesses can check local weather updates before planning travel or outdoor activities. The article does not say what conditions will occur in any particular location, so people should avoid treating the general trend as a local guarantee.",
+        "text_kr": "필리핀에 사는 한인에게 몬순에 관한 전반적인 보도는 참고 자료가 될 수 있지만, 거주 도시나 주의 예보를 대신하지는 못합니다. 가족, 학교, 사업체는 이동이나 야외 활동을 계획하기 전에 지역 기상 정보를 확인할 수 있습니다. 기사에는 특정 지역의 날씨가 어떻게 될지 나오지 않으므로, 전반적인 흐름을 지역별 확정 예보처럼 받아들이지 않아야 합니다.",
+        "bilingual_en": "For everyday planning, match a national weather trend with information for your own area.",
+        "bilingual_kr": "일상 계획을 세울 때는 넓은 기상 흐름과 내가 있는 지역의 정보를 함께 살펴야 합니다.",
+        "speaking_en": "Describe how a Korean family in the Philippines could use this report when planning an outdoor activity.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 야외 활동을 계획할 때 이 기사를 어떻게 활용할지 설명해 봅시다.",
+        "writing_en": "Write a two-step weather-check plan for a Korean student living in the Philippines.",
+        "writing_kr": "필리핀에 사는 한인 학생을 위한 날씨 확인 계획을 두 단계로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local forecast",
+            "kr": "지역 예보"
+          },
+          {
+            "en": "outdoor activity",
+            "kr": "야외 활동"
+          },
+          {
+            "en": "general trend",
+            "kr": "전반적인 흐름"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A broad seasonal update can help people notice changes, but it may be too general for decisions about a particular place. Weather information also carries uncertainty: observations and models support forecasts, but conditions can change and local differences matter. Readers should distinguish a trend from a precise prediction and consider how much evidence supports each claim.",
+        "text_kr": "계절에 관한 전반적인 소식은 변화를 알아차리는 데 도움이 되지만, 특정 장소의 계획을 세우기에는 너무 포괄적일 수 있습니다. 기상 정보에는 불확실성도 있습니다. 관측과 모델이 예보를 뒷받침하지만 날씨는 달라질 수 있고 지역별 차이도 중요합니다. 독자는 전반적인 흐름과 구체적인 예측을 구분하고, 각각의 주장에 어떤 근거가 있는지 살펴야 합니다.",
+        "bilingual_en": "A useful weather claim should be clear about its scale, evidence, and uncertainty.",
+        "bilingual_kr": "유용한 기상 정보는 적용 범위와 근거, 불확실성을 분명히 드러내야 합니다.",
+        "speaking_en": "State whether a broad monsoon update is enough for planning a local event, and explain your view.",
+        "speaking_kr": "몬순에 관한 전반적인 소식만으로 지역 행사를 계획하기에 충분한지, 의견을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how news reports should explain weather uncertainty.",
+        "writing_kr": "뉴스가 기상 예보의 불확실성을 어떻게 설명해야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should news reports lead with broad seasonal trends, or focus first on local forecasts that people can act on?",
+        "debate_kr": "뉴스는 계절의 전반적인 흐름을 먼저 전해야 할까요, 아니면 사람들이 바로 활용할 수 있는 지역 예보를 먼저 다뤄야 할까요?",
+        "vocab": [
+          {
+            "en": "uncertainty",
+            "kr": "불확실성"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "scale",
+            "kr": "범위"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does it mean for a monsoon to weaken?",
+      "Why can weather vary between locations?",
+      "How should you use a broad weather report when making local plans?"
+    ],
+    "suggestions_kr": [
+      "몬순이 약해진다는 말은 어떤 뜻인가요?",
+      "지역마다 날씨가 달라질 수 있는 이유는 무엇인가요?",
+      "지역 계획을 세울 때 전반적인 기상 보도를 어떻게 활용해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do observations and models help us know that a seasonal weather pattern is weakening, and what can they not tell us with certainty?",
+      "question_kr": "관측과 모델은 계절 기상 패턴이 약해지고 있다는 사실을 아는 데 어떻게 도움을 주며, 무엇을 확실히 알려 주지는 못할까요?",
+      "aok_en": "Natural Sciences",
+      "aok_kr": "자연과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that a weakening monsoon means dry weather everywhere against a counter-example: one location still receives rain. Identify what local evidence you would check.",
+      "task_kr": "몬순이 약해지면 어디서나 건조해진다는 주장을 한 지역에는 여전히 비가 내리는 반례와 비교해 봅시다. 확인할 지역 자료를 찾아 써 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding a Fire Report",
+        "title_kr": "화재 보도 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "GMA News reports that a <span class=kw>fire</span> hit a residential area in Tondo, Manila. A residential area is a place where people live. The report identifies the location and type of incident, but it does not say what caused the fire, how much damage occurred, or whether anyone was hurt.",
+        "text_kr": "GMA News는 마닐라 톤도의 주거 지역에서 <span class=kw>화재</span>가 발생했다고 보도했습니다. 주거 지역은 사람들이 생활하는 곳입니다. 기사에는 사건의 장소와 종류가 나오지만, 화재 원인이나 피해 규모, 다친 사람이 있는지는 나와 있지 않습니다.",
+        "bilingual_en": "A short fire report can name the place and event while leaving important facts unknown.",
+        "bilingual_kr": "짧은 화재 보도는 장소와 사건을 전해도 중요한 사실은 아직 알려 주지 않을 수 있습니다.",
+        "speaking_en": "Say where the reported fire occurred and name one detail the report does not give.",
+        "speaking_kr": "화재가 발생한 곳과 기사에 나오지 않은 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write one confirmed detail and one unanswered question about the fire.",
+        "writing_kr": "화재에 관해 확인된 내용 한 가지와 아직 답을 모르는 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "fire",
+            "kr": "화재"
+          },
+          {
+            "en": "residential area",
+            "kr": "주거 지역"
+          },
+          {
+            "en": "damage",
+            "kr": "피해"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A fire in a residential area can matter because homes and people are close together, but the report does not describe the size of this incident or its effects. The cause of a fire should not be guessed from the location alone. Details such as the affected area, injuries, and response would help readers understand what happened. Until those details are confirmed, it is important to separate known information from assumptions.",
+        "text_kr": "주거 지역에서는 집과 사람이 가까이 있어 화재가 중요한 문제일 수 있지만, 이 기사에는 이번 화재의 규모나 영향이 설명되어 있지 않습니다. 장소만으로 화재 원인을 짐작해서는 안 됩니다. 피해 지역, 부상 여부, 대응 상황 같은 정보가 확인되면 사건을 더 잘 이해할 수 있습니다. 그런 내용이 확인되기 전에는 알려진 사실과 추측을 구분해야 합니다.",
+        "bilingual_en": "A location can show why an incident matters, but it cannot reveal its cause or impact by itself.",
+        "bilingual_kr": "장소는 사건이 왜 중요한지 보여 줄 수 있지만, 그것만으로 원인이나 피해를 알 수는 없습니다.",
+        "speaking_en": "Explain why readers should not guess the cause of this fire from the report alone.",
+        "speaking_kr": "기사만 보고 화재 원인을 추측하면 안 되는 이유를 설명해 봅시다.",
+        "writing_en": "List two details that would help you understand the fire more accurately.",
+        "writing_kr": "화재를 더 정확히 이해하는 데 필요한 정보 두 가지를 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "cause",
+            "kr": "원인"
+          },
+          {
+            "en": "affected area",
+            "kr": "피해 지역"
+          },
+          {
+            "en": "assumption",
+            "kr": "추측"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which detail is stated in the report?",
+          "q_kr": "기사에 명시된 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The fire’s cause",
+              "kr": "화재 원인",
+              "correct": false
+            },
+            {
+              "en": "A fire occurred in a residential area in Tondo, Manila",
+              "kr": "마닐라 톤도의 주거 지역에서 화재가 발생했습니다",
+              "correct": true
+            },
+            {
+              "en": "Whether anyone was hurt",
+              "kr": "다친 사람이 있는지 여부",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Koreans living in the Philippines, a reported fire is a reason to follow verified local updates, not proof that a particular person or neighborhood is in danger. The article does not identify anyone affected beyond the location, and it gives no details about injuries or damage. Residents can use trusted local information for practical guidance and avoid sharing unconfirmed claims about the cause or people involved.",
+        "text_kr": "필리핀에 사는 한인에게 화재 보도는 확인된 지역 소식을 살펴볼 계기가 될 수 있지만, 특정 사람이나 동네가 위험하다는 증거는 아닙니다. 기사에는 장소 외에 영향을 받은 사람이 언급되지 않으며, 부상이나 피해에 관한 정보도 없습니다. 주민들은 신뢰할 수 있는 현지 정보를 참고하고, 원인이나 관련 인물에 대한 확인되지 않은 주장을 퍼뜨리지 않도록 해야 합니다.",
+        "bilingual_en": "Follow verified local information, and do not treat an incomplete report as proof of a wider danger.",
+        "bilingual_kr": "확인된 지역 정보를 살펴보고, 내용이 부족한 보도를 더 넓은 위험의 증거로 받아들이지 맙시다.",
+        "speaking_en": "Explain how a Korean resident in the Philippines could respond responsibly to this fire report.",
+        "speaking_kr": "필리핀에 사는 한인이 이 화재 보도를 접했을 때 어떻게 책임 있게 행동할지 설명해 봅시다.",
+        "writing_en": "Write a short message advising a community group how to share updates about the fire responsibly.",
+        "writing_kr": "화재 소식을 책임 있게 공유하도록 한인 단체에 전하는 짧은 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "verified",
+            "kr": "확인된"
+          },
+          {
+            "en": "local information",
+            "kr": "현지 정보"
+          },
+          {
+            "en": "responsibly",
+            "kr": "책임 있게"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Early reports about an incident may be brief because details have not yet been confirmed. Sharing a quick update can alert readers, but adding guesses about the cause or harm can mislead people. Responsible reporting distinguishes confirmed facts from unknowns and updates the story when reliable information becomes available. Readers can apply the same care when discussing the event.",
+        "text_kr": "사건 초기 보도는 아직 정보가 확인되지 않아 짧을 수 있습니다. 빠른 소식은 독자에게 상황을 알릴 수 있지만, 원인이나 피해를 추측해 덧붙이면 오해를 낳을 수 있습니다. 책임 있는 보도는 확인된 사실과 미확인 정보를 구분하고, 신뢰할 만한 정보가 나오면 내용을 보완합니다. 독자도 사건을 이야기할 때 같은 주의를 기울일 수 있습니다.",
+        "bilingual_en": "In an early incident report, clearly naming what is unknown can be as important as sharing what is known.",
+        "bilingual_kr": "사건 초기 보도에서는 확인되지 않은 점을 분명히 밝히는 것도 알려진 사실을 전하는 것만큼 중요합니다.",
+        "speaking_en": "State whether you think a brief early report should be published before all details are known, and give a reason.",
+        "speaking_kr": "모든 정보가 확인되기 전이라도 짧은 초기 보도를 내야 한다고 생각하는지, 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how an early fire report should balance speed and accuracy.",
+        "writing_kr": "화재 초기 보도에서 속도와 정확성의 균형을 어떻게 맞춰야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should news outlets publish a brief report about a residential fire quickly, even when the cause and damage are still unknown?",
+        "debate_kr": "화재 원인과 피해가 아직 밝혀지지 않았더라도 언론은 주거 지역 화재를 빠르게 짧게 보도해야 할까요?",
+        "vocab": [
+          {
+            "en": "early report",
+            "kr": "초기 보도"
+          },
+          {
+            "en": "mislead",
+            "kr": "오해하게 하다"
+          },
+          {
+            "en": "accuracy",
+            "kr": "정확성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What facts about the Tondo fire are confirmed?",
+      "Why should readers avoid guessing the cause of a fire?",
+      "How can people share an early incident report responsibly?"
+    ],
+    "suggestions_kr": [
+      "톤도 화재에 관해 확인된 사실은 무엇인가요?",
+      "화재 원인을 추측하지 말아야 하는 이유는 무엇인가요?",
+      "사건 초기 보도를 책임 있게 공유하려면 어떻게 해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "When a report names a fire’s location but not its cause or damage, how do we know which conclusions are justified?",
+      "question_kr": "보도에 화재 장소는 나오지만 원인이나 피해는 나오지 않을 때, 어떤 결론이 타당한지 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that the fire caused major damage against a counter-example: a fire report that later records little damage. Identify what confirmed evidence you would need.",
+      "task_kr": "화재로 큰 피해가 발생했다는 주장을 나중에 피해가 적었다고 확인된 화재 보도와 비교해 봅시다. 어떤 확인된 증거가 필요한지 써 봅시다."
+    }
+  }
+}

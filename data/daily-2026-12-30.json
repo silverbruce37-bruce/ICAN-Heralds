@@ -1,0 +1,914 @@
+{
+  "edition_date": "2026-12-30",
+  "header_date_line": "WEDNESDAY, DECEMBER 30, 2026 | PHILIPPINES | VOL. 242",
+  "dashboard": {
+    "php_krw_rate": "20.69",
+    "weather_en": "28°C Partly Cloudy",
+    "weather_kr": "28°C 구름 조금",
+    "date": "2026.12.30",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:2",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 25°",
+    "weather_range_kr": "최고 34° / 최저 25°",
+    "weather_pop": 8,
+    "date_iso": "2026-12-30",
+    "updated_at_pht": "2026-12-30 08:26 PHT"
+  },
+  "cover_story": {
+    "headline_en": "DepEd turns to school-level reforms after PISA gains",
+    "headline_kr": "PISA 성과 이후 학교 단위 개혁에 초점을 맞추는 교육부",
+    "subtitle_en": "The Department of Education is shifting its focus to reforms at the school level after gains in PISA. The headline signals a change in emphasis, but does not specify the reforms or how they will be carried out.",
+    "subtitle_kr": "교육부가 PISA 성과 이후 학교 단위 개혁으로 초점을 옮기고 있습니다. 보도 제목은 정책의 방향 전환을 알리지만, 구체적인 개혁 내용과 실행 방식은 밝히지 않았습니다.",
+    "body_en": [
+      "The Department of Education is shifting its focus to school-level reforms after gains in PISA, according to Philstar. The headline describes both a reported improvement and a change in where the department intends to concentrate its attention.",
+      "The report's headline does not identify which school-level reforms are planned, how they will be implemented, or what the PISA gains mean for individual schools. Those details matter: a national result and the daily experience of students and teachers are not automatically the same thing.",
+      "For families in the Philippines, including Korean residents with children in local schools, the practical question is what changes students will see in their classrooms. Accountability can help connect a policy announcement to clear responsibilities and results, but readers should wait for specifics before judging the plan."
+    ],
+    "body_kr": [
+      "필스타에 따르면 교육부는 PISA 성과 이후 학교 단위 개혁에 초점을 맞추고 있습니다. 보도 제목은 성과와 함께 교육부가 앞으로 어디에 역량을 집중할지 달라지는 흐름을 전합니다.",
+      "제목만으로는 어떤 학교 개혁을 추진하는지, 어떻게 실행할지, PISA 성과가 각 학교에 어떤 의미인지 알 수 없습니다. 전국 단위의 결과가 학생과 교사의 일상적인 학교 경험과 같다고 단정할 수 없으므로, 이런 세부 내용이 중요합니다.",
+      "한국인 거주자를 포함해 필리핀 현지 학교에 자녀를 보내는 가정이 주목할 점은 학생들이 교실에서 어떤 변화를 체감하느냐입니다. 책임성과 설명 의무는 정책 발표를 구체적인 역할과 결과에 연결할 수 있지만, 계획의 세부 내용이 나올 때까지 판단을 유보하는 편이 신중합니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/30/2579897/deped-shifts-focus-school-level-reforms-after-pisa-gains",
+    "image_seed": "cover-2026-12-30",
+    "image_query": "Philippine classroom teacher students",
+    "image_caption": "Photo: An illustrative classroom scene for a report on school-level reforms (AI-generated, December 30, 2026).",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "PNP urges New Year revelers to use torotot",
+    "headline_kr": "경찰, 새해맞이 시민들에게 토로토트 사용 권고",
+    "lead_en": "The Philippine National Police is urging revelers to use torotot, a party horn, for New Year celebrations. The headline gives the safety advice but does not describe further instructions or enforcement details.",
+    "lead_kr": "필리핀 경찰이 새해맞이에 토로토트(파티용 나팔)를 사용하라고 권고했습니다. 보도 제목에는 안전 권고가 담겼지만, 추가 지침이나 단속 내용은 제시되지 않았습니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/30/2579901/pnp-urges-revelers-use-torotot",
+    "image_seed": "feat-2026-12-30",
+    "image_query": "New Year party horn celebration",
+    "desk": "Safety Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Rizal's chess set unveiled on his final gambit",
+      "headline_kr": "리살의 마지막 승부수, 체스 세트 공개",
+      "summary_en": "Philstar reports that a chess set associated with Rizal's last gambit is being unveiled today. The headline offers no further details about the display.",
+      "summary_kr": "필스타는 리살의 마지막 승부수와 관련된 체스 세트가 오늘 공개된다고 보도했습니다. 전시와 관련한 자세한 내용은 제목에 담기지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/30/2579931/rizals-last-gambit-his-p78-million-chess-set-unveiled-today",
+      "image_seed": "news1-2026-12-30",
+      "image_query": "Rizal chess set display",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "DMW says 200 Filipinos at US naval base are safe after strikes",
+      "headline_kr": "DMW, 미 해군기지의 필리핀인 200명 안전하다고 밝혀",
+      "summary_en": "The Department of Migrant Workers says 200 Filipinos at a US naval base are safe after strikes. The headline does not provide further details about their circumstances.",
+      "summary_kr": "이주노동자부(DMW)는 미 해군기지에 있는 필리핀인 200명이 공습 이후 안전하다고 밝혔습니다. 이들의 구체적인 상황은 보도 제목에 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/30/2579926/dmw-200-pinoys-us-naval-base-safe-after-strikes",
+      "image_seed": "news2-2026-12-30",
+      "image_query": "naval base safety briefing",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Monsoon weakens as year-end approaches",
+      "headline_kr": "연말 앞두고 몬순 약화",
+      "summary_en": "Philstar reports that the monsoon is weakening as the year-end nears. The headline does not specify the weather outlook for particular locations.",
+      "summary_kr": "필스타는 연말을 앞두고 몬순이 약해지고 있다고 보도했습니다. 특정 지역의 날씨 전망은 제목에 제시되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/30/2579898/monsoon-weakens-year-end-nears",
+      "image_seed": "news3-2026-12-30",
+      "image_query": "clouds clearing over Philippines",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Fire hits a residential area in Tondo, Manila",
+      "headline_kr": "마닐라 톤도 주거 지역에서 화재",
+      "summary_en": "GMA News reports a fire in a residential area in Tondo, Manila. The headline does not state the cause, damage, or whether anyone was hurt.",
+      "summary_kr": "GMA 뉴스는 마닐라 톤도의 한 주거 지역에서 화재가 발생했다고 보도했습니다. 원인과 피해 규모, 인명 피해 여부는 제목에 나오지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014074/fire-hits-residential-area-in-tondo-manila/story/",
+      "image_seed": "news4-2026-12-30",
+      "image_query": "Manila residential fire response",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "/əˌkaʊntəˈbɪləti/",
+    "type": "noun",
+    "definition_en": "The condition of being responsible for actions and able to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유와 결과를 설명할 수 있는 상태.",
+    "example_en": "Accountability helps families ask what school reforms are meant to change.",
+    "example_kr": "책임성과 설명 의무가 있으면 가정은 학교 개혁이 무엇을 바꾸려는지 물을 수 있습니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — When people share a job or make a group decision, they need a clear way to say who did what. Accountability names the rule that each person must explain their part.",
+      "rule_kr": "01단계 — 사람들이 함께 일하거나 결정할 때는 누가 무엇을 했는지 분명히 해야 합니다. accountability는 각자가 맡은 일을 설명해야 한다는 약속을 말합니다.",
+      "reality_en": "Step 02 — That rule can build trust. In real life, people can see it when leaders explain a plan and show what happened.",
+      "reality_kr": "02단계 — 이 약속은 신뢰를 쌓을 수 있습니다. 지도자가 계획을 설명하고 실제로 어떤 일이 있었는지 보여 줄 때 눈에 보이는 책임성이 됩니다.",
+      "sandcastle_en": "Step 03 — The rule cracks if nobody can tell what the plan is, who is responsible, or what changed. Then the word becomes an empty promise.",
+      "sandcastle_kr": "03단계 — 계획이 무엇인지, 누가 책임지는지, 무엇이 달라졌는지 알 수 없다면 약속은 무너집니다. 그때 책임성은 빈말이 됩니다.",
+      "new_axis_en": "Step 04 — A better test is not just whether a reform is announced, but whether schools can explain what it means for students. Today's headline says DepEd is shifting focus to school-level reforms, but it does not give those details.",
+      "new_axis_kr": "04단계 — 더 나은 기준은 개혁을 발표했는지만 보는 것이 아니라 학교가 그 개혁이 학생에게 어떤 의미인지 설명할 수 있는지 살피는 것입니다. 오늘 보도는 교육부가 학교 단위 개혁으로 초점을 옮긴다고 전하지만 세부 내용은 밝히지 않았습니다.",
+      "kid_prompt_en": "Think of a group project and today's school-reform news: what would accountability look like, and what sentence would you write about it?",
+      "kid_prompt_kr": "모둠 과제와 오늘의 학교 개혁 소식을 떠올려 보세요. 책임성은 어떤 모습일까요? 그에 대해 어떤 문장을 써 보겠어요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you think school reforms should be judged mainly by national results or by changes students experience at school? Use today's report and the word accountability to explain your opinion.",
+    "det_question_kr": "학교 개혁은 주로 전국 단위의 성과로 평가해야 할까요, 아니면 학생이 학교에서 경험하는 변화로 평가해야 할까요? 오늘 기사와 accountability라는 단어를 활용해 의견을 설명하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason. 3. Use the report as evidence. 4. Conclude with what accountability should require.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. 이유를 하나 제시합니다. 3. 보도를 근거로 활용합니다. 4. 책임성이 요구해야 할 점을 말하며 마무리합니다.",
+    "det_link_en": "Use the cover story's report of PISA gains and DepEd's shift toward school-level reforms as your evidence.",
+    "det_link_kr": "커버 스토리에 나온 PISA 성과와 교육부의 학교 단위 개혁 전환을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we know whether a reported national education gain reflects what students experience in individual schools?",
+    "tok_question_kr": "보도된 전국 단위 교육 성과가 개별 학교 학생들의 경험을 반영하는지 우리는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "A national result can indicate a broad pattern, but readers need school-level information to judge how reforms affect students in particular schools.",
+    "claim_kr": "전국 단위 결과는 전반적인 흐름을 보여 줄 수 있지만, 개혁이 각 학교 학생에게 어떤 영향을 주는지 판단하려면 학교 단위 정보가 필요합니다.",
+    "counterclaim_en": "School-level information may not show the whole picture either; a national measure can help readers compare patterns that individual schools cannot establish alone.",
+    "counterclaim_kr": "학교 단위 정보만으로 전체 상황을 알 수 있는 것도 아닙니다. 전국 단위 지표는 개별 학교만으로는 확인하기 어려운 흐름을 비교하는 데 도움이 될 수 있습니다.",
+    "teded_keyword": "education assessment",
+    "teded_why_en": "Look for how education assessments measure learning and what they can leave out about individual students and schools.",
+    "teded_why_kr": "교육 평가가 학습을 어떻게 측정하며 개별 학생과 학교에 관해 무엇을 놓칠 수 있는지 살펴보세요.",
+    "think_task_en": "Separate what the headline states from what it does not: identify the reported change, then list the school-level evidence needed to judge its effect on students.",
+    "think_task_kr": "제목이 말하는 내용과 말하지 않는 내용을 나눠 보세요. 보도된 변화가 무엇인지 짚고, 학생에게 미치는 영향을 판단하려면 어떤 학교 단위 근거가 필요한지 적으세요.",
+    "dig_deeper_en": "Find a primary source from DepEd or the PISA programme about the reported gains or school-level reforms; compare its exact claims with Philstar's headline.",
+    "dig_deeper_kr": "교육부 또는 PISA 프로그램의 1차 자료에서 보도된 성과나 학교 단위 개혁에 관한 내용을 찾아 보세요. 그 자료의 정확한 주장과 필스타의 제목을 비교하세요.",
+    "essay_task_en": "Write about 150 words on how we should judge education reform. In Human Sciences, consider what national and school-level evidence can show; in Ethics, consider who should explain decisions and outcomes. Use Reason to compare the evidence and Language to examine how the report describes the shift. Include a claim, a counterclaim, and a conclusion about what accountability should require.",
+    "essay_task_kr": "교육 개혁을 어떻게 평가해야 하는지 약 150단어로 쓰세요. 인간과학 영역에서는 전국 단위와 학교 단위의 근거가 각각 무엇을 보여 주는지 살피고, 윤리 영역에서는 누가 결정과 결과를 설명해야 하는지 생각하세요. 이성을 활용해 근거를 비교하고 언어가 보도에서 정책 전환을 어떻게 표현하는지 분석하세요. 주장과 반론을 제시한 뒤 책임성이 요구해야 할 점을 결론으로 쓰세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "DepEd says it is shifting focus to school-level reforms after PISA gains. In a planning exercise, DepEd wants its limited attention directed toward changes at schools, while school leaders need plans they can explain and carry out, and families want to know what students will experience. The headline does not specify the reforms or how they will be implemented. The groups must decide what information and responsibilities to prioritize, but they cannot give every question and task equal attention at once.",
+      "scenario_kr": "교육부는 PISA 성과 이후 학교 단위 개혁에 초점을 옮긴다고 밝혔습니다. 계획을 세우는 상황에서 교육부는 제한된 역량을 학교 현장의 변화에 집중하고 싶어 하고, 학교 책임자는 설명하고 실행할 수 있는 계획을 필요로 하며, 가정은 학생이 어떤 변화를 겪을지 알고 싶어 합니다. 보도 제목은 개혁의 내용이나 실행 방식을 구체적으로 밝히지 않았습니다. 각 집단은 어떤 정보와 책임을 먼저 다룰지 정해야 하지만, 모든 질문과 업무에 한꺼번에 같은 비중을 둘 수는 없습니다.",
+      "constraints": [
+        {
+          "en": "DepEd's focus on school-level reform may compete with school leaders' need to clarify what the reforms require.",
+          "kr": "교육부가 학교 단위 개혁에 집중하는 일은 개혁의 구체적인 요구를 확인하려는 학교 책임자의 필요와 충돌할 수 있습니다."
+        },
+        {
+          "en": "Planning capacity is limited: the headline names a shift in focus but gives no reform details or implementation plan.",
+          "kr": "계획을 세울 역량은 한정되어 있습니다. 보도 제목은 초점 전환을 전하지만 개혁 내용과 실행 계획은 밝히지 않았습니다."
+        },
+        {
+          "en": "If officials and school leaders focus on plans first, families may have to wait longer for clear information about what students will experience.",
+          "kr": "교육 당국과 학교 책임자가 계획 수립을 먼저 하면 가정은 학생이 어떤 변화를 겪을지 알기까지 더 기다려야 할 수 있습니다."
+        }
+      ],
+      "question_en": "Design a plan for how DepEd, school leaders, and families should divide their limited attention between specifying reforms, making them workable at school, and explaining them to families. Weigh the trade-offs, and explain what you would sacrifice first and what you would protect first.",
+      "question_kr": "교육부와 학교 책임자, 가정이 한정된 역량을 개혁의 구체화, 학교에서의 실행 준비, 가정에 대한 설명 사이에 어떻게 배분할지 계획을 세우세요. 각 선택의 대가를 따지고, 무엇을 먼저 양보하고 무엇을 우선 지킬지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "responsibility and the ability to explain actions",
+          "meaning_kr": "책임을 지고 행동을 설명할 수 있는 상태",
+          "role_in_dilemma_en": "It asks DepEd and school leaders to explain who will do what when the headline does not specify the reforms.",
+          "role_in_dilemma_kr": "보도 제목에 개혁 내용이 구체적으로 나오지 않은 상황에서 교육부와 학교 책임자가 누가 무엇을 맡을지 설명하도록 하는 개념입니다."
+        },
+        {
+          "word": "capacity",
+          "meaning_en": "the ability or resources to do something",
+          "meaning_kr": "어떤 일을 해낼 수 있는 능력이나 자원",
+          "role_in_dilemma_en": "It names the limited planning attention that must be divided between reform details, school readiness, and family information.",
+          "role_in_dilemma_kr": "개혁의 구체화, 학교의 실행 준비, 가정에 대한 정보 제공 사이에 나눠야 하는 제한된 계획 역량을 가리킵니다."
+        },
+        {
+          "word": "transparency",
+          "meaning_en": "openness about actions and decisions",
+          "meaning_kr": "행동과 결정에 대해 공개적으로 알리는 태도",
+          "role_in_dilemma_en": "It highlights the families' need to understand what the reforms mean for students, even as plans are being prepared.",
+          "role_in_dilemma_kr": "계획을 마련하는 동안에도 개혁이 학생에게 어떤 의미인지 알고 싶어 하는 가정의 필요를 보여 줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability names the duty to explain decisions; capacity names the limited ability to plan and act; transparency names the families' need for clear information. The conflict is between doing the school-level work and making its purpose understandable.",
+          "body_kr": "accountability는 결정에 대해 설명할 의무, capacity는 계획하고 실행할 수 있는 제한된 역량, transparency는 분명한 정보를 원하는 가정의 필요를 나타냅니다. 학교 단위 업무를 진행하는 것과 그 목적을 이해하기 쉽게 알리는 일이 충돌합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "DepEd, school leaders, and families need different things, but the headline does not specify the reforms or implementation plan. Accountability cracks if people are asked to judge results before anyone can explain what the plan requires.",
+          "body_kr": "교육부와 학교 책임자, 가정이 원하는 바는 서로 다르지만 보도 제목은 개혁 내용이나 실행 계획을 밝히지 않았습니다. 계획이 무엇을 요구하는지 아무도 설명하지 못하는데 결과부터 평가하라고 하면 accountability는 무너집니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF DepEd and school leaders use capacity first to specify the reforms, THEN plans may become clearer, but families may wait longer for transparency. IF they explain the shift to families first, THEN transparency improves sooner, but school leaders may still lack the details needed to prepare.",
+          "body_kr": "IF 교육부와 학교 책임자가 먼저 역량을 써서 개혁 내용을 구체화하면 THEN 계획은 분명해질 수 있지만 가정은 설명을 더 기다릴 수 있습니다. IF 가정에 초점 전환을 먼저 설명하면 THEN 더 빨리 투명성을 높일 수 있지만 학교 책임자는 준비에 필요한 세부 내용을 여전히 모를 수 있습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of staged accountability: explain what is known now, name what still needs defining, and connect each later decision to clear responsibilities. This protects transparency without pretending that the headline supplies a complete plan.",
+          "body_kr": "단계별 책임성을 기준으로 삼으세요. 현재 알려진 내용을 설명하고, 앞으로 구체화해야 할 점을 밝히며, 이후의 결정마다 분명한 책임을 연결하는 방식입니다. 이렇게 하면 보도 제목에 완전한 계획이 담긴 것처럼 가장하지 않으면서 투명성을 지킬 수 있습니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-30",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which pair best names the tension in deciding how to handle the school-reform shift?",
+          "question_kr": "학교 개혁 전환을 어떻게 다룰지 결정할 때의 긴장을 가장 잘 나타내는 짝은 무엇인가요?",
+          "options": [
+            {
+              "en": "Accountability and limited capacity",
+              "kr": "Accountability and limited capacity",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Weather and celebration",
+              "kr": "Weather and celebration",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Chess and travel",
+              "kr": "Chess and travel",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This choice shows that groups must explain decisions while working with limited planning ability.",
+          "explain_kr": "이 선택은 각 집단이 제한된 계획 역량 안에서 결정을 설명해야 한다는 점을 보여 줍니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What missing detail most directly makes it hard to judge who can be held accountable?",
+          "question_kr": "누가 책임을 져야 하는지 판단하기 어렵게 만드는 가장 직접적인 정보 공백은 무엇인가요?",
+          "options": [
+            {
+              "en": "The headline does not specify the reforms or implementation plan",
+              "kr": "The headline does not specify the reforms or implementation plan",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The report mentions PISA",
+              "kr": "The report mentions PISA",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The story is about education",
+              "kr": "The story is about education",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This identifies the gap between announcing a shift and knowing what anyone must do.",
+          "explain_kr": "이는 방향 전환 발표와 각자가 해야 할 일을 아는 것 사이의 정보 공백을 짚습니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "If school leaders first get detailed plans, which cost may families face?",
+          "question_kr": "학교 책임자가 먼저 구체적인 계획을 받으면 가정이 감수할 수 있는 대가는 무엇인가요?",
+          "options": [
+            {
+              "en": "They may wait longer for clear information",
+              "kr": "They may wait longer for clear information",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "They will know the reforms immediately",
+              "kr": "They will know the reforms immediately",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline will provide an implementation plan",
+              "kr": "The headline will provide an implementation plan",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This reveals the trade-off between preparing the work and communicating with families sooner.",
+          "explain_kr": "이는 실행을 준비하는 일과 가정에 더 빨리 알리는 일 사이의 대가를 보여 줍니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard best balances clarity and honesty when details are missing?",
+          "question_kr": "세부 내용이 없는 상황에서 명확성과 정직성을 가장 잘 함께 지키는 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Explain what is known and identify what still needs defining",
+              "kr": "Explain what is known and identify what still needs defining",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Claim that the headline contains the whole plan",
+              "kr": "Claim that the headline contains the whole plan",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Wait to explain anything until every question is settled",
+              "kr": "Wait to explain anything until every question is settled",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard supports accountability while making the limits of current information clear.",
+          "explain_kr": "이 기준은 현재 정보의 한계를 분명히 하면서 책임성을 지키도록 합니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Specify the reforms before broad communication",
+          "label_kr": "폭넓은 안내에 앞서 개혁 내용을 구체화한다",
+          "summary_en": "Give school leaders clearer details before asking them to prepare.",
+          "summary_kr": "학교 책임자에게 준비를 요구하기 전에 구체적인 내용을 제공한다.",
+          "attack_en": "Families may wait longer to learn what students will experience, so they bear the cost of a planning-first approach.",
+          "attack_kr": "가정은 학생이 어떤 변화를 겪을지 더 오래 기다릴 수 있으므로 계획 우선 접근의 부담을 지게 됩니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Explain the shift to families as early as possible",
+          "label_kr": "가능한 한 일찍 가정에 정책 전환을 설명한다",
+          "summary_en": "Give families an early account of what is known and what is not.",
+          "summary_kr": "알려진 내용과 아직 정해지지 않은 점을 가정에 일찍 알린다.",
+          "attack_en": "If school leaders still lack details, they may not know what to prepare, leaving schools to bear the cost of an early but incomplete explanation.",
+          "attack_kr": "학교 책임자가 세부 내용을 모르면 무엇을 준비해야 할지 알기 어려워, 이르고 불완전한 설명의 부담이 학교에 돌아갈 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "______ can help families ask what school reforms are meant to change.",
+        "sentence_kr": "______이 있으면 가정은 학교 개혁이 무엇을 바꾸려는지 물을 수 있습니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability"
+        ],
+        "explain_en": "Accountability fits because the sentence is about asking decision-makers to explain a reform's purpose.",
+        "explain_kr": "개혁의 목적을 결정권자에게 설명하도록 요구하는 문장이므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "How could accountability help your family plan a busy week?",
+        "prompt_kr": "책임성과 설명 의무가 가족의 바쁜 한 주 계획에 어떻게 도움이 될 수 있을까요?",
+        "example_en": "Accountability helps us share chores because everyone explains which task they will do.",
+        "example_kr": "각자 맡을 일을 설명하면 집안일을 나눌 때 책임성이 도움이 됩니다."
+      },
+      "stage3": {
+        "prompt_en": "Should students be responsible for explaining their part in a group project? Use accountability in your answer.",
+        "prompt_kr": "모둠 과제에서 학생은 자신이 맡은 부분을 설명할 책임을 져야 할까요? 답에 accountability를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability of …",
+            "hint_kr": "… 왜냐하면 …의 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that students should explain their part because accountability helps everyone see who contributed. For this reason, group work should include clear responsibilities."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "DepEd",
+        "school-level reforms",
+        "PISA",
+        "students",
+        "families",
+        "implementation"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-30",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "1a2c293d4f37fc5a",
+    "title": "How to spot a fad diet",
+    "title_kr": "유행 다이어트를 알아보는 법",
+    "speaker": "Mia Nacamulli",
+    "summary_en": "Conventional wisdom about diets, including government health recommendations, seems to change all the time. And yet ads routinely come out claiming to have THE answer about what we should eat. So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us? Mia Nacamulli gives the facts on fad diets.",
+    "summary_kr": "식단에 관한 일반적인 생각과 정부의 건강 권고는 계속 바뀌는 것처럼 보입니다. 그런데 광고는 우리가 무엇을 먹어야 하는지에 대한 ‘정답’을 찾았다고 자주 주장하죠. 실제로 건강에 좋은 식단과 광고주가 좋다고 믿게 만들려는 식단을 어떻게 구별할 수 있을까요? 미아 나카물리는 유행 다이어트에 관한 사실을 알려 줍니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=8V15Z-yyiVg",
+    "youtube_id": "8V15Z-yyiVg",
+    "thumbnail": "https://img.youtube.com/vi/8V15Z-yyiVg/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us?",
+        "q_kr": "실제로 건강에 좋은 식단과 광고주가 좋다고 믿게 만들려는 식단을 어떻게 구별할 수 있을까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow the steps from a diet claim to the clues that help you judge it.",
+      "intro_kr": "식단에 관한 주장에서 출발해, 그 주장을 판단하는 단서까지 단계별로 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us?",
+          "q_kr": "실제로 건강에 좋은 식단과 광고주가 좋다고 믿게 만들려는 식단을 어떻게 구별할 수 있을까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Notice the promise",
+              "title_kr": "먼저 약속을 살펴보기",
+              "text_en": "A diet advertisement may promise a quick, simple fix. Such a bold promise is a reason to pause, not proof that the diet works.",
+              "text_kr": "다이어트 광고는 빠르고 간단한 해결책을 약속할 수 있어요. 이렇게 강한 주장은 효과의 증거가 아니라, 잠시 멈춰 살펴보라는 신호예요."
+            },
+            {
+              "step": "02",
+              "title_en": "Check the evidence",
+              "title_kr": "근거 확인하기",
+              "text_en": "Look for reliable evidence about the whole eating pattern, not just a personal success story. Ask whether the claim is supported by trustworthy health information.",
+              "text_kr": "한 사람의 성공담만 보지 말고 식단 전체에 관한 믿을 만한 근거를 찾아보세요. 신뢰할 수 있는 건강 정보가 그 주장을 뒷받침하는지 확인해요."
+            },
+            {
+              "step": "03",
+              "title_en": "Think about the whole diet",
+              "title_kr": "식단 전체를 생각하기",
+              "text_en": "A useful diet should be considered in terms of nourishment and whether it can fit into everyday life. You can then judge the claim more carefully than you could from an advertisement alone.",
+              "text_kr": "좋은 식단인지 살필 때는 몸에 필요한 영양을 주는지, 일상에서 이어 갈 수 있는지도 생각해야 해요. 그러면 광고만 보고 판단할 때보다 주장을 더 신중하게 평가할 수 있어요."
+            }
+          ],
+          "answer_en": "We can distinguish healthy eating from advertising claims by checking reliable evidence and considering whether a diet is nourishing and realistic to follow.",
+          "answer_kr": "실제로 건강에 좋은 식단과 광고 주장을 구별하려면 믿을 만한 근거를 확인하고, 식단이 영양을 제공하며 현실적으로 이어 갈 수 있는지 살펴보면 돼요."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "The habit of checking evidence can help you make sense of ideas in other subjects and everyday life.",
+      "intro_kr": "근거를 확인하는 습관은 다른 과목과 일상에서 만나는 주장도 이해하는 데 도움이 돼요.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생명과학",
+          "title_en": "Food supports many body functions",
+          "title_kr": "음식은 몸의 여러 기능을 돕는다",
+          "text_en": "The body needs nutrients to support growth and everyday functions. When a diet makes a claim, ask whether it considers nourishment overall, rather than focusing on one food or nutrient.",
+          "text_kr": "우리 몸은 성장과 일상적인 기능을 위해 영양소를 필요로 해요. 어떤 식단의 주장을 들으면 한 가지 음식이나 영양소만 강조하는지, 몸에 필요한 영양을 전반적으로 고려하는지 물어보세요."
+        },
+        {
+          "tag_en": "media literacy",
+          "tag_kr": "미디어 리터러시",
+          "title_en": "A persuasive message is not proof",
+          "title_kr": "설득력 있는 말이 곧 증거는 아니다",
+          "text_en": "An advertisement is designed to get attention and influence choices. Separate its persuasive language from the evidence that would help you check whether its health claim is trustworthy.",
+          "text_kr": "광고는 사람들의 관심을 끌고 선택에 영향을 주도록 만들어져요. 광고의 설득력 있는 표현과 건강 주장이 믿을 만한지 확인해 줄 근거를 구분해 보세요."
+        },
+        {
+          "tag_en": "civics",
+          "tag_kr": "시민 교육",
+          "title_en": "Accountability means explaining a claim",
+          "title_kr": "책임 있게 주장하고 설명하기",
+          "text_en": "Accountability means being responsible for actions and able to explain them. When someone promotes a diet, asking what supports the claim is one way to expect a clear explanation instead of accepting a promise at face value.",
+          "text_kr": "책임을 진다는 것은 자신의 행동을 설명할 수 있다는 뜻이에요. 누군가 식단을 홍보할 때 주장을 뒷받침하는 근거가 무엇인지 묻는 것은, 약속을 그대로 믿기보다 분명한 설명을 요구하는 방법이에요."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The condition of being responsible for actions and able to explain them. Connect it with today’s cover story: DepEd turns to school-level reforms after PISA gains",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 자신의 행동에 책임을 지고 그 이유와 결과를 설명할 수 있는 상태. 오늘의 커버 스토리와 연결해 보세요: PISA 성과 이후 학교 단위 개혁에 초점을 맞추는 교육부",
+        "word": "accountability",
+        "word_def_en": "The condition of being responsible for actions and able to explain them.",
+        "word_def_kr": "자신의 행동에 책임을 지고 그 이유와 결과를 설명할 수 있는 상태.",
+        "cover_en": "DepEd turns to school-level reforms after PISA gains",
+        "cover_kr": "PISA 성과 이후 학교 단위 개혁에 초점을 맞추는 교육부",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use each question to connect the main talk with a related health topic.",
+      "intro_kr": "각 질문을 바탕으로 오늘의 강연을 관련 건강 주제와 이어서 생각해 보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "Is it possible to lose weight fast?",
+          "url": "https://www.youtube.com/watch?v=P7yM0TKvUm4",
+          "youtube_id": "P7yM0TKvUm4",
+          "thumbnail": "https://img.youtube.com/vi/P7yM0TKvUm4/maxresdefault.jpg",
+          "question_en": "What can make fast weight-loss claims difficult to judge fairly?",
+          "question_kr": "빠른 체중 감량 주장을 공정하게 판단하기 어려운 이유는 무엇일까요?"
+        },
+        {
+          "index": 1,
+          "title": "Why are eating disorders so hard to treat?",
+          "url": "https://www.youtube.com/watch?v=3Bax8ijH038",
+          "youtube_id": "3Bax8ijH038",
+          "thumbnail": "https://img.youtube.com/vi/3Bax8ijH038/maxresdefault.jpg",
+          "question_en": "Why might eating disorders need more than a simple diet change to treat?",
+          "question_kr": "섭식 장애를 치료할 때 단순히 식단을 바꾸는 것만으로는 부족할 수 있는 이유는 무엇일까요?"
+        },
+        {
+          "index": 2,
+          "title": "What actually causes high cholesterol?",
+          "url": "https://www.youtube.com/watch?v=EixIyh1gshM",
+          "youtube_id": "EixIyh1gshM",
+          "thumbnail": "https://img.youtube.com/vi/EixIyh1gshM/maxresdefault.jpg",
+          "question_en": "How can different factors affect cholesterol levels, and why should we check the evidence?",
+          "question_kr": "여러 요인이 콜레스테롤 수치에 어떤 영향을 줄 수 있으며, 근거를 확인해야 하는 이유는 무엇일까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Connect the science, the evidence-checking habit, and accountability in your own short response.",
+      "intro_kr": "과학 개념과 근거를 확인하는 습관, 책임의 의미를 짧은 글로 연결해 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how to judge a diet claim. Include a science idea, a way to check evidence, and why accountability matters.",
+      "prompt_kr": "식단에 관한 주장을 어떻게 판단할 수 있는지 영어로 2~3문장 써 보세요. 과학 개념, 근거를 확인하는 방법, 책임이 중요한 이유를 담아 보세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "nutrients",
+          "label_en": "Nourishment",
+          "label_kr": "영양",
+          "keywords": [
+            "nutrients",
+            "nourishment",
+            "food",
+            "growth"
+          ]
+        },
+        {
+          "id": "evidence",
+          "label_en": "Evidence check",
+          "label_kr": "근거 확인",
+          "keywords": [
+            "evidence",
+            "research",
+            "reliable",
+            "claim"
+          ]
+        },
+        {
+          "id": "accountability",
+          "label_en": "Accountability",
+          "label_kr": "책임",
+          "keywords": [
+            "accountability",
+            "responsible",
+            "explain",
+            "promise"
+          ]
+        }
+      ],
+      "model_en": "A healthy diet should provide nourishment, so I would check reliable evidence before trusting a bold claim. Accountability matters because people promoting a diet should be able to explain what supports their promise.",
+      "model_kr": "건강한 식단은 몸에 필요한 영양을 제공해야 하므로, 강한 주장을 믿기 전에 믿을 만한 근거를 확인하겠어요. 식단을 홍보하는 사람이 자신의 약속을 뒷받침하는 내용을 설명할 수 있어야 하므로 책임이 중요해요."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-30",
+    "theme": {
+      "id": "black_holes",
+      "icon": "🕳️",
+      "en": "Black Holes · Gravity · Spacetime",
+      "kr": "블랙홀 · 중력 · 시공간",
+      "weekday_index": 2,
+      "weekday_en": "Wednesday",
+      "weekday_kr": "수요일"
+    },
+    "apod": {
+      "date": "2026-12-29",
+      "title": "The Rings and Moons of Uranus",
+      "title_kr": "천왕성의 고리와 위성들",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "NASA, ESA, CSA, STScI",
+      "credit_line": "NASA APOD · 2026.12.29 · Credit & Copyright: NASA, ESA, CSA, STScI",
+      "reference_credit": "NASA APOD · 2026.12.29 · NASA, ESA, CSA, STScI",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "“O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light. Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope. The moons around Uranus, our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion. These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe’s observations of the motion of Solar System planets, and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?",
+      "explanation_kr": "“O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image, taken by the James Webb Space Telescope, shows Uranus surrounded by its vertical rings and nine of its twenty-nine moons in infrared light. Most of Uranus’s moons are named for characters from Shakespeare and Alexander Pope. The moons around Uranus, our Moon around Earth, and planets around stars all move according to Kepler’s three laws of planetary motion. These laws describe the shapes of stable orbits and how orbital speed and period depend on distance. Johannes Kepler established his three laws from from Tycho Brahe’s observations of the motion of Solar System planets, and Isaac Newton later showed they are a natural consequence of gravity. With such cosmic dependability, would you swear your love by the moon?",
+      "page_url": "https://science.nasa.gov/image-article/apod-2025-october-4-the-rotating-moon/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "Picture Uranus with its rings appearing upright and nine of its moons visible in infrared light. The moons and rings move around the planet in a gravitational dance.",
+      "summary_kr": "고리가 세로로 보이는 천왕성 주위에 적외선으로 관측한 위성 아홉 개가 함께 있는 모습을 떠올려 보세요. 위성과 고리는 중력의 영향을 받으며 천왕성 주위를 돕니다.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Uranus and its moons help us explore how light, distance, and gravity shape motion in space.",
+      "intro_kr": "천왕성과 그 위성들을 살펴보면 빛, 거리, 중력이 우주에서의 운동을 어떻게 만드는지 알아볼 수 있어요.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "Infrared reveals a different view",
+          "title_kr": "적외선은 다른 모습을 보여 줘요",
+          "text_en": "Webb observes infrared light, which our eyes cannot see, much like a special camera can reveal details in the dark. The image lets us study Uranus and its moons using light beyond the colors people can see.",
+          "text_kr": "웹 망원경은 우리 눈에 보이지 않는 적외선을 관측해요. 특별한 카메라가 어두운 곳의 모습을 보여 주듯, 적외선은 사람이 볼 수 있는 색 너머의 빛으로 천왕성과 위성들을 살펴보게 해 줍니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Orbits depend on distance",
+          "title_kr": "궤도는 거리에 따라 달라져요",
+          "text_en": "Kepler's laws describe how orbital speed and period depend on distance. Think of runners on different-sized tracks: the route they follow affects how long a lap takes.",
+          "text_kr": "케플러의 법칙은 궤도 속도와 한 바퀴 도는 데 걸리는 시간이 거리에 따라 어떻게 달라지는지 설명해요. 크기가 다른 트랙을 도는 주자를 떠올려 보세요. 달리는 길의 크기에 따라 한 바퀴 도는 데 걸리는 시간이 달라집니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity guides the orbit",
+          "title_kr": "중력이 궤도를 이끌어요",
+          "text_en": "Gravity keeps moons moving around Uranus, just as a tether can guide a ball swung in a circle. Newton showed that Kepler's rules for planetary motion follow naturally from gravity.",
+          "text_kr": "중력은 위성들이 천왕성 주위를 돌도록 이끌어요. 줄에 매달린 공을 빙빙 돌리면 줄이 공의 움직임을 이끄는 것과 비슷해요. 뉴턴은 행성 운동에 관한 케플러의 법칙이 중력에서 자연스럽게 나온다는 것을 보였습니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "A few numbers help put Uranus and its moons in perspective.",
+      "intro_kr": "몇 가지 숫자를 살펴보면 천왕성과 위성들의 규모를 가늠할 수 있어요.",
+      "facts": [
+        {
+          "label_en": "Moons shown",
+          "label_kr": "사진에 담긴 위성",
+          "value": "9 moons",
+          "note_en": "That is 9 of Uranus's 29 known moons—like seeing 9 members of a group of 29.",
+          "note_kr": "천왕성의 위성 29개 가운데 9개예요. 29명으로 이루어진 모임에서 9명을 보는 것과 같아요."
+        },
+        {
+          "label_en": "Uranus's diameter",
+          "label_kr": "천왕성의 지름",
+          "value": "about 4 Earth diameters",
+          "note_en": "Uranus is about four times as wide as Earth, like placing four Earths side by side across its diameter.",
+          "note_kr": "천왕성의 지름은 지구의 약 4배예요. 지구 네 개를 나란히 놓은 길이와 비슷합니다."
+        },
+        {
+          "label_en": "Sunlight travel time",
+          "label_kr": "햇빛이 도착하는 시간",
+          "value": "about 2 hours 40 minutes",
+          "note_en": "Sunlight takes about 8 minutes 20 seconds to reach Earth, so the trip to Uranus takes much longer.",
+          "note_kr": "햇빛은 지구까지 약 8분 20초 걸리지만, 천왕성까지는 약 2시간 40분이 걸려요."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ring",
+          "meaning_en": "A band of material that circles a planet.",
+          "meaning_kr": "행성 주위를 둘러싼 띠 모양의 물질.",
+          "example_en": "Uranus has rings around it.",
+          "example_kr": "천왕성 주위에는 고리가 있어요."
+        },
+        {
+          "word": "moon",
+          "meaning_en": "A natural object that orbits a planet.",
+          "meaning_kr": "행성 주위를 도는 자연 위성.",
+          "example_en": "A moon can orbit Uranus.",
+          "example_kr": "위성은 천왕성 주위를 돌 수 있어요."
+        },
+        {
+          "word": "orbit",
+          "meaning_en": "The path an object follows around another object in space.",
+          "meaning_kr": "우주에서 한 천체가 다른 천체 주위를 도는 길.",
+          "example_en": "The moons follow orbits around Uranus.",
+          "example_kr": "위성들은 천왕성 주위를 도는 궤도를 따라 움직여요."
+        },
+        {
+          "word": "gravity",
+          "meaning_en": "The force that attracts objects with mass toward one another.",
+          "meaning_kr": "질량을 가진 물체끼리 서로 끌어당기는 힘.",
+          "example_en": "Gravity helps keep moons in orbit.",
+          "example_kr": "중력은 위성들이 궤도를 돌도록 도와줘요."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "How does gravity help Uranus's moons stay in orbit, and what might a black hole's gravity do to nearby objects?",
+      "question_kr": "중력은 천왕성의 위성들이 궤도를 유지하도록 어떻게 돕고, 블랙홀의 중력은 주변 천체에 어떤 영향을 줄까요?",
+      "hint_en": "Gravity keeps the moons..., while a black hole...",
+      "hint_kr": "중력은 위성들을 궤도에 머물게 하고, 블랙홀은...",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "gravity",
+          "label_en": "Gravity",
+          "label_kr": "중력",
+          "keywords": [
+            "gravity",
+            "pull",
+            "attract"
+          ]
+        },
+        {
+          "id": "orbit",
+          "label_en": "Orbit",
+          "label_kr": "궤도",
+          "keywords": [
+            "orbit",
+            "moons",
+            "around"
+          ]
+        },
+        {
+          "id": "black_hole",
+          "label_en": "Black hole",
+          "label_kr": "블랙홀",
+          "keywords": [
+            "black hole",
+            "nearby",
+            "objects"
+          ]
+        }
+      ],
+      "model_en": "Gravity pulls Uranus's moons toward the planet and helps keep them in orbit. A black hole's strong gravity can affect the motion of nearby objects.",
+      "model_kr": "중력은 천왕성의 위성들을 행성 쪽으로 끌어당겨 궤도를 유지하도록 돕습니다. 블랙홀의 강한 중력은 가까이 있는 천체의 움직임에 영향을 줄 수 있어요."
+    },
+    "quiz": [],
+    "explanation_kr": "줄리엣은 변덕스러운 달을 두고 맹세하지 말라고 로미오에게 부탁하지만, 달은 지구 주위를 돌며 위상이 바뀌어도 궤도 운동은 규칙적입니다. 제임스 웹 우주망원경이 적외선으로 촬영한 이 장면에는 고리가 세로로 보이는 천왕성과 천왕성의 위성 29개 가운데 9개가 담겨 있습니다. 천왕성의 위성 대부분은 셰익스피어와 알렉산더 포프의 작품 속 인물 이름을 따왔습니다. 천왕성의 위성, 지구의 달, 별 주위를 도는 행성은 모두 케플러의 세 가지 행성 운동 법칙에 따라 움직입니다. 이 법칙은 안정적인 궤도의 모양과 궤도 속도 및 주기가 천체 사이의 거리에 따라 어떻게 달라지는지 설명합니다. 요하네스 케플러는 티코 브라헤가 관측한 행성 운동을 바탕으로 법칙을 세웠고, 아이작 뉴턴은 그 법칙들이 중력에서 자연스럽게 나온다는 것을 보였습니다."
+  }
+}

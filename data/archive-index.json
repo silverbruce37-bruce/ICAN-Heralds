@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-30",
+    "vol": 242,
+    "cover_en": "DepEd turns to school-level reforms after PISA gains",
+    "cover_kr": "PISA 성과 이후 학교 단위 개혁에 초점을 맞추는 교육부",
+    "headlines_en": [
+      "PNP urges New Year revelers to use torotot",
+      "Rizal's chess set unveiled on his final gambit",
+      "DMW says 200 Filipinos at US naval base are safe after strikes",
+      "Monsoon weakens as year-end approaches",
+      "Fire hits a residential area in Tondo, Manila"
+    ],
+    "headlines_kr": [
+      "경찰, 새해맞이 시민들에게 토로토트 사용 권고",
+      "리살의 마지막 승부수, 체스 세트 공개",
+      "DMW, 미 해군기지의 필리핀인 200명 안전하다고 밝혀",
+      "연말 앞두고 몬순 약화",
+      "마닐라 톤도 주거 지역에서 화재"
+    ],
+    "tags": [
+      "Cooperation",
+      "Safety",
+      "Economy",
+      "Culture"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "vol": 241,
     "cover_en": "Replicas and banners prohibited at Traslacion 2027",

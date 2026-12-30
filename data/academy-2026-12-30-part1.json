@@ -1,0 +1,455 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a School-Level Reform?",
+        "title_kr": "학교 차원의 개혁이란?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The Philippines’ Department of Education, or DepEd, is changing its focus after gains in PISA. <span class=kw>School-level reforms</span> are changes planned or carried out in individual schools. PISA is an international assessment that compares some skills of students in different places. The headline does not say exactly what the reforms will be.",
+        "text_kr": "필리핀 교육부인 DepEd는 PISA에서 성과가 오른 뒤 관심의 초점을 바꾸고 있습니다. <span class=kw>학교 차원의 개혁</span>은 개별 학교에서 계획하거나 실행하는 변화를 말합니다. PISA는 여러 나라 학생의 일부 학업 능력을 비교하는 국제 평가입니다. 기사 제목만으로는 어떤 개혁을 할지 알 수 없습니다.",
+        "bilingual_en": "A change in focus tells us where attention is moving, but not yet what schools will do.",
+        "bilingual_kr": "관심의 초점이 바뀐다는 말은 방향을 알려 주지만, 학교가 실제로 무엇을 할지는 아직 알려 주지 않습니다.",
+        "speaking_en": "Explain in one sentence what a school-level reform could mean.",
+        "speaking_kr": "학교 차원의 개혁이 무엇을 뜻할 수 있는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one question you would ask to learn what the reforms involve.",
+        "writing_kr": "개혁의 구체적인 내용을 알기 위해 물어볼 질문을 하나 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reform",
+            "kr": "개혁"
+          },
+          {
+            "en": "assessment",
+            "kr": "평가"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "From Test Results to School Practice",
+        "title_kr": "시험 결과에서 학교 현장으로",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "PISA results can give governments information about student performance, but a score alone does not explain why students did well or struggled. A shift toward schools may mean paying closer attention to what happens in classrooms and how schools work. To judge the change, readers would need details about the reforms and how their effects will be checked. The headline reports a shift in emphasis, not proof that a particular reform has succeeded.",
+        "text_kr": "PISA 결과는 정부가 학생들의 학업 성취를 살펴보는 데 도움을 주지만, 점수만으로는 학생들이 잘하거나 어려움을 겪은 이유를 알 수 없습니다. 학교에 초점을 둔다는 것은 교실에서의 수업이나 학교 운영을 더 자세히 살펴보겠다는 뜻일 수 있습니다. 이 변화를 판단하려면 어떤 개혁을 할지, 효과를 어떻게 확인할지에 관한 정보가 필요합니다. 제목이 전하는 것은 관심의 변화이지, 특정 개혁의 성공을 입증하는 결과가 아닙니다.",
+        "bilingual_en": "A test can point to a question; understanding causes takes more evidence.",
+        "bilingual_kr": "시험은 질문의 실마리를 줄 수 있지만, 원인을 알려면 더 많은 근거가 필요합니다.",
+        "speaking_en": "Name one detail you would need before judging whether a school reform works.",
+        "speaking_kr": "학교 개혁의 효과를 판단하기 전에 필요한 정보를 하나 말해 봅시다.",
+        "writing_en": "Write one way a school could check whether a new change is helping students.",
+        "writing_kr": "새로운 변화가 학생들에게 도움이 되는지 학교가 확인할 방법을 하나 써 봅시다.",
+        "vocab": [
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "outcome",
+            "kr": "결과"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline tell us about DepEd’s plan?",
+          "q_kr": "기사 제목은 DepEd의 계획에 관해 무엇을 알려 주나요?",
+          "opts": [
+            {
+              "en": "It gives a complete list of new classroom rules.",
+              "kr": "새로운 교실 규칙을 모두 알려 준다.",
+              "correct": false
+            },
+            {
+              "en": "It says the focus is shifting toward school-level reforms.",
+              "kr": "관심의 초점이 학교 차원의 개혁으로 옮겨 가고 있다고 말한다.",
+              "correct": true
+            },
+            {
+              "en": "It proves that every planned reform has succeeded.",
+              "kr": "계획된 모든 개혁이 성공했다고 입증한다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What This Could Mean for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에는 어떤 의미일까?",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may have children attending local schools or working with Filipino classmates. If school-level changes are introduced, families may want clear information from their child’s school about what is changing and when. The headline does not say that any specific school, including one attended by Korean students, will adopt a particular policy. Asking schools for details is more reliable than guessing from the headline.",
+        "text_kr": "필리핀에 사는 한인 가정의 자녀는 현지 학교에 다니거나 필리핀 친구들과 함께 공부할 수 있습니다. 학교 차원의 변화가 시행된다면, 가족들은 자녀의 학교에 무엇이 언제 바뀌는지 확인하고 싶을 수 있습니다. 이 제목은 한인 학생이 다니는 학교를 포함해 특정 학교가 어떤 정책을 도입한다고 밝히지 않습니다. 제목만으로 추측하기보다 학교에 구체적인 내용을 묻는 편이 정확합니다.",
+        "bilingual_en": "For families, a national education shift matters most when they learn what it means at their own school.",
+        "bilingual_kr": "가정에 중요한 것은 국가 차원의 변화가 우리 학교에서 어떤 뜻인지 확인하는 일입니다.",
+        "speaking_en": "Imagine your family asks about a school reform; explain one useful question to ask the school.",
+        "speaking_kr": "가족이 학교 개혁에 관해 궁금해한다고 생각하고, 학교에 물어볼 유용한 질문을 하나 말해 봅시다.",
+        "writing_en": "Write a short message asking a school to clarify one possible change.",
+        "writing_kr": "학교에 예상되는 변화 한 가지를 확인하는 짧은 문의문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local school",
+            "kr": "현지 학교"
+          },
+          {
+            "en": "clarify",
+            "kr": "명확히 설명하다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "What Counts as Educational Progress?",
+        "title_kr": "교육의 발전은 무엇으로 판단할까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "An increase in PISA performance may be encouraging, but one measure cannot capture every part of a student’s education. Schools also help students develop skills and habits that may not appear directly in a test score. Reformers therefore face a challenge: use measurable results while also considering students’ wider learning. A strong claim about improvement needs clear goals and evidence that matches those goals.",
+        "text_kr": "PISA 성과의 상승은 반가운 소식일 수 있지만, 하나의 지표가 학생 교육의 모든 측면을 보여 주지는 않습니다. 학교는 시험 점수에 바로 드러나지 않는 능력과 학습 습관도 기릅니다. 따라서 개혁을 추진하는 사람들은 측정 가능한 결과를 활용하면서 학생들의 폭넓은 배움도 고려해야 합니다. 교육이 향상되었다는 주장을 뒷받침하려면 목표를 분명히 하고, 그 목표에 맞는 근거를 제시해야 합니다.",
+        "bilingual_en": "A useful measure matters, but it should not be mistaken for the whole of learning.",
+        "bilingual_kr": "유용한 지표도 중요하지만, 그것을 배움 전체와 같다고 여겨서는 안 됩니다.",
+        "speaking_en": "State whether test scores alone are enough to judge school progress, and give one reason.",
+        "speaking_kr": "시험 점수만으로 학교의 발전을 판단할 수 있는지 입장을 말하고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph about one additional sign of educational progress.",
+        "writing_kr": "교육의 발전을 보여 줄 수 있는 다른 기준 한 가지에 관한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should schools give greater priority to improving international test results or to a broader range of student learning?",
+        "debate_kr": "학교는 국제 시험 성적 향상에 더 우선순위를 두어야 할까요, 아니면 학생의 폭넓은 배움에 더 우선순위를 두어야 할까요?",
+        "vocab": [
+          {
+            "en": "indicator",
+            "kr": "지표"
+          },
+          {
+            "en": "priority",
+            "kr": "우선순위"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What school-level change might help students learn?",
+      "What information would help you judge a reform fairly?",
+      "Can one test measure every important kind of learning?"
+    ],
+    "suggestions_kr": [
+      "학생들의 배움에 도움이 될 학교 차원의 변화는 무엇일까요?",
+      "개혁을 공정하게 판단하려면 어떤 정보가 필요할까요?",
+      "시험 하나로 중요한 모든 종류의 배움을 측정할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a reported gain in PISA reflects broader improvement in students’ learning?",
+      "question_kr": "PISA 성과의 상승이 학생들의 전반적인 학습 향상을 보여 주는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that a PISA gain means students are learning better by considering a counter-example: scores rise while another important learning skill does not.",
+      "task_kr": "PISA 성과가 올랐으니 학생들이 더 잘 배우고 있다는 주장을 검토해 봅시다. 점수는 오르지만 다른 중요한 학습 능력은 나아지지 않는 반례를 생각해 보세요."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Torotot for New Year",
+        "title_kr": "새해 축하에 쓰는 토로토트",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The Philippine National Police, or PNP, is encouraging people celebrating New Year to use a <span class=kw>torotot</span>. A torotot is a party horn that makes a sound when someone blows into it. The police advice is about choosing this celebration item. The headline does not explain additional rules or enforcement.",
+        "text_kr": "필리핀 경찰청인 PNP는 새해를 축하하는 사람들에게 <span class=kw>토로토트</span>를 사용하라고 권하고 있습니다. 토로토트는 입으로 불면 소리가 나는 파티용 나팔입니다. 경찰의 권고는 새해 축하에 사용할 물건을 선택하는 것과 관련이 있습니다. 제목에는 추가 규칙이나 단속에 관한 내용이 나오지 않습니다.",
+        "bilingual_en": "A torotot is a simple way to make a festive sound without assuming more than the headline tells us.",
+        "bilingual_kr": "토로토트는 축하 분위기를 내는 도구이며, 제목에 없는 내용까지 단정해서는 안 됩니다.",
+        "speaking_en": "Describe what a torotot is and how it is used, using one sentence.",
+        "speaking_kr": "토로토트가 무엇이며 어떻게 사용하는지 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write one sentence explaining the PNP’s New Year advice.",
+        "writing_kr": "PNP의 새해 권고가 무엇인지 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "party horn",
+            "kr": "파티용 나팔"
+          },
+          {
+            "en": "celebration",
+            "kr": "축하"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Safety Advice and What We Know",
+        "title_kr": "안전 권고와 확인된 정보",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The PNP is giving advice about how people celebrate New Year. A party horn is different from an item that creates a loud bang, but the headline does not compare specific products or explain the reason for the recommendation. It also does not say whether the advice is a law or describe any penalties. To understand the full safety message, readers would need the police’s detailed guidance.",
+        "text_kr": "PNP는 사람들이 새해를 축하하는 방법에 관해 권고하고 있습니다. 파티용 나팔은 큰 폭발음을 내는 물건과 다르지만, 제목은 특정 제품을 비교하거나 권고 이유를 설명하지 않습니다. 이 권고가 법인지, 위반 시 처벌이 있는지도 나오지 않습니다. 안전 메시지의 전체 내용을 알려면 경찰의 자세한 안내를 확인해야 합니다.",
+        "bilingual_en": "Advice from an authority is useful, but a headline is not a complete set of safety instructions.",
+        "bilingual_kr": "기관의 권고는 유용하지만, 기사 제목만으로 안전 수칙 전체를 알 수는 없습니다.",
+        "speaking_en": "Tell a partner one detail missing from the headline that would help someone follow the advice.",
+        "speaking_kr": "권고를 따르는 데 도움이 되도록 제목에 더 필요한 정보 한 가지를 짝에게 말해 봅시다.",
+        "writing_en": "Write a question you would check in the full police guidance before celebrating.",
+        "writing_kr": "축하 행사 전에 경찰의 자세한 안내에서 확인할 질문을 하나 써 봅시다.",
+        "vocab": [
+          {
+            "en": "guidance",
+            "kr": "안내, 지침"
+          },
+          {
+            "en": "enforcement",
+            "kr": "단속, 집행"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline say the PNP is urging New Year revelers to use?",
+          "q_kr": "기사 제목에 따르면 PNP는 새해 축하객에게 무엇을 사용하라고 권하나요?",
+          "opts": [
+            {
+              "en": "A torotot, or party horn",
+              "kr": "토로토트, 즉 파티용 나팔",
+              "correct": true
+            },
+            {
+              "en": "A particular kind of firework",
+              "kr": "특정 종류의 불꽃놀이",
+              "correct": false
+            },
+            {
+              "en": "A musical instrument named in the headline",
+              "kr": "제목에 이름이 나온 악기",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "New Year Celebrations for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 새해 축하",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines may celebrate New Year with family, neighbors, or local friends. The PNP’s message is relevant to anyone joining celebrations in the country, including Korean families. They can check the full local guidance and share it with children or guests who may not know the word torotot. The headline itself does not give detailed instructions about what to do in every setting.",
+        "text_kr": "필리핀에 사는 한인들은 가족, 이웃, 현지 친구들과 새해를 축하할 수 있습니다. PNP의 안내는 한인 가정을 포함해 필리핀에서 축하 행사에 참여하는 누구에게나 관련이 있습니다. 토로토트라는 말을 모를 수 있는 아이들이나 방문객과 함께 자세한 현지 안내를 확인하고 나눌 수 있습니다. 제목만으로는 모든 상황에서 어떻게 해야 하는지 알 수 없습니다.",
+        "bilingual_en": "Celebrating together works best when everyone can understand the local safety message.",
+        "bilingual_kr": "모두가 현지 안전 안내를 이해하면 함께 축하하기가 더 쉬워집니다.",
+        "speaking_en": "Explain to a Korean-speaking visitor what the PNP’s torotot advice says, without adding unconfirmed rules.",
+        "speaking_kr": "확인되지 않은 규칙을 덧붙이지 말고, PNP의 토로토트 권고를 한국어 방문객에게 설명해 봅시다.",
+        "writing_en": "Write a short bilingual reminder for a Korean family celebrating New Year in the Philippines.",
+        "writing_kr": "필리핀에서 새해를 축하하는 한인 가족을 위한 짧은 안전 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "resident",
+            "kr": "거주자"
+          },
+          {
+            "en": "local guidance",
+            "kr": "현지 안내"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "How Should Safety Advice Be Shared?",
+        "title_kr": "안전 권고는 어떻게 전달해야 할까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A police recommendation can influence public behavior, especially when people are preparing for a busy celebration. For it to be useful, people need to understand what is being recommended and why. A short headline may attract attention, but it may leave out practical details that matter in different situations. Readers can value the advice while still checking the full instructions and distinguishing a recommendation from a legal requirement.",
+        "text_kr": "경찰의 권고는 특히 많은 사람이 축하 행사를 준비할 때 시민들의 행동에 영향을 줄 수 있습니다. 권고가 실제로 도움이 되려면 무엇을 권하는지, 왜 그런지 사람들이 이해해야 합니다. 짧은 제목은 관심을 끌 수 있지만, 상황에 따라 필요한 실용적인 정보가 빠져 있을 수 있습니다. 독자는 권고를 중요하게 여기면서도 전체 안내를 확인하고, 권고와 법적 의무를 구분할 수 있습니다.",
+        "bilingual_en": "Good safety communication tells people not just what is advised, but enough to understand and act on it.",
+        "bilingual_kr": "좋은 안전 안내는 무엇을 권하는지뿐 아니라 사람들이 이해하고 실천할 정보도 전해야 합니다.",
+        "speaking_en": "State your position on whether the headline alone is enough safety guidance, and give a reason.",
+        "speaking_kr": "기사 제목만으로 안전 안내가 충분한지 입장을 말하고, 이유를 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph about one detail that would make the PNP advice clearer.",
+        "writing_kr": "PNP의 권고를 더 분명하게 전달하기 위해 필요한 정보 한 가지에 관한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should public safety agencies rely on short, memorable recommendations, or provide detailed instructions from the start?",
+        "debate_kr": "공공 안전 기관은 짧고 기억하기 쉬운 권고에 중점을 두어야 할까요, 처음부터 자세한 지침을 제공해야 할까요?",
+        "vocab": [
+          {
+            "en": "recommendation",
+            "kr": "권고"
+          },
+          {
+            "en": "requirement",
+            "kr": "의무 사항"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What is a torotot, and what does the PNP recommend?",
+      "What should readers check beyond a short safety headline?",
+      "How can a safety message reach people who speak different languages?"
+    ],
+    "suggestions_kr": [
+      "토로토트는 무엇이며 PNP는 무엇을 권하나요?",
+      "짧은 안전 관련 제목 외에 독자는 무엇을 확인해야 할까요?",
+      "서로 다른 언어를 사용하는 사람들에게 안전 안내를 어떻게 전달할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether a short police headline communicates enough for people to act safely?",
+      "question_kr": "짧은 경찰 발표 제목만으로 사람들이 안전하게 행동하는 데 필요한 정보를 충분히 얻었는지 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that recommending a torotot is enough to guide safe celebrations by considering a counter-example: someone needs more detailed instructions for their situation.",
+      "task_kr": "토로토트를 권하는 것만으로 안전한 축하 방법을 안내하기에 충분하다는 주장을 검토해 봅시다. 자신의 상황에 맞는 더 자세한 지침이 필요한 사람을 반례로 생각해 보세요."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Rizal and a Chess Set",
+        "title_kr": "리살과 체스 세트",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A news headline says that a chess set associated with José Rizal is being unveiled. Rizal is a major figure in Philippine history. <span class=kw>Unveiled</span> means shown or presented to the public, often for the first time. The headline links the chess set with Rizal’s final gambit, but gives no further details about the display.",
+        "text_kr": "기사 제목은 호세 리살과 관련된 체스 세트가 공개된다고 전합니다. 리살은 필리핀 역사에서 중요한 인물입니다. <span class=kw>공개</span>란 사람들에게 무언가를 보여 주거나 발표하는 것을 뜻하며, 처음 공개할 때 자주 쓰입니다. 제목은 체스 세트를 리살의 마지막 승부수와 연결하지만, 전시에 관한 자세한 내용은 밝히지 않습니다.",
+        "bilingual_en": "A headline can introduce a historical object, while leaving its story to be investigated.",
+        "bilingual_kr": "기사 제목은 역사적 물건을 소개할 수 있지만, 그 물건의 사연은 더 알아봐야 합니다.",
+        "speaking_en": "Explain what the word “unveiled” suggests about the chess set’s presentation.",
+        "speaking_kr": "‘공개된다’는 표현이 체스 세트의 전시에 관해 무엇을 암시하는지 설명해 봅시다.",
+        "writing_en": "Write one question you would ask about the chess set before seeing it.",
+        "writing_kr": "체스 세트를 보기 전에 알고 싶은 점을 질문 하나로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "unveil",
+            "kr": "공개하다"
+          },
+          {
+            "en": "historical figure",
+            "kr": "역사적 인물"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Objects, Evidence, and Historical Stories",
+        "title_kr": "유물과 근거, 역사 이야기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A historical object can help people connect with the past, but its meaning depends on what is known about it. To understand this chess set’s link to Rizal, readers would need details about its history and the evidence supporting that connection. The phrase “final gambit” may suggest a dramatic chess move, but the headline does not explain exactly what happened. An exhibit can invite questions as well as present an object.",
+        "text_kr": "역사적 유물은 사람들이 과거와 연결되는 데 도움을 줄 수 있지만, 그 의미는 유물에 관해 무엇이 알려져 있는지에 따라 달라집니다. 이 체스 세트와 리살의 연관성을 이해하려면 그 유물의 역사와 그 관계를 뒷받침하는 근거를 알아야 합니다. ‘마지막 승부수’라는 표현은 극적인 체스 수를 떠올리게 하지만, 제목은 정확히 무슨 일이 있었는지 설명하지 않습니다. 전시는 유물을 보여 주는 동시에 새로운 질문을 불러일으킬 수 있습니다.",
+        "bilingual_en": "An object can be evidence of the past, but its story needs careful support.",
+        "bilingual_kr": "유물은 과거를 보여 주는 근거가 될 수 있지만, 그 이야기는 신중하게 뒷받침되어야 합니다.",
+        "speaking_en": "Name one kind of evidence that could help establish the chess set’s connection to Rizal.",
+        "speaking_kr": "체스 세트와 리살의 관계를 확인하는 데 도움이 될 근거의 종류를 하나 말해 봅시다.",
+        "writing_en": "Write one question a museum label should answer about the chess set.",
+        "writing_kr": "체스 세트에 관한 박물관 설명문이 답해야 할 질문을 하나 써 봅시다.",
+        "vocab": [
+          {
+            "en": "artifact",
+            "kr": "유물"
+          },
+          {
+            "en": "historical evidence",
+            "kr": "역사적 근거"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline tell us is being unveiled?",
+          "q_kr": "기사 제목에 따르면 무엇이 공개되나요?",
+          "opts": [
+            {
+              "en": "A chess set associated with Rizal",
+              "kr": "리살과 관련된 체스 세트",
+              "correct": true
+            },
+            {
+              "en": "A complete account of the display’s history",
+              "kr": "전시의 역사를 모두 설명하는 자료",
+              "correct": false
+            },
+            {
+              "en": "The full rules of a chess match Rizal played",
+              "kr": "리살이 했던 체스 경기의 전체 규칙",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Rizal’s Legacy for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회와 리살의 유산",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines can encounter Rizal’s name in local history, museums, and public life. A display about an object associated with him could offer a starting point for Korean learners to explore Philippine history with their Filipino classmates. The headline does not provide enough information to describe the chess set’s full history or the details of its display. Learners can visit reliable sources or the exhibit itself to find out more.",
+        "text_kr": "필리핀에 사는 한인 가정은 현지 역사와 박물관, 공공생활에서 리살의 이름을 접할 수 있습니다. 리살과 관련된 유물 전시는 한인 학생들이 필리핀 친구들과 함께 필리핀 역사를 알아보는 계기가 될 수 있습니다. 기사 제목만으로는 체스 세트의 전체 역사나 전시 내용을 설명하기 어렵습니다. 더 알아보려면 믿을 만한 자료를 찾거나 전시를 직접 살펴볼 수 있습니다.",
+        "bilingual_en": "Learning about a Filipino historical figure can help Korean residents feel more connected to the country they call home.",
+        "bilingual_kr": "필리핀 역사 인물을 알아보는 일은 한인 거주자들이 자신이 사는 나라와 더 깊이 연결되는 데 도움이 됩니다.",
+        "speaking_en": "Suggest one question a Korean student could discuss with a Filipino classmate about the exhibit.",
+        "speaking_kr": "한인 학생이 전시에 관해 필리핀 친구와 나눌 질문을 하나 제안해 봅시다.",
+        "writing_en": "Write a short note explaining why a Korean learner in the Philippines might want to see the display.",
+        "writing_kr": "필리핀에 사는 한인 학생이 이 전시를 보고 싶어 할 이유를 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "legacy",
+            "kr": "유산"
+          },
+          {
+            "en": "exhibit",
+            "kr": "전시"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Can an Object Tell a Whole Story?",
+        "title_kr": "유물 하나가 역사의 모든 이야기를 들려줄까?",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A chess set connected with a famous historical figure can make the past feel immediate and personal. Yet an object cannot explain its own meaning: historians and curators interpret it using records, context, and other evidence. The dramatic phrase “final gambit” may attract attention, but readers should distinguish confirmed information from a headline’s framing. A thoughtful exhibit can show what is known and make uncertainty visible too.",
+        "text_kr": "유명한 역사 인물과 관련된 체스 세트는 과거를 생생하고 개인적인 이야기처럼 느끼게 할 수 있습니다. 하지만 유물 자체가 자신의 의미를 설명하지는 않습니다. 역사가와 전시 기획자는 기록과 시대적 맥락, 다른 근거를 바탕으로 유물을 해석합니다. ‘마지막 승부수’라는 극적인 표현은 관심을 끌 수 있지만, 독자는 확인된 정보와 제목의 표현 방식을 구분해야 합니다. 좋은 전시는 알려진 사실을 보여 주면서 불확실한 부분도 드러낼 수 있습니다.",
+        "bilingual_en": "Historical objects can spark a story, but evidence and interpretation help us decide what that story supports.",
+        "bilingual_kr": "역사적 유물은 이야기를 시작하게 하지만, 그 이야기가 무엇을 뒷받침하는지는 근거와 해석으로 살펴봐야 합니다.",
+        "speaking_en": "State whether a historical object can speak for itself, and support your position with one reason.",
+        "speaking_kr": "역사적 유물 자체가 모든 것을 말해 줄 수 있는지 입장을 정하고, 이유를 하나 들어 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how an exhibit should distinguish fact from interpretation.",
+        "writing_kr": "전시에서 사실과 해석을 어떻게 구분해야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a museum use dramatic language such as “final gambit” to attract visitors if it also clearly explains the evidence behind the story?",
+        "debate_kr": "박물관이 이야기의 근거를 분명히 설명한다면, 관람객의 관심을 끌기 위해 ‘마지막 승부수’처럼 극적인 표현을 사용해도 될까요?",
+        "vocab": [
+          {
+            "en": "interpretation",
+            "kr": "해석"
+          },
+          {
+            "en": "certainty",
+            "kr": "확실성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What would you want to know about the chess set’s link to Rizal?",
+      "How can historians use objects as evidence?",
+      "When might dramatic language make a historical story less clear?"
+    ],
+    "suggestions_kr": [
+      "체스 세트와 리살의 관계에 관해 무엇을 알고 싶나요?",
+      "역사가들은 유물을 근거로 어떻게 활용할 수 있을까요?",
+      "극적인 표현은 언제 역사 이야기를 덜 명확하게 만들 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know what a historical object means when the object cannot explain its own past?",
+      "question_kr": "유물은 자신의 과거를 설명할 수 없는데, 우리는 그 의미를 어떻게 알 수 있을까요?",
+      "aok_en": "History",
+      "aok_kr": "역사",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that the chess set proves a specific story about Rizal by considering a counter-example: an object survives, but records linking it to its famous owner are uncertain.",
+      "task_kr": "체스 세트가 리살에 관한 특정 이야기를 증명한다는 주장을 검토해 봅시다. 유물은 남아 있지만 유명한 소유자와 연결하는 기록이 불확실한 경우를 반례로 생각해 보세요."
+    }
+  }
+}
