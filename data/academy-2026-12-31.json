@@ -1,0 +1,957 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Truce?",
+        "title_kr": "휴전이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>truce</span> is an agreement to pause fighting for a time. In this story, a New Year truce took effect after Ukraine and Russia exchanged prisoners of war. Russia’s defense ministry said Russia was observing the ceasefire. A pause in fighting does not by itself mean that a conflict has ended.",
+        "text_kr": "<span class=kw>휴전</span>은 일정 기간 전투를 멈추기로 하는 약속입니다. 이 기사에서는 우크라이나와 러시아가 전쟁 포로를 교환한 뒤 새해 휴전이 시작됐습니다. 러시아 국방부는 러시아가 휴전을 지키고 있다고 밝혔습니다. 전투를 잠시 멈춘다고 해서 갈등이 끝난 것은 아닙니다.",
+        "bilingual_en": "A truce pauses fighting, but it does not automatically end a conflict.",
+        "bilingual_kr": "휴전은 전투를 잠시 멈추는 것이며, 갈등이 자동으로 끝난다는 뜻은 아닙니다.",
+        "speaking_en": "Explain in two sentences what a truce does and does not mean.",
+        "speaking_kr": "휴전이 무엇을 뜻하고 무엇을 뜻하지 않는지 두 문장으로 말해 봅시다.",
+        "writing_en": "Write one sentence distinguishing a truce from the end of a conflict.",
+        "writing_kr": "휴전과 갈등의 종식을 구분하는 문장을 한 문장 써 봅시다.",
+        "vocab": [
+          {
+            "en": "truce",
+            "kr": "휴전"
+          },
+          {
+            "en": "ceasefire",
+            "kr": "정전"
+          },
+          {
+            "en": "prisoner of war",
+            "kr": "전쟁 포로"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why It Matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A prisoner-of-war exchange is an arrangement in which opposing sides return people they captured during a conflict. Such an exchange can be an important humanitarian step, but it does not prove that the sides have resolved their wider disagreements. A ceasefire is also difficult to assess: an official statement tells us what a government says, while independent reports may help check what is happening on the ground. The article reports the announcement, not whether every part of the truce will hold.",
+        "text_kr": "전쟁 포로 교환은 전쟁 중 상대편에 붙잡힌 사람들을 서로 돌려보내는 절차입니다. 이런 교환은 사람들의 안전과 존엄을 위한 중요한 조치가 될 수 있지만, 양측의 더 큰 갈등이 해결됐다는 뜻은 아닙니다. 휴전이 실제로 지켜지는지 판단하기도 쉽지 않습니다. 정부 발표는 정부가 무엇이라고 말했는지 알려 주고, 독립적인 보도는 현장에서 무슨 일이 일어나는지 확인하는 데 도움을 줄 수 있습니다. 이 기사는 휴전 발표를 전하지만, 휴전이 모든 곳에서 계속 지켜질지는 확인해 주지 않습니다.",
+        "bilingual_en": "A humanitarian step can matter even when a political conflict remains unresolved.",
+        "bilingual_kr": "정치적 갈등이 계속되더라도 인도적 조치는 중요할 수 있습니다.",
+        "speaking_en": "Describe one possible benefit of a prisoner exchange and one thing it cannot prove.",
+        "speaking_kr": "포로 교환의 가능한 이점 한 가지와, 그것만으로 확인할 수 없는 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences separating the reported announcement from what remains unknown.",
+        "writing_kr": "보도된 발표와 아직 알 수 없는 점을 구분해 두 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "exchange",
+            "kr": "교환"
+          },
+          {
+            "en": "humanitarian",
+            "kr": "인도주의적인"
+          },
+          {
+            "en": "independent report",
+            "kr": "독립적인 보도"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does a ceasefire announcement alone establish?",
+          "q_kr": "휴전 발표만으로 확인할 수 있는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "That the conflict is permanently over",
+              "kr": "갈등이 영구히 끝났다는 것",
+              "correct": false
+            },
+            {
+              "en": "That a side has said it is observing the ceasefire",
+              "kr": "한쪽이 휴전을 지키고 있다고 밝혔다는 것",
+              "correct": true
+            },
+            {
+              "en": "That every area is free of fighting",
+              "kr": "모든 지역에서 전투가 없다는 것",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 미치는 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean families living in the Philippines, the story can be a chance to discuss how conflict, safety, and humanitarian decisions affect people far from the fighting. The article does not report a direct local impact on the Korean community. Readers can still follow reliable international reporting and talk about how news of a temporary truce differs from news of lasting peace. This careful distinction helps prevent assumptions from spreading.",
+        "text_kr": "필리핀에 사는 한인 가정은 이 소식을 통해 전쟁과 안전, 인도적 결정이 전투 현장에서 먼 사람들에게도 어떤 의미인지 이야기해 볼 수 있습니다. 기사에는 필리핀 한인 사회에 직접 미친 영향이 보도되어 있지 않습니다. 그래도 신뢰할 만한 국제 보도를 살펴보며 일시적인 휴전 소식과 지속적인 평화 소식이 어떻게 다른지 생각해 볼 수 있습니다. 이 둘을 신중하게 구분하면 근거 없는 추측을 줄이는 데 도움이 됩니다.",
+        "bilingual_en": "Being far from a conflict makes reliable information and careful language especially important.",
+        "bilingual_kr": "분쟁 지역에서 멀리 있을수록 믿을 만한 정보와 신중한 표현이 중요합니다.",
+        "speaking_en": "Tell a family member what the article reports and what it does not say about Koreans in the Philippines.",
+        "speaking_kr": "기사에 나온 내용과 필리핀 한인 사회에 관해 기사에 나오지 않은 내용을 가족에게 설명해 봅시다.",
+        "writing_en": "Write a short message advising a friend not to treat a temporary truce as proof of lasting peace.",
+        "writing_kr": "일시적인 휴전을 지속적인 평화의 증거로 단정하지 말라고 친구에게 전하는 짧은 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reliable",
+            "kr": "신뢰할 만한"
+          },
+          {
+            "en": "assumption",
+            "kr": "추측"
+          },
+          {
+            "en": "lasting peace",
+            "kr": "지속적인 평화"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A truce can reduce immediate danger and create space for further talks, yet it may also be fragile or short-lived. The value of reporting depends on separating confirmed events from claims and unanswered questions. In this story, the exchange and the Russian ministry’s statement are reported, but the article does not establish how long the truce will last or whether it will be observed everywhere. A careful reader can recognize both the possible hope and the limits of the available evidence.",
+        "text_kr": "휴전은 당장의 위험을 줄이고 추가 협상을 위한 시간을 마련할 수 있지만, 쉽게 깨지거나 짧게 끝날 수도 있습니다. 뉴스를 제대로 이해하려면 확인된 사건과 당사자의 주장, 아직 답이 나오지 않은 질문을 구분해야 합니다. 이 기사에는 포로 교환과 러시아 국방부의 발표가 나와 있지만, 휴전이 얼마나 오래 지속될지 또는 모든 곳에서 지켜질지는 확인되지 않습니다. 신중한 독자는 희망의 가능성과 정보의 한계를 함께 살펴봅니다.",
+        "bilingual_en": "Hope is reasonable, but strong conclusions need evidence that goes beyond an announcement.",
+        "bilingual_kr": "희망을 가질 수는 있지만, 단정하려면 발표 이상의 근거가 필요합니다.",
+        "speaking_en": "State whether you think a temporary truce should be described as a sign of peace, and give one reason.",
+        "speaking_kr": "일시적인 휴전을 평화의 신호라고 표현해도 좋을지 입장을 정하고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph weighing the possible value of a truce against its uncertainty.",
+        "writing_kr": "휴전의 가능성과 불확실성을 함께 따져 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Does a prisoner exchange and temporary truce provide enough evidence to call a conflict de-escalated?",
+        "debate_kr": "포로 교환과 일시적인 휴전만으로 분쟁이 완화됐다고 판단하기에 충분할까요?",
+        "vocab": [
+          {
+            "en": "fragile",
+            "kr": "불안정한"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          },
+          {
+            "en": "de-escalate",
+            "kr": "긴장을 완화하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "How is a truce different from a peace agreement?",
+      "What can a prisoner exchange show, and what can it not show?",
+      "How can readers check claims about whether a ceasefire is being observed?"
+    ],
+    "suggestions_kr": [
+      "휴전은 평화 협정과 어떻게 다를까요?",
+      "포로 교환으로 알 수 있는 점과 알 수 없는 점은 무엇일까요?",
+      "휴전이 지켜지고 있다는 주장을 독자는 어떻게 확인할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a ceasefire is being observed when we have official statements but limited direct evidence?",
+      "question_kr": "공식 발표는 있지만 직접적인 근거가 제한적일 때, 휴전이 지켜지는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, History",
+      "aok_kr": "인간과학, 역사",
+      "wok_en": "Language, Sense perception",
+      "wok_kr": "언어, 감각 지각",
+      "task_en": "Test the claim that the truce is being observed: name one piece of evidence that could support it and one counter-example that could challenge it.",
+      "task_kr": "휴전이 지켜지고 있다는 주장을 검토해 봅시다. 이를 뒷받침할 근거 한 가지와 반박할 수 있는 사례 한 가지를 제시해 봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Is a Security Advisory?",
+        "title_kr": "안전 안내란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A <span class=kw>security advisory</span> is information that helps people understand possible risks and what to do. The Philippine National Police, or PNP, is intensifying New Year security, according to Philstar. The headline does not say which places or measures are involved. Residents can look for updates from official local sources.",
+        "text_kr": "<span class=kw>안전 안내</span>는 발생할 수 있는 위험과 대처 방법을 알려 주는 정보입니다. 필스타에 따르면 필리핀 경찰(PNP)은 새해를 맞아 보안을 강화하고 있습니다. 기사 제목에는 어느 지역에서 어떤 조치를 하는지 나오지 않습니다. 주민들은 지역의 공식 기관이 올리는 안내를 확인할 수 있습니다.",
+        "bilingual_en": "A security headline signals attention to safety, but details matter before you make plans.",
+        "bilingual_kr": "안전 관련 소식도 실제 계획을 세우기 전에는 구체적인 내용을 확인해야 합니다.",
+        "speaking_en": "Explain what the headline tells you and name one detail it does not provide.",
+        "speaking_kr": "기사 제목으로 알 수 있는 점과 알 수 없는 점을 각각 하나씩 말해 봅시다.",
+        "writing_en": "Write one sentence explaining why residents should check local advisories.",
+        "writing_kr": "주민들이 지역 안전 안내를 확인해야 하는 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "security",
+            "kr": "보안"
+          },
+          {
+            "en": "advisory",
+            "kr": "안내"
+          },
+          {
+            "en": "official",
+            "kr": "공식적인"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why It Matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "New Year can bring changes to routines, so timely local information can help residents make sensible choices. The report says the PNP is intensifying security but does not identify locations, specific steps, or a level of danger. That means readers should avoid filling in the missing details with guesses. An official advisory may clarify what people in a particular area need to know.",
+        "text_kr": "새해에는 평소와 다른 일과를 보내는 사람이 많아, 시의적절한 지역 정보가 현명한 판단에 도움이 될 수 있습니다. 보도에는 PNP가 보안을 강화한다는 내용이 있지만, 구체적인 지역이나 조치, 위험 수준은 나오지 않습니다. 따라서 빠진 정보를 추측으로 채우지 않는 것이 좋습니다. 공식 안내를 확인하면 특정 지역 주민에게 필요한 내용을 알 수 있습니다.",
+        "bilingual_en": "More security activity does not, by itself, tell us exactly where a risk exists.",
+        "bilingual_kr": "보안 활동이 강화된다는 사실만으로 위험이 있는 장소를 알 수는 없습니다.",
+        "speaking_en": "Name two questions you would check in an official local advisory before making a New Year plan.",
+        "speaking_kr": "새해 계획을 세우기 전에 공식 지역 안내에서 확인할 질문 두 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences distinguishing the report's confirmed information from missing details.",
+        "writing_kr": "보도에서 확인된 정보와 나오지 않은 세부 사항을 구분해 두 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "timely",
+            "kr": "시의적절한"
+          },
+          {
+            "en": "measure",
+            "kr": "조치"
+          },
+          {
+            "en": "level of risk",
+            "kr": "위험 수준"
+          }
+        ],
+        "quiz": {
+          "q_en": "What detail does the report not specify?",
+          "q_kr": "이 보도에서 구체적으로 밝히지 않은 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "That the PNP is intensifying security",
+              "kr": "PNP가 보안을 강화하고 있다는 점",
+              "correct": false
+            },
+            {
+              "en": "The locations and measures involved",
+              "kr": "대상 지역과 구체적인 조치",
+              "correct": true
+            },
+            {
+              "en": "That the report concerns New Year",
+              "kr": "보도가 새해와 관련 있다는 점",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 미치는 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines can use the report as a reminder to check local advisories as the holiday begins. Because the headline does not specify locations or measures, residents should not assume that a particular neighborhood is affected. Families can agree on how to receive official updates and share useful information clearly. The article gives no specific instruction or location, so local guidance is the practical next step.",
+        "text_kr": "필리핀에 사는 한인들은 연휴가 시작될 때 지역 안전 안내를 확인하라는 신호로 이 보도를 참고할 수 있습니다. 기사 제목에 지역이나 조치가 구체적으로 나오지 않으므로, 특정 동네가 영향을 받는다고 단정해서는 안 됩니다. 가족끼리 공식 소식을 어디서 확인하고 필요한 정보를 어떻게 공유할지 정해 둘 수 있습니다. 기사에는 구체적인 지침이나 지역 정보가 없으므로, 지역 기관의 안내를 확인하는 것이 실질적인 다음 단계입니다.",
+        "bilingual_en": "For Korean residents in the Philippines, checking local official updates is more useful than guessing what a broad headline means.",
+        "bilingual_kr": "필리핀 한인에게는 넓은 의미의 제목을 추측하기보다 지역 공식 안내를 확인하는 편이 유용합니다.",
+        "speaking_en": "Tell a family member how you would find a reliable local update without spreading an unconfirmed claim.",
+        "speaking_kr": "확인되지 않은 소문을 퍼뜨리지 않으면서 믿을 만한 지역 소식을 찾는 방법을 가족에게 설명해 봅시다.",
+        "writing_en": "Write a short family reminder to check official local updates before making holiday plans.",
+        "writing_kr": "연휴 계획을 세우기 전에 지역 공식 안내를 확인하자는 가족 공지를 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local update",
+            "kr": "지역 소식"
+          },
+          {
+            "en": "unconfirmed",
+            "kr": "확인되지 않은"
+          },
+          {
+            "en": "resident",
+            "kr": "주민"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Public safety communication must balance usefulness with accuracy. A broad announcement may alert people that authorities are paying attention, but without location or measure details, it cannot guide every person's choices. Sharing an unverified interpretation can create unnecessary worry; waiting for clear official guidance can help. Readers can ask both whether a message is trustworthy and whether it is specific enough for their situation.",
+        "text_kr": "공공 안전 안내는 유용성과 정확성 사이의 균형을 맞춰야 합니다. 포괄적인 발표는 당국이 안전에 주의를 기울이고 있다는 점을 알릴 수 있지만, 지역이나 조치가 구체적이지 않으면 모든 사람의 판단에 충분한 도움을 주지는 못합니다. 확인되지 않은 해석을 퍼뜨리면 불필요한 걱정을 키울 수 있고, 명확한 공식 안내를 기다리면 도움이 될 수 있습니다. 독자는 정보가 믿을 만한지뿐 아니라 자신의 상황에 충분히 구체적인지도 살펴볼 수 있습니다.",
+        "bilingual_en": "A message can come from an authority and still need more detail to guide a local decision.",
+        "bilingual_kr": "당국의 발표라도 지역의 판단에 활용하려면 더 구체적인 정보가 필요할 수 있습니다.",
+        "speaking_en": "State whether broad safety announcements should be shared immediately or only with clear details, and explain your view.",
+        "speaking_kr": "포괄적인 안전 발표를 바로 공유해야 할지, 구체적인 정보가 있을 때 공유해야 할지 입장을 정해 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how authorities can make safety updates useful without causing unnecessary alarm.",
+        "writing_kr": "불필요한 불안을 키우지 않으면서 안전 안내를 유용하게 만드는 방법에 대한 의견 단락을 써 봅시다.",
+        "debate_en": "Should public safety agencies release a broad warning quickly, or wait until they can provide specific local details?",
+        "debate_kr": "공공 안전 기관은 포괄적인 경고를 신속히 발표해야 할까요, 아니면 구체적인 지역 정보를 제공할 수 있을 때까지 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "public safety",
+            "kr": "공공 안전"
+          },
+          {
+            "en": "specific",
+            "kr": "구체적인"
+          },
+          {
+            "en": "unnecessary alarm",
+            "kr": "불필요한 불안"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What information is missing from the security headline?",
+      "How can residents check whether a local safety update applies to them?",
+      "How should people share a safety message that is still missing details?"
+    ],
+    "suggestions_kr": [
+      "안전 관련 기사 제목에서 빠진 정보는 무엇일까요?",
+      "지역 안전 안내가 자신에게 해당하는지 어떻게 확인할 수 있을까요?",
+      "세부 정보가 아직 부족한 안전 소식을 사람들은 어떻게 공유해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether a general security announcement gives reliable knowledge about risk in a particular neighborhood?",
+      "question_kr": "일반적인 보안 발표가 특정 동네의 위험에 관한 믿을 만한 지식을 제공하는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences",
+      "aok_kr": "인간과학",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that intensified New Year security means a specific neighborhood is dangerous: identify one supporting source and one counter-example or missing detail that could challenge the claim.",
+      "task_kr": "새해 보안 강화가 특정 동네가 위험하다는 뜻이라는 주장을 검토해 봅시다. 이 주장을 뒷받침할 자료 한 가지와 반박하거나 의문을 제기할 사례 또는 빠진 정보 한 가지를 찾아봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Are Diesel and LPG?",
+        "title_kr": "디젤과 LPG란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Diesel</span> is a fuel used in many engines, while LPG means liquefied petroleum gas, a fuel used for some cooking and other needs. Philstar reports that the prices of both are set to go down. The headline does not provide the amount of the price changes or their effective date. People should check current local notices before making a budget.",
+        "text_kr": "<span class=kw>디젤</span>은 여러 엔진에 쓰이는 연료이고, LPG는 액화석유가스로 요리 등 다양한 용도로 쓰입니다. 필스타는 두 연료의 가격이 내려갈 예정이라고 보도했습니다. 기사 제목에는 얼마나 내리는지, 언제부터 적용되는지 나오지 않습니다. 예산을 세우기 전에는 최신 지역 안내를 확인해야 합니다.",
+        "bilingual_en": "A reported price decrease is useful news, but the amount and date determine what it means for a budget.",
+        "bilingual_kr": "가격 인하 소식도 예산에 반영하려면 인하액과 적용 날짜를 확인해야 합니다.",
+        "speaking_en": "Explain what diesel and LPG are used for, using the article's information carefully.",
+        "speaking_kr": "기사 내용을 과장하지 않으면서 디젤과 LPG의 용도를 설명해 봅시다.",
+        "writing_en": "Write one sentence stating what the headline says and one detail it leaves out.",
+        "writing_kr": "기사 제목에 나온 내용과 빠진 세부 사항을 각각 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "fuel",
+            "kr": "연료"
+          },
+          {
+            "en": "price",
+            "kr": "가격"
+          },
+          {
+            "en": "effective date",
+            "kr": "적용일"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why It Matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Fuel costs can affect household budgets and the costs of some services and goods. A price decrease could bring relief, but its real effect depends on how large it is, when it begins, and how a household uses fuel. The headline does not give a price change or effective date, so readers cannot calculate exact savings from it. Current local notices are needed for practical budgeting.",
+        "text_kr": "연료비는 가계 예산뿐 아니라 일부 서비스와 상품의 비용에도 영향을 줄 수 있습니다. 가격이 내려가면 부담이 줄 수 있지만, 실제 효과는 인하 폭과 시작 날짜, 가정의 연료 사용량에 따라 달라집니다. 기사 제목에는 가격 변동 폭이나 적용일이 없어 정확한 절약액을 계산할 수 없습니다. 실제 예산을 세우려면 최신 지역 안내가 필요합니다.",
+        "bilingual_en": "A lower listed price does not tell every household how much it will save.",
+        "bilingual_kr": "가격이 내려도 모든 가정의 절약액이 같지는 않습니다.",
+        "speaking_en": "Name two pieces of information you would need to estimate a household's savings.",
+        "speaking_kr": "가정의 절약액을 예상하려면 어떤 정보 두 가지가 필요한지 말해 봅시다.",
+        "writing_en": "Write two sentences explaining why the price headline is not enough to calculate exact savings.",
+        "writing_kr": "가격 기사 제목만으로 정확한 절약액을 계산할 수 없는 이유를 두 문장으로 정리해 봅시다.",
+        "vocab": [
+          {
+            "en": "household budget",
+            "kr": "가계 예산"
+          },
+          {
+            "en": "price change",
+            "kr": "가격 변동"
+          },
+          {
+            "en": "estimate",
+            "kr": "추산하다"
+          }
+        ],
+        "quiz": {
+          "q_en": "Why can't readers calculate exact savings from this headline?",
+          "q_kr": "이 기사 제목만으로 정확한 절약액을 계산할 수 없는 이유는 무엇인가요?",
+          "opts": [
+            {
+              "en": "It does not give the price changes or effective date",
+              "kr": "가격 변동 폭과 적용일을 알려 주지 않기 때문",
+              "correct": true
+            },
+            {
+              "en": "It says that diesel and LPG prices will rise",
+              "kr": "디젤과 LPG 가격이 오른다고 하기 때문",
+              "correct": false
+            },
+            {
+              "en": "It gives the exact amount each household uses",
+              "kr": "각 가정의 정확한 연료 사용량을 알려 주기 때문",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회에 미치는 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean residents in the Philippines can check local fuel notices before adjusting household or business budgets. A reported decrease may matter differently to a family that uses LPG for cooking and to someone who pays for diesel-related transport or services. The article gives no price amount or effective date, so it does not show exactly how much anyone will save. Keeping receipts or comparing local prices over time can help residents understand their own costs.",
+        "text_kr": "필리핀에 사는 한인들은 가정이나 사업체의 예산을 조정하기 전에 지역 연료 가격 안내를 확인할 수 있습니다. LPG로 요리하는 가정과 디젤 관련 교통비나 서비스 비용을 내는 사람에게 가격 인하가 미치는 영향은 서로 다를 수 있습니다. 기사에는 인하액과 적용일이 없어 누구나 얼마나 절약할지 정확히 알 수 없습니다. 영수증을 보관하거나 지역 가격을 꾸준히 비교하면 자신의 지출을 파악하는 데 도움이 됩니다.",
+        "bilingual_en": "For Koreans in the Philippines, local prices and personal fuel use matter more than a general headline.",
+        "bilingual_kr": "필리핀 한인에게는 포괄적인 기사 제목보다 지역 가격과 자신의 연료 사용량이 더 중요합니다.",
+        "speaking_en": "Describe how a fuel price change could affect two different households in the Korean community in the Philippines.",
+        "speaking_kr": "필리핀 한인 사회의 서로 다른 두 가정이 연료 가격 변동으로 어떤 영향을 받을지 설명해 봅시다.",
+        "writing_en": "Write a short checklist for a Korean resident in the Philippines deciding whether to adjust a fuel budget.",
+        "writing_kr": "연료 예산을 조정하려는 필리핀 거주 한인을 위한 확인 목록을 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "local price",
+            "kr": "지역 가격"
+          },
+          {
+            "en": "receipt",
+            "kr": "영수증"
+          },
+          {
+            "en": "fuel use",
+            "kr": "연료 사용량"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A fuel-price headline can suggest a welcome change, but readers need figures and dates to judge its practical value. Even when a price falls, the effect on a household depends on how much fuel it uses and whether other costs also change. It is therefore important not to promise savings that the report cannot establish. Reliable budgeting connects a general market report to current local prices and a person's actual expenses.",
+        "text_kr": "연료 가격 인하 기사는 반가운 변화처럼 보일 수 있지만, 실제 도움이 되는 정도를 판단하려면 수치와 날짜가 필요합니다. 가격이 내려가더라도 가정의 연료 사용량과 다른 비용의 변동에 따라 체감 효과는 달라집니다. 따라서 보도에서 확인할 수 없는 절약액을 약속하듯 말하지 않는 것이 중요합니다. 믿을 만한 예산 계획은 일반적인 시장 보도를 현재 지역 가격과 실제 지출에 연결합니다.",
+        "bilingual_en": "A market trend becomes useful for a household only when it is connected to real prices and real use.",
+        "bilingual_kr": "시장 동향은 실제 가격과 사용량에 연결할 때 가정의 판단에 도움이 됩니다.",
+        "speaking_en": "State whether a fuel-price headline alone is enough to change a household budget, and support your view with one reason.",
+        "speaking_kr": "연료 가격 기사 제목만으로 가계 예산을 바꾸기에 충분한지 입장을 정하고 이유를 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about what evidence families should check before assuming they will save money.",
+        "writing_kr": "돈을 절약하게 될 것이라고 단정하기 전에 가정이 확인해야 할 근거에 관한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should families adjust their budgets as soon as a fuel-price decrease is reported, or wait for confirmed local prices and dates?",
+        "debate_kr": "연료 가격 인하 소식이 나오면 가정은 즉시 예산을 조정해야 할까요, 아니면 지역 가격과 적용일이 확인될 때까지 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "market trend",
+            "kr": "시장 동향"
+          },
+          {
+            "en": "actual expense",
+            "kr": "실제 지출"
+          },
+          {
+            "en": "confirmed",
+            "kr": "확인된"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What details would help you work out how much a fuel-price decrease could save?",
+      "Why might a diesel-price change affect one household differently from an LPG-price change?",
+      "How can residents in the Philippines compare a general report with current local prices?"
+    ],
+    "suggestions_kr": [
+      "연료 가격 인하로 얼마나 절약할지 계산하려면 어떤 세부 정보가 필요할까요?",
+      "디젤 가격 변동과 LPG 가격 변동이 한 가정에 서로 다르게 영향을 줄 수 있는 이유는 무엇일까요?",
+      "필리핀 주민들은 일반적인 보도와 현재 지역 가격을 어떻게 비교할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know that a reported fuel-price decrease will make a meaningful difference to a particular household?",
+      "question_kr": "보도된 연료 가격 인하가 특정 가정에 실질적인 차이를 가져올지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Mathematics, Human Sciences",
+      "aok_kr": "수학, 인간과학",
+      "wok_en": "Reason, Sense perception",
+      "wok_kr": "이성, 감각 지각",
+      "task_en": "Test the claim that a household will save money because diesel and LPG prices are set to go down: identify the calculation needed and one counter-example, such as a household that uses little of the affected fuel.",
+      "task_kr": "디젤과 LPG 가격이 내려가므로 한 가정이 돈을 절약할 것이라는 주장을 검토해 봅시다. 필요한 계산을 제시하고, 해당 연료를 거의 쓰지 않는 가정과 같은 반례 한 가지를 들어 봅시다."
+    }
+  },
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Can a Bookshop Offer?",
+        "title_kr": "서점은 무엇을 제공할 수 있을까?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "An <span class=kw>AI</span> tool can help people find information or recommend books. A physical bookshop offers more than books on shelves: people can browse, ask questions, and meet others who enjoy reading. These experiences may help a small shop stand out.",
+        "text_kr": "<span class=kw>AI</span> 도구는 정보를 찾거나 책을 추천하는 데 도움을 줄 수 있어요. 오프라인 서점은 책을 진열하는 것 이상의 경험을 제공해요. 손님은 책을 직접 살펴보고, 질문하고, 독서를 좋아하는 사람들과 만날 수 있어요. 이런 경험은 작은 서점만의 매력이 될 수 있어요.",
+        "bilingual_en": "A bookshop can offer not just books, but also a place to explore and connect.",
+        "bilingual_kr": "서점은 책뿐 아니라 새로운 것을 발견하고 사람들과 만나는 공간이 될 수 있어요.",
+        "speaking_en": "Name one experience a physical bookshop offers that an online search may not.",
+        "speaking_kr": "오프라인 서점에서 온라인 검색과 다르게 할 수 있는 경험 한 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences describing what you enjoy about visiting a bookshop.",
+        "writing_kr": "서점에 가는 일의 좋은 점을 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "physical bookshop",
+            "kr": "오프라인 서점"
+          },
+          {
+            "en": "recommend",
+            "kr": "추천하다"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it Matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "AI can make it quick to search for titles and receive suggestions, so bookshops may need to highlight what technology does not easily provide. A welcoming atmosphere, knowledgeable staff, reading events, and a chance to browse can make a visit memorable. These are possible strengths, not a guarantee that every shop will succeed. The article raises the question of how small businesses can adapt as technology changes.",
+        "text_kr": "AI를 이용하면 책 제목을 빠르게 검색하고 추천을 받을 수 있어요. 그래서 서점은 기술만으로 얻기 어려운 경험을 보여 줄 필요가 있을 수 있어요. 편안한 분위기, 책을 잘 아는 직원, 독서 행사, 자유롭게 둘러보는 시간은 기억에 남는 방문을 만들 수 있어요. 물론 이런 장점만으로 모든 서점이 성공하는 것은 아니에요. 이 기사는 기술이 변할 때 작은 사업체가 어떻게 적응할지 생각하게 해요.",
+        "bilingual_en": "Technology can make finding a book easier, while a good shop can make discovering it feel special.",
+        "bilingual_kr": "기술은 책을 찾기 쉽게 해 주고, 좋은 서점은 책을 발견하는 일을 특별하게 만들어 줄 수 있어요.",
+        "speaking_en": "Explain which matters more to you when choosing a book: a quick AI recommendation or browsing in a shop, and why.",
+        "speaking_kr": "책을 고를 때 AI 추천과 서점에서 직접 둘러보기 중 무엇이 더 중요한지 이유와 함께 말해 봅시다.",
+        "writing_en": "Suggest one way a small bookshop could make a visit memorable.",
+        "writing_kr": "작은 서점을 기억에 남는 곳으로 만들 방법 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "adapt",
+            "kr": "적응하다"
+          },
+          {
+            "en": "atmosphere",
+            "kr": "분위기"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which is a possible strength of a physical bookshop?",
+          "q_kr": "오프라인 서점이 제공할 수 있는 장점은 무엇인가요?",
+          "opts": [
+            {
+              "en": "A chance to browse and talk with knowledgeable staff",
+              "kr": "책을 둘러보고 잘 아는 직원과 이야기할 기회",
+              "correct": true
+            },
+            {
+              "en": "A guarantee that every customer will buy a book",
+              "kr": "모든 손님이 반드시 책을 산다는 보장",
+              "correct": false
+            },
+            {
+              "en": "A promise that AI will never be used",
+              "kr": "AI를 절대 사용하지 않겠다는 약속",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean families and students living in the Philippines, local bookshops can be places to explore English- or Filipino-language books and support nearby businesses. A shop might also host a reading group or a cultural event that welcomes people from different backgrounds. Families can compare those community experiences with the convenience of AI-powered search. This article does not establish what any particular shop in the Philippines offers, so learners can investigate locally.",
+        "text_kr": "필리핀에 사는 한인 가족과 학생에게 지역 서점은 영어 또는 필리핀어 책을 살펴보고 가까운 사업체를 응원하는 장소가 될 수 있어요. 서점에 따라 독서 모임이나 다양한 배경의 사람들이 함께하는 문화 행사를 열 수도 있어요. 가족은 이런 공동체 경험과 AI 검색의 편리함을 비교해 볼 수 있어요. 이 기사가 필리핀의 특정 서점에 대해 알려 주는 것은 아니므로, 실제로 주변 서점에 무엇이 있는지 직접 알아보면 좋아요.",
+        "bilingual_en": "A local bookshop can connect readers with books, neighbors, and languages used in their community.",
+        "bilingual_kr": "동네 서점은 독자를 책과 이웃, 그리고 지역에서 쓰이는 여러 언어와 이어 줄 수 있어요.",
+        "speaking_en": "Describe one question you would ask a local bookshop about serving readers in your community.",
+        "speaking_kr": "우리 지역 독자들을 위해 무엇을 하는지 알아보려고 동네 서점에 물어볼 질문 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short suggestion for an event that could welcome Korean and Filipino readers.",
+        "writing_kr": "한인 독자와 필리핀 독자가 함께할 수 있는 행사 아이디어를 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "community",
+            "kr": "공동체"
+          },
+          {
+            "en": "local business",
+            "kr": "지역 사업체"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "AI may help a bookshop understand what readers search for, but collecting or using customer information raises questions about privacy and choice. At the same time, relying only on face-to-face service may not suit every customer. A thoughtful business could combine useful technology with human interaction, while being clear about how it uses data. The best balance may differ between readers and shops.",
+        "text_kr": "AI는 서점이 독자의 검색 관심사를 파악하도록 도울 수 있지만, 고객 정보를 모으거나 사용하는 일에는 개인정보와 선택권 문제가 따라와요. 반대로 대면 서비스에만 의존하면 모든 손님에게 편리하지 않을 수 있어요. 정보를 어떻게 쓰는지 투명하게 알리면서 기술과 사람의 소통을 함께 활용하는 방법을 생각해 볼 수 있어요. 적절한 균형은 독자와 서점마다 다를 수 있어요.",
+        "bilingual_en": "The challenge is not simply choosing between AI and people, but deciding how to use each responsibly.",
+        "bilingual_kr": "중요한 것은 AI와 사람 중 하나만 고르는 일이 아니라, 각각을 책임 있게 활용하는 방법을 찾는 일이에요.",
+        "speaking_en": "State whether a bookshop should use AI to personalize recommendations, and give one reason.",
+        "speaking_kr": "서점이 AI로 맞춤형 책 추천을 해야 하는지 입장을 정하고, 이유를 하나 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how a bookshop should balance AI and personal service.",
+        "writing_kr": "서점이 AI와 사람의 서비스를 어떻게 조화시켜야 할지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should a bookshop prioritize AI-powered convenience or human interaction to thrive?",
+        "debate_kr": "서점이 성장하려면 AI가 주는 편리함과 사람 사이의 소통 중 무엇을 더 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "privacy",
+            "kr": "개인정보 보호"
+          },
+          {
+            "en": "personalize",
+            "kr": "개인에 맞추다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What makes you choose one book over another?",
+      "Can an online recommendation replace browsing in a shop?",
+      "What event could make a bookshop more welcoming?"
+    ],
+    "suggestions_kr": [
+      "어떤 이유로 한 책을 다른 책보다 고르게 되나요?",
+      "온라인 추천이 서점에서 직접 둘러보는 경험을 대신할 수 있을까요?",
+      "어떤 행사가 서점을 더 친근한 공간으로 만들 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether a bookshop's human experience is more valuable to readers than AI-powered convenience?",
+      "question_kr": "서점의 사람 중심 경험이 AI가 주는 편리함보다 독자에게 더 가치 있는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, The Arts",
+      "aok_kr": "인간과학, 예술",
+      "wok_en": "Emotion, Reason",
+      "wok_kr": "감정, 이성",
+      "task_en": "Test the claim that physical bookshops offer something AI cannot: consider a reader who prefers shopping online and identify what evidence would help compare the experiences.",
+      "task_kr": "오프라인 서점은 AI가 제공할 수 없는 것을 준다는 주장을 검토해 봅시다. 온라인 쇼핑을 더 좋아하는 독자를 떠올리고, 두 경험을 비교하려면 어떤 근거가 필요한지 정리해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Support for Citizens Abroad",
+        "title_kr": "해외에 있는 국민 돕기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "People sometimes live, work, or travel far from their home country. If they face a serious problem abroad, they may need help understanding local services or contacting officials from their own country. A country's <span class=kw>consular attention</span> can help connect citizens with information and appropriate support. The article reports a call to look after Filipinos in Cuba.",
+        "text_kr": "사람들은 고국에서 멀리 떨어진 곳에서 살거나 일하고 여행하기도 해요. 해외에서 어려움을 겪으면 현지 서비스를 알아보거나 자국의 관계자에게 연락하는 데 도움이 필요할 수 있어요. 국가의 <span class=kw>영사 지원</span>은 국민이 필요한 정보와 적절한 도움을 찾도록 연결해 줄 수 있어요. 이 기사는 쿠바에 있는 필리핀 사람들의 복지에 관심을 기울여 달라는 요청을 전해요.",
+        "bilingual_en": "Living abroad does not mean a person must face every problem alone.",
+        "bilingual_kr": "해외에 산다고 해서 모든 어려움을 혼자 해결해야 하는 것은 아니에요.",
+        "speaking_en": "Name one kind of information a citizen abroad might need during a difficult situation.",
+        "speaking_kr": "해외에서 어려운 상황을 겪을 때 필요한 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence explaining why citizens abroad may need support.",
+        "writing_kr": "해외에 있는 국민이 도움을 필요로 할 수 있는 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "citizen",
+            "kr": "국민"
+          },
+          {
+            "en": "consular support",
+            "kr": "영사 지원"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it Matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A report that agencies should ensure people's welfare is a call to pay attention, not a detailed description of a plan. The headline does not specify which measures agencies should take or what difficulties Filipinos in Cuba are facing. Consular work can involve sharing reliable information and helping people find appropriate contacts, depending on the situation and available services. Clear, verified details matter before anyone concludes what action is needed.",
+        "text_kr": "관계 기관이 사람들의 복지를 챙겨야 한다는 보도는 관심을 기울이라는 요청이지, 구체적인 계획을 설명한 것은 아니에요. 이 기사 제목만으로는 어떤 조치를 취해야 하는지, 쿠바의 필리핀 사람들이 어떤 어려움을 겪는지 알 수 없어요. 상황과 이용할 수 있는 서비스에 따라 영사 업무는 신뢰할 만한 정보를 제공하거나 적절한 연락처를 안내하는 일을 포함할 수 있어요. 어떤 조치가 필요한지 판단하기 전에 확인된 구체적인 정보가 중요해요.",
+        "bilingual_en": "A call for help signals concern, but it does not tell us exactly what has happened or what response is planned.",
+        "bilingual_kr": "도움을 요청했다는 사실은 우려를 보여 주지만, 정확히 무슨 일이 있었는지 또는 어떤 대응이 계획됐는지 알려 주지는 않아요.",
+        "speaking_en": "Explain one thing the headline tells us and one thing it does not tell us.",
+        "speaking_kr": "기사 제목이 알려 주는 사실 한 가지와 알려 주지 않는 사실 한 가지를 구분해 말해 봅시다.",
+        "writing_en": "Write one careful follow-up question a reporter could ask an agency.",
+        "writing_kr": "기자가 관계 기관에 물어볼 수 있는 신중한 후속 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "welfare",
+            "kr": "복지, 안녕"
+          },
+          {
+            "en": "verify",
+            "kr": "확인하다"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline tell us about the requested action?",
+          "q_kr": "기사 제목은 요청된 조치에 대해 무엇을 알려 주나요?",
+          "opts": [
+            {
+              "en": "It gives a full list of specific measures.",
+              "kr": "구체적인 조치 목록을 모두 알려 준다.",
+              "correct": false
+            },
+            {
+              "en": "It calls for attention to Filipinos' welfare but does not name specific measures.",
+              "kr": "필리핀 사람들의 복지를 챙겨 달라고 요청하지만 구체적 조치는 밝히지 않는다.",
+              "correct": true
+            },
+            {
+              "en": "It confirms that every Filipino in Cuba faces the same problem.",
+              "kr": "쿠바의 모든 필리핀 사람이 같은 문제를 겪는다고 확인한다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean families living in the Philippines, this story can prompt practical questions about being abroad: where to find official travel advice, whom to contact in an emergency, and how to keep key documents accessible. Those questions do not mean that a particular danger exists. Families can use official Korean and Philippine government sources to check guidance relevant to their own situation. Supporting people abroad also reminds communities that reliable information and respectful concern matter across nationalities.",
+        "text_kr": "필리핀에 사는 한인 가족은 이 기사를 계기로 해외 생활에 필요한 실질적인 질문을 생각해 볼 수 있어요. 공식 여행 정보를 어디서 확인하는지, 긴급 상황에 누구에게 연락하는지, 중요한 서류를 어떻게 챙기는지 등을 알아볼 수 있어요. 이런 질문이 특정한 위험이 있다는 뜻은 아니에요. 가족은 자신에게 해당하는 안내를 한국과 필리핀 정부의 공식 자료에서 확인할 수 있어요. 해외에 있는 사람을 살피는 일은 국적과 관계없이 신뢰할 수 있는 정보와 배려가 중요하다는 점도 보여 줘요.",
+        "bilingual_en": "Knowing where to find official help is a useful habit for anyone living or travelling abroad.",
+        "bilingual_kr": "해외에 살거나 여행하는 사람이라면 공식적인 도움을 어디서 찾는지 알아 두는 습관이 유용해요.",
+        "speaking_en": "Describe one reliable source a Korean family in the Philippines could check for official travel guidance.",
+        "speaking_kr": "필리핀에 사는 한인 가족이 공식 여행 안내를 확인할 만한 믿을 수 있는 출처 한 가지를 말해 봅시다.",
+        "writing_en": "Make a short checklist of two things a family should know before travelling abroad.",
+        "writing_kr": "해외여행 전에 가족이 알아 두면 좋을 내용을 두 가지 체크리스트로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official source",
+            "kr": "공식 출처"
+          },
+          {
+            "en": "emergency contact",
+            "kr": "긴급 연락처"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "When people hear a call to protect citizens abroad, they may expect quick and visible action. Yet effective support depends on accurate information, the needs of the people involved, available resources, and what agencies are able to do. Public updates can build trust, but sharing personal details may put people's privacy at risk. Responsible attention should balance clear communication with respect for those affected.",
+        "text_kr": "해외 국민을 보호해 달라는 요청을 들으면 사람들은 빠르고 눈에 보이는 대응을 기대할 수 있어요. 하지만 효과적인 지원은 정확한 정보, 당사자들의 필요, 이용 가능한 자원, 기관이 할 수 있는 일에 따라 달라져요. 대중에게 진행 상황을 알리면 신뢰를 쌓을 수 있지만, 개인 정보를 공개하면 당사자의 사생활을 침해할 수도 있어요. 책임 있게 관심을 기울이려면 명확한 소통과 당사자에 대한 존중 사이에서 균형을 찾아야 해요.",
+        "bilingual_en": "Public concern can encourage action, but careful decisions need verified facts and respect for privacy.",
+        "bilingual_kr": "대중의 관심은 대응을 촉진할 수 있지만, 신중한 결정에는 확인된 사실과 사생활에 대한 존중이 필요해요.",
+        "speaking_en": "State what agencies should consider before publicly sharing details about citizens in distress.",
+        "speaking_kr": "어려움을 겪는 국민에 관한 정보를 공개하기 전에 기관이 고려해야 할 점을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph on how agencies can be transparent while protecting people's privacy.",
+        "writing_kr": "기관이 사람들의 사생활을 보호하면서도 투명하게 소통하는 방법에 대해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "When citizens abroad may need help, should agencies prioritize rapid public updates or protecting individuals' privacy?",
+        "debate_kr": "해외에 있는 국민이 도움을 필요로 할 때, 기관은 신속한 대국민 안내와 개인의 사생활 보호 중 무엇을 더 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "transparency",
+            "kr": "투명성"
+          },
+          {
+            "en": "privacy",
+            "kr": "사생활 보호"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What details would you need before judging whether agencies responded well?",
+      "How can citizens check whether overseas travel advice is reliable?",
+      "How can officials share updates without revealing private information?"
+    ],
+    "suggestions_kr": [
+      "기관의 대응이 적절했는지 판단하려면 어떤 정보가 더 필요할까요?",
+      "해외여행 안내가 믿을 만한지 어떻게 확인할 수 있을까요?",
+      "관계자들은 개인정보를 공개하지 않으면서 어떻게 상황을 알릴 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know what support people abroad need when a news report calls for action but gives few details?",
+      "question_kr": "뉴스 보도가 대응을 요청하지만 구체적인 내용을 거의 알려 주지 않을 때, 해외에 있는 사람들에게 어떤 지원이 필요한지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the assumption that a call to ensure welfare means a specific emergency has occurred: list what the report confirms, what remains unknown, and one source that could verify more.",
+      "task_kr": "복지를 챙겨 달라는 요청이 구체적인 긴급 상황이 발생했다는 뜻이라는 가정을 검토해 봅시다. 보도에서 확인되는 내용, 아직 모르는 내용, 더 확인할 수 있는 출처 한 가지를 정리해 봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Alcohol and Road Safety",
+        "title_kr": "음주와 도로 안전",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Alcohol can affect a person's judgement, attention, and reaction time. These changes can make driving more dangerous for the driver and others on the road. The report says the Department of Health linked <span class=kw>25%</span> of holiday road injuries to drunk driving. A safe plan is to avoid driving after drinking.",
+        "text_kr": "술은 판단력과 집중력, 반응 속도에 영향을 줄 수 있어요. 이런 변화는 운전자뿐 아니라 도로 위 다른 사람에게도 위험을 키울 수 있어요. 보도에 따르면 보건부는 휴일 교통사고 부상의 <span class=kw>25%</span>가 음주운전과 관련이 있다고 밝혔어요. 술을 마신 뒤에는 운전하지 않는 안전 계획을 세워야 해요.",
+        "bilingual_en": "After drinking, the safe choice is not to drive.",
+        "bilingual_kr": "술을 마셨다면 운전하지 않는 것이 안전한 선택이에요.",
+        "speaking_en": "Give one reason alcohol can make driving unsafe.",
+        "speaking_kr": "술을 마시면 운전이 위험해질 수 있는 이유 한 가지를 말해 봅시다.",
+        "writing_en": "Write one clear safety rule about drinking and driving.",
+        "writing_kr": "음주와 운전에 관한 안전 수칙 한 가지를 분명하게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reaction time",
+            "kr": "반응 속도"
+          },
+          {
+            "en": "road injury",
+            "kr": "교통사고 부상"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it Matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The report attributes one in four holiday road injuries to drunk driving, which is another way to express 25%. This percentage describes a share of reported injuries; it does not mean that one in four drivers was drunk. The article's safety message is to plan a way home before drinking and never rely on feeling alert enough to drive. A designated sober driver, public transport, or another safe ride can help prevent impaired driving.",
+        "text_kr": "보도는 휴일 교통사고 부상 4건 중 1건이 음주운전과 관련 있다고 전해요. 이는 25%라는 뜻이에요. 이 비율은 보도된 부상 가운데 해당하는 비중이지, 운전자 4명 중 1명이 술을 마셨다는 뜻은 아니에요. 안전하게 귀가할 방법은 술을 마시기 전에 미리 정하고, 운전할 만큼 멀쩡하다고 느끼는 것에 의존하지 않는 것이 중요해요. 술을 마시지 않은 지정 운전자, 대중교통, 안전한 차량 이동 방법 등을 이용할 수 있어요.",
+        "bilingual_en": "The 25% figure describes a share of injuries, not a share of all drivers.",
+        "bilingual_kr": "25%라는 수치는 전체 운전자 중 비율이 아니라 부상 중 해당 비중을 나타내요.",
+        "speaking_en": "Explain the difference between one in four injuries and one in four drivers.",
+        "speaking_kr": "부상 4건 중 1건이라는 말과 운전자 4명 중 1명이라는 말의 차이를 설명해 봅시다.",
+        "writing_en": "Write a two-step plan for getting home safely after a celebration.",
+        "writing_kr": "축하 모임 뒤 안전하게 귀가하는 두 단계 계획을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "attribute",
+            "kr": "~의 원인으로 보다",
+            "correct": true
+          },
+          {
+            "en": "designated driver",
+            "kr": "지정 운전자"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the reported 25% refer to?",
+          "q_kr": "보도된 25%는 무엇을 가리키나요?",
+          "opts": [
+            {
+              "en": "The share of holiday road injuries linked to drunk driving",
+              "kr": "음주운전과 관련된 휴일 교통사고 부상의 비중",
+              "correct": true
+            },
+            {
+              "en": "The share of all drivers who drank alcohol",
+              "kr": "술을 마신 전체 운전자의 비중",
+              "correct": false
+            },
+            {
+              "en": "The share of all holidays with a road crash",
+              "kr": "교통사고가 발생한 전체 휴일의 비중",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean families and students in the Philippines, the reminder applies whenever a celebration involves alcohol: decide how everyone will get home before the event begins. Agree on a sober driver, arrange a ride, or check safe public transport options in advance. Do not assume that someone is safe to drive because they feel fine. The statistic in the report concerns the figures cited by the Department of Health, so it should not automatically be treated as a rate for every place or year.",
+        "text_kr": "필리핀에 사는 한인 가족과 학생도 술이 있는 모임에 참석한다면 시작하기 전에 모두의 귀가 방법을 정해 두는 것이 좋아요. 술을 마시지 않을 운전자를 정하거나, 이동 수단을 예약하거나, 안전한 대중교통을 미리 알아볼 수 있어요. 운전자가 괜찮다고 느낀다는 이유만으로 안전하다고 여기면 안 돼요. 보도에 나온 통계는 보건부가 인용한 수치이므로 모든 지역이나 해마다 똑같이 적용되는 비율이라고 단정할 수는 없어요.",
+        "bilingual_en": "A safe ride home is easiest to arrange before anyone starts drinking.",
+        "bilingual_kr": "안전한 귀가 방법은 누군가 술을 마시기 전에 정하는 것이 가장 좋아요.",
+        "speaking_en": "Suggest a safe way home for a group of friends attending a celebration in the Philippines.",
+        "speaking_kr": "필리핀에서 축하 모임에 참석하는 친구들이 안전하게 귀가할 방법을 제안해 봅시다.",
+        "writing_en": "Write a short message reminding a friend to arrange a safe ride before a celebration.",
+        "writing_kr": "모임 전에 안전한 이동 수단을 정하라고 친구에게 보내는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "sober",
+            "kr": "술에 취하지 않은"
+          },
+          {
+            "en": "plan ahead",
+            "kr": "미리 계획하다"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A statistic can draw attention to a serious safety risk, but people need to understand exactly what it measures. The figure reported here is a share of holiday road injuries linked to drunk driving, not proof that every holiday or road has the same risk. Prevention can involve personal choices, safe transport options, public education, and enforcement of traffic laws. Effective responses use evidence without exaggerating what the evidence shows.",
+        "text_kr": "통계는 심각한 안전 위험에 사람들의 주의를 모을 수 있지만, 그 수치가 정확히 무엇을 나타내는지 이해해야 해요. 여기 소개된 수치는 휴일 교통사고 부상 중 음주운전과 관련된 비중이지, 모든 휴일이나 도로에서 위험이 같다는 증거는 아니에요. 예방을 위해서는 개인의 선택, 안전한 교통수단, 공공 교육, 교통법 집행 등을 함께 고려할 수 있어요. 효과적인 대응은 근거를 활용하되, 근거가 보여 주는 내용을 과장하지 않아요.",
+        "bilingual_en": "A useful safety message must be clear about both the danger and what the data actually measures.",
+        "bilingual_kr": "좋은 안전 메시지는 위험을 분명히 알리고, 통계가 실제로 무엇을 나타내는지도 정확히 설명해야 해요.",
+        "speaking_en": "State whether the reported statistic alone is enough to design a road-safety policy, and give one reason.",
+        "speaking_kr": "보도된 통계만으로 도로 안전 정책을 세우기에 충분한지 입장을 밝히고, 이유를 들어 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about which measures could reduce drunk-driving injuries.",
+        "writing_kr": "음주운전 부상을 줄이는 데 어떤 조치가 효과적일지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should governments focus more on stricter enforcement or on making safe rides home easier to access?",
+        "debate_kr": "정부는 음주운전 단속 강화와 안전한 귀가 수단을 더 쉽게 이용하도록 하는 일 중 어디에 더 집중해야 할까요?",
+        "vocab": [
+          {
+            "en": "enforcement",
+            "kr": "법 집행, 단속"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why is it useful to plan a ride before a celebration?",
+      "What does a percentage of injuries tell us, and what does it not tell us?",
+      "Which road-safety measure could help prevent drunk driving?"
+    ],
+    "suggestions_kr": [
+      "모임 전에 이동 수단을 계획하면 어떤 점이 좋을까요?",
+      "부상 비율은 무엇을 알려 주며, 무엇은 알려 주지 않나요?",
+      "음주운전을 예방하는 데 어떤 도로 안전 조치가 도움이 될까요?"
+    ],
+    "tok": {
+      "question_en": "What can a reported percentage of injuries tell us about drunk driving, and what further evidence is needed before applying it to another place or year?",
+      "question_kr": "보도된 부상 비율은 음주운전에 대해 무엇을 알려 주며, 이를 다른 지역이나 해에 적용하기 전에 어떤 추가 근거가 필요할까요?",
+      "aok_en": "Mathematics, Natural Sciences",
+      "aok_kr": "수학, 자연과학",
+      "wok_en": "Reason, Sense perception",
+      "wok_kr": "이성, 감각 지각",
+      "task_en": "Test the claim that one in four holiday road injuries linked to drunk driving means one in four drivers was drunk: identify what the statistic measures and what additional data would be needed to estimate the share of drivers.",
+      "task_kr": "휴일 교통사고 부상 4건 중 1건이 음주운전과 관련 있다는 말은 운전자 4명 중 1명이 술을 마셨다는 뜻이라는 주장을 검토해 봅시다. 통계가 무엇을 측정하는지 확인하고, 운전자 중 비율을 추정하려면 어떤 자료가 더 필요한지 정리해 봅시다."
+    }
+  }
+}

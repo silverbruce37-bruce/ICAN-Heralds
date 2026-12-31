@@ -1,0 +1,926 @@
+{
+  "edition_date": "2026-12-31",
+  "header_date_line": "THURSDAY, DECEMBER 31, 2026 | PHILIPPINES | VOL. 243",
+  "dashboard": {
+    "php_krw_rate": "20.73",
+    "weather_en": "27°C Clear",
+    "weather_kr": "27°C 맑음",
+    "date": "2026.12.31",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 33° / Low 25°",
+    "weather_range_kr": "최고 33° / 최저 25°",
+    "weather_pop": 67,
+    "date_iso": "2026-12-31",
+    "updated_at_pht": "2026-12-31 08:21 PHT"
+  },
+  "cover_story": {
+    "headline_en": "New Year truce takes effect after Kyiv-Moscow POW swap",
+    "headline_kr": "키이우·모스크바 포로 교환 뒤 새해 휴전 발효",
+    "subtitle_en": "A New Year truce has taken effect after Ukraine and Russia exchanged prisoners of war. Russia’s defense ministry says it is observing the ceasefire.",
+    "subtitle_kr": "우크라이나와 러시아가 포로를 교환한 뒤 새해 휴전이 발효됐습니다. 러시아 국방부는 휴전을 준수하고 있다고 밝혔습니다.",
+    "body_en": [
+      "A New Year truce between Kyiv and Moscow has gone into effect after the two sides exchanged prisoners of war, GMA News reported. The headline establishes the sequence of events, but does not provide details about the terms or duration of the truce.",
+      "In a separate report, Russia’s defense ministry said it is observing the ceasefire now in effect. That statement describes Russia’s position; the headlines do not independently establish how the truce is being observed by both sides or what happens next.",
+      "For Korean residents in the Philippines, the reports are a reminder to follow verified updates when international security news changes. A truce is a pause that depends on the parties observing it; trust requires clear information and accountability, not just the announcement of a pause."
+    ],
+    "body_kr": [
+      "GMA News에 따르면 키이우와 모스크바 사이의 새해 휴전은 양측의 전쟁포로 교환 뒤 발효됐습니다. 보도 제목은 사건의 순서를 전하지만, 휴전의 조건이나 기간은 밝히지 않았습니다.",
+      "별도의 보도에서 러시아 국방부는 현재 발효된 휴전을 준수하고 있다고 밝혔습니다. 이는 러시아 측의 입장을 전한 것으로, 양측이 휴전을 어떻게 이행하는지 또는 다음에 어떤 일이 벌어질지는 제목만으로 확인할 수 없습니다.",
+      "필리핀에 사는 한국인에게 이번 보도는 국제 안보 상황이 달라질 때 확인된 소식을 살펴야 한다는 점을 일깨웁니다. 휴전은 당사자들이 지켜야 유지되는 일시적 중단입니다. 신뢰를 위해서는 발표뿐 아니라 명확한 정보와 책임도 필요합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1014188/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/story/",
+    "image_seed": "cover-2026-12-31",
+    "image_query": "peace doves winter ceasefire",
+    "image_caption": "Illustration: A symbolic image of a winter ceasefire. (AI-generated, December 31, 2026)",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "PNP steps up security for New Year",
+    "headline_kr": "필리핀 경찰, 새해 맞아 경비 강화",
+    "lead_en": "Philstar reports that the Philippine National Police is intensifying New Year security. Korean residents can follow local advisories and check official updates as the holiday begins; the headline does not specify locations or measures.",
+    "lead_kr": "Philstar는 필리핀 경찰이 새해를 앞두고 경비를 강화한다고 보도했습니다. 한국인 거주자는 연휴를 맞아 현지 안내를 살피고 공식 소식을 확인할 수 있습니다. 보도 제목에는 구체적인 장소나 조치가 나오지 않았습니다.",
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2026/12/31/2580125/pnp-intensifies-new-year-security",
+    "image_seed": "feat-2026-12-31",
+    "image_query": "police New Year patrol",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Diesel and LPG prices set to go down",
+      "headline_kr": "경유·LPG 가격 인하 예정",
+      "summary_en": "Philstar reports that diesel and LPG prices are going down. The headline gives no price changes or effective date, so residents should check current local notices before budgeting.",
+      "summary_kr": "Philstar는 경유와 LPG 가격이 내려갈 예정이라고 보도했습니다. 제목에는 인하 폭이나 시행일이 나오지 않으므로, 가계 예산을 세우기 전 현지의 최신 안내를 확인하는 것이 좋습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/31/2580124/diesel-lpg-prices-going-down",
+      "image_seed": "news1-2026-12-31",
+      "image_query": "diesel pump LPG tank",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "How bookstores can thrive in the age of AI",
+      "headline_kr": "AI 시대, 서점이 살아남는 방법",
+      "summary_en": "Rappler’s Good Business feature looks at how bookstores can thrive as AI changes the landscape. It raises a question relevant to readers and small businesses: what can a physical bookshop offer beyond shelves?",
+      "summary_kr": "Rappler의 ‘Good Business’ 기사는 AI 시대에 서점이 어떻게 성장할 수 있는지 살펴봅니다. 독자와 소상공인 모두에게 서가를 넘어 오프라인 서점이 제공할 수 있는 것이 무엇인지 생각하게 합니다.",
+      "source_name": "Rappler",
+      "source_url": "https://www.rappler.com/business/good-beyond-bookshelf-how-bookstores-can-thrive-in-age-ai/",
+      "image_seed": "news2-2026-12-31",
+      "image_query": "bookstore readers browsing",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "Agencies urged to ensure welfare of Filipinos in Cuba",
+      "headline_kr": "쿠바 내 필리핀인 안전·복지 살펴야",
+      "summary_en": "Philstar reports a call for agencies to ensure the welfare of Filipinos in Cuba. The headline does not identify specific measures, but highlights the importance of consular attention to citizens abroad.",
+      "summary_kr": "Philstar는 쿠바에 있는 필리핀인의 복지를 챙겨야 한다는 관계 기관 대상 촉구를 전했습니다. 구체적인 조치는 제목에 나오지 않지만, 해외에 있는 자국민을 살피는 영사 업무의 중요성을 보여줍니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2026/12/31/2580121/ensure-welfare-pinoys-cuba-agencies-urged",
+      "image_seed": "news3-2026-12-31",
+      "image_query": "consular assistance overseas",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "One in four holiday road injuries linked to drunk driving, DOH says",
+      "headline_kr": "보건부 “연휴 교통 부상 4건 중 1건 음주운전 관련”",
+      "summary_en": "GMA News reports that the Department of Health attributed 25% of holiday road injuries to drunk driving. The report is a reminder to avoid driving after drinking and to plan a safe way home.",
+      "summary_kr": "GMA News는 보건부가 연휴 교통 부상의 25%가 음주운전과 관련 있다고 밝혔다고 보도했습니다. 술을 마신 뒤 운전하지 말고 안전한 귀가 방법을 미리 정하라는 경고입니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1014159/25-of-holiday-road-injuries-due-to-drunk-drinking-doh/story/",
+      "image_seed": "news4-2026-12-31",
+      "image_query": "safe holiday road",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "truce",
+    "pronunciation": "/truːs/",
+    "type": "noun",
+    "definition_en": "An agreement to stop fighting for a time.",
+    "definition_kr": "일정 기간 싸움을 멈추기로 한 합의.",
+    "example_en": "The truce began after the two sides exchanged prisoners.",
+    "example_kr": "양측이 포로를 교환한 뒤 휴전이 시작됐다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — A truce needs a shared rule: the sides agree to stop fighting for a time. Without that agreement, each side may act by a different expectation.",
+      "rule_kr": "01단계 — 휴전을 위해서는 함께 따를 규칙이 필요합니다. 양측이 일정 기간 싸움을 멈추기로 합의하지 않으면 서로 다른 기준으로 행동할 수 있습니다.",
+      "reality_en": "Step 02 — The rule can create safety and room to act. In real life, people can see whether it matters by checking whether the sides observe the pause.",
+      "reality_kr": "02단계 — 이 규칙은 안전과 행동할 여지를 만들 수 있습니다. 실제로 의미가 있는지는 당사자들이 멈춤을 지키는지 살펴보며 확인할 수 있습니다.",
+      "sandcastle_en": "Step 03 — The rule cracks if one side does not follow it or people cannot tell what is happening. Then the word can sound reassuring while the pause is not dependable.",
+      "sandcastle_kr": "03단계 — 한쪽이 약속을 지키지 않거나 상황을 확인하기 어렵다면 규칙에 금이 갑니다. 그러면 휴전이라는 말은 안심을 주는 듯해도 실제 멈춤은 믿기 어려울 수 있습니다.",
+      "new_axis_en": "Step 04 — Today’s report says the truce followed a prisoner exchange, and Russia’s defense ministry says it is observing it. Ask for a new measure of trust: clear information about what each side does, not only the announcement.",
+      "new_axis_kr": "04단계 — 오늘 보도는 포로 교환 뒤 휴전이 시작됐고 러시아 국방부가 이를 준수한다고 밝혔다는 점을 전합니다. 발표만이 아니라 양측의 행동을 확인할 수 있는 분명한 정보를 신뢰의 기준으로 삼아 보세요.",
+      "kid_prompt_en": "Connect the truce in today’s news to a rule your group needs, then write your own sentence: what would help everyone trust that rule?",
+      "kid_prompt_kr": "오늘 뉴스의 휴전을 우리 모임에 필요한 규칙과 연결해 보세요. 모두가 그 규칙을 믿도록 돕는 것은 무엇일지 한 문장으로 써 볼까요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that a temporary pause in conflict can build trust? Use today’s report about the truce and one reason to support your view.",
+    "det_question_kr": "일시적인 분쟁 중단이 신뢰를 쌓을 수 있다는 주장에 동의하나요, 동의하지 않나요? 오늘 휴전 보도와 이유 하나를 들어 의견을 설명하세요.",
+    "det_structure_en": "1. State your position. 2. Give a reason using the word “truce.” 3. Use the prisoner exchange or the reported ceasefire observance as evidence. 4. Close with what would make trust stronger.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. ‘휴전’이라는 말을 사용해 이유를 듭니다. 3. 포로 교환 또는 휴전 준수 보도를 근거로 씁니다. 4. 신뢰를 더 굳건하게 만들 조건을 말하며 마무리합니다.",
+    "det_link_en": "Use the cover story’s account of the prisoner exchange and Russia’s defense ministry statement as your evidence.",
+    "det_link_kr": "커버 스토리에 나온 포로 교환과 러시아 국방부의 발표를 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How do we know whether an announced truce is being observed when different parties may describe events differently?",
+    "tok_question_kr": "당사자마다 사건을 다르게 설명할 수 있을 때, 발표된 휴전이 실제로 지켜지는지 우리는 어떻게 알 수 있을까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "A public statement that a party is observing a ceasefire is evidence of that party’s position, but does not by itself establish how all parties are acting.",
+    "claim_kr": "한 당사자가 휴전을 지키고 있다고 한 공개 발표는 그 당사자의 입장을 보여주는 근거지만, 그것만으로 모든 당사자의 행동을 입증하지는 않습니다.",
+    "counterclaim_en": "A public statement may still be useful evidence, especially when it is specific and can later be compared with other information.",
+    "counterclaim_kr": "공개 발표도 유용한 근거가 될 수 있습니다. 특히 내용이 구체적이고 이후 다른 정보와 비교할 수 있다면 그렇습니다.",
+    "teded_keyword": "ceasefire monitoring",
+    "teded_why_en": "Look for a lesson explaining how observers gather and check evidence when parties agree to stop fighting.",
+    "teded_why_kr": "당사자들이 싸움을 멈추기로 했을 때 관찰자들이 어떻게 근거를 모으고 확인하는지 설명하는 내용을 찾아보세요.",
+    "think_task_en": "Separate what the headlines report from what they do not establish: identify the reported actions and one question that would need further evidence.",
+    "think_task_kr": "보도된 내용과 아직 입증되지 않은 내용을 나눠 보세요. 보도된 행동을 짚고 추가 근거가 필요한 질문 하나를 적으세요.",
+    "dig_deeper_en": "Find a primary statement from a party or a relevant official body about the ceasefire, then compare its wording with the GMA News headline without assuming the statement proves the whole situation.",
+    "dig_deeper_kr": "당사자 또는 관련 공식 기관이 낸 휴전 관련 1차 자료를 찾아 GMA News 제목과 표현을 비교하세요. 그 발표가 전체 상황을 입증한다고 미리 단정하지 마세요.",
+    "essay_task_en": "Write about 150 words on how we judge whether a truce is being observed. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Distinguish a public statement from independently checked evidence.",
+    "essay_task_kr": "휴전이 지켜지고 있는지 어떻게 판단할 수 있는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 공개 발표와 독립적으로 확인된 근거를 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "Kyiv and Moscow have exchanged prisoners of war, and a New Year truce has taken effect. Russia’s defense ministry says it is observing the ceasefire. People seeking reliable information need to distinguish a public statement from confirmed evidence, while the parties to the truce have an interest in how their actions are understood. A limited public update cannot answer every question, and too little information can leave people uncertain. Your plan must balance clear reporting, careful verification, and the risk of overstating what is known.",
+      "scenario_kr": "키이우와 모스크바는 전쟁포로를 교환했고 새해 휴전이 발효됐습니다. 러시아 국방부는 휴전을 준수하고 있다고 밝혔습니다. 정확한 정보를 원하는 사람들은 공개 발표와 확인된 근거를 구분해야 하며, 휴전 당사자들도 자신들의 행동이 어떻게 받아들여지는지에 관심이 있습니다. 제한된 공개 정보로는 모든 질문에 답할 수 없고, 정보가 너무 적으면 사람들은 상황을 알기 어렵습니다. 명확한 보도, 신중한 검증, 확인된 사실을 과장할 위험 사이에서 균형을 잡아야 합니다.",
+      "constraints": [
+        {
+          "en": "People seeking clear updates need timely information, while careful verification may require delaying or qualifying a claim.",
+          "kr": "명확한 소식을 원하는 사람들은 신속한 정보를 바라지만, 신중한 검증을 위해서는 보도를 늦추거나 표현에 단서를 달아야 할 수 있습니다."
+        },
+        {
+          "en": "Available reporting is limited: the headlines note the exchange and a Russian ministry statement, but do not specify the truce’s terms or duration.",
+          "kr": "현재 보도에는 한계가 있습니다. 제목은 포로 교환과 러시아 국방부의 발표를 전하지만 휴전의 조건이나 기간은 밝히지 않습니다."
+        },
+        {
+          "en": "If reporting moves too quickly from a statement to a conclusion, people relying on accurate updates bear the cost of possible overstatement.",
+          "kr": "발표를 곧바로 확정적인 결론으로 옮겨 보도하면, 정확한 소식에 의존하는 사람들이 과장 보도의 피해를 입을 수 있습니다."
+        }
+      ],
+      "question_en": "Design a reporting plan that balances speed, verification, and public clarity using the limited information available. Explain what you would sacrifice first and what you would safeguard, and justify how your plan handles uncertainty and accountability.",
+      "question_kr": "현재 제한된 정보를 바탕으로 신속성, 검증, 대중의 이해를 균형 있게 다루는 보도 계획을 설계하세요. 무엇을 먼저 양보하고 무엇을 지킬지 설명하고, 불확실성과 책임 문제를 계획에 어떻게 반영할지 근거를 들어 쓰세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan be carried out with the information and time available?",
+          "kr": "실현 가능성 — 현재 이용할 수 있는 정보와 시간으로 계획을 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost if the update is late or overstated?",
+          "kr": "의도하지 않은 결과 — 소식이 늦거나 과장될 경우 누가 그 비용을 부담하는가"
+        },
+        {
+          "en": "Evidence and accountability — how will claims be checked, and who corrects an error?",
+          "kr": "근거와 책임 — 주장을 어떻게 확인하며, 오류가 나면 누가 바로잡는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "truce",
+          "meaning_en": "An agreement to stop fighting for a time",
+          "meaning_kr": "일정 기간 싸움을 멈추기로 한 합의",
+          "role_in_dilemma_en": "Truce names the agreement at the center of the story, whose observance must be reported without claiming more than the evidence supports.",
+          "role_in_dilemma_kr": "휴전은 이야기의 핵심 합의를 가리키며, 근거가 뒷받침하는 범위를 넘지 않도록 이행 상황을 보도해야 합니다."
+        },
+        {
+          "word": "verification",
+          "meaning_en": "The process of checking that something is true",
+          "meaning_kr": "어떤 내용이 사실인지 확인하는 과정",
+          "role_in_dilemma_en": "Verification describes the work needed before turning the Russian ministry’s statement into a broader claim about what both sides are doing.",
+          "role_in_dilemma_kr": "검증은 러시아 국방부의 발표를 양측의 전반적인 행동에 대한 주장으로 넓히기 전에 필요한 확인 작업을 가리킵니다."
+        },
+        {
+          "word": "uncertainty",
+          "meaning_en": "The state of not knowing something for sure",
+          "meaning_kr": "어떤 일을 확실히 알지 못하는 상태",
+          "role_in_dilemma_en": "Uncertainty marks what remains unknown because the headlines do not give the truce’s terms or duration.",
+          "role_in_dilemma_kr": "불확실성은 보도 제목에 휴전의 조건과 기간이 나오지 않아 아직 알 수 없는 부분을 보여줍니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "The truce is the agreement to stop fighting; verification is the checking needed before making a wider claim. Uncertainty names what the report leaves unknown, so speed and confidence cannot be treated as the same thing.",
+          "body_kr": "휴전은 싸움을 멈추기로 한 합의이고, 검증은 더 넓은 주장을 하기 전에 필요한 확인입니다. 불확실성은 보도에 남아 있는 미확인 부분을 가리키므로, 신속함과 확신을 같은 것으로 볼 수 없습니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "People want clear information, while reporters must avoid presenting a ministry’s statement as proof of both sides’ conduct. The rule cracks when a claim outruns the evidence; the headlines do not settle the truce’s terms, duration, or full observance.",
+          "body_kr": "사람들은 분명한 정보를 원하지만, 기자는 한 국방부의 발표를 양측 행동의 증거처럼 제시하지 않아야 합니다. 주장이 근거를 앞서면 규칙에 금이 갑니다. 보도 제목은 휴전의 조건과 기간, 전체적인 이행 여부를 확정하지 않습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF the update is published quickly with clear attribution, THEN readers get speed, but must live with uncertainty about what is independently confirmed. IF publication waits for more verification, THEN the claim may be firmer, but readers wait longer for information.",
+          "body_kr": "IF 출처를 분명히 밝히며 신속히 보도하면 THEN 독자는 빨리 소식을 얻지만, 독립적으로 확인된 내용이 무엇인지 불확실할 수 있습니다. IF 추가 검증을 기다리면 THEN 주장은 더 단단해질 수 있지만 독자는 정보를 더 늦게 받습니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of accountable clarity: publish what is known with attribution, label what remains uncertain, and update the account when stronger verification appears. Protect accuracy first while making the limits of the evidence visible.",
+          "body_kr": "책임 있는 명확성을 기준으로 삼으세요. 확인된 내용은 출처와 함께 전하고, 불확실한 점은 표시하며, 더 확실한 검증이 나오면 보도를 갱신합니다. 근거의 한계를 드러내면서 정확성을 먼저 지키세요."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2026-12-31",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which word names the agreement at the center of the report?",
+          "question_kr": "보도의 중심에 있는 합의를 가리키는 단어는 무엇인가요?",
+          "options": [
+            {
+              "en": "truce",
+              "kr": "truce",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "verification",
+              "kr": "verification",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "uncertainty",
+              "kr": "uncertainty",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This identifies the shared pause that the report says took effect.",
+          "explain_kr": "보도에서 발효됐다고 전한 공동의 중단 합의를 짚어낸 답입니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the key evidence gap a careful reader should notice?",
+          "question_kr": "주의 깊은 독자가 알아차려야 할 핵심 근거의 빈틈은 무엇인가요?",
+          "options": [
+            {
+              "en": "The headlines do not establish the truce’s terms, duration, or full observance.",
+              "kr": "The headlines do not establish the truce’s terms, duration, or full observance.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines say no prisoners were exchanged.",
+              "kr": "The headlines say no prisoners were exchanged.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines confirm what both sides will do next.",
+              "kr": "The headlines confirm what both sides will do next.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This separates reported facts from details the headlines do not provide.",
+          "explain_kr": "보도된 사실과 제목에서 확인할 수 없는 세부 내용을 구분하게 해 줍니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch captures the real trade-off in the reporting plan?",
+          "question_kr": "보도 계획에서 실제 상충 관계를 나타내는 선택지는 무엇인가요?",
+          "options": [
+            {
+              "en": "Publish quickly with attribution for speed, or wait for more verification and delay the update.",
+              "kr": "Publish quickly with attribution for speed, or wait for more verification and delay the update.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Publish the ministry statement as proof of both sides’ actions.",
+              "kr": "Publish the ministry statement as proof of both sides’ actions.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Avoid reporting the prisoner exchange because it creates uncertainty.",
+              "kr": "Avoid reporting the prisoner exchange because it creates uncertainty.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This shows the tension between timely information and stronger verification.",
+          "explain_kr": "신속한 정보와 더 확실한 검증 사이의 긴장을 보여주는 선택입니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard best handles both what is known and what is not?",
+          "question_kr": "확인된 내용과 확인되지 않은 내용을 모두 가장 잘 다루는 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Attribute claims, label uncertainty, and update when stronger verification appears.",
+              "kr": "Attribute claims, label uncertainty, and update when stronger verification appears.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Treat the first public statement as the complete account.",
+              "kr": "Treat the first public statement as the complete account.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Wait until every detail is known before telling readers anything.",
+              "kr": "Wait until every detail is known before telling readers anything.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard protects accuracy while still giving readers useful information.",
+          "explain_kr": "이 기준은 독자에게 유용한 정보를 주면서도 정확성을 지킵니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Publish an attributed update promptly",
+          "label_kr": "출처를 밝히고 신속히 보도하기",
+          "summary_en": "Give readers timely information while clearly identifying its source.",
+          "summary_kr": "출처를 분명히 밝히면서 독자에게 신속히 소식을 전합니다.",
+          "attack_en": "A fast update may make a ministry’s statement seem like proof of the whole situation. Readers who rely on it could bear the cost if the wording overstates what is known.",
+          "attack_kr": "빠른 보도로 국방부 발표가 전체 상황을 입증하는 것처럼 보일 수 있습니다. 표현이 확인된 범위를 넘으면 그 소식에 의존한 독자들이 피해를 볼 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Hold the update until more verification",
+          "label_kr": "추가 검증을 마칠 때까지 보도를 보류하기",
+          "summary_en": "Protect readers from claims that go beyond the available evidence.",
+          "summary_kr": "현재 근거가 뒷받침하지 않는 주장에서 독자를 보호합니다.",
+          "attack_en": "Waiting for stronger verification may leave readers without a timely account of the truce and prisoner exchange. People seeking clear updates bear the cost of that delay.",
+          "attack_kr": "더 확실한 검증을 기다리면 독자들은 휴전과 포로 교환에 관한 소식을 제때 받지 못할 수 있습니다. 명확한 소식을 원하는 사람들이 지연의 부담을 집니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "truce",
+      "stage1": {
+        "sentence_en": "A ______ has taken effect after Kyiv and Moscow exchanged prisoners of war.",
+        "sentence_kr": "키이우와 모스크바가 전쟁포로를 교환한 뒤 ______가 발효됐습니다.",
+        "answer": "truce",
+        "accept": [
+          "truce",
+          "truces"
+        ],
+        "explain_en": "Truce fits because it means an agreement to stop fighting for a time.",
+        "explain_kr": "truce는 일정 기간 싸움을 멈추기로 한 합의를 뜻하므로 문장에 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "What rule would help your family or study group keep a promise when plans change?",
+        "prompt_kr": "계획이 바뀌어도 가족이나 공부 모임이 약속을 지키도록 돕는 규칙은 무엇인가요?",
+        "example_en": "Our truce is to pause the argument and listen to each person before deciding.",
+        "example_kr": "우리의 휴전 규칙은 결정하기 전에 말다툼을 멈추고 각자의 말을 듣는 것입니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that keeping a promise matters more than making it quickly? Use “truce” in your answer.",
+        "prompt_kr": "약속을 빨리 하는 것보다 지키는 일이 더 중요하다는 데 동의하나요? 답에 ‘truce’를 사용하세요.",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the truce of …",
+            "hint_kr": "… 왜냐하면 …의 휴전은 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that keeping a promise matters more than making it quickly because a truce only helps when people follow it. For this reason, clear actions matter."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "truce",
+        "truces",
+        "truceed",
+        "truceing",
+        "the truce"
+      ],
+      "evidence_words": [
+        "Kyiv",
+        "Moscow",
+        "prisoners of war",
+        "New Year truce",
+        "ceasefire",
+        "defense ministry"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2026-12-30",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "1a2c293d4f37fc5a",
+    "title": "How to spot a fad diet",
+    "title_kr": "유행 다이어트를 알아보는 법",
+    "speaker": "Mia Nacamulli",
+    "summary_en": "Conventional wisdom about diets, including government health recommendations, seems to change all the time. And yet ads routinely come out claiming to have THE answer about what we should eat. So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us? Mia Nacamulli gives the facts on fad diets.",
+    "summary_kr": "식단에 대한 일반적인 생각과 정부의 건강 권고는 늘 바뀌는 것처럼 보입니다. 그런데도 광고는 우리가 무엇을 먹어야 하는지에 대한 ‘정답’을 알려 주겠다고 자주 나섭니다. 실제로 건강에 좋은 식단과 광고가 좋다고 믿게 하려는 식단을 어떻게 구별할 수 있을까요? 미아 나카물리가 유행 다이어트에 관한 사실을 알려 줍니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=8V15Z-yyiVg",
+    "youtube_id": "8V15Z-yyiVg",
+    "thumbnail": "https://img.youtube.com/vi/8V15Z-yyiVg/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us?",
+        "q_kr": "실제로 건강에 좋은 식단과 광고가 좋다고 믿게 하려는 식단을 어떻게 구별할 수 있을까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow each step to see how to judge a diet claim instead of trusting a catchy promise.",
+      "intro_kr": "눈길을 끄는 약속을 그대로 믿기보다, 각 단계를 따라 식단 광고를 판단해 보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us?",
+          "q_kr": "실제로 건강에 좋은 식단과 광고가 좋다고 믿게 하려는 식단을 어떻게 구별할 수 있을까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Notice the promise",
+              "title_kr": "약속을 살펴보기",
+              "text_en": "A diet ad may promise quick results or claim that one food is the secret to health. Such simple promises can make people want to try the diet right away.",
+              "text_kr": "다이어트 광고는 빠른 결과를 약속하거나 특정 음식 하나가 건강의 비결이라고 주장할 수 있습니다. 이런 단순한 약속은 사람들이 곧바로 그 식단을 시도하고 싶게 만들 수 있습니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Check the evidence",
+              "title_kr": "근거 확인하기",
+              "text_en": "A strong claim needs reliable evidence, not just a dramatic story or an influencer's success photo. Check whether trustworthy health sources support the advice and whether it makes sense for people broadly, not just one person.",
+              "text_kr": "주장을 뒷받침하려면 극적인 경험담이나 유명인의 성공 사진만이 아니라 믿을 만한 근거가 필요합니다. 신뢰할 수 있는 건강 정보가 그 조언을 뒷받침하는지, 한 사람에게만 맞는 방법이 아니라 여러 사람에게도 타당한지 살펴보세요."
+            },
+            {
+              "step": "03",
+              "title_en": "Look at the whole pattern",
+              "title_kr": "식단 전체를 살펴보기",
+              "text_en": "A healthy eating pattern is not usually proven by one magic ingredient or a promise to cut out whole food groups. Look for balanced, realistic advice and ask a qualified health professional if you are unsure.",
+              "text_kr": "건강한 식습관은 보통 특별한 음식 하나나 식품군 전체를 끊으라는 약속만으로 입증되지 않습니다. 균형 있고 실천할 수 있는 조언인지 살펴보고, 확신이 서지 않으면 자격을 갖춘 의료 전문가에게 물어보세요."
+            }
+          ],
+          "answer_en": "We can distinguish healthy advice from advertising by checking reliable evidence and looking for balanced, realistic guidance rather than quick-fix promises.",
+          "answer_kr": "건강에 좋은 조언과 광고를 구별하려면 빠른 해결책을 약속하는 말보다 믿을 만한 근거와 균형 있고 실천 가능한 지침을 살펴보면 됩니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "The habit of checking claims is useful in science, mathematics, and everyday decisions.",
+      "intro_kr": "주장의 근거를 확인하는 습관은 과학, 수학, 일상 속 판단에 두루 쓸모가 있습니다.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "The body needs a range of nutrients",
+          "title_kr": "몸에는 다양한 영양소가 필요해요",
+          "text_en": "Food provides different nutrients that support the body's needs, so one ingredient cannot stand in for every kind of food. Thinking about an overall eating pattern is more useful than treating a single food as a miracle cure.",
+          "text_kr": "음식마다 몸에 필요한 영양소가 다르므로, 한 가지 음식이 모든 식품을 대신할 수는 없습니다. 특정 음식을 만능 해결책으로 여기기보다 식습관 전체를 살펴보는 편이 더 유용합니다."
+        },
+        {
+          "tag_en": "mathematics",
+          "tag_kr": "수학",
+          "title_en": "Compare claims with fair evidence",
+          "title_kr": "공정한 근거로 주장을 비교해요",
+          "text_en": "One person's success story is a small sample, so it cannot show by itself that a diet works for everyone. In maths and science, we look at how information was collected and compare more than one piece of evidence.",
+          "text_kr": "한 사람의 성공담은 아주 작은 사례이므로, 그것만으로 그 식단이 모두에게 효과가 있다고 말할 수는 없습니다. 수학과 과학에서는 정보가 어떻게 모였는지 살피고 여러 근거를 비교합니다."
+        },
+        {
+          "tag_en": "social studies",
+          "tag_kr": "사회",
+          "title_en": "A truce is not a lasting solution",
+          "title_kr": "휴전은 영구적인 해결과 달라요",
+          "text_en": "A truce is an agreement to stop fighting for a time; it does not necessarily settle the underlying conflict. In the same way, a short-term promise is not proof that a diet supports health in the long run.",
+          "text_kr": "휴전은 일정 기간 싸움을 멈추기로 한 합의이지, 갈등의 근본 원인을 반드시 해결했다는 뜻은 아닙니다. 이와 비슷하게, 단기간의 효과를 약속한다고 해서 그 식단이 장기적으로 건강에 도움이 된다는 증거가 되는 것은 아닙니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: truce",
+        "title_kr": "오늘의 단어: truce",
+        "text_en": "Today’s paper word is “truce” — An agreement to stop fighting for a time. Connect it with today’s cover story: New Year truce takes effect after Kyiv-Moscow POW swap",
+        "text_kr": "오늘의 신문 단어는 ‘truce’ — 일정 기간 싸움을 멈추기로 한 합의. 오늘의 커버 스토리와 연결해 보세요: 키이우·모스크바 포로 교환 뒤 새해 휴전 발효",
+        "word": "truce",
+        "word_def_en": "An agreement to stop fighting for a time.",
+        "word_def_kr": "일정 기간 싸움을 멈추기로 한 합의.",
+        "cover_en": "New Year truce takes effect after Kyiv-Moscow POW swap",
+        "cover_kr": "키이우·모스크바 포로 교환 뒤 새해 휴전 발효",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Explore these questions to learn more about weight, eating disorders, and cholesterol.",
+      "intro_kr": "체중, 섭식 장애, 콜레스테롤에 대해 더 알아보는 질문을 살펴보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "Is it possible to lose weight fast?",
+          "url": "https://www.youtube.com/watch?v=P7yM0TKvUm4",
+          "youtube_id": "P7yM0TKvUm4",
+          "thumbnail": "https://img.youtube.com/vi/P7yM0TKvUm4/maxresdefault.jpg",
+          "question_en": "What factors affect how quickly a person can lose weight, and why might fast results be hard to maintain?",
+          "question_kr": "체중이 줄어드는 속도에는 어떤 요인이 영향을 주며, 빠른 결과를 유지하기 어려울 수 있는 이유는 무엇일까요?"
+        },
+        {
+          "index": 1,
+          "title": "Why are eating disorders so hard to treat?",
+          "url": "https://www.youtube.com/watch?v=3Bax8ijH038",
+          "youtube_id": "3Bax8ijH038",
+          "thumbnail": "https://img.youtube.com/vi/3Bax8ijH038/maxresdefault.jpg",
+          "question_en": "Why can eating disorders be difficult to treat, and what kinds of support may help?",
+          "question_kr": "섭식 장애는 왜 치료하기 어려울 수 있으며, 어떤 지원이 도움이 될까요?"
+        },
+        {
+          "index": 2,
+          "title": "What actually causes high cholesterol?",
+          "url": "https://www.youtube.com/watch?v=EixIyh1gshM",
+          "youtube_id": "EixIyh1gshM",
+          "thumbnail": "https://img.youtube.com/vi/EixIyh1gshM/maxresdefault.jpg",
+          "question_en": "What factors can affect cholesterol levels, and why is it too simple to blame just one food?",
+          "question_kr": "콜레스테롤 수치에는 어떤 요인이 영향을 주며, 특정 음식 하나만 탓하는 것이 왜 지나치게 단순한 설명일까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Connect the science of nutrition with careful evaluation of claims.",
+      "intro_kr": "영양에 관한 과학과 주장을 신중히 따져 보는 태도를 연결해 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how to judge a diet claim. Use at least two concepts, and connect a quick promise to the need for reliable evidence.",
+      "prompt_kr": "식단에 관한 주장을 어떻게 판단할지 영어 2~3문장으로 써 보세요. 개념을 두 가지 이상 사용하고, 빠른 결과를 약속하는 말과 믿을 만한 근거의 필요성을 연결하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "evidence",
+          "label_en": "Reliable evidence",
+          "label_kr": "믿을 만한 근거",
+          "keywords": [
+            "evidence",
+            "proof",
+            "research"
+          ]
+        },
+        {
+          "id": "balance",
+          "label_en": "Balanced eating",
+          "label_kr": "균형 잡힌 식습관",
+          "keywords": [
+            "balanced",
+            "variety",
+            "nutrients"
+          ]
+        },
+        {
+          "id": "fad",
+          "label_en": "Fad diet claims",
+          "label_kr": "유행 다이어트 주장",
+          "keywords": [
+            "fad diet",
+            "quick-fix",
+            "promise"
+          ]
+        }
+      ],
+      "model_en": "A fad diet may promise a quick fix, but that promise is not proof. Check reliable evidence and look for balanced advice that includes a variety of foods and nutrients.",
+      "model_kr": "유행 다이어트는 빠른 해결책을 약속할 수 있지만, 그 약속이 곧 증거는 아닙니다. 믿을 만한 근거를 확인하고 다양한 음식과 영양소를 포함한 균형 잡힌 조언인지 살펴보세요."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2026-12-31",
+    "theme": {
+      "id": "rockets_exploration",
+      "icon": "🚀",
+      "en": "Rockets · Space Exploration",
+      "kr": "로켓 · 우주탐사",
+      "weekday_index": 3,
+      "weekday_en": "Thursday",
+      "weekday_kr": "목요일"
+    },
+    "apod": {
+      "date": "2026-12-30",
+      "title": "Geminids Above the Road to a New Year",
+      "title_kr": "Geminids Above the Road to a New Year",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Likai Lin",
+      "credit_line": "NASA APOD · 2026.12.30 · Credit & Copyright: Likai Lin",
+      "reference_credit": "NASA APOD · 2026.12.30 · Likai Lin",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids. For the Geminids, the parent body is asteroid 3200 Phaethon. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the Carina Nebula and the Milky Way add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles from the Sun, cosmic rays from supernovas and black holes, and heaps of neutrinos from many sources. Look for more meteor showers in the New Year! The Quadrantids will peak around January 3rd with limited interference from moonlight.",
+      "explanation_kr": "How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids. For the Geminids, the parent body is asteroid 3200 Phaethon. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the Carina Nebula and the Milky Way add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles from the Sun, cosmic rays from supernovas and black holes, and heaps of neutrinos from many sources. Look for more meteor showers in the New Year! The Quadrantids will peak around January 3rd with limited interference from moonlight.",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026.",
+      "summary_kr": "How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "🚀",
+          "tag_en": "Rockets",
+          "tag_kr": "로켓",
+          "title_en": "To go up, throw mass down",
+          "title_kr": "위로 가려면 아래로 내뱉어라",
+          "text_en": "A rocket moves forward by pushing hot gas backward — Newton’s third law in action. That is why rockets carry so much fuel, and why the first few minutes of flight are the hardest.",
+          "text_kr": "로켓은 뜨거운 가스를 뒤로 내뿜으며 앞으로 나아갑니다. 뉴턴의 작용-반작용 법칙 그대로입니다. 그래서 로켓에는 연료가 가득 필요하고, 이륙 직후 몇 분이 가장 어렵습니다."
+        },
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "black hole",
+          "meaning_en": "a place where gravity is so strong that not even light can escape",
+          "meaning_kr": "빛조차 빠져나오지 못할 만큼 중력이 센 곳",
+          "example_en": "Astronomers used the idea of “black hole” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘black hole’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "supernova",
+          "meaning_en": "the explosive death of a massive star",
+          "meaning_kr": "무거운 별이 폭발하며 끝나는 순간",
+          "example_en": "Astronomers used the idea of “supernova” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘supernova’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "orbit",
+          "meaning_en": "the curved path of an object around a planet or star",
+          "meaning_kr": "천체가 행성이나 별 주위를 도는 굽은 길",
+          "example_en": "Astronomers used the idea of “orbit” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘orbit’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “Geminids Above the Road to a New Year”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘Geminids Above the Road to a New Year’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of Geminids Above the Road to a New Year because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": []
+  }
+}

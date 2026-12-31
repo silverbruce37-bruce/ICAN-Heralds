@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-31",
+    "vol": 243,
+    "cover_en": "New Year truce takes effect after Kyiv-Moscow POW swap",
+    "cover_kr": "키이우·모스크바 포로 교환 뒤 새해 휴전 발효",
+    "headlines_en": [
+      "PNP steps up security for New Year",
+      "Diesel and LPG prices set to go down",
+      "How bookstores can thrive in the age of AI",
+      "Agencies urged to ensure welfare of Filipinos in Cuba",
+      "One in four holiday road injuries linked to drunk driving, DOH says"
+    ],
+    "headlines_kr": [
+      "필리핀 경찰, 새해 맞아 경비 강화",
+      "경유·LPG 가격 인하 예정",
+      "AI 시대, 서점이 살아남는 방법",
+      "쿠바 내 필리핀인 안전·복지 살펴야",
+      "보건부 “연휴 교통 부상 4건 중 1건 음주운전 관련”"
+    ],
+    "tags": [
+      "Economy",
+      "Security",
+      "Culture",
+      "Cooperation",
+      "Safety"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "vol": 242,
     "cover_en": "DepEd turns to school-level reforms after PISA gains",

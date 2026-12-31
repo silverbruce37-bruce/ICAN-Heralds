@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:20:52.018872+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014188/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows/story/",
+      "summary": "KYIV-- The second two-day holiday ceasefire between Russia and Ukraine went into effect early on Thursday, a day after the two sides exchanged prisoners and Russia pounded Ukrainian targets, triggering widespread blackouts while Ukraine als",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T08:06:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Good Business] Beyond the bookshelf: How bookstores can thrive in the age of AI",
+      "link": "https://www.rappler.com/business/good-beyond-bookshelf-how-bookstores-can-thrive-in-age-ai/",
+      "summary": "Technology should not replace the bookstore experience. It should help extend it.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T08:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014187/yemen-s-houthis-urge-evacuation-of-riyadh-commercial-tower-say-it-is-a-target/story/",
+      "summary": "Yemen's Houthis urged people to immediately evacuate Al Majdoul Tower in the Saudi capital Riyadh, saying in a statement early on Thursday the 54-storey commercial skyscraper on King Fahd Road had become a target for their forces.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T07:49:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "UK family sentenced over 84 dogs kept in 'filth and squalor'",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014186/uk-family-sentenced-over-84-dogs-kept-in-filth-and-squalor/story/",
+      "summary": "A UK court Wednesday handed a husband and wife suspended sentences for animal welfare offenses after they kept 84 dogs in squalid conditions.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T06:22:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Russian defense ministry says it is observing ceasefire now in effect",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014185/russian-defense-ministry-says-it-is-observing-ceasefire-now-in-effect/story/",
+      "summary": "Russia's Defense Ministry said early on Thursday that the New Year's ceasefire arranged with US assistance was now in effect and its forces were observing it.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T05:40:12+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pope Leo appointed Filipino priests to key posts in PH and abroad in 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014183/pope-leo-appointed-filipino-priests-to-key-posts-in-ph-and-abroad-in-2026/story/",
+      "summary": "In the past year, the Filipino clergy saw a colleague appointed to a high-ranking position in the Vatican while several others were chosen to lead dioceses, according to CBCP News.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T04:09:03+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cardinal accused of sexually assaulting women steps down as archbishop",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014182/cardinal-accused-of-sexually-assaulting-women-steps-down-as-archbishop/story/",
+      "summary": "An influential Catholic cardinal accused of sexual assault by at least five women according to an AFP investigation has stepped down as archbishop of Rabat, the Vatican said on Wednesday.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T03:50:52+08:00",
+      "cite": true
+    },
+    {
+      "title": "Thanksgiving procession in honor of Jesus Nazareno 'solemn, fast-paced,' says Church officials",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1014181/thanksgiving-procession-in-honor-of-jesus-nazareno-solemn-fast-paced-says-church-officials/story/",
+      "summary": "The Thanksgiving procession held on Wednesday evening, December 30, 2026, in honor of Jesus Nazareno was \"solemn and fast-paced,\" according to Minor Basilica and National Shrine of Jesus Nazareno officials.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T02:08:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rider, patay matapos magulungan ng bus sa Bulacan",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014180/rider-patay-matapos-magulungan-ng-bus-sa-bulacan/story/",
+      "summary": "Nasawi ang isang motorcycle rider nang bigla itong matumba at magulungan ng bus sa San Miguel, Bulacan.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T01:44:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ina at 2 niyang anak, nasawi nang mabangga ng truck ang sinasakyan nilang tricycle sa South Cotabato",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014179/ina-at-2-niyang-anak-nasawi-nang-mabangga-ng-truck-ang-sinasakyan-nilang-tricycle-sa-south-cotab/story/",
+      "summary": "Nasawi ang isang ginang at dalawa niyang anak nang mabangga ang truck ang sinasakyan nilang tricycle sa Polomonoc, South Cotabato.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T01:35:05+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pampasaherong bus na wala ang driver dahil umihi umano, umatras at bumangga sa isang bahay sa Bataan",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014178/pampasaherong-bus-na-wala-ang-driver-dahil-umihi-umano-umatras-at-bumangga-sa-isang-bahay-sa-bat/story/",
+      "summary": "Napinsala ang bahagi ng isang bahay sa Morong, Bataan matapos salpukin ng isang pampasaherong bus na umatras.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2026-12-31T01:07:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "P18.46 billion in smuggled goods seized since 2024",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580112/p1846-billion-smuggled-goods-seized-2024",
+      "summary": "More than P18 billion worth of smuggled goods have been seized and 248 people arrested since the enactment of the Anti-Agricultural Economic Sabotage Act in September 2024, Malacañang reported yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Carpio banks on youth to push anti-dynasty measure",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580116/carpio-banks-youth-push-anti-dynasty-measure",
+      "summary": "Retired Supreme Court senior associate justice Antonio Carpio is counting on the youth to help gather signatures for a people’s initiative seeking to end political dynasties.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cyclone names in 2027 revealed",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580118/cyclone-names-2027-revealed",
+      "summary": "As the year comes to a close, names of tropical cyclones in 2027 have been announced by the Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ensure welfare of Pinoys in Cuba, agencies urged",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580121/ensure-welfare-pinoys-cuba-agencies-urged",
+      "summary": "Senate committee on migrant workers chairman Sen. Raffy Tulfo expressed concern over the situation of Filipinos living and working in Cuba following the United States’ launch of large-scale military strikes in Havana on Dec. 28.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "China claims of Pinoy fisherfolk spies hit",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580123/china-claims-pinoy-fisherfolk-spies-hit",
+      "summary": "Claims that Filipino fisherfolk are being rewarded to provoke China through the Kadiwa livelihood program have been denounced by the Philippine Coast Guard.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Diesel, LPG prices going down",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580124/diesel-lpg-prices-going-down",
+      "summary": "Motorists and households may welcome 2027 with cheaper liquefied petroleum gas and diesel but more expensive gasoline, according to estimates by industry players.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP intensifies New Year security",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580125/pnp-intensifies-new-year-security",
+      "summary": "As New Year celebrations draw near, police have ramped up security operations nationwide, deploying more than 60,000 personnel to curb illegal firecracker use, indiscriminate firing and petty crimes.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos to Pinoys: Fulfill Rizal’s aspirations",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580126/marcos-pinoys-fulfill-rizals-aspirations",
+      "summary": "President Marcos called on Filipinos yesterday to fulfill the aspirations for the Philippines of national hero Jose Rizal and to use the hard-won freedom to promote the welfare of the people.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Watchdogs urge Marcos Jr. to veto flagged budget items",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580127/watchdogs-urge-marcos-jr-veto-flagged-budget-items",
+      "summary": "With the 2027 appropriations program awaiting President Marcos’ signature, budget watchdogs may settle for a veto of more than P257.3 billion in insertions and for conditional implementation of some projects, including those funded with “so",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "After stroke rumor, Marcos Jr. appears in public",
+      "link": "https://www.philstar.com/headlines/2026/12/31/2580128/after-stroke-rumor-marcos-jr-appears-public",
+      "summary": "After a week of absence, President Marcos finally made a public appearance at the Rizal Day rites and a gift-giving event in Manila yesterday, debunking rumors that he had suffered a stroke.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2026-12-31T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "24 Oras year-ender: Some lawmakers charged, detained over flood control mess",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014171/24-oras-year-ender-some-lawmakers-charged-detained-over-flood-control-mess/story/",
+      "summary": "Some prominent lawmakers were charged, arrested, and detained in 2026 in connection with anomalous flood control projects.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T23:15:17+08:00",
+      "cite": true
+    },
+    {
+      "title": "De Lima files bill mandating medico-legal autopsies in probes involving deaths",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014169/de-lima-files-bill-mandating-medico-legal-autopsies-in-probes-involving-deaths/story/",
+      "summary": "Mamamayang Liberal (ML) Party-list Representative Leila de Lima has filed a measure moving to mandate medico-legal examinations as part of investigations involving deaths.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T22:36:34+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque’s family grateful as CIDG recommends complaints | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/december-30-2026/",
+      "summary": "Today’s headlines: Basti Roque, US-Cuba relations, EXO",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Dec. 30, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014167/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-dec-30-2026/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Wednesday, December 30, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T21:59:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Kids exchange 'boga' for gifts in cops' campaign in Quezon town",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014163/kids-exchange-boga-for-gifts-in-cop-holiday-campaign/story/",
+      "summary": "A police station in Quezon province is encouraging children to turn in illegal 'boga\" cannons in exchange for gifts in an effort to curb firework-related injuries.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T21:23:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "25% of holiday road injuries due to drunk driving -- DOH",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014159/25-of-holiday-road-injuries-due-to-drunk-drinking-doh/story/",
+      "summary": "The Department of Health (DOH) raised an alarm over the rise of road crash injuries during the holiday season, with many of them involving driving under the influence of alcohol.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T20:30:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "TAPOS NA; SIMULA NA | Ang boto ng Bangsamoro",
+      "link": "https://www.rappler.com/video/documentaries/bangsamoro-parliamentary-elections-barmm-2026/",
+      "summary": "Dokumentaryo ng kauna-unahang parliamentary elections ng Bangsamoro",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T19:58:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes",
+      "link": "https://www.rappler.com/world/global-affairs/pope-leo-calls-sincere-constructive-united-states-cuba-talks/",
+      "summary": "'The welfare of the Cuban people must be at the heart of every consideration and guide every decision,' the first US pope says",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T19:04:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Alex Eala: The tennis star serving history for Philippine sports",
+      "link": "https://www.rappler.com/people/athletes/video-alex-eala-tennis-year-ender-2026/",
+      "summary": "Rappler looks back on the moments that shaped Alex Eala's best season yet and previews what's in store for the 21-year-old Filipina tennis sensation",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T18:58:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Basti Roque’s family grateful as CIDG recommends anti-hazing complaints",
+      "link": "https://www.rappler.com/people/crimes/basti-roque-family-reaction-recommendation-anti-hazing-complaints/",
+      "summary": "‘Hindi na maibabalik sa amin ang aming anak. Ang tanging hinihiling na lamang namin ay mabigyan siya ng hustisya,’ says the family of Nico Sebastian 'Basti' Roque",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T18:16:20+08:00",
+      "cite": true
+    },
+    {
+      "title": "[In This Economy] How ‘in this economy’ has taken on a new meaning in 2026",
+      "link": "https://www.rappler.com/voices/thought-leaders/in-this-economy-how-meme-has-taken-new-meaning-philippines-2026/",
+      "summary": "'In this economy' has become a handy meme, and you can append it to practically anything. In 2026, it has taken on a new meaning.",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T17:29:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte still VP? Tito Sotto says removal by impeachment court 'final, unappealable'",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014148/sara-duterte-still-vp-tito-sotto-says-removal-by-impeachment-court-final-unappealable/story/",
+      "summary": "Vice President Vicente “Tito” Sotto III on Wednesday said that the conviction of former vice president Sara Duterte by the Senate impeachment court, which effectively removed her from office, was “final and unappealable.”",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T17:10:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Palace sidesteps Sara Duterte's claim, cites Marcos' priorities",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014147/palace-sidesteps-sara-duterte-s-claim-cites-marcos-priorities/story/",
+      "summary": "President Ferdinand Marcos Jr. and his administration are focused on addressing key issues concerning the country, including the proposed 2027 national budget, Malacañang said Wednesday.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T17:09:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Winners, losers of 2026 as PSE finishes at worst level in 15 years",
+      "link": "https://www.rappler.com/business/philippine-stock-exchange-winners-lossers-market-2026/",
+      "summary": "Rappler looks at some of the biggest winners and losers on the Philippine Stock Exchange in 2026, ranked by how much they gained or lost in market value",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T16:55:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "Father and son from Tondo split P57.5-M Megalotto prize, says PCSO",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014138/father-and-son-from-tondo-split-p57-5-m-megalotto-prize-says-pcso/story/",
+      "summary": "A father and son from Tondo, Manila won the P57.5-million Megalotto prize of the Philippine Charity Sweepstakes Office's (PCSO) Monday draw, according to the agency's head, Mel Robles.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T16:20:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "link": "https://www.rappler.com/technology/features/former-openai-anthropic-researchers-detail-effort-lower-safety-standards/",
+      "summary": "AI companies face serious safety allegations as state attorneys general file declarations revealing reckless practices and inadequate safeguards in the development of advanced models, prompting calls for independent oversight",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T16:08:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "CPP says unilateral ceasefire in force despite alleged AFP operations",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014135/cpp-says-unilateral-ceasefire-in-force-despite-alleged-afp-operations/story/",
+      "summary": "The Communist Party of the Philippines (CPP) on Wednesday said its unilateral year-end ceasefire would proceed despite the absence of a similar measure from the Armed Forces of the Philippines (AFP).",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T16:01:38+08:00",
+      "cite": true
+    },
+    {
+      "title": "Chen, Baekhyun, Xiumin no longer part of EXO by January 2027",
+      "link": "https://www.rappler.com/people/artists/chen-baekhyun-xiumin-exo-exit-january-2027/",
+      "summary": "SM Entertainment clarifies the exit as the expiration of the existing licenses granted under the contracts of Chen, Baekhyun, and Xiumin, and ‘not the result of any separate action taken by the company’",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-30T16:00:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "CIDG chief hits Upsilon lawyer's 'irresponsible' remarks vs Basti Roque death probe",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014133/cidg-chief-hits-upsilon-lawyer-s-irresponsible-remarks-vs-basti-roque-death-probe/story/",
+      "summary": "The head of the Criminal Investigation and Detection Group (PNP-CIDG) on Wednesday described the remarks made by the lawyer representing individuals implicated in the death of University of the Philippines (UP) Diliman student Nico Sebastia",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-30T15:57:20+08:00",
+      "cite": true
+    },
+    {
+      "title": "Could 2026 go down as the worst year for Philippine energy sector?",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWU5WX1k0RVltaEpYeVhrRXE0M0NVQmgyRVczVkpfM1RtZnV3bE1KM1pYVkctTzl4SzIyZUdRMGdtT1hKZEtfTEI1T1FiWTlueHNpU1lNczcwbGwtU29kX0NSV0dfT0pGUHBEaTY1S2Zqc2NnNE5UUmw3X0V5RExCUl9Hc2xUVE1IeURqcEJ2YVgxcmFlQkc2NTdR?oc=5",
+      "summary": "Could 2026 go down as the worst year for Philippine energy sector? Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-30T22:46:01+00:00",
+      "cite": false
+    },
+    {
+      "title": "Fair weather seen in much of PH on New Year’s Eve",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYk0zaXJvQmFIVlluWDJvbVpyVVlHUHhNZEpMamozME02UmUzckRqeFFlWWZYVmpxM1JoeHgweGZWM3VvSjdxczI4ZFB4NHEyQjU0QlFhVjhXOGVCZEV6T2F1TC1lSGVxa3pURkhuMjlWZlROcGZSeFVvS0xVYmUtMHVtbHpJQQ?oc=5",
+      "summary": "Fair weather seen in much of PH on New Year’s Eve Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-30T22:44:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Villar’s hotel closure won’t halt Korea visa processing",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ09VaURoaW5xQ1ZpY0RLYldUOEFJWnlvYlhRSHJBcTlncnlLdi1uUVZuQUNBWUJxbmNpTEFqcHRoaHBYbFJhUHdENkVPX05zcVRxVWhXRzBjVTBGYWQ5WERpQ05HZmdIUWNWal9PWFhidkhWd3VPVDVjQkF3TUMtTXp2NTJNdzNWRklJQzlqV3A2NUFyV201U25RSDkyendOTWQ2M3RSX1F3a3NfVjlzZmRxWjHSAboBQVVfeXFMUHNQRklOZmZqbWt4eS1XcnZKeHpmcHVwYWlLOGtDb2Y3YlpTZjVkS1JnQXROb1l4VFNFZkZSV1dIWmJLVmdsTGZBckNZQWRTSHBlM1R0WEVBZm9LTzllaFlPS1B2RnRkTllmMktYN0F1TjF1NzFzMXlFTVdmeVhtNVVUUnlHR1lHaTBQU1lKNlkxR3JTQTZHTGNEaGx6N1E1LTVzOHAwZFZWd0xPcVBhZDNGYm9fNDQ2R0pn?oc=5",
+      "summary": "Villar’s hotel closure won’t halt Korea visa processing The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-30T16:16:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWpKVUVNUXBWcW9rVExSQjJBTmF6MS1xd203T2Jsb0Z4MEtFbTVaTUpLUzRERF9FTThEOU1QcF9ueGJzQUg4NUszX3dVZFdTanVUNFJ0NW8tdnhNZkx2LTBzX2JMQ0ExZ3hmWGVCX3hvWnJOTlJydG93VUZRb0RPc0RVXzJHMnMtOUp4U3JhNVFGbVQtbkxJSXRxbWo2QjBpXzRZakJYX1VQVjV2SllPWElpdS13NVg5SHh6OUp3?oc=5",
+      "summary": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation Euronews.com",
+      "source": "Euronews.com",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-30T11:46:27+00:00",
+      "cite": false
+    },
+    {
+      "title": "‘High Korea: Under The Influence’ Recap: What Is Plus82 And Does It Still Exist?",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmVPOUhmVFZJRVppUnlIY1hDTzQwVDVWSGJiN2VQQ1RzeTVQRDFjd1lvdjhPT1FfXzEtcE0zUUFnMWFpdDZIQXN2d2l5b05XMWFyVkdqc0lJS3loN2NOT2NWYmdXeks4VUJuRmxaOG9UVElSMWxWTi12dTZpbGctcVl3?oc=5",
+      "summary": "‘High Korea: Under The Influence’ Recap: What Is Plus82 And Does It Still Exist? Digital Mafia Talkies",
+      "source": "Digital Mafia Talkies",
+      "feed": "Google News · Korea-Philippines",
+      "published": "2026-12-30T11:21:14+00:00",
+      "cite": false
+    }
+  ]
+}

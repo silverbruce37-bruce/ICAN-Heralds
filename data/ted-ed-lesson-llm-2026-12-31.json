@@ -1,0 +1,140 @@
+{
+  "title_kr": "유행 다이어트를 알아보는 법",
+  "summary_kr": "식단에 대한 일반적인 생각과 정부의 건강 권고는 늘 바뀌는 것처럼 보입니다. 그런데도 광고는 우리가 무엇을 먹어야 하는지에 대한 ‘정답’을 알려 주겠다고 자주 나섭니다. 실제로 건강에 좋은 식단과 광고가 좋다고 믿게 하려는 식단을 어떻게 구별할 수 있을까요? 미아 나카물리가 유행 다이어트에 관한 사실을 알려 줍니다.",
+  "question_kr": [
+    "실제로 건강에 좋은 식단과 광고가 좋다고 믿게 하려는 식단을 어떻게 구별할 수 있을까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow each step to see how to judge a diet claim instead of trusting a catchy promise.",
+    "intro_kr": "눈길을 끄는 약속을 그대로 믿기보다, 각 단계를 따라 식단 광고를 판단해 보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "Notice the promise",
+            "title_kr": "약속을 살펴보기",
+            "text_en": "A diet ad may promise quick results or claim that one food is the secret to health. Such simple promises can make people want to try the diet right away.",
+            "text_kr": "다이어트 광고는 빠른 결과를 약속하거나 특정 음식 하나가 건강의 비결이라고 주장할 수 있습니다. 이런 단순한 약속은 사람들이 곧바로 그 식단을 시도하고 싶게 만들 수 있습니다."
+          },
+          {
+            "step": "02",
+            "title_en": "Check the evidence",
+            "title_kr": "근거 확인하기",
+            "text_en": "A strong claim needs reliable evidence, not just a dramatic story or an influencer's success photo. Check whether trustworthy health sources support the advice and whether it makes sense for people broadly, not just one person.",
+            "text_kr": "주장을 뒷받침하려면 극적인 경험담이나 유명인의 성공 사진만이 아니라 믿을 만한 근거가 필요합니다. 신뢰할 수 있는 건강 정보가 그 조언을 뒷받침하는지, 한 사람에게만 맞는 방법이 아니라 여러 사람에게도 타당한지 살펴보세요."
+          },
+          {
+            "step": "03",
+            "title_en": "Look at the whole pattern",
+            "title_kr": "식단 전체를 살펴보기",
+            "text_en": "A healthy eating pattern is not usually proven by one magic ingredient or a promise to cut out whole food groups. Look for balanced, realistic advice and ask a qualified health professional if you are unsure.",
+            "text_kr": "건강한 식습관은 보통 특별한 음식 하나나 식품군 전체를 끊으라는 약속만으로 입증되지 않습니다. 균형 있고 실천할 수 있는 조언인지 살펴보고, 확신이 서지 않으면 자격을 갖춘 의료 전문가에게 물어보세요."
+          }
+        ],
+        "answer_en": "We can distinguish healthy advice from advertising by checking reliable evidence and looking for balanced, realistic guidance rather than quick-fix promises.",
+        "answer_kr": "건강에 좋은 조언과 광고를 구별하려면 빠른 해결책을 약속하는 말보다 믿을 만한 근거와 균형 있고 실천 가능한 지침을 살펴보면 됩니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "The habit of checking claims is useful in science, mathematics, and everyday decisions.",
+    "intro_kr": "주장의 근거를 확인하는 습관은 과학, 수학, 일상 속 판단에 두루 쓸모가 있습니다.",
+    "crosslinks": [
+      {
+        "tag_en": "biology",
+        "tag_kr": "생물",
+        "title_en": "The body needs a range of nutrients",
+        "title_kr": "몸에는 다양한 영양소가 필요해요",
+        "text_en": "Food provides different nutrients that support the body's needs, so one ingredient cannot stand in for every kind of food. Thinking about an overall eating pattern is more useful than treating a single food as a miracle cure.",
+        "text_kr": "음식마다 몸에 필요한 영양소가 다르므로, 한 가지 음식이 모든 식품을 대신할 수는 없습니다. 특정 음식을 만능 해결책으로 여기기보다 식습관 전체를 살펴보는 편이 더 유용합니다."
+      },
+      {
+        "tag_en": "mathematics",
+        "tag_kr": "수학",
+        "title_en": "Compare claims with fair evidence",
+        "title_kr": "공정한 근거로 주장을 비교해요",
+        "text_en": "One person's success story is a small sample, so it cannot show by itself that a diet works for everyone. In maths and science, we look at how information was collected and compare more than one piece of evidence.",
+        "text_kr": "한 사람의 성공담은 아주 작은 사례이므로, 그것만으로 그 식단이 모두에게 효과가 있다고 말할 수는 없습니다. 수학과 과학에서는 정보가 어떻게 모였는지 살피고 여러 근거를 비교합니다."
+      },
+      {
+        "tag_en": "social studies",
+        "tag_kr": "사회",
+        "title_en": "A truce is not a lasting solution",
+        "title_kr": "휴전은 영구적인 해결과 달라요",
+        "text_en": "A truce is an agreement to stop fighting for a time; it does not necessarily settle the underlying conflict. In the same way, a short-term promise is not proof that a diet supports health in the long run.",
+        "text_kr": "휴전은 일정 기간 싸움을 멈추기로 한 합의이지, 갈등의 근본 원인을 반드시 해결했다는 뜻은 아닙니다. 이와 비슷하게, 단기간의 효과를 약속한다고 해서 그 식단이 장기적으로 건강에 도움이 된다는 증거가 되는 것은 아닙니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Explore these questions to learn more about weight, eating disorders, and cholesterol.",
+    "intro_kr": "체중, 섭식 장애, 콜레스테롤에 대해 더 알아보는 질문을 살펴보세요.",
+    "items": [
+      {
+        "question_en": "What factors affect how quickly a person can lose weight, and why might fast results be hard to maintain?",
+        "question_kr": "체중이 줄어드는 속도에는 어떤 요인이 영향을 주며, 빠른 결과를 유지하기 어려울 수 있는 이유는 무엇일까요?"
+      },
+      {
+        "question_en": "Why can eating disorders be difficult to treat, and what kinds of support may help?",
+        "question_kr": "섭식 장애는 왜 치료하기 어려울 수 있으며, 어떤 지원이 도움이 될까요?"
+      },
+      {
+        "question_en": "What factors can affect cholesterol levels, and why is it too simple to blame just one food?",
+        "question_kr": "콜레스테롤 수치에는 어떤 요인이 영향을 주며, 특정 음식 하나만 탓하는 것이 왜 지나치게 단순한 설명일까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Connect the science of nutrition with careful evaluation of claims.",
+    "intro_kr": "영양에 관한 과학과 주장을 신중히 따져 보는 태도를 연결해 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining how to judge a diet claim. Use at least two concepts, and connect a quick promise to the need for reliable evidence.",
+    "prompt_kr": "식단에 관한 주장을 어떻게 판단할지 영어 2~3문장으로 써 보세요. 개념을 두 가지 이상 사용하고, 빠른 결과를 약속하는 말과 믿을 만한 근거의 필요성을 연결하세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "evidence",
+        "label_en": "Reliable evidence",
+        "label_kr": "믿을 만한 근거",
+        "keywords": [
+          "evidence",
+          "proof",
+          "research"
+        ]
+      },
+      {
+        "id": "balance",
+        "label_en": "Balanced eating",
+        "label_kr": "균형 잡힌 식습관",
+        "keywords": [
+          "balanced",
+          "variety",
+          "nutrients"
+        ]
+      },
+      {
+        "id": "fad",
+        "label_en": "Fad diet claims",
+        "label_kr": "유행 다이어트 주장",
+        "keywords": [
+          "fad diet",
+          "quick-fix",
+          "promise"
+        ]
+      }
+    ],
+    "model_en": "A fad diet may promise a quick fix, but that promise is not proof. Check reliable evidence and look for balanced advice that includes a variety of foods and nutrients.",
+    "model_kr": "유행 다이어트는 빠른 해결책을 약속할 수 있지만, 그 약속이 곧 증거는 아닙니다. 믿을 만한 근거를 확인하고 다양한 음식과 영양소를 포함한 균형 잡힌 조언인지 살펴보세요."
+  }
+}
