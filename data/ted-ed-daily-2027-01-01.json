@@ -1,0 +1,38 @@
+{
+  "_schema": "ican-heralds/ted-ed-daily/v1",
+  "date": "2027-01-01",
+  "source": "TED-Ed Daily <education@ted.com>",
+  "message_id": "1a2cce197a5661e4",
+  "subject": "How does alcohol make you drunk?",
+  "title": "How does alcohol make you drunk?",
+  "speaker": "Judy Grisel",
+  "summary": "Ethanol: this molecule, made of little more than a few carbon atoms, is responsible for drunkenness. Often simply referred to as alcohol, ethanol is the active ingredient in alcoholic beverages. So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people? Judy Grisel explores alcohol's journey through the body.",
+  "core_questions": [
+    "So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people?"
+  ],
+  "youtube_url": "https://www.youtube.com/watch?v=gCrmFbgT37I",
+  "youtube_id": "gCrmFbgT37I",
+  "thumbnail": "https://img.youtube.com/vi/gCrmFbgT37I/maxresdefault.jpg",
+  "dig_deeper": [
+    {
+      "title": "How does alcohol cause hangovers?",
+      "url": "https://www.youtube.com/watch?v=FZc-Y9gqjHI",
+      "youtube_id": "FZc-Y9gqjHI",
+      "thumbnail": "https://img.youtube.com/vi/FZc-Y9gqjHI/maxresdefault.jpg"
+    },
+    {
+      "title": "How does alcohol cause blackouts?",
+      "url": "https://www.youtube.com/watch?v=rkXMdJY1SXQ",
+      "youtube_id": "rkXMdJY1SXQ",
+      "thumbnail": "https://img.youtube.com/vi/rkXMdJY1SXQ/maxresdefault.jpg"
+    },
+    {
+      "title": "A brief history of alcohol",
+      "url": "https://www.youtube.com/watch?v=y5XEwTDlriE",
+      "youtube_id": "y5XEwTDlriE",
+      "thumbnail": "https://img.youtube.com/vi/y5XEwTDlriE/maxresdefault.jpg"
+    }
+  ],
+  "email_date": "Thu, 31 Dec 2026 11:14:22 -0500 (EST)",
+  "parsed_at": "2027-01-01T08:24:54+08:00"
+}

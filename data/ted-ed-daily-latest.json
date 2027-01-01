@@ -1,38 +1,38 @@
 {
   "_schema": "ican-heralds/ted-ed-daily/v1",
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "source": "TED-Ed Daily <education@ted.com>",
-  "message_id": "1a2c293d4f37fc5a",
-  "subject": "How to spot a fad diet",
-  "title": "How to spot a fad diet",
-  "speaker": "Mia Nacamulli",
-  "summary": "Conventional wisdom about diets, including government health recommendations, seems to change all the time. And yet ads routinely come out claiming to have THE answer about what we should eat. So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us? Mia Nacamulli gives the facts on fad diets.",
+  "message_id": "1a2cce197a5661e4",
+  "subject": "How does alcohol make you drunk?",
+  "title": "How does alcohol make you drunk?",
+  "speaker": "Judy Grisel",
+  "summary": "Ethanol: this molecule, made of little more than a few carbon atoms, is responsible for drunkenness. Often simply referred to as alcohol, ethanol is the active ingredient in alcoholic beverages. So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people? Judy Grisel explores alcohol's journey through the body.",
   "core_questions": [
-    "So how do we distinguish what’s actually healthy from what advertisers just want us to believe is good for us?"
+    "So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people?"
   ],
-  "youtube_url": "https://www.youtube.com/watch?v=8V15Z-yyiVg",
-  "youtube_id": "8V15Z-yyiVg",
-  "thumbnail": "https://img.youtube.com/vi/8V15Z-yyiVg/maxresdefault.jpg",
+  "youtube_url": "https://www.youtube.com/watch?v=gCrmFbgT37I",
+  "youtube_id": "gCrmFbgT37I",
+  "thumbnail": "https://img.youtube.com/vi/gCrmFbgT37I/maxresdefault.jpg",
   "dig_deeper": [
     {
-      "title": "Is it possible to lose weight fast?",
-      "url": "https://www.youtube.com/watch?v=P7yM0TKvUm4",
-      "youtube_id": "P7yM0TKvUm4",
-      "thumbnail": "https://img.youtube.com/vi/P7yM0TKvUm4/maxresdefault.jpg"
+      "title": "How does alcohol cause hangovers?",
+      "url": "https://www.youtube.com/watch?v=FZc-Y9gqjHI",
+      "youtube_id": "FZc-Y9gqjHI",
+      "thumbnail": "https://img.youtube.com/vi/FZc-Y9gqjHI/maxresdefault.jpg"
     },
     {
-      "title": "Why are eating disorders so hard to treat?",
-      "url": "https://www.youtube.com/watch?v=3Bax8ijH038",
-      "youtube_id": "3Bax8ijH038",
-      "thumbnail": "https://img.youtube.com/vi/3Bax8ijH038/maxresdefault.jpg"
+      "title": "How does alcohol cause blackouts?",
+      "url": "https://www.youtube.com/watch?v=rkXMdJY1SXQ",
+      "youtube_id": "rkXMdJY1SXQ",
+      "thumbnail": "https://img.youtube.com/vi/rkXMdJY1SXQ/maxresdefault.jpg"
     },
     {
-      "title": "What actually causes high cholesterol?",
-      "url": "https://www.youtube.com/watch?v=EixIyh1gshM",
-      "youtube_id": "EixIyh1gshM",
-      "thumbnail": "https://img.youtube.com/vi/EixIyh1gshM/maxresdefault.jpg"
+      "title": "A brief history of alcohol",
+      "url": "https://www.youtube.com/watch?v=y5XEwTDlriE",
+      "youtube_id": "y5XEwTDlriE",
+      "thumbnail": "https://img.youtube.com/vi/y5XEwTDlriE/maxresdefault.jpg"
     }
   ],
-  "email_date": "Tue, 29 Dec 2026 11:13:16 -0500 (EST)",
-  "parsed_at": "2026-12-30T08:25:29+08:00"
+  "email_date": "Thu, 31 Dec 2026 11:14:22 -0500 (EST)",
+  "parsed_at": "2027-01-01T08:24:54+08:00"
 }
