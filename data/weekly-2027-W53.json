@@ -1,0 +1,215 @@
+{
+  "week": "2027-W53",
+  "food_feature": {
+    "badge_en": "EDITOR'S CHOICE",
+    "badge_kr": "에디터 추천",
+    "name_en": "Manam Greenbelt 2",
+    "name_kr": "마남 그린벨트 2",
+    "cuisine_tags": [
+      {
+        "en": "Filipino",
+        "kr": "필리핀 요리"
+      },
+      {
+        "en": "Comfort food",
+        "kr": "컴포트 푸드"
+      }
+    ],
+    "rating": 4.7,
+    "stars": "★★★★★",
+    "lead_en": "Manam is a good place to start when you want Filipino food with both familiar comforts and a little surprise. Order the crispy pata for the table, then balance its crackling richness with sinigang and a scoop of garlic rice. The room is lively, the menu encourages sharing, and dinner unfolds best when nobody is in a hurry. Come hungry, and leave space for dessert.",
+    "lead_kr": "친숙한 필리핀 가정식에 작은 새로움을 더하고 싶을 때 마남은 좋은 출발점입니다. 바삭한 크리스피 파타를 나눠 먹고, 시니강과 갈릭 라이스로 풍성한 맛의 균형을 잡아 보세요. 활기찬 분위기와 함께 나눠 먹기 좋은 메뉴 덕분에 서두르지 않고 식사를 즐기기 좋습니다. 배를 비워 두고 디저트 자리도 남겨 두세요.",
+    "quote_en": "A verified owner or chef quote was not available for this listing.",
+    "quote_kr": "이 소개에 사용할 수 있는 확인된 오너 또는 셰프의 발언은 없습니다.",
+    "location": "Greenbelt 2, Greenbelt Drive, Ayala Center, Makati City, Metro Manila",
+    "price_range": "₱500–1,200 per person",
+    "hours": "Hours vary by day and may change; confirm with the Greenbelt branch before visiting.",
+    "hours_closed_en": "Check the branch's current schedule before visiting.",
+    "hours_closed_kr": "방문 전 매장의 최신 영업시간을 확인하세요.",
+    "language_en": "English and Filipino; confirm Korean-language assistance in advance.",
+    "language_kr": "영어 및 필리핀어; 한국어 지원 여부는 미리 확인하세요.",
+    "must_try": [
+      {
+        "en": "House Crispy Pata",
+        "kr": "하우스 크리스피 파타",
+        "price": "₱1,000–1,500"
+      },
+      {
+        "en": "Sinigang na Beef Short Rib and Watermelon",
+        "kr": "수박을 곁들인 소갈비 시니강",
+        "price": "₱500–800"
+      },
+      {
+        "en": "Garlic Rice",
+        "kr": "갈릭 라이스",
+        "price": "₱100–200"
+      }
+    ],
+    "tip_en": "Menu and prices can vary by branch and date. Check the current Greenbelt listing and consider booking during peak dinner hours.",
+    "tip_kr": "메뉴와 가격은 지점 및 방문 시기에 따라 달라질 수 있습니다. 최신 그린벨트 매장 정보를 확인하고 저녁 혼잡 시간에는 예약을 고려하세요.",
+    "hero_image_seed": "food-w2027-W53",
+    "image_query": "Filipino crispy pata sharing feast",
+    "gallery_seeds": [
+      "food-g1-w2027-W53",
+      "food-g2-w2027-W53",
+      "food-g3-w2027-W53"
+    ]
+  },
+  "travel_cards": [
+    {
+      "image_seed": "travel1-w2027-W53",
+      "image_query": "Makati Ayala Triangle Gardens evening lights",
+      "badge_en": "CITY ESCAPE",
+      "badge_kr": "도심 속 쉼",
+      "tags": [
+        {
+          "en": "Urban nature",
+          "kr": "도심 자연"
+        },
+        {
+          "en": "Walking",
+          "kr": "산책"
+        }
+      ],
+      "name_en": "Ayala Triangle Gardens",
+      "name_kr": "아얄라 트라이앵글 가든스",
+      "stars": "★★★★☆",
+      "rating": 4.5,
+      "lead_en": "In the middle of Makati's business district, this leafy park offers a welcome pause between errands, galleries, and dinner plans. Follow the shaded paths as the towers catch the last of the daylight, then settle in for a breather before the city lights come on. Seasonal displays and park activities can change, so check current notices before making a special trip.",
+      "lead_kr": "마카티 업무 지구 한가운데 자리한 이 푸른 공원은 약속과 식사 사이 잠시 쉬어 가기 좋은 곳입니다. 고층 빌딩에 저녁 햇살이 내려앉을 때 그늘진 산책로를 걷고, 도시의 불빛이 켜지기 전 벤치에 앉아 여유를 즐겨 보세요. 계절별 장식과 공원 행사는 달라질 수 있으니 특별히 방문할 계획이라면 최신 공지를 확인하세요.",
+      "location": "Ayala Triangle Gardens, Paseo de Roxas, Makati City, Metro Manila",
+      "cost": "Generally free; check current notices for special activities.",
+      "tip_en": "Visit near sunset for a cooler stroll, and check Ayala Land's official channels for current park rules and seasonal displays.",
+      "tip_kr": "더위를 피하려면 해 질 무렵 방문하세요. 공원 규정과 계절별 장식은 아얄라랜드 공식 채널에서 확인할 수 있습니다."
+    },
+    {
+      "image_seed": "travel2-w2027-W53",
+      "image_query": "Intramuros Manila stone walls cobbled street",
+      "badge_en": "HERITAGE",
+      "badge_kr": "유산 탐방",
+      "tags": [
+        {
+          "en": "Culture",
+          "kr": "문화"
+        },
+        {
+          "en": "Walking",
+          "kr": "도보"
+        }
+      ],
+      "name_en": "Intramuros",
+      "name_kr": "인트라무로스",
+      "stars": "★★★★★",
+      "rating": 4.7,
+      "lead_en": "Inside Manila's old walled city, stone lanes and Spanish-era landmarks tell stories that are easy to miss from a passing car. Take the walk slowly: pause at the churches, courtyards, and museums, and leave time to explore beyond the best-known photo stops. Individual attractions set their own schedules and admission fees, so check each official listing before you go.",
+      "lead_kr": "마닐라의 옛 성곽 도시 안에서는 돌길과 스페인 식민 시대의 건축물이 차창 밖으로는 놓치기 쉬운 이야기를 들려줍니다. 서두르지 말고 교회와 안뜰, 박물관에 잠시 머물며 유명한 사진 명소 너머까지 걸어 보세요. 각 명소의 운영시간과 입장료는 다르므로 방문 전 공식 정보를 확인하세요.",
+      "location": "Intramuros, Manila, Metro Manila",
+      "cost": "Walking the district is generally free; museums and attractions may charge admission.",
+      "tip_en": "Bring water, sun protection, and comfortable shoes. Check the official Intramuros Administration updates for access and attraction hours.",
+      "tip_kr": "물과 햇빛 차단 용품, 편한 신발을 준비하세요. 출입 및 명소 운영시간은 인트라무로스 관리청의 최신 공지를 확인하세요."
+    }
+  ],
+  "events": [
+    {
+      "date_badge": "DEC 28",
+      "day_of_week_en": "Tuesday",
+      "day_of_week_kr": "화요일",
+      "image_seed": "event1-w2027-W53",
+      "image_query": "Makati park holiday lights evening walkers",
+      "title": "Ayala Triangle Gardens Seasonal Visit",
+      "desc_en": "Make an easy evening outing of a stroll through Ayala Triangle Gardens and its surrounding Makati district. Seasonal installations and programmed activities are not confirmed for this date; check the organizer's current announcements before traveling.",
+      "desc_kr": "아얄라 트라이앵글 가든스와 주변 마카티를 걸으며 가볍게 저녁 나들이를 즐겨 보세요. 해당 날짜의 계절 장식이나 프로그램은 확인되지 않았으므로 출발 전 주최 측의 최신 공지를 확인하세요.",
+      "venue_en": "Ayala Triangle Gardens",
+      "venue_kr": "아얄라 트라이앵글 가든스",
+      "address_en": "Ayala Triangle Gardens, Paseo de Roxas, Makati Avenue, Makati City, Metro Manila",
+      "address_kr": "아얄라 트라이앵글 가든스, 파세오 데 로하스, 마카티 애비뉴, 마카티 시티, 메트로 마닐라",
+      "time_en": "No special event time confirmed; check current park hours and announcements.",
+      "time_kr": "특별 행사 시간은 확인되지 않았습니다. 공원 운영시간과 최신 공지를 확인하세요.",
+      "price_en": "Park entry generally free; special activities may have separate fees.",
+      "price_kr": "공원 입장은 대체로 무료이며 특별 프로그램은 별도 요금이 있을 수 있습니다.",
+      "contact": "https://www.ayalaland.com.ph/",
+      "note_en": "This is a suggested visit, not a confirmed event listing. Confirm park access, rules, and any seasonal programming with the organizer.",
+      "note_kr": "확정된 행사 일정이 아니라 방문 제안입니다. 공원 출입, 이용 규정, 계절 프로그램은 운영 측에 확인하세요."
+    },
+    {
+      "date_badge": "DEC 29",
+      "day_of_week_en": "Wednesday",
+      "day_of_week_kr": "수요일",
+      "image_seed": "event2-w2027-W53",
+      "image_query": "National Museum Manila neoclassical facade",
+      "title": "National Museum Visit",
+      "desc_en": "Spend a few hours with the Philippines' art, history, and natural heritage collections at the National Museum complex. Gallery schedules and holiday operations for this date have not been confirmed, so verify opening arrangements before setting out.",
+      "desc_kr": "국립박물관 단지에서 필리핀의 미술과 역사, 자연유산을 둘러보며 몇 시간을 보내 보세요. 해당 날짜의 전시관 운영 및 연휴 일정은 확인되지 않았으니 방문 전에 개관 여부를 확인하세요.",
+      "venue_en": "National Museum of Fine Arts",
+      "venue_kr": "필리핀 국립미술관",
+      "address_en": "Padre Burgos Avenue, Ermita, Manila, Metro Manila",
+      "address_kr": "파드레 부르고스 애비뉴, 에르미타, 마닐라, 메트로 마닐라",
+      "time_en": "No event door or program time confirmed; check the museum's current visitor information.",
+      "time_kr": "행사 입장 및 프로그램 시간은 확인되지 않았습니다. 박물관의 최신 관람 정보를 확인하세요.",
+      "price_en": "Check the museum's official visitor information for current admission rules.",
+      "price_kr": "현재 입장 규정은 박물관 공식 관람 안내를 확인하세요.",
+      "contact": "https://www.nationalmuseum.gov.ph/",
+      "note_en": "Holiday hours may differ. Confirm gallery access and any visitor requirements with the National Museum before traveling.",
+      "note_kr": "연휴에는 운영시간이 달라질 수 있습니다. 출발 전 국립박물관에 전시관 관람 가능 여부와 방문 요건을 확인하세요."
+    },
+    {
+      "date_badge": "DEC 30",
+      "day_of_week_en": "Thursday",
+      "day_of_week_kr": "목요일",
+      "image_seed": "event3-w2027-W53",
+      "image_query": "Intramuros Manila heritage walking tour",
+      "title": "Intramuros Heritage Walk",
+      "desc_en": "Explore Manila's historic walled district on foot, taking in its streets, plazas, and landmark buildings at your own pace. No specific guided tour for this date is confirmed; check official tour availability and attraction hours before booking or visiting.",
+      "desc_kr": "마닐라의 유서 깊은 성곽 지구를 걸으며 거리와 광장, 주요 건축물을 천천히 둘러보세요. 해당 날짜의 특정 가이드 투어는 확인되지 않았으므로 예약 또는 방문 전에 공식 투어 일정과 명소 운영시간을 확인하세요.",
+      "venue_en": "Intramuros Visitor Center",
+      "venue_kr": "인트라무로스 방문자 센터",
+      "address_en": "Plaza San Luis Complex, Real Street, General Luna Street, Intramuros, Manila, Metro Manila",
+      "address_kr": "플라자 산 루이스 단지, 레알 스트리트 및 헤네랄 루나 스트리트, 인트라무로스, 마닐라, 메트로 마닐라",
+      "time_en": "No tour start time confirmed; check current schedules with the Intramuros Administration.",
+      "time_kr": "투어 시작 시간은 확인되지 않았습니다. 인트라무로스 관리청에서 최신 일정을 확인하세요.",
+      "price_en": "Walking the district is generally free; guided tours and attractions may charge fees.",
+      "price_kr": "지구 내 도보 관람은 대체로 무료이며 가이드 투어와 명소는 요금이 부과될 수 있습니다.",
+      "contact": "https://intramuros.gov.ph/",
+      "note_en": "This is a suggested heritage outing, not a confirmed scheduled tour. Wear comfortable shoes and verify the visitor center's current location and hours.",
+      "note_kr": "확정된 투어 일정이 아닌 유산 탐방 제안입니다. 편한 신발을 신고 방문자 센터의 위치와 운영시간을 확인하세요."
+    },
+    {
+      "date_badge": "DEC 31",
+      "day_of_week_en": "Friday",
+      "day_of_week_kr": "금요일",
+      "image_seed": "event4-w2027-W53",
+      "image_query": "Makati New Year countdown city lights",
+      "title": "Makati New Year's Eve Plans",
+      "desc_en": "Makati's year-end plans can include public gatherings, traffic changes, or ticketed programs, but no specific 2027 event details are confirmed here. Check official city and venue announcements before making plans, especially for road access and entry rules.",
+      "desc_kr": "마카티의 연말에는 공개 행사와 교통 통제, 유료 프로그램이 진행될 수 있지만 2027년의 구체적인 일정은 여기에서 확인되지 않았습니다. 특히 도로 접근과 입장 규정에 유의해 계획을 세우기 전 시와 장소의 공식 공지를 확인하세요.",
+      "venue_en": "Makati City Hall",
+      "venue_kr": "마카티 시청",
+      "address_en": "Makati City Hall, J.P. Rizal Street, Poblacion, Makati City, Metro Manila",
+      "address_kr": "마카티 시청, J.P. 리살 스트리트, 포블라시온, 마카티 시티, 메트로 마닐라",
+      "time_en": "No countdown event time confirmed; check official city announcements.",
+      "time_kr": "카운트다운 행사 시간은 확인되지 않았습니다. 마카티 시의 공식 공지를 확인하세요.",
+      "price_en": "No confirmed event or ticket price available.",
+      "price_kr": "확인된 행사 및 입장권 가격 정보가 없습니다.",
+      "contact": "https://www.makati.gov.ph/",
+      "note_en": "This is a planning prompt, not a confirmed event listing. Confirm official programming, road closures, transport, and safety guidance before going.",
+      "note_kr": "확정된 행사 안내가 아닌 계획을 위한 제안입니다. 방문 전 공식 프로그램과 도로 통제, 교통편, 안전 안내를 확인하세요."
+    }
+  ],
+  "picks": {
+    "date": "2027.01.01",
+    "title_en": "A Table Made for Sharing",
+    "title_kr": "함께 나누기 위해 차린 식탁",
+    "body_en": [
+      "Some meals feel less like a checklist and more like a conversation. At a Filipino table, a crisp, generous centerpiece can make room for something bright and sour, a bowl of rice passed across the table, and one more serving shared before anyone asks.",
+      "That is the pleasure of a meal at Manam: choosing dishes for their contrasts, then letting everyone find a favorite. The point is not to order the whole menu. It is to notice how a familiar flavor changes when it meets a new one, and how easily dinner turns into an invitation to stay.",
+      "For the new year, take that generous instinct beyond the restaurant. Make room at the table, order for sharing, and let the meal move at its own pace. Before visiting, check the branch's latest hours and menu; the best plan is one that leaves space for the people around it."
+    ],
+    "body_kr": [
+      "어떤 식사는 체크리스트를 채우기보다 대화를 나누는 일에 가깝습니다. 필리핀 식탁에서는 넉넉한 메인 요리를 가운데 놓고, 새콤한 국물과 건네받는 밥 한 그릇, 먼저 권하지 않아도 함께 나누는 한 접시가 자연스럽게 이어집니다.",
+      "마남에서 식사하는 즐거움도 메뉴의 대비를 고르고 모두가 각자의 한입을 찾는 데 있습니다. 메뉴를 전부 주문할 필요는 없어요. 익숙한 맛이 다른 맛을 만났을 때 어떻게 달라지는지 알아차리고, 저녁이 어쩐지 더 오래 이어지는 순간을 즐기면 됩니다.",
+      "새해에는 그 넉넉한 마음을 식당 밖으로도 가져가 보세요. 식탁에 자리를 내고 함께 먹을 음식을 주문한 뒤, 식사가 자기 속도로 흘러가게 두는 거예요. 방문 전 매장의 최신 영업시간과 메뉴를 확인하세요. 좋은 계획은 곁에 있는 사람을 위한 여백을 남깁니다."
+    ],
+    "connect_label_en": "This story connects: ",
+    "connect_label_kr": "이 이야기가 연결하는 것: "
+  }
+}

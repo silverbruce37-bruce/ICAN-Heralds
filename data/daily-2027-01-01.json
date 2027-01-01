@@ -1,0 +1,925 @@
+{
+  "edition_date": "2027-01-01",
+  "header_date_line": "FRIDAY, JANUARY 1, 2027 | PHILIPPINES | VOL. 244",
+  "dashboard": {
+    "php_krw_rate": "20.66",
+    "weather_en": "27°C Partly Cloudy",
+    "weather_kr": "27°C 구름 조금",
+    "date": "2027.01.01",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:2",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 35° / Low 23°",
+    "weather_range_kr": "최고 35° / 최저 23°",
+    "weather_pop": 31,
+    "date_iso": "2027-01-01",
+    "updated_at_pht": "2027-01-01 08:26 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Fireworks injuries put New Year safety in focus",
+    "headline_kr": "불꽃놀이 부상 집계, 새해 안전에 관심 집중",
+    "subtitle_en": "The Department of Health reported one death and 214 fireworks-related injuries. The figures put the celebration’s risks alongside calls to protect people from harm.",
+    "subtitle_kr": "보건부는 불꽃놀이 관련 사망자 1명과 부상자 214명을 집계했습니다. 새해 축하의 위험과 사람들을 다치지 않게 보호하는 일이 함께 주목받고 있습니다.",
+    "body_en": [
+      "The Department of Health recorded one death and 214 fireworks-related injuries, according to a Philstar headline published on New Year’s Day. The headline gives the overall figures but does not provide details about the cases or explain how the injuries happened.",
+      "GMA News separately reported that Jose Reyes Medical Center had recorded 59 firecracker-related injuries. That is a report about one medical center, while the Department of Health figures cover a wider set of cases; the headlines do not give further details for comparing them.",
+      "For Korean residents and other families in the Philippines, the reports are a reminder to take fireworks-related harm seriously when making plans for the holiday. The central question is how communities can protect people while making room for celebration; this edition uses protection to consider what safety should mean in practice."
+    ],
+    "body_kr": [
+      "필스타는 새해 첫날 보건부가 불꽃놀이 관련 사망자 1명과 부상자 214명을 집계했다고 보도했습니다. 다만 제목에는 각 사례의 구체적인 내용이나 부상이 발생한 경위가 담기지 않았습니다.",
+      "GMA 뉴스는 호세 레예스 메디컬센터에서 폭죽 관련 부상자 59명이 보고됐다고 별도로 전했습니다. 이 수치는 한 의료기관의 집계이고 보건부 수치는 더 넓은 범위의 사례를 다루지만, 두 수치를 직접 비교할 만한 자세한 정보는 기사 제목에 제시되지 않았습니다.",
+      "필리핀에 사는 한인과 다른 가족들에게 이번 보도는 연휴 계획을 세울 때 불꽃놀이로 인한 피해를 가볍게 여기지 말라는 신호입니다. 축하할 여지를 남기면서 어떻게 사람들을 보호할 수 있을까요? 이번 호에서는 보호라는 단어를 중심으로 안전이 실제 생활에서 무엇을 뜻하는지 살펴봅니다."
+    ],
+    "source_name": "Philstar",
+    "source_url": "https://www.philstar.com/headlines/2027/01/01/2580292/doh-records-1-death-214-fireworks-injuries",
+    "image_seed": "cover-2027-01-01",
+    "image_query": "New Year fireworks safety",
+    "image_caption": "Photo: New Year fireworks viewed from a safe distance; illustrative image, January 1, 2027.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Safety",
+    "tag_class": "tag-safety",
+    "headline_en": "Valenzuela and Marikina air quality rated very unhealthy",
+    "headline_kr": "발렌수엘라·마리키나 대기질 ‘매우 나쁨’",
+    "lead_en": "DENR-EMB NCR reported that air quality in Valenzuela and Marikina was “very unhealthy” on the first day of the year. Residents, including Korean families in Metro Manila, can check local advisories and consider limiting exposure when air quality is poor.",
+    "lead_kr": "환경천연자원부 환경관리국 수도권 사무소는 새해 첫날 발렌수엘라와 마리키나의 대기질이 ‘매우 나쁨’ 수준이라고 밝혔습니다. 메트로 마닐라에 사는 한인 가족을 포함해 주민들은 지역 안내를 확인하고 대기질이 나쁠 때 바깥 공기에 노출되는 시간을 줄이는 방안을 고려할 수 있습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014261/valenzuela-marikina-air-quality-very-unhealthy-on-new-year-s-first-day-says-denr-emb-ncr/story/",
+    "image_seed": "feat-2027-01-01",
+    "image_query": "Metro Manila air quality",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "DFA and Comelec to facilitate overseas voting in 2028",
+      "headline_kr": "외교부·선관위, 2028년 재외국민 투표 지원",
+      "summary_en": "The Department of Foreign Affairs and the Commission on Elections are set to facilitate overseas Filipino voting in the 2028 elections. The headline does not specify the arrangements; eligible voters should look for official guidance as details emerge.",
+      "summary_kr": "외교부와 선거관리위원회가 2028년 선거에서 재외 필리핀인의 투표를 지원할 예정입니다. 구체적인 절차는 제목에 나오지 않았으므로 유권자는 세부 안내가 발표되면 공식 정보를 확인해야 합니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2027/01/01/2580282/dfa-comelec-facilitate-ofw-voting-2028-elections",
+      "image_seed": "news1-2027-01-01",
+      "image_query": "overseas voting ballot",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "New Year babies welcome 2027 at Fabella hospital",
+      "headline_kr": "파벨라 병원에서 2027년 새해둥이 탄생",
+      "summary_en": "GMA News reports that New Year babies brought cheer at Fabella hospital in the first moments of 2027. The headline offers a hopeful start to the year without giving further details about the births.",
+      "summary_kr": "GMA 뉴스는 2027년이 시작된 직후 파벨라 병원에서 태어난 새해둥이들이 기쁨을 전했다고 보도했습니다. 보도 제목은 새해의 반가운 소식을 전하지만 출생에 관한 추가 정보는 담고 있지 않습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/nation/1014265/new-year-babies-bring-cheer-at-fabella-hospital-in-first-moments-of-2027/story/",
+      "image_seed": "news2-2027-01-01",
+      "image_query": "newborn baby hospital",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "DFA and Comelec set to support overseas voters",
+      "headline_kr": "외교부·선관위, 재외 유권자 지원 예정",
+      "summary_en": "The two agencies are to facilitate overseas Filipino voting in the 2028 elections. The report is relevant to Filipinos abroad, including those living in Korea, but the headline does not describe the planned process.",
+      "summary_kr": "두 기관은 2028년 선거에서 재외 필리핀인의 투표를 지원할 예정입니다. 한국에 사는 필리핀인에게도 관련 있는 소식이지만, 기사 제목에는 구체적인 절차가 나오지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2027/01/01/2580282/dfa-comelec-facilitate-ofw-voting-2028-elections",
+      "image_seed": "news3-2027-01-01",
+      "image_query": "voter ballot overseas",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Fire hits residential area in Manila’s Sta. Cruz",
+      "headline_kr": "새해 첫날 마닐라 산타크루스 주거지역 화재",
+      "summary_en": "GMA News reported a fire in a residential area of Sta. Cruz, Manila, on New Year’s Day. The headline does not provide details about the fire’s cause, impact or response.",
+      "summary_kr": "GMA 뉴스는 새해 첫날 마닐라 산타크루스의 주거지역에서 화재가 발생했다고 보도했습니다. 화재 원인과 피해, 대응 상황은 기사 제목에 제시되지 않았습니다.",
+      "source_name": "GMA News",
+      "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014259/fire-hits-residential-area-in-sta-cruz-manila-on-new-year-s-first-day/story/",
+      "image_seed": "news4-2027-01-01",
+      "image_query": "Manila residential fire",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "protection",
+    "pronunciation": "pruh-TEK-shuhn",
+    "type": "noun",
+    "definition_en": "The act of keeping someone or something safe from harm.",
+    "definition_kr": "사람이나 사물이 피해를 입지 않도록 지키는 일.",
+    "example_en": "Protection from fireworks injuries is part of a safe New Year.",
+    "example_kr": "폭죽 부상으로부터 사람들을 보호하는 일은 안전한 새해의 일부입니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "Step 01 — People need a shared rule for keeping one another out of danger. Protection names the action of keeping someone or something safe from harm.",
+      "rule_kr": "01단계 — 사람들은 서로 위험에 빠지지 않도록 함께 지킬 규칙이 필요합니다. Protection은 사람이나 사물을 피해로부터 지키는 일을 뜻합니다.",
+      "reality_en": "Step 02 — The value is safety: a rule matters when it helps people avoid harm in real life. Today’s reports of fireworks-related injuries show why protection is more than a word.",
+      "reality_kr": "02단계 — 여기서 중요한 가치는 안전입니다. 규칙은 사람들이 실제로 피해를 피하도록 도울 때 의미가 있습니다. 오늘 보도된 불꽃놀이 부상은 보호가 단순한 말에 그쳐서는 안 되는 이유를 보여줍니다.",
+      "sandcastle_en": "Step 03 — The rule becomes an empty promise if people hear that safety matters but do not know what practical steps can reduce harm. The headlines do not say what caused the injuries or which steps were taken.",
+      "sandcastle_kr": "03단계 — 안전이 중요하다는 말만 하고 피해를 줄일 실제 방법을 알리지 않는다면 규칙은 빈 약속이 됩니다. 기사 제목만으로는 부상 원인이나 어떤 조치가 취해졌는지 알 수 없습니다.",
+      "new_axis_en": "Step 04 — Add clear, evidence-based guidance to protection. With reported injuries, communities need to ask what people can do to stay safer without claiming the headlines tell us more than they do.",
+      "new_axis_kr": "04단계 — 보호에 분명하고 근거 있는 안내를 더해야 합니다. 부상 소식이 전해진 만큼, 기사에 없는 내용을 단정하지 않으면서 사람들이 더 안전해질 방법을 물어야 합니다.",
+      "kid_prompt_en": "Today’s news reports fireworks injuries; write your own sentence about one practical way a family could make protection real—what would you suggest?",
+      "kid_prompt_kr": "오늘 뉴스는 불꽃놀이 부상을 전합니다. 가족이 보호를 실제 행동으로 옮길 방법 한 가지를 떠올려 문장으로 써 보세요. 무엇을 제안하겠어요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree or disagree that communities should put safety before some New Year celebration activities? Use today’s fireworks-injury report and the word protection to support your opinion.",
+    "det_question_kr": "지역사회가 새해 축하 활동의 일부보다 안전을 먼저 고려해야 한다는 데 동의하나요, 반대하나요? 오늘의 불꽃놀이 부상 보도와 protection이라는 단어를 활용해 의견을 뒷받침하세요.",
+    "det_structure_en": "1. State your position. 2. Give one reason using protection. 3. Use the reported injuries as evidence. 4. Close with a practical recommendation.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. protection을 사용해 이유를 듭니다. 3. 보도된 부상을 근거로 씁니다. 4. 실천할 수 있는 제안으로 마무리합니다.",
+    "det_link_en": "Use the cover story’s report of one death and 214 fireworks-related injuries, while noting that the headline does not explain how the cases happened.",
+    "det_link_kr": "커버 스토리의 사망자 1명과 불꽃놀이 관련 부상자 214명 집계를 활용하되, 기사 제목에 사고 경위가 나오지 않는다는 점도 유념하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the way a news report counts and describes harm shape what readers can reasonably know about public safety?",
+    "tok_question_kr": "뉴스 보도가 피해를 집계하고 설명하는 방식은 독자가 공공 안전에 관해 합리적으로 알 수 있는 범위에 어떤 영향을 미칠까요?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Reason · Language",
+    "wok_kr": "이성 · 언어",
+    "claim_en": "The reported death and injuries support the claim that fireworks-related harm is a public-safety concern, but they do not by themselves explain its causes.",
+    "claim_kr": "보도된 사망자와 부상자는 불꽃놀이로 인한 피해가 공공 안전 문제임을 뒷받침하지만, 그 수치만으로 피해 원인을 설명할 수는 없습니다.",
+    "counterclaim_en": "A count alone may leave out context needed to judge risk, such as how cases occurred or what period and area the count covers.",
+    "counterclaim_kr": "집계만으로는 사례가 어떻게 발생했는지, 어느 기간과 지역을 포함하는지 같은 맥락이 빠져 위험을 판단하기 어려울 수 있습니다.",
+    "teded_keyword": "risk communication",
+    "teded_why_en": "Look for a lesson explaining how public messages communicate hazards clearly without overstating what evidence shows.",
+    "teded_why_kr": "위험을 알리는 공공 안내가 근거를 과장하지 않으면서도 위험을 분명하게 전달하는 방법을 설명하는 수업을 찾아보세요.",
+    "think_task_en": "The headlines report an overall fireworks-injury count and a separate count from one medical center. What can a reader conclude from these reports, and what questions remain unanswered?",
+    "think_task_kr": "기사 제목은 불꽃놀이 부상 전체 집계와 한 의료기관의 별도 집계를 전합니다. 독자는 이 보도에서 무엇을 결론 내릴 수 있고, 어떤 질문은 아직 답을 얻지 못했나요?",
+    "dig_deeper_en": "Find the Department of Health’s primary announcement or bulletin behind the reported fireworks figures. Check what area and time period it covers and whether it explains how cases were recorded.",
+    "dig_deeper_kr": "보도된 불꽃놀이 수치의 근거가 된 보건부의 공식 발표나 자료를 찾아보세요. 어느 지역과 기간을 다루는지, 사례 집계 방식을 설명하는지 확인하세요.",
+    "essay_task_en": "In about 150 words, assess how far the fireworks-injury report supports a claim about public safety. Use Human Sciences and Ethics as your Areas of Knowledge, and Reason and Language as your Ways of Knowing. Distinguish what the reported figures show from what they leave unknown.",
+    "essay_task_kr": "약 150단어로 불꽃놀이 부상 보도가 공공 안전에 관한 주장을 어느 정도 뒷받침하는지 평가하세요. 지식 영역으로 인간과학과 윤리, 인식 방법으로 이성과 언어를 활용하세요. 보도된 수치가 보여주는 것과 알 수 없는 것을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "After the Department of Health reports one death and 214 fireworks-related injuries, a community must decide how to use limited planning time and resources for New Year safety. Families want room to celebrate, while residents concerned about harm want practical protection. Health workers need attention to people who are injured, but the headlines do not say what caused the cases or what response is available. The community cannot give every activity unlimited resources, and guidance must not pretend the reports answer questions they leave open.",
+      "scenario_kr": "보건부가 불꽃놀이 관련 사망자 1명과 부상자 214명을 집계한 뒤, 한 지역사회는 새해 안전을 위해 제한된 계획 시간과 자원을 어떻게 쓸지 결정해야 합니다. 가족들은 축하할 여지를 원하고, 피해를 걱정하는 주민들은 실질적인 보호를 원합니다. 보건 인력은 다친 사람들에게 관심을 기울여야 하지만, 기사 제목은 사례의 원인이나 이용 가능한 대응을 알려주지 않습니다. 지역사회가 모든 활동에 제한 없이 자원을 쓸 수는 없으며, 안내는 보도가 답하지 않은 질문까지 답한다고 가장해서는 안 됩니다.",
+      "constraints": [
+        {
+          "en": "Families’ wish to keep room for celebration conflicts with residents’ need for stronger practical protection from fireworks-related harm.",
+          "kr": "가족들이 축하할 여지를 원하는 것과 주민들이 불꽃놀이 피해를 막을 실질적인 보호를 원하는 것은 충돌할 수 있습니다."
+        },
+        {
+          "en": "Planning time and resources are limited, so the community cannot give every proposed safety measure and celebration activity equal priority.",
+          "kr": "계획 시간과 자원은 한정되어 있어 모든 안전 대책과 축하 활동에 같은 우선순위를 줄 수 없습니다."
+        },
+        {
+          "en": "If planners devote more effort to prevention guidance, health workers may have less attention or support for responding to reported injuries; if they focus only on care, families may receive less guidance about protection.",
+          "kr": "예방 안내에 더 많은 노력을 쓰면 보도된 부상에 대응할 보건 인력의 관심이나 지원이 줄 수 있습니다. 반대로 치료에만 집중하면 가족들이 보호 방법을 안내받을 기회가 줄 수 있습니다."
+        }
+      ],
+      "question_en": "Design a plan for using the community’s limited time and resources. Explain what you would sacrifice and what you would safeguard first, how you would avoid claiming more than the reports establish, and how you would judge whether the plan worked.",
+      "question_kr": "지역사회의 제한된 시간과 자원을 사용하는 계획을 세우세요. 무엇을 포기하고 무엇을 먼저 지킬지, 보도 내용 이상을 단정하지 않으려면 어떻게 할지, 계획의 성과를 어떻게 판단할지 설명하세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 이용 가능한 인력·예산·시간으로 계획을 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "protection",
+          "meaning_en": "Keeping someone or something safe from harm",
+          "meaning_kr": "사람이나 사물을 피해로부터 지키는 일",
+          "role_in_dilemma_en": "Protection helps learners identify what families and residents want safeguarded when celebration plans compete with safety measures.",
+          "role_in_dilemma_kr": "protection은 축하 계획과 안전 대책이 경쟁할 때 가족과 주민이 무엇을 지키고 싶어 하는지 살펴보게 합니다."
+        },
+        {
+          "word": "allocation",
+          "meaning_en": "The act of distributing resources",
+          "meaning_kr": "자원을 나누어 배분하는 일",
+          "role_in_dilemma_en": "Allocation names the community’s decision about how to divide limited planning time and resources between guidance and care.",
+          "role_in_dilemma_kr": "allocation은 제한된 계획 시간과 자원을 안내와 돌봄에 어떻게 나눌지에 관한 지역사회의 결정을 가리킵니다."
+        },
+        {
+          "word": "evidence",
+          "meaning_en": "Information that supports a claim",
+          "meaning_kr": "주장을 뒷받침하는 정보",
+          "role_in_dilemma_en": "Evidence reminds planners that the headlines report injury figures but do not establish the cases’ causes or available responses.",
+          "role_in_dilemma_kr": "evidence는 기사 제목에 부상 수치는 있지만 사례의 원인이나 가능한 대응은 확인되지 않았다는 점을 계획자들이 기억하게 합니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Protection names the safety families and residents want, while allocation names the hard choice over limited planning resources. Evidence sets a boundary: the reports give counts, not causes.",
+          "body_kr": "protection은 가족과 주민이 원하는 안전을, allocation은 한정된 계획 자원을 두고 내려야 할 어려운 결정을 나타냅니다. evidence는 보도가 수치는 전하지만 원인은 밝히지 않는다는 경계를 세웁니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Families want room to celebrate; residents want practical protection; health workers need attention for injured people. A claim about the exact cause or best response would exceed the evidence the headlines provide.",
+          "body_kr": "가족들은 축하할 여지를, 주민들은 실질적인 보호를, 보건 인력은 부상자를 돌볼 관심을 원합니다. 정확한 원인이나 최선의 대응을 단정하면 기사 제목이 제공하는 evidence의 범위를 넘어섭니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF allocation favors prevention guidance, THEN families may get clearer protection advice, but fewer resources may remain for care. IF allocation favors care, THEN injured people receive more focus, but families may get less guidance; evidence should shape both choices.",
+          "body_kr": "IF 예방 안내에 더 많은 자원을 allocation하면 THEN 가족은 protection에 관한 더 명확한 안내를 받을 수 있지만 돌봄에 쓸 자원은 줄 수 있습니다. IF 돌봄에 우선 배분하면 THEN 부상자에게 더 집중할 수 있지만 가족을 위한 안내는 줄 수 있으므로, 두 선택 모두 evidence를 바탕으로 해야 합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a plan by how fairly it balances practical protection, care and honest use of evidence, not by treating celebration and safety as a simple yes-or-no choice. Make clear what the reports show and what remains unknown.",
+          "body_kr": "축하와 안전 중 하나만 고르는 대신, 실질적인 보호와 돌봄, 근거를 정직하게 사용하는 일을 얼마나 균형 있게 다루는지로 계획을 평가하세요. 보도가 보여주는 것과 아직 알 수 없는 것을 분명히 밝혀야 합니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2027-01-01",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "Which pair best names the central tension and the limit on what planners can claim?",
+          "question_kr": "계획자가 마주한 핵심 갈등과 단정할 수 있는 내용의 한계를 가장 잘 나타내는 조합은 무엇인가요?",
+          "options": [
+            {
+              "en": "Protection and allocation, bounded by evidence",
+              "kr": "Protection and allocation, bounded by evidence",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Celebration and weather forecasts",
+              "kr": "Celebration and weather forecasts",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Hospital rules and overseas voting",
+              "kr": "Hospital rules and overseas voting",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The right choice separates the safety goal, the resource decision and the evidence limit.",
+          "explain_kr": "정답은 안전이라는 목표, 자원 배분이라는 결정, 근거의 한계를 구분해 보여줍니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the key crack in the information available to planners?",
+          "question_kr": "계획자가 가진 정보에서 가장 중요한 빈틈은 무엇인가요?",
+          "options": [
+            {
+              "en": "The headlines report counts but do not state causes or available responses",
+              "kr": "The headlines report counts but do not state causes or available responses",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines provide a complete explanation of every case",
+              "kr": "The headlines provide a complete explanation of every case",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headlines say there were no injuries",
+              "kr": "The headlines say there were no injuries",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This answer identifies what the reports leave unsettled instead of filling the gap with guesses.",
+          "explain_kr": "정답은 추측으로 빈틈을 메우지 않고 보도에서 밝혀지지 않은 점을 짚습니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch correctly describes the trade-off in the scenario?",
+          "question_kr": "상황에 따른 상충 관계를 올바르게 설명한 선택지는 무엇인가요?",
+          "options": [
+            {
+              "en": "If more allocation goes to guidance, families may gain protection advice while fewer resources remain for care",
+              "kr": "If more allocation goes to guidance, families may gain protection advice while fewer resources remain for care",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If more allocation goes to guidance, the reports prove every cause",
+              "kr": "If more allocation goes to guidance, the reports prove every cause",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "If more allocation goes to care, families automatically receive more guidance",
+              "kr": "If more allocation goes to care, families automatically receive more guidance",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "The right answer shows that a resource choice can help one need while leaving less for another.",
+          "explain_kr": "정답은 자원 선택이 한 필요를 돕는 동시에 다른 필요에 쓸 자원을 줄일 수 있음을 보여줍니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard makes a decision without reducing the dilemma to a yes-or-no vote?",
+          "question_kr": "난제를 찬반 투표로 줄이지 않고 결정할 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Balance practical protection, care and honest use of evidence",
+              "kr": "Balance practical protection, care and honest use of evidence",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Assume the reports explain every cause",
+              "kr": "Assume the reports explain every cause",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Spend all resources on one group without review",
+              "kr": "Spend all resources on one group without review",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard weighs several needs and asks decision-makers to stay honest about what is known.",
+          "explain_kr": "이 기준은 여러 필요를 함께 따지고 무엇을 알고 있는지 정직하게 밝히도록 합니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Prioritize prevention guidance",
+          "label_kr": "예방 안내를 우선하기",
+          "summary_en": "Use more planning resources to help families understand protection.",
+          "summary_kr": "가족이 보호 방법을 알 수 있도록 계획 자원을 더 씁니다.",
+          "attack_en": "That choice may leave less attention for health workers responding to injured people. Those who need care could bear the cost.",
+          "attack_kr": "이 선택은 부상자를 돌보는 보건 인력에게 돌아갈 관심을 줄일 수 있습니다. 돌봄이 필요한 사람들이 그 비용을 부담할 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Prioritize care for injured people",
+          "label_kr": "부상자 돌봄을 우선하기",
+          "summary_en": "Direct more available support toward responding to reported injuries.",
+          "summary_kr": "보도된 부상에 대응하도록 이용 가능한 지원을 더 배정합니다.",
+          "attack_en": "If planners focus only on care, families may receive less practical guidance about protection. Residents concerned about future harm could bear that cost.",
+          "attack_kr": "계획자가 돌봄에만 집중하면 가족은 보호에 관한 실질적인 안내를 덜 받을 수 있습니다. 앞으로의 피해를 걱정하는 주민들이 그 비용을 부담할 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "protection",
+      "stage1": {
+        "sentence_en": "The central question is how communities can ______ people while making room for celebration.",
+        "sentence_kr": "중심 질문은 지역사회가 축하할 여지를 남기면서 사람들을 어떻게 ______할 수 있는가입니다.",
+        "answer": "protection",
+        "accept": [
+          "protection",
+          "protections"
+        ],
+        "explain_en": "Protection fits because the sentence asks how communities can keep people safe from harm.",
+        "explain_kr": "이 문장은 지역사회가 사람들을 피해로부터 어떻게 지킬 수 있는지 묻기 때문에 protection이 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "What is one way you can add protection to your study time or daily routine?",
+        "prompt_kr": "공부 시간이나 일상에 보호를 더할 방법 한 가지는 무엇인가요?",
+        "example_en": "I can add protection to my study time by keeping my phone away while I work.",
+        "example_kr": "공부하는 동안 휴대전화를 멀리 두어 공부 시간을 지킬 수 있습니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree or disagree that protecting people should come before some celebration activities?",
+        "prompt_kr": "일부 축하 활동보다 사람들을 보호하는 일이 먼저여야 한다는 데 동의하나요, 반대하나요?",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the protection of …",
+            "hint_kr": "… 왜냐하면 …을 보호하는 일이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that protection should come before some activities because fireworks injuries can cause harm. For this reason, communities should give clear safety guidance while still allowing room to celebrate."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "protection",
+        "protections",
+        "protectioned",
+        "protectioning",
+        "the protection",
+        "protect",
+        "protecte",
+        "protectes",
+        "protected",
+        "protecting"
+      ],
+      "evidence_words": [
+        "Department of Health",
+        "fireworks-related injuries",
+        "Jose Reyes Medical Center",
+        "families",
+        "health workers",
+        "New Year"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2027-01-01",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "1a2cce197a5661e4",
+    "title": "How does alcohol make you drunk?",
+    "title_kr": "알코올은 어떻게 취하게 만들까?",
+    "speaker": "Judy Grisel",
+    "summary_en": "Ethanol: this molecule, made of little more than a few carbon atoms, is responsible for drunkenness. Often simply referred to as alcohol, ethanol is the active ingredient in alcoholic beverages. So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people? Judy Grisel explores alcohol's journey through the body.",
+    "summary_kr": "에탄올은 탄소 원자가 몇 개 들어 있는 작은 분자이지만, 사람을 취하게 만드는 물질입니다. 흔히 그냥 알코올이라고 부르는 에탄올은 술의 활성 성분입니다. 에탄올은 몸속을 어떻게 이동하며 취한 상태를 만들까요? 또 왜 사람마다 그 영향이 크게 다를까요? 주디 그리젤이 알코올이 몸속을 지나가는 여정을 살펴봅니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=gCrmFbgT37I",
+    "youtube_id": "gCrmFbgT37I",
+    "thumbnail": "https://img.youtube.com/vi/gCrmFbgT37I/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people?",
+        "q_kr": "에탄올은 어떻게 취한 상태를 만들며, 왜 사람마다 그 영향이 크게 다를까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow each step from what alcohol does in the body to what a person may notice.",
+      "intro_kr": "알코올이 몸속에서 하는 일부터 사람이 느낄 수 있는 변화까지 단계별로 따라가 보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people?",
+          "q_kr": "에탄올은 어떻게 취한 상태를 만들며, 왜 사람마다 그 영향이 크게 다를까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Ethanol enters the body",
+              "title_kr": "에탄올이 몸에 들어와요",
+              "text_en": "After a person drinks, ethanol is absorbed into the bloodstream and travels around the body, including to the brain.",
+              "text_kr": "술을 마시면 에탄올이 혈액으로 흡수되어 온몸을 돌아다니고 뇌에도 도달합니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Brain signaling changes",
+              "title_kr": "뇌의 신호가 달라져요",
+              "text_en": "Ethanol changes the activity of brain systems that control communication between nerve cells. This can slow some brain activity and disrupt judgment and coordination.",
+              "text_kr": "에탄올은 신경세포 사이의 소통을 조절하는 뇌의 작용을 바꿉니다. 그 결과 뇌의 일부 활동이 느려지고 판단력과 몸의 협응력이 흐트러질 수 있습니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Effects vary from person to person",
+              "title_kr": "영향은 사람마다 달라요",
+              "text_en": "The amount and speed of drinking, food, body characteristics, tolerance, and other substances or medicines can affect the result. A person may feel relaxed or less coordinated, while another may be affected more strongly.",
+              "text_kr": "마신 양과 속도, 음식 섭취, 몸의 특성, 내성, 다른 물질이나 약 등이 결과에 영향을 줄 수 있습니다. 어떤 사람은 긴장이 풀리거나 움직임이 둔해질 수 있고, 다른 사람은 더 큰 영향을 받을 수 있습니다."
+            }
+          ],
+          "answer_en": "Ethanol makes a person drunk by changing brain signaling, while the effects differ with drinking patterns, body characteristics, tolerance, and other substances or medicines.",
+          "answer_kr": "에탄올은 뇌의 신호 전달을 바꾸어 사람을 취하게 하며, 그 영향은 음주 방식과 몸의 특성, 내성, 다른 물질이나 약에 따라 달라집니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Connect the way a substance affects the brain to ideas from other subjects and everyday safety.",
+      "intro_kr": "물질이 뇌에 영향을 주는 원리를 다른 과목의 개념과 일상 속 안전에 연결해 보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "chemistry",
+          "tag_kr": "화학",
+          "title_en": "A small molecule on the move",
+          "title_kr": "몸속을 이동하는 작은 분자",
+          "text_en": "Ethanol is a molecule that can move through the body after it is absorbed into the blood. Chemistry helps us describe what a substance is made of, while biology helps explain what it does in a living body.",
+          "text_kr": "에탄올은 혈액에 흡수된 뒤 몸속을 이동할 수 있는 분자입니다. 화학은 물질이 무엇으로 이루어졌는지 설명하고, 생물학은 그 물질이 생명체 안에서 어떤 작용을 하는지 살펴봅니다."
+        },
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "Signals and coordination",
+          "title_kr": "신호 전달과 몸의 협응",
+          "text_en": "The brain sends and receives signals that help coordinate movement and decision-making. When a substance changes brain signaling, tasks such as judging a situation or keeping balance may become harder.",
+          "text_kr": "뇌는 움직임과 판단을 조절하도록 신호를 주고받습니다. 어떤 물질이 뇌의 신호 전달을 바꾸면 상황을 판단하거나 균형을 잡는 일이 더 어려워질 수 있습니다."
+        },
+        {
+          "tag_en": "health and safety",
+          "tag_kr": "건강과 안전",
+          "title_en": "Protection means planning ahead",
+          "title_kr": "미리 준비하는 것이 보호예요",
+          "text_en": "Alcohol can affect judgment and coordination, so a person who has been drinking may be less able to respond safely. Like planning protection around fireworks, safety means noticing risks and making choices that help prevent harm.",
+          "text_kr": "알코올은 판단력과 몸의 협응력에 영향을 줄 수 있어, 술을 마신 사람은 안전하게 대처하기 어려울 수 있습니다. 불꽃놀이를 할 때 보호를 미리 준비하듯, 위험을 알아차리고 피해를 막는 선택을 하는 것이 안전의 기본입니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: protection",
+        "title_kr": "오늘의 단어: protection",
+        "text_en": "Today’s paper word is “protection” — The act of keeping someone or something safe from harm. Connect it with today’s cover story: Fireworks injuries put New Year safety in focus",
+        "text_kr": "오늘의 신문 단어는 ‘protection’ — 사람이나 사물이 피해를 입지 않도록 지키는 일. 오늘의 커버 스토리와 연결해 보세요: 불꽃놀이 부상 집계, 새해 안전에 관심 집중",
+        "word": "protection",
+        "word_def_en": "The act of keeping someone or something safe from harm.",
+        "word_def_kr": "사람이나 사물이 피해를 입지 않도록 지키는 일.",
+        "cover_en": "Fireworks injuries put New Year safety in focus",
+        "cover_kr": "불꽃놀이 부상 집계, 새해 안전에 관심 집중",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use each question to guide your viewing and look for a cause-and-effect explanation.",
+      "intro_kr": "각 질문을 길잡이 삼아 영상을 보고, 원인과 결과가 어떻게 이어지는지 찾아보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "How does alcohol cause hangovers?",
+          "url": "https://www.youtube.com/watch?v=FZc-Y9gqjHI",
+          "youtube_id": "FZc-Y9gqjHI",
+          "thumbnail": "https://img.youtube.com/vi/FZc-Y9gqjHI/maxresdefault.jpg",
+          "question_en": "How can alcohol’s effects on the body contribute to a hangover?",
+          "question_kr": "알코올이 몸에 미치는 영향은 어떻게 숙취로 이어질 수 있을까요?"
+        },
+        {
+          "index": 1,
+          "title": "How does alcohol cause blackouts?",
+          "url": "https://www.youtube.com/watch?v=rkXMdJY1SXQ",
+          "youtube_id": "rkXMdJY1SXQ",
+          "thumbnail": "https://img.youtube.com/vi/rkXMdJY1SXQ/maxresdefault.jpg",
+          "question_en": "How can alcohol disrupt the brain processes that form memories?",
+          "question_kr": "알코올은 기억을 만드는 뇌의 과정에 어떻게 혼란을 일으킬 수 있을까요?"
+        },
+        {
+          "index": 2,
+          "title": "A brief history of alcohol",
+          "url": "https://www.youtube.com/watch?v=y5XEwTDlriE",
+          "youtube_id": "y5XEwTDlriE",
+          "thumbnail": "https://img.youtube.com/vi/y5XEwTDlriE/maxresdefault.jpg",
+          "question_en": "How have people’s uses and ideas about alcohol changed throughout history?",
+          "question_kr": "역사 속에서 사람들의 알코올 사용 방식과 생각은 어떻게 달라져 왔을까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine the body mechanism with a difference between people or a safety connection.",
+      "intro_kr": "몸속에서 일어나는 원리를 사람마다 다른 점이나 안전과 연결해 써 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how ethanol affects brain signaling and why its effects can differ between people. Include one idea about safety.",
+      "prompt_kr": "에탄올이 뇌의 신호 전달에 어떻게 영향을 주는지, 그리고 그 영향이 사람마다 다른 이유를 영어 2~3문장으로 설명하세요. 안전에 관한 생각도 하나 포함하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "ethanol",
+          "label_en": "Ethanol",
+          "label_kr": "에탄올",
+          "keywords": [
+            "ethanol",
+            "alcohol",
+            "molecule"
+          ]
+        },
+        {
+          "id": "brain",
+          "label_en": "Brain signaling",
+          "label_kr": "뇌의 신호 전달",
+          "keywords": [
+            "brain signaling",
+            "nerve cells",
+            "communication"
+          ]
+        },
+        {
+          "id": "variation",
+          "label_en": "Different effects",
+          "label_kr": "서로 다른 영향",
+          "keywords": [
+            "effects",
+            "drinking amount",
+            "tolerance",
+            "body"
+          ]
+        }
+      ],
+      "model_en": "Ethanol is alcohol that can change brain signaling between nerve cells, affecting judgment and coordination. Its effects differ with drinking amount, body characteristics, and tolerance, so avoiding risky situations helps protect people.",
+      "model_kr": "에탄올은 신경세포 사이의 뇌 신호 전달을 바꾸어 판단력과 몸의 협응력에 영향을 줄 수 있는 알코올입니다. 그 영향은 마신 양과 몸의 특성, 내성에 따라 다르므로 위험한 상황을 피하는 것이 사람들을 보호하는 데 도움이 됩니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2027-01-01",
+    "theme": {
+      "id": "exoplanets_life",
+      "icon": "🔭",
+      "en": "Exoplanets · Life",
+      "kr": "외계행성 · 생명",
+      "weekday_index": 4,
+      "weekday_en": "Friday",
+      "weekday_kr": "금요일"
+    },
+    "apod": {
+      "date": "2026-12-31",
+      "title": "A Year of Launches",
+      "title_kr": "A Year of Launches",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Steven Madow",
+      "credit_line": "NASA APOD · 2026.12.31 · Credit & Copyright: Steven Madow",
+      "reference_credit": "NASA APOD · 2026.12.31 · Steven Madow",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more. In contrast, today's featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando, Florida, USA. There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that protected the equipment from the weather and automatically checked the launch schedule. The foreground view shows Lake Eola, looking toward the Space Coast launch pads, a little over 80 km away. Many of these launches carried communications satellites into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a happy New Year!",
+      "explanation_kr": "Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more. In contrast, today's featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando, Florida, USA. There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that protected the equipment from the weather and automatically checked the launch schedule. The foreground view shows Lake Eola, looking toward the Space Coast launch pads, a little over 80 km away. Many of these launches carried communications satellites into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a happy New Year!",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more.",
+      "summary_kr": "Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "🔭",
+          "tag_en": "Exoplanets",
+          "tag_kr": "외계행성",
+          "title_en": "Finding worlds by their shadow",
+          "title_kr": "그림자로 다른 세계를 찾는다",
+          "text_en": "Most exoplanets are too faint to see directly. Astronomers watch a star’s light dip slightly when a planet crosses in front of it — and sometimes the spectrum reveals what the planet’s air is made of.",
+          "text_kr": "대부분의 외계행성은 직접 보기 어려울 만큼 희미합니다. 행성이 별 앞을 지날 때 별빛이 살짝 어두워지는 것을 관측하고, 스펙트럼으로 그 행성 대기의 성분을 알아내기도 합니다."
+        },
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "orbit",
+          "meaning_en": "the curved path of an object around a planet or star",
+          "meaning_kr": "천체가 행성이나 별 주위를 도는 굽은 길",
+          "example_en": "Astronomers used the idea of “orbit” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘orbit’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "rocket",
+          "meaning_en": "a vehicle that pushes itself forward by shooting out hot gas",
+          "meaning_kr": "뜨거운 가스를 내뿜어 앞으로 나아가는 탈것",
+          "example_en": "Astronomers used the idea of “rocket” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘rocket’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “A Year of Launches”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘A Year of Launches’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of A Year of Launches because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": []
+  }
+}

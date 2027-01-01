@@ -1,0 +1,461 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:25:20.410498+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Fire hits Pasig market on New Year's Day",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1014266/fire-hits-pasig-market-on-new-year-s-day/story/",
+      "summary": "A fire broke out at the Pasig Mega Market early Friday morning on New Year's Day, leaving vendors and employees facing millions of pesos in potential losses.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T07:56:53+08:00",
+      "cite": true
+    },
+    {
+      "title": "New Year babies bring cheer at Fabella hospital in first moments of 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014265/new-year-babies-bring-cheer-at-fabella-hospital-in-first-moments-of-2027/story/",
+      "summary": "Three babies were born Friday in the first six minutes of 2027 at the Dr. Jose Fabella Memorial Hospital in Sta. Cruz, Manila, joining the first Filipino infants to be welcomed in the New Year.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T07:41:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rose Parade in California moved to Saturday due to storm forecast, postponed for first time",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014264/rose-parade-in-california-moved-to-saturday-due-to-storm-forecast-postponed-for-first-time/story/",
+      "summary": "Organizers have rescheduled the 2027 Tournament of Roses Parade in Pasadena, California, to Saturday due to a forecast for stormy weather on Friday, marking the first time the annual event has been postponed from New Year's Day, organizers ",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T06:42:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "Valenzuela, Marikina air quality 'very unhealthy' on New Year's first day, says DENR-EMB NCR",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1014261/valenzuela-marikina-air-quality-very-unhealthy-on-new-year-s-first-day-says-denr-emb-ncr/story/",
+      "summary": "The DENR\"s Environmental Management Bureau in the National Capital Region classified the outdoor air quality in Valenzuela and Marikina as \"very unhealthy\" on Friday, January 1, 2027.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T04:15:32+08:00",
+      "cite": true
+    },
+    {
+      "title": "Iran signals readiness for war while Trump mulls over resuming military strikes",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014260/iran-signals-readiness-for-war-while-trump-mulls-over-resuming-military-strikes/story/",
+      "summary": "Iran said on Thursday that it was ready for a return to all-out warfare after US President Donald Trump's top security officials met to discuss next steps in a conflict that has set the region ablaze, including a possible resumption of mili",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T03:00:23+08:00",
+      "cite": true
+    },
+    {
+      "title": "Fire hits residential area in Sta. Cruz, Manila on New Year's first day",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1014259/fire-hits-residential-area-in-sta-cruz-manila-on-new-year-s-first-day/story/",
+      "summary": "A fire hit a residential area on Aurora Boulevard corner M. Natividad Street, Barangay 375 in Sta. Cruz, Manila early Friday morning, January 1, 2027, the Manila City Disaster Risk Reduction and Management Department reported.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T02:15:58+08:00",
+      "cite": true
+    },
+    {
+      "title": "59 firecracker-related injuries reported at Jose Reyes Medical Center",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1014258/59-firecracker-related-injuries-reported-at-jose-reyes-medical-center/story/",
+      "summary": "The number of firecracker victims rushed to the Jose Reyes Memorial Medical Center (JRRMMC) has risen to 59 as of 1:20 a.m. on Friday, Jan. 1, 2027, according to the hospital management.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T01:51:07+08:00",
+      "cite": true
+    },
+    {
+      "title": "New Year tour bus crash in Turkey kills 23",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014256/new-year-tour-bus-crash-in-turkey-kills-23/story/",
+      "summary": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T01:33:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014255/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation/story/",
+      "summary": "A man shot dead a 9-year-old Roma girl in front of her parents in a village in western Hungary, police said on Thursday, an attack Prime Minister Peter Magyar described as \"incomprehensible\" and a tragedy for all Hungarians.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T00:33:29+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos on New Year's Day: Appreciate ties, reignite bonds",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014249/marcos-on-new-year-s-day-appreciate-ties-reignite-bonds/story/",
+      "summary": "President Ferdinand “Bongbong” Marcos Jr. urged Filipinos to appreciate relationships and reignite bonds for 2027.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-01T00:15:39+08:00",
+      "cite": true
+    },
+    {
+      "title": "DFA, Comelec to facilitate OFW voting in 2028 elections",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580282/dfa-comelec-facilitate-ofw-voting-2028-elections",
+      "summary": "The Department of Foreign Affairs and the Commission on Elections have convened for a joint planning conference to strengthen inter-agency coordination and advance the DFA and Comelec preparations for the registration and voting of Filipino",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH, PhilHealth to launch unified action center",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580283/doh-philhealth-launch-unified-action-center",
+      "summary": "The Department of Health has announced its plan to launch a unified action center with the Philippine Health Insurance Corp. (PhilHealth) this year to immediately address complaints and requests for information related to health services.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Lawyers for 2 witnesses vs Duterte named",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580284/lawyers-2-witnesses-vs-duterte-named",
+      "summary": "The International Criminal Court has confirmed the appointment of legal advisers to two witnesses who will testify against former president Rodrigo Duterte in his crimes against humanity trial.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Politicians to divide spoils of budget – Sara",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580285/politicians-divide-spoils-budget-sara",
+      "summary": "The International Criminal Court has confirmed the appointment of legal advisers to two witnesses who will testify against former president Rodrigo Duterte in his crimes against humanity trial.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Group to challenge ‘worse’ anti-dynasty bill before SC",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580286/group-challenge-worse-anti-dynasty-bill-sc",
+      "summary": "A group advocating for a stronger law against political dynasties will be ready to dispute before the Supreme Court the possible passage of a similar bill authored by members of political families and already passed by the House of Represen",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marine biotoxins detected in Romblon sea turtles",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580287/marine-biotoxins-detected-romblon-sea-turtles",
+      "summary": "Marine biotoxins, including saxitoxin, have been detected in samples collected from four sea turtles recovered in Romblon, Department of Environment and Natural Resources (DENR) chief Juan Miguel Cuna said yesterday, as authorities expand e",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ayuda in the time of energy emergency",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580288/ayuda-time-energy-emergency",
+      "summary": "Weeks before Christmas, there seemed to be a general feeling of unease over the likelihood of not-so-festive holidays.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "China conducts patrols in Panatag",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580289/china-conducts-patrols-panatag",
+      "summary": "China carried out naval and air patrols around Panatag Shoal last Wednesday, the Chinese embassy said on Facebook.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marcos Jr. urges Pinoys: Display compassion, resilience",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580290/marcos-jr-urges-pinoys-display-compassion-resilience",
+      "summary": "In his New Year message, President Marcos urged Filipinos to display compassion and resilience and to brace themselves for “surprises.”",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH records 1 death, 214 fireworks injuries",
+      "link": "https://www.philstar.com/headlines/2027/01/01/2580292/doh-records-1-death-214-fireworks-injuries",
+      "summary": "The Department of Health has recorded one death from an accident that occurred in a fireworks store in Bulacan on Wednesday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-01T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: No winners of major jackpot draws on Thursday, December 31, 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014248/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-thursday-december-31-2026/story/",
+      "summary": "There were no winners in any of the major lotto jackpot draws on Thursday, December 31, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T21:55:01+08:00",
+      "cite": true
+    },
+    {
+      "title": "The biggest lotto winners of 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014221/the-biggest-lotto-winners-of-2026/story/",
+      "summary": "Here are the 10 biggest Philippine Charity Sweepstakes Office (PCSO) lotto jackpots won in 2026, plus other interesting stats.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T21:52:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "World welcomes 2027 with fireworks and hopes for peace",
+      "link": "https://www.rappler.com/world/world-welcome-2027-fireworks-hopes-peace/",
+      "summary": "(1st UPDATE) 2026 is marked by conflict in the Middle East and Sudan, outbreaks of Ebola and measles, and extreme weather",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T20:31:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "In New Year's message, Marcos vows to continue working to improve lives of Filipinos",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014232/in-new-year-s-message-marcos-vows-to-continue-working-to-improve-lives-of-filipinos/story/",
+      "summary": "President Ferdinand Marcos Jr. vowed that his administration would work harder to make lives better for Filipino families in 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T18:08:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "link": "https://www.rappler.com/technology/nsa-identifies-vulnerable-cryptographic-algorithms/",
+      "summary": "NSA warns of vulnerable cryptographic algorithms amid AI advancements, urging organizations to upgrade to stronger encryption methods to safeguard digital data",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T17:09:54+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cardinal Advincula calls on Filipinos to welcome 2027 with gratitude",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014233/cardinal-advincula-calls-on-filipinos-to-welcome-2027-with-gratitude/story/",
+      "summary": "Manila Archbishop Jose Cardinal Advincula on Thursday called on the Catholic faithful to welcome the new year with gratitude.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T17:09:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Asian financial firms sacrifice speed, efficiency as cyber threats mount",
+      "link": "https://www.rappler.com/technology/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount/",
+      "summary": "Firms in some Asian countries tighten digital services in response to escalating cyber threats, prompting a shift back to manual processes and heightened scrutiny to safeguard customer trust and financial stability",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T16:46:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "In welcoming 2027, Sotto vows he won’t be a burden to Marcos",
+      "link": "https://www.rappler.com/philippines/tito-sotto-vows-not-burden-ferdinand-marcos-jr/",
+      "summary": "Vice President Vicente 'Tito' Sotto III says he has no current independent plans 'except to help the President achieve his programs where he thinks I can be of help'",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T16:05:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Did you know? Senior citizens, PWDs get free parking in Cavite",
+      "link": "https://www.rappler.com/people/human-interest/cavite-free-parking-senior-citizens-pwds/",
+      "summary": "While Cavite grants free parking to senior citizens and PWDs under a 2018 ordinance, some still pay due to inconsistent enforcement and low awareness",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T15:50:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "LIVE UPDATES: Philippines, world welcome New Year 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014225/live-updates-philippines-world-welcome-new-year-2027/story/",
+      "summary": "The Philippines and the rest of the world are saying goodbye to 2026 with thanksgiving and relief, and welcoming the New Year 2027 with hope and anticipation. Follow this page for developments in the country and overseas.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T15:19:28+08:00",
+      "cite": true
+    },
+    {
+      "title": "Speaker Dy: House to continue pursuing reforms in 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014222/speaker-dy-house-to-continue-pursuing-reforms-in-2027/story/",
+      "summary": "Speaker Faustino “Bojie” Dy III of Isabela on Thursday vowed a reform-minded House of Representatives for 2027.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T15:04:36+08:00",
+      "cite": true
+    },
+    {
+      "title": "Quiapo Church holds first novena mass for Nazareno 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014219/quiapo-church-holds-first-novena-mass-for-nazareno-2027/story/",
+      "summary": "The Quiapo Church, or the Minor Basilica and National Shrine of Jesus Nazareno, on Thursday held the first of its nine-day novena masses as part of the Nazarene's feast.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T14:54:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "Activists protest at US embassy on New Year’s Eve, decry strike vs Cuba",
+      "link": "https://www.rappler.com/philippines/activists-protest-us-embassy-new-year-eve-decry-strike-cuba/",
+      "summary": "Protesters urge the Philippine government to join those seeking to impose sanctions on the US over what they call an illegal airstrike and imperialist aggression",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T14:30:02+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara Duterte says she's too old to believe in New Year's resolutions",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014216/sara-duterte-says-she-s-too-old-to-believe-in-new-year-s-resolutions/story/",
+      "summary": "Former Vice President Sara Duterte said she does not have New Year\"s resolutions for 2027, adding that she was too old to believe in them.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T14:24:46+08:00",
+      "cite": true
+    },
+    {
+      "title": "For dogs, cats, other animals, fireworks don’t end when the sky goes dark",
+      "link": "https://www.rappler.com/people/human-interest/new-year-dogs-cats-animals-fireworks/",
+      "summary": "What people regard as a few moments of excitement with fireworks can frighten animals and leave them injured, displaced, or dead",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T14:20:50+08:00",
+      "cite": true
+    },
+    {
+      "title": "Marine biotoxins found in pawikan samples from Romblon --DENR",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014214/marine-biotoxins-found-in-pawikan-samples-from-romblon-denr/story/",
+      "summary": "Marine biotoxins have been detected in samples from sea turtles or pawikans from Romblon amid the ongoing investigation into the deaths of the sea creatures in the province, the Department of Environment and Natural Resources (DENR) said on",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T14:20:09+08:00",
+      "cite": true
+    },
+    {
+      "title": "Budget red flags, Duterte fallout threaten 2027 growth – ex-BSP deputy governor",
+      "link": "https://www.rappler.com/business/budget-red-flags-sara-duterte-ouster-fallout-threaten-2027-growth-diwa-guinigundo/",
+      "summary": "'Renewed political confrontation could raise the country's risk premium, complicate investment decisions, and add to pressure on financial markets already contending with economic weaknesses,' former Bangko Sentral ng Pilipinas deputy gover",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T12:47:47+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ex-VP Sara says she talked about family, death with ex-President Duterte",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014207/ex-vp-sara-says-she-talked-about-family-death-with-ex-president-duterte/story/",
+      "summary": "Former Vice President Sara Duterte said she talked about family and death with her father, former President Rodrigo Duterte, when she visited him at the International Criminal Court (ICC) detention facility in the Netherlands.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2026-12-31T12:08:26+08:00",
+      "cite": true
+    },
+    {
+      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "link": "https://www.rappler.com/technology/social-media/us-judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law/",
+      "summary": "The judge ruled that the companies' arguments against the law did not demonstrate a violation of free speech protections, emphasizing that the law aims to protect children rather than infringe on parental rights",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T11:23:56+08:00",
+      "cite": true
+    },
+    {
+      "title": "[Vantage Point] The Philippine economy’s 2026 bill and my growth forecast for 2027",
+      "link": "https://www.rappler.com/voices/thought-leaders/vantage-point-philippine-economy-2026-bill-growth-forecast-2027/",
+      "summary": "For households in the Philippines, recovery will only feel real when there is enough left for food after they set aside the week's other basic expenses",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2026-12-31T10:37:27+08:00",
+      "cite": true
+    },
+    {
+      "title": "3 fires hit Metro Manila on New Year's Day; Pasig market blaze reaches 4th alarm",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUEhhWDUxRzNlLU51dkJnbnBENzNuRUttczZYbDhDdGVMVDk0blBQTHd5T3BnWWdYSFB0aGJSWXVheW9IUGxieFVpMEtlZngzM1owemswNGRVSUxURWtadHlKNmNuckloZGJpTmdVZDZlQkdvWWNGb2poNUJVTzBtWHB5YUZ2WUp6LTVtMi0wVnhKVVNacTczNmJxaFNKLWFNajJINlR1SENkdHc?oc=5",
+      "summary": "3 fires hit Metro Manila on New Year's Day; Pasig market blaze reaches 4th alarm DZRH",
+      "source": "DZRH",
+      "feed": "Google News · Metro Manila",
+      "published": "2027-01-01T00:07:46+00:00",
+      "cite": false
+    },
+    {
+      "title": "Amihan, easterlies to bring rain to parts of PH on New Year’s Day",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0g1RXRFd3ZBanVVWG10cFgtaEoyaWY3dGRVUXJ4LXgxR2tiN05WVHJ3Z3pULXlKb090MXdHbW5UbGpqMUJzLXMwVTdaeWVpZmpGMTVJTW93aDEyY3dBS1VvYlBJS3BOSDd6MVcyS2l3T2NiMWRPNDVFWnUxZThfdzdTUGQ4VDh4SGRqc3dsb3U1RzFHaGFzeVZB?oc=5",
+      "summary": "Amihan, easterlies to bring rain to parts of PH on New Year’s Day Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-31T23:04:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Pagasa expects generally fairly NCR weather, rain possible",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUJEelN1V3JPMmhjdGpqTUc5Y1BzOUx4aldPVXpBZXBjYnJPeFRjMUQ4MWxiR0NGeVVNV0Vna2FwbGFFYXFkTDVjQVRHN0RWUGdvLWhjLUZ6M0d6RHktZjBOVnJHVlNuM3R3dThqWmNYaXQwNS1SOS1Sa1VHZHVGT2lxYnQ4dlc4cEZlZW5kWkE4WjRKV1psZFp0ZWMwb2dKUk8xc1dwLVJPZFpEVmxhSTM5UFpJa09VbFHSAb8BQVVfeXFMUHM5dFBobmNMY29KdDE2VWJZZVhsRktCRmdxUlhXdThMYmg5M2YxSmxkT2pfeDdmRHhVSTgzSkY0OW1HX1g5VDB0NExGenlRcDJyOHVMMHlUTGh1dl9PRXlpbTNJeTc0eERheTdKZFdHT0RhOFBuMi1kcXNiQmx1VndDQVZ2cEkyVEdUdDVaSTVXYzJTWGFDRi04eEI0MXRoNW5SbGpUaW9leEtleEYwbkl5YzV3UXFZa0Zmdk5Ca0U?oc=5",
+      "summary": "Pagasa expects generally fairly NCR weather, rain possible The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-31T21:47:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Fireworks injuries in NCR reach 96, 55% involve minors",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3RJOVBDVENVOFpwaUo4STBjYkcwQ1ptX3pVbWRiWkU1WS01LTRrTHlUUUhyVTQtZUc1S1FObzAxSFJUbTdvVThTcUVCUmNXRThOR0E5ZHZPV0tza1FrdS1BdE5OUWM5Q0ZSMld5UDR0R0YwMVQ3dlJ2ZWZSS3V0NFhQdTE5NDJyT21ldjZuVTBnWjJwbUp1RWhwWjRVSnduYXQ4c2pFONIBrAFBVV95cUxNSGdNNXRwVFdBUTY4UUhPUS1hbTdwWnhYOWR0WkkzTkt6M0UtZThxdDlhdzlKNWpKX3I0SmY5ZE1GX29WeEQ1WXRJWnk3dDR6TElselRTSU4wYThqVVg0ZWVYbWxtQnk4SUNsLUZHTGs1MXAwWjBvMEVIeWZUMWJYNHFaUFMzQUtWamRtNkFyVG16SzFvb3lROWdLdVVPaFhrdVYyLU13MVVFQk8y?oc=5",
+      "summary": "Fireworks injuries in NCR reach 96, 55% involve minors The Manila Times",
+      "source": "The Manila Times",
+      "feed": "Google News · Metro Manila",
+      "published": "2026-12-31T17:17:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "2027: Beyond promises, toward a better Philippines",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmZSUHcwelNmcVpBbUVxSkdFTUpUWUNlZnFMSDRHR01uR3hnc2JBNktua040TWJFUXE1aDFlVkNKQ1ZYMmREZ3FheFhGNDhfQURvSnhvdVdJSW1Sa01BNVlfNHZnWU9PbmpPRkdXblN6OFFlSy1hdk81MzNMN1lOcjNuNA?oc=5",
+      "summary": "2027: Beyond promises, toward a better Philippines Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Philippines",
+      "published": "2026-12-31T16:08:17+00:00",
+      "cite": false
+    }
+  ]
+}

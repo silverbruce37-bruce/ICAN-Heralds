@@ -1,5 +1,31 @@
 [
   {
+    "date": "2027-01-01",
+    "vol": 244,
+    "cover_en": "Fireworks injuries put New Year safety in focus",
+    "cover_kr": "불꽃놀이 부상 집계, 새해 안전에 관심 집중",
+    "headlines_en": [
+      "Valenzuela and Marikina air quality rated very unhealthy",
+      "DFA and Comelec to facilitate overseas voting in 2028",
+      "New Year babies welcome 2027 at Fabella hospital",
+      "DFA and Comelec set to support overseas voters",
+      "Fire hits residential area in Manila’s Sta. Cruz"
+    ],
+    "headlines_kr": [
+      "발렌수엘라·마리키나 대기질 ‘매우 나쁨’",
+      "외교부·선관위, 2028년 재외국민 투표 지원",
+      "파벨라 병원에서 2027년 새해둥이 탄생",
+      "외교부·선관위, 재외 유권자 지원 예정",
+      "새해 첫날 마닐라 산타크루스 주거지역 화재"
+    ],
+    "tags": [
+      "Safety",
+      "Culture",
+      "Economy",
+      "Cooperation"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "vol": 243,
     "cover_en": "New Year truce takes effect after Kyiv-Moscow POW swap",

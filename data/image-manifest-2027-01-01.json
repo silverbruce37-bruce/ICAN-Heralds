@@ -1,0 +1,193 @@
+{
+ "version": 1,
+ "date": "2027-01-01",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2027-01-01/cover.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "New Year fireworks safety",
+   "prompt": "Subject: New Year fireworks safety. Story context: The Department of Health reported one death and 214 fireworks-related injuries. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2027/01/01/2580292/doh-records-1-death-214-fireworks-injuries",
+   "image_url": "https://media.philstar.com/photos/2026/12/31/s_2026-12-31_19-25-19.jpg",
+   "bytes": 180503,
+   "width": 1440,
+   "height": 960,
+   "luma": 103.4,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2027-01-01T00:31:02Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2027-01-01/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Metro Manila air quality",
+   "prompt": "Subject: Metro Manila air quality. Story context: DENR-EMB NCR reported that air quality in Valenzuela and Marikina was “very unhealthy” on the first day of the year. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014261/valenzuela-marikina-air-quality-very-unhealthy-on-new-year-s-first-day-says-denr-emb-ncr/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2022/06/valenzuela_2022_06_18_13_51_02.jpg",
+   "bytes": 99410,
+   "width": 1200,
+   "height": 800,
+   "luma": 147.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.1s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.0s]"
+    }
+   ],
+   "created_at": "2027-01-01T00:31:03Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2027-01-01/news1.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "overseas voting ballot",
+   "prompt": "Subject: overseas voting ballot. Story context: The Department of Foreign Affairs and the Commission on Elections are set to facilitate overseas Filipino voting in the 2028 elections. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Daniel Y. Go",
+   "source_url": "https://www.philstar.com/headlines/2027/01/01/2580282/dfa-comelec-facilitate-ofw-voting-2028-elections",
+   "image_url": "https://live.staticflickr.com/7290/8740196862_d607a01d55_b.jpg",
+   "bytes": 43848,
+   "width": 960,
+   "height": 720,
+   "luma": 152.1,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.0s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.6s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2027-01-01T00:31:05Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2027-01-01/news2.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "newborn baby hospital",
+   "prompt": "Subject: newborn baby hospital. Story context: GMA News reports that New Year babies brought cheer at Fabella hospital in the first moments of 2027. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/nation/1014265/new-year-babies-bring-cheer-at-fabella-hospital-in-first-moments-of-2027/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2027/01/New_Year_babies_bring_cheer_at_Fabella_hospital_in_first_moments_of_2027_20270101_2027_01_01_07_41_23.jpg",
+   "bytes": 44514,
+   "width": 960,
+   "height": 720,
+   "luma": 180.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.8s]"
+    }
+   ],
+   "created_at": "2027-01-01T00:31:05Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2027-01-01/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "voter ballot overseas",
+   "prompt": "Subject: voter ballot overseas. Story context: The two agencies are to facilitate overseas Filipino voting in the 2028 elections. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Chris Devers",
+   "source_url": "https://www.philstar.com/headlines/2027/01/01/2580282/dfa-comelec-facilitate-ofw-voting-2028-elections",
+   "image_url": "https://live.staticflickr.com/3562/5778935982_4a42155514_b.jpg",
+   "bytes": 79070,
+   "width": 960,
+   "height": 720,
+   "luma": 147.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [1.2s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.6s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.5s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.2s]"
+    }
+   ],
+   "created_at": "2027-01-01T00:31:07Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2027-01-01/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Manila residential fire",
+   "prompt": "Subject: Manila residential fire. Story context: GMA News reported a fire in a residential area of Sta. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "dn & wp",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014259/fire-hits-residential-area-in-sta-cruz-manila-on-new-year-s-first-day/story/",
+   "image_url": "https://live.staticflickr.com/65535/49774891447_32084e5907_b.jpg",
+   "bytes": 95817,
+   "width": 960,
+   "height": 720,
+   "luma": 127.5,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.7s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.6s]"
+    }
+   ],
+   "created_at": "2027-01-01T00:31:07Z"
+  }
+ },
+ "generated_at": "2027-01-01T00:31:07Z"
+}

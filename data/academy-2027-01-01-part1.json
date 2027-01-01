@@ -1,0 +1,455 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Fireworks and Injury",
+        "title_kr": "불꽃놀이와 부상",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Fireworks create bright lights and loud sounds, but they can also cause harm. The Department of Health reported one death and 214 <span class=kw>fireworks-related injuries</span>. An injury is harm to a person’s body. These figures show why safety matters during celebrations.",
+        "text_kr": "불꽃놀이는 밝은 빛과 큰 소리를 내지만 사람을 다치게 할 수도 있습니다. 보건부는 불꽃놀이와 관련된 사망 1건과 <span class=kw>부상 214건</span>을 보고했습니다. 부상은 몸이 다치는 것을 뜻합니다. 이 수치는 축하 행사에서도 안전이 중요하다는 점을 보여 줍니다.",
+        "bilingual_en": "A celebration can be exciting and still carry risks.",
+        "bilingual_kr": "즐거운 축하 행사에도 위험이 따를 수 있습니다.",
+        "speaking_en": "Name one way people can enjoy a celebration more safely.",
+        "speaking_kr": "축하 행사를 더 안전하게 즐기는 방법 한 가지를 말해 봅시다.",
+        "writing_en": "Write one sentence explaining why fireworks safety matters.",
+        "writing_kr": "불꽃놀이 안전이 중요한 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "injury",
+            "kr": "부상"
+          },
+          {
+            "en": "safety",
+            "kr": "안전"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Understanding the Report",
+        "title_kr": "보고 내용을 이해하기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The report gives two different measures: the number of deaths and the number of injuries. Together, they describe reported harm, but they do not tell us every detail, such as where each incident happened or how severe each injury was. The figures can draw attention to risk, while more information would be needed to explain causes. A report is useful when we read both what it says and what it leaves unanswered.",
+        "text_kr": "보건부의 보고에는 사망자 수와 부상자 수라는 두 가지 수치가 담겨 있습니다. 이 수치들은 보고된 피해를 보여 주지만, 사고가 어디서 일어났는지나 부상이 얼마나 심했는지까지 알려 주지는 않습니다. 수치는 위험에 주의를 기울이게 하지만, 원인을 설명하려면 더 많은 정보가 필요합니다. 보고서를 읽을 때는 내용뿐 아니라 아직 알 수 없는 점도 살펴봐야 합니다.",
+        "bilingual_en": "A number can show the scale of reported harm, but not the whole story.",
+        "bilingual_kr": "숫자는 보고된 피해의 규모를 보여 주지만, 모든 사정을 알려 주지는 않습니다.",
+        "speaking_en": "Explain one thing the reported figures tell us and one thing they do not tell us.",
+        "speaking_kr": "보고된 수치가 알려 주는 점과 알려 주지 않는 점을 하나씩 말해 봅시다.",
+        "writing_en": "Write two questions you would ask to learn more about the reported injuries.",
+        "writing_kr": "보고된 부상에 관해 더 알아보기 위해 물어볼 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "reported",
+            "kr": "보고된"
+          },
+          {
+            "en": "figure",
+            "kr": "수치"
+          }
+        ],
+        "quiz": {
+          "q_en": "What do the reported figures directly tell us?",
+          "q_kr": "보고된 수치가 직접 알려 주는 것은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The exact cause of every incident",
+              "kr": "모든 사고의 정확한 원인",
+              "correct": false
+            },
+            {
+              "en": "One reported death and 214 reported injuries",
+              "kr": "보고된 사망 1건과 부상 214건",
+              "correct": true
+            },
+            {
+              "en": "The location of every injury",
+              "kr": "모든 부상의 발생 장소",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Safety for Koreans in the Philippines",
+        "title_kr": "필리핀 한인 사회의 안전",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may join local New Year celebrations or hear fireworks nearby. Families can talk ahead of time about staying with trusted adults, keeping a safe distance from fireworks, and following local safety instructions. These are general precautions, not details from the reported figures. Preparing together can help young people make safer choices in a busy celebration.",
+        "text_kr": "필리핀에 사는 한인 가족도 새해 행사에 참여하거나 가까운 곳에서 불꽃놀이 소리를 들을 수 있습니다. 가족끼리 믿을 수 있는 어른과 함께 있기, 불꽃놀이와 거리를 두기, 현지 안전 안내 따르기를 미리 이야기해 둘 수 있습니다. 이는 일반적인 안전 수칙이며, 보건부가 발표한 수치의 세부 내용은 아닙니다. 함께 준비하면 사람이 많은 행사에서도 더 안전한 선택을 하는 데 도움이 됩니다.",
+        "bilingual_en": "Knowing the local safety advice helps families prepare without guessing.",
+        "bilingual_kr": "현지 안전 안내를 확인하면 짐작에 의존하지 않고 준비할 수 있습니다.",
+        "speaking_en": "Role-play telling a family member one safety step to take at a fireworks event.",
+        "speaking_kr": "불꽃놀이 행사에서 지킬 안전 수칙 한 가지를 가족에게 알려 주는 상황을 역할극으로 해 봅시다.",
+        "writing_en": "Write a short safety reminder for a Korean family attending a local celebration.",
+        "writing_kr": "현지 축하 행사에 가는 한인 가족을 위한 짧은 안전 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "precaution",
+            "kr": "예방 조치"
+          },
+          {
+            "en": "local",
+            "kr": "현지의"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Celebration, Choice, and Public Safety",
+        "title_kr": "축하 문화와 공공 안전",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Fireworks can be meaningful entertainment, while the reported death and injuries show that celebrations can also create risks. Communities may consider how to preserve traditions while reducing the chance of harm. The figures alone do not prove which safety measures work best, so decisions should draw on reliable evidence and community needs. A thoughtful discussion weighs enjoyment, individual choice, and shared responsibility.",
+        "text_kr": "불꽃놀이는 의미 있는 즐길 거리가 될 수 있지만, 보고된 사망과 부상은 축하 행사에도 위험이 따를 수 있음을 보여 줍니다. 공동체는 전통을 이어 가면서 피해 가능성을 줄이는 방법을 고민할 수 있습니다. 이 수치만으로 어떤 안전 대책이 가장 효과적인지 입증할 수는 없으므로, 신뢰할 만한 근거와 지역 사회의 필요를 함께 살펴야 합니다. 깊이 있는 논의에서는 즐거움, 개인의 선택, 공동의 책임을 모두 고려합니다.",
+        "bilingual_en": "The challenge is to protect people while making room for celebration.",
+        "bilingual_kr": "축하의 자리를 지키면서 사람들을 보호하는 방법을 찾는 것이 과제입니다.",
+        "speaking_en": "State your position on how communities should balance fireworks celebrations and safety.",
+        "speaking_kr": "불꽃놀이 축하 행사와 안전의 균형을 어떻게 잡아야 할지 자신의 입장을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph using the reported figures and one safety argument.",
+        "writing_kr": "보고된 수치와 안전에 관한 근거 한 가지를 들어 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should communities limit some fireworks activities to reduce the risk of injury, even if people value them as part of celebrations?",
+        "debate_kr": "사람들이 축하 문화의 일부로 불꽃놀이를 소중히 여기더라도, 부상 위험을 줄이기 위해 일부 불꽃놀이 활동을 제한해야 할까요?",
+        "vocab": [
+          {
+            "en": "shared responsibility",
+            "kr": "공동의 책임"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What safety advice should people check before attending a fireworks event?",
+      "What information would help explain the reported injuries?",
+      "How can a celebration remain enjoyable while reducing risk?"
+    ],
+    "suggestions_kr": [
+      "불꽃놀이 행사에 가기 전에 어떤 안전 안내를 확인해야 할까요?",
+      "보고된 부상의 원인을 알아보려면 어떤 정보가 더 필요할까요?",
+      "위험을 줄이면서도 축하 행사를 즐겁게 이어 가려면 어떻게 해야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do health officials know that a reported injury is linked to fireworks, and what evidence would make that connection reliable?",
+      "question_kr": "보건 당국은 보고된 부상이 불꽃놀이와 관련 있다고 어떻게 알며, 어떤 근거가 있어야 그 연관성을 신뢰할 수 있을까요?",
+      "aok_en": "Natural Sciences, Human Sciences",
+      "aok_kr": "자연과학, 인간과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that fireworks caused every reported injury against a possible counter-example, such as an injury occurring near a celebration but having another cause. State what evidence would help distinguish the cases.",
+      "task_kr": "보고된 모든 부상이 불꽃놀이 때문에 생겼다는 주장을 살펴봅시다. 축하 행사 근처에서 다쳤지만 다른 원인이 있었던 경우를 반례로 생각하고, 두 경우를 구분하는 데 어떤 근거가 필요한지 써 봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "What Does Air Quality Mean?",
+        "title_kr": "대기질이란 무엇일까요?",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Air quality</span> describes how clean or polluted the air is. DENR-EMB NCR rated air quality in Valenzuela and Marikina “very unhealthy” on the first day of the year. This rating is a warning that people should pay attention to local conditions. It does not mean every person will have the same experience.",
+        "text_kr": "<span class=kw>대기질</span>은 공기가 얼마나 깨끗하거나 오염되었는지를 나타냅니다. DENR-EMB NCR은 새해 첫날 발렌수엘라와 마리키나의 대기질을 ‘매우 건강에 해로운’ 수준으로 평가했습니다. 이 등급은 지역의 공기 상태에 주의를 기울이라는 신호입니다. 모든 사람이 똑같은 영향을 받는다는 뜻은 아닙니다.",
+        "bilingual_en": "Air quality describes the air around us, but its effects can differ from person to person.",
+        "bilingual_kr": "대기질은 우리 주변 공기의 상태를 나타내지만, 사람마다 받는 영향은 다를 수 있습니다.",
+        "speaking_en": "Explain in your own words what a “very unhealthy” air-quality rating warns people about.",
+        "speaking_kr": "‘매우 건강에 해로운’ 대기질 등급이 사람들에게 무엇을 알리는지 자신의 말로 설명해 봅시다.",
+        "writing_en": "Write one sentence describing the air-quality report for Valenzuela and Marikina.",
+        "writing_kr": "발렌수엘라와 마리키나의 대기질 보고 내용을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "air quality",
+            "kr": "대기질"
+          },
+          {
+            "en": "rating",
+            "kr": "등급"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Reading a Local Air Warning",
+        "title_kr": "지역 대기질 경보 읽기",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The report identifies two cities and describes their air quality on a particular day. Air conditions can vary by place and time, so one report should not automatically be treated as a description of every part of Metro Manila or every day. Local advisories can help residents follow current conditions and guidance. Checking the source and date makes a report easier to interpret responsibly.",
+        "text_kr": "이 보고는 두 도시를 밝히고 특정 날짜의 대기질을 설명합니다. 공기 상태는 장소와 시간에 따라 달라질 수 있으므로, 한 번의 보고를 메트로 마닐라 전체나 모든 날의 상태로 여겨서는 안 됩니다. 지역 안내를 확인하면 주민들이 현재 상태와 권고 사항을 파악하는 데 도움이 됩니다. 출처와 날짜를 함께 확인하면 보고 내용을 더 책임감 있게 해석할 수 있습니다.",
+        "bilingual_en": "A local rating is useful, but its place and date matter.",
+        "bilingual_kr": "지역 등급은 유용하지만, 어느 곳의 어느 날짜 자료인지가 중요합니다.",
+        "speaking_en": "Tell a partner why the location and date matter when reading an air-quality report.",
+        "speaking_kr": "대기질 보고를 읽을 때 장소와 날짜가 중요한 이유를 짝에게 설명해 봅시다.",
+        "writing_en": "Write one question you would check in a local advisory before deciding how to respond.",
+        "writing_kr": "어떻게 대응할지 정하기 전에 지역 안내에서 확인할 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "advisory",
+            "kr": "안내·권고"
+          },
+          {
+            "en": "condition",
+            "kr": "상태"
+          }
+        ],
+        "quiz": {
+          "q_en": "What is a responsible way to use the reported air-quality rating?",
+          "q_kr": "보고된 대기질 등급을 책임감 있게 활용하는 방법은 무엇인가요?",
+          "opts": [
+            {
+              "en": "Assume it describes every city on every day",
+              "kr": "모든 도시의 모든 날에 해당한다고 여긴다",
+              "correct": false
+            },
+            {
+              "en": "Check local advisories and pay attention to the report’s place and date",
+              "kr": "지역 안내를 확인하고 보고의 장소와 날짜에 주의를 기울인다",
+              "correct": true
+            },
+            {
+              "en": "Ignore the report because air conditions can change",
+              "kr": "공기 상태가 달라질 수 있으므로 보고를 무시한다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Air Quality and Korean Families in the Philippines",
+        "title_kr": "필리핀 한인 가족과 대기질",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in Metro Manila may need to make everyday plans while air quality changes across locations. They can check local advisories for the area they are in and consider limiting exposure when conditions are poor, as the report suggests. Families can discuss practical choices, such as whether to spend less time outdoors, while following current official guidance. This is a way to use local information, not a prediction that every person will become ill.",
+        "text_kr": "메트로 마닐라에 사는 한인 가족은 지역마다 달라질 수 있는 대기질을 고려해 일정을 세울 수 있습니다. 기사에서 권하듯, 현재 있는 지역의 안내를 확인하고 공기 상태가 나쁠 때는 노출을 줄이는 방안을 생각해 볼 수 있습니다. 가족끼리 야외에서 보내는 시간을 줄일지 등 현실적인 선택을 논의하면서 최신 공식 안내를 따를 수 있습니다. 이는 지역 정보를 활용하는 방법이지, 모든 사람이 아프게 된다는 예측은 아닙니다.",
+        "bilingual_en": "Local information helps families make plans that fit where they actually are.",
+        "bilingual_kr": "지역 정보는 가족이 실제로 있는 곳에 맞춰 계획을 세우는 데 도움이 됩니다.",
+        "speaking_en": "Describe how a Korean family in Metro Manila could use a local advisory to plan one day.",
+        "speaking_kr": "메트로 마닐라에 사는 한인 가족이 지역 안내를 활용해 하루 일정을 세우는 방법을 말해 봅시다.",
+        "writing_en": "Write a short message reminding a family member to check the air-quality advisory for their area.",
+        "writing_kr": "가족에게 거주 지역의 대기질 안내를 확인하라고 전하는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "exposure",
+            "kr": "노출"
+          },
+          {
+            "en": "official guidance",
+            "kr": "공식 안내"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Warnings, Evidence, and Everyday Choices",
+        "title_kr": "경보와 근거, 일상의 선택",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "An air-quality warning can inform decisions, but it should be read within its limits: this report concerns Valenzuela and Marikina on one day. People may differ in their needs and responses, so one rating does not settle every personal decision. Residents can weigh the current advisory, reliable information, and their circumstances rather than relying on a single claim. This raises a broader question about how authorities communicate risk without creating either complacency or unnecessary alarm.",
+        "text_kr": "대기질 경보는 판단에 도움을 주지만, 보고의 범위를 살펴야 합니다. 이 보고는 하루 동안의 발렌수엘라와 마리키나 상황을 다룹니다. 사람마다 필요와 반응이 다를 수 있으므로, 하나의 등급만으로 모든 개인의 선택을 결정할 수는 없습니다. 주민들은 단 하나의 주장에 의존하기보다 최신 안내와 신뢰할 수 있는 정보, 자신의 상황을 함께 고려할 수 있습니다. 당국이 지나친 안심이나 불필요한 불안을 만들지 않으면서 위험을 어떻게 전달할지도 생각해 볼 문제입니다.",
+        "bilingual_en": "Good risk communication gives people useful guidance without pretending to know more than the evidence shows.",
+        "bilingual_kr": "좋은 위험 정보는 근거가 보여 주는 범위를 넘겨 말하지 않으면서도 유용한 안내를 제공합니다.",
+        "speaking_en": "State whether a single day’s rating is enough to guide decisions for an entire city, and explain why.",
+        "speaking_kr": "하루의 대기질 등급만으로 도시 전체의 대응을 결정하기에 충분한지, 그 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how officials should explain a local air-quality warning.",
+        "writing_kr": "당국이 지역 대기질 경보를 어떻게 설명해야 하는지 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "When local air quality is rated “very unhealthy,” should authorities recommend limiting outdoor exposure to everyone, or tailor guidance to different people and circumstances?",
+        "debate_kr": "지역 대기질이 ‘매우 건강에 해로운’ 수준일 때, 당국은 모든 사람에게 야외 노출을 줄이라고 권고해야 할까요, 아니면 사람과 상황에 따라 안내를 달리해야 할까요?",
+        "vocab": [
+          {
+            "en": "risk communication",
+            "kr": "위험 소통"
+          },
+          {
+            "en": "complacency",
+            "kr": "안이한 태도"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why should residents check the date and location of an air-quality report?",
+      "How might Korean families in Metro Manila use local advisories in their plans?",
+      "How can officials warn people without overstating what one report proves?"
+    ],
+    "suggestions_kr": [
+      "주민들은 대기질 보고의 날짜와 장소를 왜 확인해야 할까요?",
+      "메트로 마닐라의 한인 가족은 지역 안내를 일정에 어떻게 활용할 수 있을까요?",
+      "당국은 한 번의 보고가 입증하는 범위를 넘지 않으면서 어떻게 경고할 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do monitoring agencies know that an area’s air quality deserves a particular rating, and how certain can people be from a report about one day?",
+      "question_kr": "측정 기관은 한 지역의 대기질에 특정 등급을 매겨야 한다는 것을 어떻게 알며, 하루치 보고만으로 어느 정도 확신할 수 있을까요?",
+      "aok_en": "Natural Sciences",
+      "aok_kr": "자연과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that the reported rating describes all of Metro Manila against the counter-example of another area having different conditions. Identify what location-specific evidence you would need.",
+      "task_kr": "보고된 등급이 메트로 마닐라 전체의 상태를 나타낸다는 주장을, 다른 지역은 상태가 다를 수 있다는 반례와 비교해 봅시다. 지역별로 어떤 근거가 필요한지 밝혀 봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Voting from Overseas",
+        "title_kr": "해외에서 투표하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "The Department of Foreign Affairs (DFA) and the Commission on Elections (Comelec) are set to facilitate <span class=kw>overseas voting</span> in the 2028 elections. Overseas voting means eligible Filipino voters who are outside the Philippines can take part in an election. The headline says the agencies will help make this possible. It does not yet explain the arrangements.",
+        "text_kr": "외교부(DFA)와 선거관리위원회(Comelec)는 2028년 선거에서 <span class=kw>해외 투표</span>를 지원할 예정입니다. 해외 투표란 필리핀 밖에 있는 유권자가 선거에 참여하는 것을 뜻합니다. 기사 제목은 두 기관이 투표를 가능하게 하는 일을 돕는다고 전합니다. 구체적인 방식은 아직 설명하지 않습니다.",
+        "bilingual_en": "We know which agencies are involved, but not yet how the voting will work.",
+        "bilingual_kr": "어느 기관이 관여하는지는 알지만, 투표가 어떤 방식으로 진행될지는 아직 모릅니다.",
+        "speaking_en": "Explain what overseas voting means using one clear sentence.",
+        "speaking_kr": "해외 투표가 무엇인지 분명한 한 문장으로 설명해 봅시다.",
+        "writing_en": "Write one sentence naming the two agencies set to facilitate overseas voting.",
+        "writing_kr": "해외 투표를 지원할 예정인 두 기관의 이름을 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "overseas voting",
+            "kr": "해외 투표"
+          },
+          {
+            "en": "eligible",
+            "kr": "자격이 있는"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "What the Headline Does and Does Not Say",
+        "title_kr": "기사 제목이 알려 주는 것과 알려 주지 않는 것",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The article identifies the DFA and Comelec as agencies set to facilitate overseas voting in 2028. However, it does not specify how voters will register, cast ballots, or receive official instructions. Those details should not be guessed from the headline. Eligible voters can look for official guidance as information becomes available.",
+        "text_kr": "기사는 DFA와 Comelec이 2028년 해외 투표를 지원할 예정이라고 전합니다. 하지만 유권자가 어떻게 등록하고 투표하는지, 공식 안내를 어떻게 받는지는 구체적으로 밝히지 않습니다. 기사 제목만으로 그런 세부 사항을 짐작해서는 안 됩니다. 자격이 있는 유권자는 새로운 정보가 나올 때 공식 안내를 확인할 수 있습니다.",
+        "bilingual_en": "A plan to facilitate voting is not the same as a complete set of voting instructions.",
+        "bilingual_kr": "투표를 지원한다는 계획이 완전한 투표 안내와 같은 뜻은 아닙니다.",
+        "speaking_en": "Tell a partner one detail stated in the article and one detail it leaves unspecified.",
+        "speaking_kr": "기사에 나온 정보 한 가지와 아직 정해져 있지 않거나 밝혀지지 않은 정보 한 가지를 짝에게 말해 봅시다.",
+        "writing_en": "Write one question an eligible overseas voter should wait for official guidance to answer.",
+        "writing_kr": "해외 유권자가 공식 안내를 통해 답을 확인해야 할 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "facilitate",
+            "kr": "지원하다, 원활하게 하다"
+          },
+          {
+            "en": "official guidance",
+            "kr": "공식 안내"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the article say about the 2028 overseas voting arrangements?",
+          "q_kr": "기사는 2028년 해외 투표 방식에 관해 무엇이라고 전하나요?",
+          "opts": [
+            {
+              "en": "It gives complete instructions for registration and voting",
+              "kr": "등록과 투표에 관한 자세한 안내를 제공한다",
+              "correct": false
+            },
+            {
+              "en": "It says the DFA and Comelec are set to facilitate voting but does not specify the arrangements",
+              "kr": "DFA와 Comelec이 투표를 지원할 예정이라고 하지만 구체적인 방식은 밝히지 않는다",
+              "correct": true
+            },
+            {
+              "en": "It says overseas voting will not take place",
+              "kr": "해외 투표가 실시되지 않을 것이라고 한다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "What Korean Residents in the Philippines Should Know",
+        "title_kr": "필리핀 거주 한인 사회가 알아둘 점",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may know Filipino citizens who are eligible to vote from overseas, including friends, relatives, or colleagues. The article does not give the requirements or process, so no one should assume that every Filipino living abroad has the same eligibility or voting options. People who may qualify should check official guidance from the relevant agencies as details emerge. For Korean learners, this is also a chance to distinguish the voting rights of Filipino citizens from their own citizenship status.",
+        "text_kr": "필리핀에 사는 한인 가족은 해외에서 투표할 자격이 있는 필리핀 시민을 알고 있을 수 있습니다. 그들은 친구, 친척, 직장 동료일 수도 있습니다. 기사는 자격 요건이나 절차를 밝히지 않으므로, 해외에 사는 모든 필리핀 시민이 같은 자격이나 투표 방법을 가진다고 단정해서는 안 됩니다. 해당될 수 있는 사람은 세부 정보가 나올 때 관계 기관의 공식 안내를 확인해야 합니다. 한인 학생에게는 필리핀 시민의 투표권과 자신의 시민권 상태를 구분해 보는 기회이기도 합니다.",
+        "bilingual_en": "The announcement concerns eligible Filipino voters; it does not establish voting rights for everyone living abroad.",
+        "bilingual_kr": "이 발표는 자격이 있는 필리핀 유권자에 관한 것이며, 해외 거주자 모두의 투표권을 정하는 것은 아닙니다.",
+        "speaking_en": "Explain why a Korean resident should not assume that this announcement applies to their own voting eligibility.",
+        "speaking_kr": "필리핀에 사는 한인이 이 발표가 자신의 투표 자격에도 적용된다고 단정해서는 안 되는 이유를 설명해 봅시다.",
+        "writing_en": "Write a respectful reminder for an eligible Filipino friend to follow official election updates.",
+        "writing_kr": "자격이 있는 필리핀 친구에게 공식 선거 안내를 확인하라고 전하는 정중한 문장을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "citizenship",
+            "kr": "시민권"
+          },
+          {
+            "en": "eligibility",
+            "kr": "자격"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Access, Trust, and Election Information",
+        "title_kr": "투표 참여와 정보에 대한 신뢰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Facilitating overseas voting may matter to eligible citizens who are outside their home country, but the headline alone cannot show how accessible the process will be. Clear, timely, official instructions can help voters understand what actions they can take. At the same time, citizens need to evaluate information carefully and avoid treating unofficial claims as confirmed rules. A useful discussion considers both access to voting and the reliability of election information.",
+        "text_kr": "해외 투표 지원은 고국 밖에 있는 자격 있는 시민에게 중요할 수 있지만, 기사 제목만으로 절차가 얼마나 편리할지는 알 수 없습니다. 명확하고 시의적절한 공식 안내는 유권자가 필요한 절차를 이해하는 데 도움이 됩니다. 한편 시민은 정보를 신중히 살펴보고 비공식 주장을 확정된 규칙처럼 받아들이지 않아야 합니다. 투표 참여 기회와 선거 정보의 신뢰성을 함께 논의할 필요가 있습니다.",
+        "bilingual_en": "Voting access depends not only on a plan, but also on clear and trustworthy information.",
+        "bilingual_kr": "투표 참여 기회는 계획뿐 아니라 명확하고 신뢰할 수 있는 정보에도 달려 있습니다.",
+        "speaking_en": "State your view on why clear official instructions matter for overseas voters.",
+        "speaking_kr": "해외 유권자에게 명확한 공식 안내가 중요한 이유에 대한 자신의 생각을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about one quality that official overseas voting guidance should have.",
+        "writing_kr": "해외 투표 공식 안내가 갖추어야 할 조건 한 가지에 대한 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should election agencies prioritize making overseas voting instructions simple and widely accessible, even if this requires more time and resources?",
+        "debate_kr": "더 많은 시간과 자원이 들더라도 선거 기관은 해외 투표 안내를 쉽고 널리 이용할 수 있도록 하는 일을 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "access",
+            "kr": "접근성, 이용 기회"
+          },
+          {
+            "en": "trustworthy",
+            "kr": "신뢰할 수 있는"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What information about overseas voting has not yet been specified?",
+      "Why should eligible voters look for official guidance?",
+      "How could clear instructions affect people voting from abroad?"
+    ],
+    "suggestions_kr": [
+      "해외 투표에 관해 아직 구체적으로 밝혀지지 않은 정보는 무엇인가요?",
+      "자격이 있는 유권자는 왜 공식 안내를 확인해야 할까요?",
+      "명확한 안내는 해외에서 투표하는 사람들에게 어떤 영향을 줄 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "When an announcement says agencies will facilitate overseas voting but gives no procedures, what can we reasonably know, and what remains uncertain?",
+      "question_kr": "기관들이 해외 투표를 지원할 예정이라는 발표에 절차가 나오지 않았다면, 우리는 무엇을 합리적으로 알 수 있고 무엇은 여전히 불확실할까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Language, Reason",
+      "wok_kr": "언어, 이성",
+      "task_en": "Test the claim that every Filipino living abroad can vote in the same way against the counter-example of different eligibility rules or procedures. Identify which official information would be needed to assess the claim.",
+      "task_kr": "해외에 사는 모든 필리핀인이 같은 방식으로 투표할 수 있다는 주장을, 자격 요건이나 절차가 다를 수 있다는 반례와 비교해 봅시다. 이 주장을 판단하려면 어떤 공식 정보가 필요한지 밝혀 봅시다."
+    }
+  }
+}

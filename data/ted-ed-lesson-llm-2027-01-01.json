@@ -1,0 +1,141 @@
+{
+  "title_kr": "알코올은 어떻게 취하게 만들까?",
+  "summary_kr": "에탄올은 탄소 원자가 몇 개 들어 있는 작은 분자이지만, 사람을 취하게 만드는 물질입니다. 흔히 그냥 알코올이라고 부르는 에탄올은 술의 활성 성분입니다. 에탄올은 몸속을 어떻게 이동하며 취한 상태를 만들까요? 또 왜 사람마다 그 영향이 크게 다를까요? 주디 그리젤이 알코올이 몸속을 지나가는 여정을 살펴봅니다.",
+  "question_kr": [
+    "에탄올은 어떻게 취한 상태를 만들며, 왜 사람마다 그 영향이 크게 다를까요?"
+  ],
+  "layer1": {
+    "title_en": "Core Mechanism — open each answer step by step",
+    "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+    "intro_en": "Follow each step from what alcohol does in the body to what a person may notice.",
+    "intro_kr": "알코올이 몸속에서 하는 일부터 사람이 느낄 수 있는 변화까지 단계별로 따라가 보세요.",
+    "mechanisms": [
+      {
+        "steps": [
+          {
+            "step": "01",
+            "title_en": "Ethanol enters the body",
+            "title_kr": "에탄올이 몸에 들어와요",
+            "text_en": "After a person drinks, ethanol is absorbed into the bloodstream and travels around the body, including to the brain.",
+            "text_kr": "술을 마시면 에탄올이 혈액으로 흡수되어 온몸을 돌아다니고 뇌에도 도달합니다."
+          },
+          {
+            "step": "02",
+            "title_en": "Brain signaling changes",
+            "title_kr": "뇌의 신호가 달라져요",
+            "text_en": "Ethanol changes the activity of brain systems that control communication between nerve cells. This can slow some brain activity and disrupt judgment and coordination.",
+            "text_kr": "에탄올은 신경세포 사이의 소통을 조절하는 뇌의 작용을 바꿉니다. 그 결과 뇌의 일부 활동이 느려지고 판단력과 몸의 협응력이 흐트러질 수 있습니다."
+          },
+          {
+            "step": "03",
+            "title_en": "Effects vary from person to person",
+            "title_kr": "영향은 사람마다 달라요",
+            "text_en": "The amount and speed of drinking, food, body characteristics, tolerance, and other substances or medicines can affect the result. A person may feel relaxed or less coordinated, while another may be affected more strongly.",
+            "text_kr": "마신 양과 속도, 음식 섭취, 몸의 특성, 내성, 다른 물질이나 약 등이 결과에 영향을 줄 수 있습니다. 어떤 사람은 긴장이 풀리거나 움직임이 둔해질 수 있고, 다른 사람은 더 큰 영향을 받을 수 있습니다."
+          }
+        ],
+        "answer_en": "Ethanol makes a person drunk by changing brain signaling, while the effects differ with drinking patterns, body characteristics, tolerance, and other substances or medicines.",
+        "answer_kr": "에탄올은 뇌의 신호 전달을 바꾸어 사람을 취하게 하며, 그 영향은 음주 방식과 몸의 특성, 내성, 다른 물질이나 약에 따라 달라집니다."
+      }
+    ]
+  },
+  "layer2": {
+    "title_en": "Concept Cross-Link — one principle, many worlds",
+    "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+    "intro_en": "Connect the way a substance affects the brain to ideas from other subjects and everyday safety.",
+    "intro_kr": "물질이 뇌에 영향을 주는 원리를 다른 과목의 개념과 일상 속 안전에 연결해 보세요.",
+    "crosslinks": [
+      {
+        "tag_en": "chemistry",
+        "tag_kr": "화학",
+        "title_en": "A small molecule on the move",
+        "title_kr": "몸속을 이동하는 작은 분자",
+        "text_en": "Ethanol is a molecule that can move through the body after it is absorbed into the blood. Chemistry helps us describe what a substance is made of, while biology helps explain what it does in a living body.",
+        "text_kr": "에탄올은 혈액에 흡수된 뒤 몸속을 이동할 수 있는 분자입니다. 화학은 물질이 무엇으로 이루어졌는지 설명하고, 생물학은 그 물질이 생명체 안에서 어떤 작용을 하는지 살펴봅니다."
+      },
+      {
+        "tag_en": "biology",
+        "tag_kr": "생물",
+        "title_en": "Signals and coordination",
+        "title_kr": "신호 전달과 몸의 협응",
+        "text_en": "The brain sends and receives signals that help coordinate movement and decision-making. When a substance changes brain signaling, tasks such as judging a situation or keeping balance may become harder.",
+        "text_kr": "뇌는 움직임과 판단을 조절하도록 신호를 주고받습니다. 어떤 물질이 뇌의 신호 전달을 바꾸면 상황을 판단하거나 균형을 잡는 일이 더 어려워질 수 있습니다."
+      },
+      {
+        "tag_en": "health and safety",
+        "tag_kr": "건강과 안전",
+        "title_en": "Protection means planning ahead",
+        "title_kr": "미리 준비하는 것이 보호예요",
+        "text_en": "Alcohol can affect judgment and coordination, so a person who has been drinking may be less able to respond safely. Like planning protection around fireworks, safety means noticing risks and making choices that help prevent harm.",
+        "text_kr": "알코올은 판단력과 몸의 협응력에 영향을 줄 수 있어, 술을 마신 사람은 안전하게 대처하기 어려울 수 있습니다. 불꽃놀이를 할 때 보호를 미리 준비하듯, 위험을 알아차리고 피해를 막는 선택을 하는 것이 안전의 기본입니다."
+      }
+    ]
+  },
+  "layer3": {
+    "title_en": "Dig Deeper — three related TED-Ed talks",
+    "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+    "intro_en": "Use each question to guide your viewing and look for a cause-and-effect explanation.",
+    "intro_kr": "각 질문을 길잡이 삼아 영상을 보고, 원인과 결과가 어떻게 이어지는지 찾아보세요.",
+    "items": [
+      {
+        "question_en": "How can alcohol’s effects on the body contribute to a hangover?",
+        "question_kr": "알코올이 몸에 미치는 영향은 어떻게 숙취로 이어질 수 있을까요?"
+      },
+      {
+        "question_en": "How can alcohol disrupt the brain processes that form memories?",
+        "question_kr": "알코올은 기억을 만드는 뇌의 과정에 어떻게 혼란을 일으킬 수 있을까요?"
+      },
+      {
+        "question_en": "How have people’s uses and ideas about alcohol changed throughout history?",
+        "question_kr": "역사 속에서 사람들의 알코올 사용 방식과 생각은 어떻게 달라져 왔을까요?"
+      }
+    ]
+  },
+  "layer4": {
+    "title_en": "Layered Output Practice — write it yourself",
+    "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+    "intro_en": "Combine the body mechanism with a difference between people or a safety connection.",
+    "intro_kr": "몸속에서 일어나는 원리를 사람마다 다른 점이나 안전과 연결해 써 보세요.",
+    "prompt_en": "Write 2–3 English sentences explaining how ethanol affects brain signaling and why its effects can differ between people. Include one idea about safety.",
+    "prompt_kr": "에탄올이 뇌의 신호 전달에 어떻게 영향을 주는지, 그리고 그 영향이 사람마다 다른 이유를 영어 2~3문장으로 설명하세요. 안전에 관한 생각도 하나 포함하세요.",
+    "min_sentences": 2,
+    "max_sentences": 3,
+    "min_words": 12,
+    "pass_at_least": 2,
+    "concepts": [
+      {
+        "id": "ethanol",
+        "label_en": "Ethanol",
+        "label_kr": "에탄올",
+        "keywords": [
+          "ethanol",
+          "alcohol",
+          "molecule"
+        ]
+      },
+      {
+        "id": "brain",
+        "label_en": "Brain signaling",
+        "label_kr": "뇌의 신호 전달",
+        "keywords": [
+          "brain signaling",
+          "nerve cells",
+          "communication"
+        ]
+      },
+      {
+        "id": "variation",
+        "label_en": "Different effects",
+        "label_kr": "서로 다른 영향",
+        "keywords": [
+          "effects",
+          "drinking amount",
+          "tolerance",
+          "body"
+        ]
+      }
+    ],
+    "model_en": "Ethanol is alcohol that can change brain signaling between nerve cells, affecting judgment and coordination. Its effects differ with drinking amount, body characteristics, and tolerance, so avoiding risky situations helps protect people.",
+    "model_kr": "에탄올은 신경세포 사이의 뇌 신호 전달을 바꾸어 판단력과 몸의 협응력에 영향을 줄 수 있는 알코올입니다. 그 영향은 마신 양과 몸의 특성, 내성에 따라 다르므로 위험한 상황을 피하는 것이 사람들을 보호하는 데 도움이 됩니다."
+  }
+}
