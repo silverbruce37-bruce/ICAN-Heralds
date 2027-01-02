@@ -1,0 +1,461 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:21:54.815685+08:00",
+  "feeds": [
+    {
+      "name": "GMA News",
+      "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Philstar",
+      "url": "https://www.philstar.com/rss/headlines",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/feed/",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GMA News · Nation",
+      "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korea-Philippines",
+      "url": "https://news.google.com/rss/search?q=Korea+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "name": "Google News · Philippines",
+      "url": "https://news.google.com/rss/search?q=Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Metro Manila",
+      "url": "https://news.google.com/rss/search?q=%22Metro+Manila%22&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Google News · Korean community PH",
+      "url": "https://news.google.com/rss/search?q=Korean+community+Philippines&hl=en-PH&gl=PH&ceid=PH:en",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
+      "summary": "US and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T07:50:51+08:00",
+      "cite": true
+    },
+    {
+      "title": "Explosions heard in Tehran, other Iranian cities",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014347/explosions-heard-in-tehran-other-iranian-cities/story/",
+      "summary": "Explosions rang out Saturday in Tehran and other major Iranian cities, state media said amid reports that President Donald Trump is returning to major military action in the Mideast war.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T07:37:08+08:00",
+      "cite": true
+    },
+    {
+      "title": "248 fireworks-related injuries logged in Manila LGU hospitals",
+      "link": "https://www.gmanetwork.com/news/topstories/metro/1014346/248-fireworks-related-injuries-logged-in-manila-lgu-hospitals-after-new-year-2027-revelry/story/",
+      "summary": "The Manila City government has logged a total of 248 fireworks-related injuries in seven of its hospitals following recent New Year's Eve celebrations.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T07:31:55+08:00",
+      "cite": true
+    },
+    {
+      "title": "US, Israel launch fresh strikes on Iran -- report",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014345/us-israel-launch-fresh-strikes-on-iran-report/story/",
+      "summary": "The United States and Israel launched fresh strikes on Iran, an Axios reporter said in a post on X on Friday, citing a US and Israeli source.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T06:56:43+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cuba says drones built at bombed military site were strictly for defense",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014342/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/story/",
+      "summary": "HAVANA - Cuba said on Friday that drones manufactured at a military-industrial complex struck by US bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had h",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T05:01:33+08:00",
+      "cite": true
+    },
+    {
+      "title": "Germany debates ban after fireworks kill two over New Year",
+      "link": "https://www.gmanetwork.com/news/topstories/world/1014341/germany-debates-ban-after-fireworks-kill-two-over-new-year/story/",
+      "summary": "MUNICH, Germany - At least two people died in fireworks accidents as Germany rang in the new year, authorities said late Thursday and early Friday, prompting debate over the country's liberal pyrotechnics laws.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T04:30:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "24-anyos na rider, patay nang bumangga sa bangketa at tumama sa poste; helmet na suot, nabiyak",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014339/24-anyos-na-rider-patay-nang-bumangga-sa-bangketa-at-tumama-sa-poste-helmet-na-suot-nabiyak/story/",
+      "summary": "Nasawi ang isang 24-anyos na lalaking rider nang maaksidente ang minamaneho niyang motorsiklo sa Talisay City, Cebu. Ang suot niyang helmet, nabiyak.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T01:18:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "PCSO Lotto Results: P500-M Ultra Lotto jackpot remains unclaimed in first 2027 draw",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014338/pcso-lotto-results-p500-m-ultra-lotto-jackpot-remains-unclaimed-in-first-2027-draw/story/",
+      "summary": "No bettor won the more than P500-million jackpot in the first Ultra Lotto 6/58 draw of 2027 on Friday, January 1.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T01:07:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "Babaeng hinahanap umano ang fiance na 'di tumupad sa kanilang usapan, inaresto dahil sa pagpapaputok ng baril",
+      "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014337/babaeng-hinahanap-umano-ang-fiance-na-di-tumupad-sa-kanilang-usapan-inaresto-dahil-sa-pagpapaput/story/",
+      "summary": "Naging makapigil-hininga at maaksyon ang ginawang pag-aresto ng mga pulis sa isang babae na armado ng kalibre .45 na baril na kaniyang pinaputok. Ang babae, hinahanap umano ang fiancé sa Iligal City na 'di raw tumupad sa kanilang kasunduan.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T00:33:34+08:00",
+      "cite": true
+    },
+    {
+      "title": "Alan Cayetano stands by 'mistrial' vote in Sara Duterte impeachment case",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014336/alan-cayetano-stands-by-mistrial-vote-in-sara-duterte-impeachment-case/story/",
+      "summary": "Senator Alan Peter Cayetano has again defended his vote for a \"mistrial\" weeks after the Senate impeachment court found former Vice President Sara Duterte guilty of unexplained wealth.",
+      "source": "GMA News",
+      "feed": "GMA News",
+      "published": "2027-01-02T00:24:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ombudsman filed 81 cases amid flood control probe in 2026",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580408/ombudsman-filed-81-cases-amid-flood-control-probe-2026",
+      "summary": "A total of 81 criminal and administrative cases were filed in 2026 in relation to the flood control corruption scandal, involving P12.3 billion in public funds, according to the Office of the Ombudsman.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "3 water agencies face abolition if Senate bill becomes law",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580410/3-water-agencies-face-abolition-if-senate-bill-becomes-law",
+      "summary": "Three water agencies face abolition if Senate Bill 2659 – creating a Department of Water Resources and an independent Water Regulatory Commission – becomes law.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Plunder raps eyed vs PHISGOC",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580411/plunder-raps-eyed-vs-phisgoc",
+      "summary": "The National Bureau of Investigation has completed its investigation into the Philippine Southeast Asian Games Organizing Committee (PHISGOC), with its 300-page report pointing to the possible filing of plunder and other criminal charges, N",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Panelo: In God’s time, we will win the war",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580412/panelo-gods-time-we-will-win-war",
+      "summary": "He may have lost all the cases filed for the Dutertes, but former vice president Sara Duterte’s spokesman, Paolo Panelo, maintained he does not consider “these losses, but battle scars earned standing up to brazen abuses of power, when it w",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sara makes history as first impeached VP",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580413/sara-makes-history-first-impeached-vp",
+      "summary": "The chaotic events that marred the Senate this year – a fugitive senator’s sudden appearance to change the leadership, the use of the Senate building as his bunker to evade an International Criminal Court arrest warrant and the “gunfire” th",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Cebu archbishop: Algorithms don’t decide who to love, hate",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580414/cebu-archbishop-algorithms-dont-decide-who-love-hate",
+      "summary": "Filipinos should not allow algorithms to determine whom “we love and whom we hate,” Cebu Archbishop Alberto Uy said yesterday, as he asked everyone to be a blessing to one another as the country welcomes 2027.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Ping’s 2027 wish: May they choke on ‘pork’",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580415/pings-2027-wish-may-they-choke-pork",
+      "summary": "Senators yesterday greeted 2027 with hope that the country will be better off this new year in terms of economy and governance.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Air quality hits emergency levels on New Year",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580438/air-quality-hits-emergency-levels-new-year",
+      "summary": "The country reached “emergency” levels of air quality on the first day of 2027, according to the Department of Environment and Natural Resources.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "3 New Year babies delivered at Manila’s Fabella hospital",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580441/3-new-year-babies-delivered-manilas-fabella-hospital",
+      "summary": "Three babies, a girl and two boys, were born at the Dr. Jose Fabella Memorial Hospital in Manila as the country welcomed the new year yesterday.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Higher gas prices seen next week; rollback for diesel",
+      "link": "https://www.philstar.com/headlines/2027/01/02/2580445/higher-gas-prices-seen-next-week-rollback-diesel",
+      "summary": "Pump prices are expected to move in opposite directions next week, with gasoline set to rise again while diesel is headed for a rollback.",
+      "source": "Philstar",
+      "feed": "Philstar",
+      "published": "2027-01-02T00:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sandiganbayan affirms acquittal of ex-NLRC cashier in malversation, graft cases",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014329/sandiganbayan-affirms-acquittal-of-ex-nlrc-cashier-in-malversation-graft-cases/story/",
+      "summary": "The Sandiganbayan has affirmed the acquittal of a former cashier of the National Labor Relations Commission (NLRC) in three counts of malversation of public funds involving P10.5 million and three counts of graft over the alleged encashment",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T22:00:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "Sotto vows he won’t be a burden to Marcos | The wRap",
+      "link": "https://www.rappler.com/video/daily-wrap/january-1-2027/",
+      "summary": "Today’s headlines: Tito Sotto, HIV in the Philippines, Donald Trump",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T22:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+      "link": "https://www.rappler.com/world/europe/britain-first-country-enforce-generational-tobacco-sales-ban/",
+      "summary": "The Tobacco and Vapes Act effectively raises the legal age for buying tobacco by one year every year from those turning 18 on this New Year's Day",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T20:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Pope warns against ‘worship of power’ in New Year homily",
+      "link": "https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/",
+      "summary": "'Throughout the world today we feel a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee,' Pope Leo says",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T19:00:00+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "link": "https://www.rappler.com/technology/hackers-race-weaponize-downpour-recently-discovered-ios-vulnerabilities/",
+      "summary": "The 'd0wnpour' exploit, if successfully developed, may affect iPhones not updated to iOS version 27.3, and could lead to attacks delivered via compromised websites, without the need for downloads or clicks, researchers say",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T17:59:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "Canadian PM Mark Carney includes Jollibee visit in 2026 highlights",
+      "link": "https://www.rappler.com/philippines/canada-prime-minister-mark-carney-jollibee-visit-2026-highlights/",
+      "summary": "‘I am now hooked on Jollibee’s, I have to admit,’ says Prime Minister Mark Carney as Canada becomes the fast-food chain’s second-largest export market for Philippine food products",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T17:50:57+08:00",
+      "cite": true
+    },
+    {
+      "title": "In 2027, higher PhilHealth benefit package for HIV takes effect",
+      "link": "https://www.rappler.com/philippines/hiv-higher-philhealth-benefit-package-takes-effect/",
+      "summary": "The Philippine Health Insurance Corporation increases the annual benefit rate to P58,500, from the previous P30,000",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T17:15:19+08:00",
+      "cite": true
+    },
+    {
+      "title": "Why Philippine literary institutions still ignore early digital archives",
+      "link": "https://www.rappler.com/voices/thought-leaders/philippine-literary-institutions-ignore-early-digital-archives/",
+      "summary": "For over a decade, independent Bangsamoro and indigenous writers have been rescuing endangered poetic traditions on the open web. It is time our cultural gatekeepers — and AI algorithms — stop treating digital preservation as second-class l",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T16:30:22+08:00",
+      "cite": true
+    },
+    {
+      "title": "Rizal Memorial Football Stadium eyes rebirth without erasing history",
+      "link": "https://www.rappler.com/people/human-interest/rizal-memorial-football-stadium-renovation-history/",
+      "summary": "Stadium modernization doesn’t have to erase history — many projects preserve architectural details, historic sites, and cultural ties so landmarks can evolve while still representing their communities",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T16:10:11+08:00",
+      "cite": true
+    },
+    {
+      "title": "LTFRB issues 22 show cause orders to transport operators over various violations",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014304/ltfrb-issues-22-show-cause-orders-to-transport-operators-over-various-violations/story/",
+      "summary": "The Land Transportation Franchising and Regulatory Board (LTFRB) on New Year\"s Day said that it has issued 22 show cause orders (SCOs) against transport operators since December 21. The SCOs were issued against operators who were caught wit",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T15:16:14+08:00",
+      "cite": true
+    },
+    {
+      "title": "2026: The year the Lopez empire was redrawn",
+      "link": "https://www.rappler.com/business/year-lopez-family-empire-redrawn-2026/",
+      "summary": "The most consequential outcome of the Lopez war is that the cousins no longer have to agree on everything for the businesses their fathers built together to move forward",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T14:26:44+08:00",
+      "cite": true
+    },
+    {
+      "title": "DA increases tariff for imported rice to 20%",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014301/da-increases-tariff-for-imported-rice-to-20/story/",
+      "summary": "The Department of Agriculture (DA) on Friday raised the tariff on imported milled rice to 20% from 15% under Department Order 36, a policy that could be in effect for at least four years.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T14:00:48+08:00",
+      "cite": true
+    },
+    {
+      "title": "Hello, 2027! New Year celebrations around the world, in photos",
+      "link": "https://www.rappler.com/world/global-affairs/2027-new-year-celebrations-world-photos/",
+      "summary": "The night skies illuminate as millions worldwide gather to welcome 2027",
+      "source": "Rappler",
+      "feed": "Rappler",
+      "published": "2027-01-01T13:13:37+08:00",
+      "cite": true
+    },
+    {
+      "title": "'Emergency' level air quality in 8 NCR, Bulacan areas after New Year's Eve revelry",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014296/emergency-level-air-quality-in-8-ncr-bulacan-areas-after-new-year-s-eve-revelry/story/",
+      "summary": "Several areas in Metro Manila and a city in Bulacan recorded 'emergency\" levels of PM2.5 air pollution on New Year's Day morning, according to an advisory issued Friday by the Department of Environment and Natural Resources - Environmental ",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T13:03:24+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP trunkline services temporarily shut down for system upgrade",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014293/pnp-trunkline-services-temporarily-shut-down-for-system-upgrade/story/",
+      "summary": "The Philippine National Police (PNP) on Friday, New Year\"s Day, announced the temporary shutdown of its trunkline services due to a scheduled system upgrade which started December 31, 2026.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T12:38:21+08:00",
+      "cite": true
+    },
+    {
+      "title": "PNP: New Year 2027 celebrations generally safe, peaceful",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014278/pnp-new-year-2027-celebrations-generally-safe-peaceful/story/",
+      "summary": "The Philippine National Police (PNP) on Friday said Christmas and New Year celebrations were generally safe and peaceful despite reported firecracker-related injuries and fire incidents.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T10:04:41+08:00",
+      "cite": true
+    },
+    {
+      "title": "ICYMI LIVE UPDATES: New Year's Day 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014277/live-updates-new-year-s-day-2027/story/",
+      "summary": "Fires, firecracker-related injuries, poor air quality, and other issues affected many Filipinos on New Year's Day following celebrations across the country.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T09:50:59+08:00",
+      "cite": true
+    },
+    {
+      "title": "DOH logs 306 fireworks-related injuries after New Year's Eve, up 26%",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014276/doh-logs-306-fireworks-related-injuries-after-new-year-s-eve-up-26/story/",
+      "summary": "The Department of Health (DOH) said Friday it has recorded 306 fireworks-related injuries as of early morning of January 1, 2027, marking a 26% increase compared to the same monitoring period last year.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T09:34:15+08:00",
+      "cite": true
+    },
+    {
+      "title": "BFP logs 66 fire incidents linked to firecrackers, pyrotechnics in 2026",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014269/bfp-logs-66-fire-incidents-linked-to-firecrackers-pyrotechnics-in-2026/story/",
+      "summary": "The Bureau of Fire Protection (BFP) on New Year's Day said a total of 66 fire incidents caused by firecrackers and pyrotechnics have been recorded from January 1 to December 31, 2026.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T08:39:40+08:00",
+      "cite": true
+    },
+    {
+      "title": "New Year babies bring cheer at Fabella hospital in first moments of 2027",
+      "link": "https://www.gmanetwork.com/news/topstories/nation/1014265/new-year-babies-bring-cheer-at-fabella-hospital-in-first-moments-of-2027/story/",
+      "summary": "Three babies were born Friday in the first six minutes of 2027 at the Dr. Jose Fabella Memorial Hospital in Sta. Cruz, Manila, joining the first Filipino infants to be welcomed in the New Year.",
+      "source": "GMA News · Nation",
+      "feed": "GMA News · Nation",
+      "published": "2027-01-01T07:41:35+08:00",
+      "cite": true
+    },
+    {
+      "title": "GSIS rolls out El Niño-READY Ginhawa Loan",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hZE5OcmluNmtQbVl1TDV5S0psMHg4SkZqQTY5TzZQMmg0Vy1la1QwaXpEdnNPZUp0X3RrN25fWUNVMG9BN0ZlVldTaU5GNUVjeHh3bXpfYTlJWVBoMDZpVWdXM2paN1FkWjJ1ZlJvd2x6QlZHWjZXcVdzaE0?oc=5",
+      "summary": "GSIS rolls out El Niño-READY Ginhawa Loan Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2027-01-02T00:01:45+00:00",
+      "cite": false
+    },
+    {
+      "title": "Easterlies, ‘amihan’ to bring rains over parts of PH",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVJleVFmLU1tS1RMMHJsbE1FdVNTTzhCUDNqV29OcUtCRUdLbGJJd19xRWdScVl3dGJTNlQ5THo5bDZqUHFiX3NNb0RYaGFCMUdyLW5ybXdTVkRBMXFLR2N4RXBybjJGcEdMMl90VWlQaWtNMVJkZzctVFRBS1B3M2pZU0JRR1E?oc=5",
+      "summary": "Easterlies, ‘amihan’ to bring rains over parts of PH Philippine News Agency",
+      "source": "Philippine News Agency",
+      "feed": "Google News · Philippines",
+      "published": "2027-01-01T23:22:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippines raising rice tariffs even with record imports ahead",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYWtyWmRwTEZ4b1ZMQjY4bnVOcmdCOWF5UEdIWGVPaGRlYmNtZ3dLRHhlNzV3YnJmQl8wZTRQNFpyNGZ1Q2MyeHh0VlNvZjV6M1FIUEVWc2RfTElxdDNwNENMd09fbzlkWE03OHdkMmtPZWgtRlVWS2c0a1RNOTRZMDZhSzJMSWZ5ZDh4WDFsLXRWNjFua29r?oc=5",
+      "summary": "Philippines raising rice tariffs even with record imports ahead Manila Bulletin",
+      "source": "Manila Bulletin",
+      "feed": "Google News · Philippines",
+      "published": "2027-01-01T21:38:19+00:00",
+      "cite": false
+    },
+    {
+      "title": "Philippines lags behind in luring new foreign investments",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnR3X0lhR3JEb2xydVFNNlBmWWhESmY3YnJ1RGkyM0c2bTFGbnA3NHNVX2dGMFFVQVlHSTA5MVZ4aVNqYjVfTWNtQWpkd0RTMENfUzRzZnM3OG5nWk53aXBCTUM1TlAzU0JDcjREWDRkVzk3NUFQbWhoc2Q4SXV6SHFEeWhGZmlQeFJKLU0tYWVDSTQzWVBpLUU1ZzktQkFxYkVkN2FVcE05QknSAbIBQVVfeXFMT3BQUDVCVmxTVkthOEw5MU9mb1Zjb2c1bXl4YVhNNU9lSUpyaXpkZklMRDAzZ19xdEhGbVdiM1d2TXJhZzhsQTlFQTNKUGFDTkJlWUlSWkt6cFVhcVA5MUNfMEdxcnk4RmszOVVUTVE1M0dzM2xLUGQ5WVNkQ3hnUDhiMWdpb2NQY1dFanVVckNxY0dEMENHUENFMWwtOW0zREQ0aWtudmp5VW1iVHNhT3V0UQ?oc=5",
+      "summary": "Philippines lags behind in luring new foreign investments Philstar.com",
+      "source": "Philstar.com",
+      "feed": "Google News · Philippines",
+      "published": "2027-01-01T16:00:00+00:00",
+      "cite": false
+    },
+    {
+      "title": "Fewer crimes recorded in NCR during holidays",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTl80TXJqOGJWcXBEZkFOeFYwTXp5ZElGbkh6bUxDZERPczZkSVp3MTlWNWFfcnYxSHNSRGNtbWQ4Vnoza3RLUDE0V1BZOUgzbjRoamlaYUdWUDNxS01YMEhHLS1IdVN5ei1pdnNEQUlqWnlSLVN4ZFdKekJDeWtoZHJDY3NxRGlmcE44QU1fdXVYZm5aU0NV0gGeAUFVX3lxTE9KaVpaOVAwUk5lZjAybTlMY2Fla1R4UFUxYUlHX190OGx3MkxEQldIQ1lnSzE3V2FWQzVrNjdhcUJUMXZXa3lla0FwOUJwWC0yeGpYbHBGZjFGZ09WZVpDUENpSE1UZ3l0NXl4OEgydWNVODdySFdNNWlKSVktOWtzekp3ZTBjNEFXVFNsZ2k1cDZSdnFVZXdFMkVRMmpn?oc=5",
+      "summary": "Fewer crimes recorded in NCR during holidays Philstar.com",
+      "source": "Philstar.com",
+      "feed": "Google News · Metro Manila",
+      "published": "2027-01-01T16:00:00+00:00",
+      "cite": false
+    }
+  ]
+}

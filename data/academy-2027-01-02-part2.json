@@ -1,0 +1,455 @@
+{
+  "news_2": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "People and Algorithms",
+        "title_kr": "사람과 알고리즘",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "An <span class=kw>algorithm</span> is a set of steps a computer follows to sort information or make a recommendation. Algorithms can suggest what we watch or read, but they do not feel love or hate. People make choices using feelings, experiences, and judgments. The Cebu archbishop’s message highlights this difference.",
+        "text_kr": "<span class=kw>알고리즘</span>은 컴퓨터가 정보를 분류하거나 추천할 때 따르는 일련의 규칙입니다. 알고리즘은 우리가 볼 영상이나 읽을 글을 추천할 수 있지만, 사랑이나 미움을 느끼지는 못합니다. 사람은 감정과 경험, 판단을 바탕으로 선택합니다. 세부 대주교의 발언은 이 차이를 짚습니다.",
+        "bilingual_en": "Algorithms can sort information, but people are responsible for their feelings and choices.",
+        "bilingual_kr": "알고리즘은 정보를 분류할 수 있지만, 감정과 선택에 대한 책임은 사람에게 있습니다.",
+        "speaking_en": "Name one thing an algorithm can recommend and one feeling it cannot have.",
+        "speaking_kr": "알고리즘이 추천할 수 있는 것 한 가지와 느낄 수 없는 감정 한 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences explaining one difference between a person and an algorithm.",
+        "writing_kr": "사람과 알고리즘의 차이 한 가지를 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "algorithm",
+            "kr": "알고리즘"
+          },
+          {
+            "en": "choice",
+            "kr": "선택"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Many digital services use algorithms to recommend posts, videos, or products. A recommendation may influence what someone notices, but it cannot tell us exactly what that person should value or whom they should care about. The archbishop’s statement invites people to think about the limits of technology in human relationships. It also reminds us to question recommendations instead of treating them as commands.",
+        "text_kr": "많은 디지털 서비스는 게시물이나 영상, 상품을 추천할 때 알고리즘을 사용합니다. 추천은 사람들이 무엇을 보게 될지에 영향을 줄 수 있지만, 무엇을 소중히 여기고 누구를 아껴야 하는지 대신 결정하지는 못합니다. 대주교의 발언은 인간관계에서 기술이 할 수 있는 일과 할 수 없는 일을 생각하게 합니다. 추천을 무조건 따라야 할 명령이 아니라 살펴볼 정보로 받아들이는 태도도 중요합니다.",
+        "bilingual_en": "A recommendation can influence attention without deciding what matters to us.",
+        "bilingual_kr": "추천은 우리의 관심에 영향을 줄 수 있지만, 무엇이 중요한지는 대신 정하지 못합니다.",
+        "speaking_en": "Explain why a suggested post should not automatically decide what you believe.",
+        "speaking_kr": "추천 게시물이 내 생각을 자동으로 결정해서는 안 되는 이유를 설명해 봅시다.",
+        "writing_en": "Write one benefit and one limitation of algorithmic recommendations.",
+        "writing_kr": "알고리즘 추천의 장점 한 가지와 한계 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "recommendation",
+            "kr": "추천"
+          },
+          {
+            "en": "influence",
+            "kr": "영향을 주다"
+          }
+        ],
+        "quiz": {
+          "q_en": "What is one limit of an algorithm described by the article?",
+          "q_kr": "기사에서 말하는 알고리즘의 한계는 무엇인가요?",
+          "opts": [
+            {
+              "en": "It can feel love exactly as a person does.",
+              "kr": "사람처럼 사랑을 느낄 수 있다.",
+              "correct": false
+            },
+            {
+              "en": "It does not decide whom people love or hate.",
+              "kr": "사람들이 누구를 사랑하거나 미워할지 결정하지 못한다.",
+              "correct": true
+            },
+            {
+              "en": "It makes every human choice unnecessary.",
+              "kr": "사람의 모든 선택을 불필요하게 만든다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families and students in the Philippines may use social media and recommendation services in more than one language. Their feeds can shape which local and Korean stories they see, but a feed is not a complete picture of either community. When discussing people or groups, users can check sources and avoid letting a recommended post stand in for direct understanding. This is especially useful when language or cultural differences make context harder to notice.",
+        "text_kr": "필리핀에 사는 한인 가족과 학생들은 여러 언어로 소셜미디어와 추천 서비스를 이용할 수 있습니다. 추천 화면은 필리핀과 한국의 어떤 소식을 접하는지에 영향을 주지만, 두 사회의 모습을 전부 보여 주지는 않습니다. 사람이나 집단에 관해 이야기할 때는 출처를 확인하고, 추천 게시물 하나만으로 그들을 판단하지 않는 것이 좋습니다. 언어나 문화의 차이 때문에 맥락을 놓치기 쉬울 때 특히 유용한 태도입니다.",
+        "bilingual_en": "For Koreans in the Philippines, a personalized feed is only one window onto two communities.",
+        "bilingual_kr": "필리핀 한인에게 개인화된 피드는 두 사회를 보여 주는 여러 창 가운데 하나일 뿐입니다.",
+        "speaking_en": "Describe one way a student in the Philippines can check a story recommended on social media.",
+        "speaking_kr": "필리핀에 사는 학생이 소셜미디어 추천 소식의 신뢰도를 확인하는 방법을 말해 봅시다.",
+        "writing_en": "Write a short tip for a Korean student in the Philippines about judging people beyond their online feed.",
+        "writing_kr": "온라인 추천 화면만으로 사람을 판단하지 않도록 필리핀 한인 학생에게 줄 짧은 조언을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "feed",
+            "kr": "추천 게시물 화면"
+          },
+          {
+            "en": "context",
+            "kr": "맥락"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Algorithms can shape the information people encounter, even if they cannot make human feelings for us. This creates a useful distinction: technology may influence the conditions for a choice, while people still interpret those conditions and make decisions. The article’s message encourages us to consider both sides rather than claiming that algorithms control everything or have no influence at all. A careful discussion should ask who designed a system and how its recommendations affect users.",
+        "text_kr": "알고리즘은 사람을 대신해 감정을 만들지는 못하지만, 사람들이 접하는 정보에는 영향을 줄 수 있습니다. 따라서 기술은 선택이 이루어지는 환경을 바꿀 수 있지만, 그 환경을 해석하고 결정하는 일은 사람에게 남아 있다고 볼 수 있습니다. 알고리즘이 모든 것을 통제한다고 단정하거나 영향력이 전혀 없다고 보는 대신 두 측면을 함께 살펴볼 필요가 있습니다. 신중한 토론에서는 누가 시스템을 설계했고 추천이 사용자에게 어떤 영향을 주는지도 질문해야 합니다.",
+        "bilingual_en": "Algorithms may shape our choices without fully determining them.",
+        "bilingual_kr": "알고리즘은 우리의 선택에 영향을 줄 수 있지만, 선택을 완전히 결정하지는 않습니다.",
+        "speaking_en": "State your position: do recommendation algorithms influence relationships, even if they cannot choose whom we love?",
+        "speaking_kr": "추천 알고리즘이 사랑할 대상을 정하지는 못해도 인간관계에 영향을 줄 수 있는지 자신의 입장을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph weighing both the influence and the limits of algorithms in relationships.",
+        "writing_kr": "인간관계에서 알고리즘의 영향과 한계를 모두 고려해 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should digital platforms be responsible when their algorithms influence how users view other people?",
+        "debate_kr": "알고리즘이 사용자의 타인에 대한 인식에 영향을 준다면 디지털 플랫폼에도 책임이 있을까요?",
+        "vocab": [
+          {
+            "en": "responsibility",
+            "kr": "책임"
+          },
+          {
+            "en": "determine",
+            "kr": "결정하다"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Can an algorithm understand a human feeling?",
+      "How can you check whether a recommended story gives enough context?",
+      "Who should be accountable for the effects of recommendation systems?"
+    ],
+    "suggestions_kr": [
+      "알고리즘은 사람의 감정을 이해할 수 있을까요?",
+      "추천된 소식에 충분한 맥락이 담겼는지 어떻게 확인할 수 있을까요?",
+      "추천 시스템의 영향에 누가 책임을 져야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How can we know whether an algorithm merely recommends content or also shapes our judgments about other people?",
+      "question_kr": "알고리즘이 콘텐츠를 추천하는 데 그치는지, 타인에 대한 우리의 판단까지 바꾸는지 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences, Ethics",
+      "aok_kr": "인간과학, 윤리",
+      "wok_en": "Reason, Emotion",
+      "wok_kr": "이성, 감정",
+      "task_en": "Test the claim that algorithms do not decide whom we love or hate against a counter-example in which repeated recommendations change how someone views a group.",
+      "task_kr": "알고리즘이 사랑하거나 미워할 대상을 정하지 않는다는 주장을, 반복된 추천이 어떤 집단을 바라보는 사람의 시선을 바꾸는 반례와 비교해 검토해 봅시다."
+    }
+  },
+  "news_3": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "A Loan for Difficult Times",
+        "title_kr": "어려운 시기를 위한 대출",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "GSIS has announced a loan called the El Niño-READY Ginhawa Loan. A <span class=kw>loan</span> is money borrowed with an agreement to repay it. The headline connects the loan with El Niño, a climate pattern that can bring unusually dry conditions in some places. The report provided here does not give eligibility rules or loan terms.",
+        "text_kr": "GSIS가 엘니뇨-READY Ginhawa Loan이라는 대출 상품을 내놓았다고 발표했습니다. <span class=kw>대출</span>은 약속한 조건에 따라 나중에 갚기로 하고 돈을 빌리는 것입니다. 기사 제목은 이 대출을 일부 지역에 평소보다 건조한 날씨를 가져올 수 있는 기후 현상인 엘니뇨와 연결합니다. 제공된 보도 내용에는 신청 자격이나 대출 조건이 나오지 않습니다.",
+        "bilingual_en": "The loan is announced, but its eligibility and repayment details are not stated in the headline.",
+        "bilingual_kr": "대출이 발표되었지만, 제목만으로는 신청 자격이나 상환 조건을 알 수 없습니다.",
+        "speaking_en": "Explain what a loan is and name one detail you would want to check before applying.",
+        "speaking_kr": "대출이 무엇인지 설명하고, 신청 전에 확인하고 싶은 정보 한 가지를 말해 봅시다.",
+        "writing_en": "Write two questions a borrower should ask about a new loan.",
+        "writing_kr": "새 대출 상품에 관해 빌리는 사람이 물어봐야 할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "loan",
+            "kr": "대출"
+          },
+          {
+            "en": "repay",
+            "kr": "갚다"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "El Niño is a climate pattern associated with changes in ocean and atmospheric conditions. In some places, it can contribute to drier-than-usual weather, which may create challenges for households and livelihoods. A loan may offer financial support, but whether it is useful depends on details such as who can apply, how much can be borrowed, and how repayment works. Those details are not included in the information provided, so readers should not assume them.",
+        "text_kr": "엘니뇨는 바다와 대기의 상태 변화와 관련된 기후 현상입니다. 일부 지역에서는 평소보다 건조한 날씨에 영향을 주어 가정생활이나 생계에 어려움을 더할 수 있습니다. 대출은 재정 지원이 될 수 있지만, 실제 도움이 되는지는 신청 자격과 대출 가능 금액, 상환 방식 같은 조건에 달려 있습니다. 제공된 정보에는 이런 내용이 없으므로 독자가 임의로 단정해서는 안 됩니다.",
+        "bilingual_en": "A loan’s usefulness depends on its terms as well as the problem it aims to address.",
+        "bilingual_kr": "대출의 실질적인 도움은 해결하려는 문제뿐 아니라 대출 조건에도 달려 있습니다.",
+        "speaking_en": "Name two loan details that matter when deciding whether borrowing is suitable.",
+        "speaking_kr": "대출이 적절한지 판단할 때 중요한 조건 두 가지를 말해 봅시다.",
+        "writing_en": "Write a short checklist of information to find before evaluating this loan.",
+        "writing_kr": "이 대출을 평가하기 전에 확인할 정보 목록을 짧게 써 봅시다.",
+        "vocab": [
+          {
+            "en": "eligibility",
+            "kr": "신청 자격"
+          },
+          {
+            "en": "repayment",
+            "kr": "상환"
+          }
+        ],
+        "quiz": {
+          "q_en": "Which detail is not provided in the report summary?",
+          "q_kr": "기사 요약에 나오지 않은 정보는 무엇인가요?",
+          "opts": [
+            {
+              "en": "The loan's eligibility and terms",
+              "kr": "대출 신청 자격과 조건",
+              "correct": true
+            },
+            {
+              "en": "The name of the loan",
+              "kr": "대출 상품의 이름",
+              "correct": false
+            },
+            {
+              "en": "That GSIS rolled out the loan",
+              "kr": "GSIS가 대출을 내놓았다는 사실",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Koreans living in the Philippines may follow local announcements about climate conditions and financial programs, especially if their families or work could be affected. The headline alone does not show whether Korean residents qualify for this GSIS loan. Before making plans, they can check official GSIS information or ask the relevant institution about eligibility, fees, repayment, and language support. Comparing those details with a household budget is safer than deciding from a headline.",
+        "text_kr": "필리핀에 사는 한인들도 가족이나 일이 영향을 받을 수 있다면 현지의 기후 소식과 금융 지원 안내를 살펴볼 수 있습니다. 하지만 기사 제목만으로는 한인 거주자가 이 GSIS 대출을 신청할 수 있는지 알 수 없습니다. 계획을 세우기 전에 GSIS 공식 안내를 확인하거나 담당 기관에 신청 자격과 수수료, 상환 방식, 언어 지원 여부를 문의할 수 있습니다. 제목만 보고 결정하기보다 조건을 가계 예산과 비교하는 편이 안전합니다.",
+        "bilingual_en": "Korean residents in the Philippines should verify eligibility rather than assume the loan is available to them.",
+        "bilingual_kr": "필리핀 거주 한인은 이 대출을 이용할 수 있다고 짐작하지 말고 자격을 확인해야 합니다.",
+        "speaking_en": "Role-play asking an official source whether a Korean resident can apply and what terms to check.",
+        "speaking_kr": "한인 거주자의 신청 가능 여부와 확인해야 할 조건을 공식 기관에 묻는 상황을 역할극으로 해 봅시다.",
+        "writing_en": "Write a practical message asking GSIS where to find official eligibility and repayment information.",
+        "writing_kr": "공식 신청 자격과 상환 정보를 어디서 확인할 수 있는지 GSIS에 묻는 실용적인 문의문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "official source",
+            "kr": "공식 출처"
+          },
+          {
+            "en": "budget",
+            "kr": "예산"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "A climate-linked loan may help people manage financial pressure, but borrowing also creates a duty to repay. Whether such a program is fair and effective depends on its actual design, who can access it, and whether the terms are manageable. The available headline confirms that the loan was rolled out but does not provide enough evidence to judge those questions. Good analysis separates what the report establishes from what still needs to be checked.",
+        "text_kr": "기후 문제와 연계된 대출은 경제적 부담을 관리하는 데 도움이 될 수 있지만, 빌린 돈을 갚아야 하는 책임도 생깁니다. 이런 제도가 공정하고 효과적인지는 실제 설계와 이용 가능한 사람의 범위, 감당할 수 있는 조건에 달려 있습니다. 현재 제공된 제목은 대출이 시행되었다는 점은 알려 주지만 이런 질문에 답할 만큼 충분한 정보는 담고 있지 않습니다. 좋은 분석은 보도에서 확인된 사실과 추가로 확인해야 할 내용을 구분합니다.",
+        "bilingual_en": "A program’s purpose does not tell us by itself whether its terms are fair or effective.",
+        "bilingual_kr": "제도의 목적만으로 대출 조건이 공정하거나 효과적인지 알 수는 없습니다.",
+        "speaking_en": "State what evidence you would need before judging whether this loan is fair.",
+        "speaking_kr": "이 대출의 공정성을 판단하려면 어떤 근거가 필요한지 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph explaining what a climate-related loan should include to help borrowers responsibly.",
+        "writing_kr": "기후 관련 대출이 빌리는 사람을 책임 있게 돕기 위해 갖춰야 할 점을 짧은 의견 단락으로 써 봅시다.",
+        "debate_en": "Should public institutions offer climate-related loans, or should they prioritize support that does not need to be repaid?",
+        "debate_kr": "공공기관은 기후 관련 대출을 제공해야 할까요, 아니면 갚지 않아도 되는 지원을 우선해야 할까요?",
+        "vocab": [
+          {
+            "en": "access",
+            "kr": "이용 기회"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What loan terms would you check before borrowing?",
+      "How might a climate pattern create financial difficulties for households?",
+      "What is the difference between a headline and enough information to make a financial decision?"
+    ],
+    "suggestions_kr": [
+      "대출을 받기 전에 어떤 조건을 확인해야 할까요?",
+      "기후 현상은 가정에 어떤 경제적 어려움을 줄 수 있을까요?",
+      "기사 제목과 금융 결정을 내리기에 충분한 정보는 어떻게 다를까요?"
+    ],
+    "tok": {
+      "question_en": "What evidence would let us know whether this loan is accessible and helpful to the people affected by El Niño?",
+      "question_kr": "이 대출이 엘니뇨의 영향을 받는 사람들에게 이용 가능하고 도움이 되는지 알려면 어떤 근거가 필요할까요?",
+      "aok_en": "Human Sciences, Mathematics",
+      "aok_kr": "인간과학, 수학",
+      "wok_en": "Reason, Language",
+      "wok_kr": "이성, 언어",
+      "task_en": "Test the claim that the loan helps people prepare for El Niño against a counter-example: a borrower who cannot meet its repayment terms. Identify which missing details would help evaluate both cases.",
+      "task_kr": "이 대출이 엘니뇨에 대비하도록 돕는다는 주장을 상환 조건을 지키기 어려운 대출자의 사례와 비교해 검토하고, 두 경우를 평가하는 데 필요한 누락 정보를 찾아봅시다."
+    }
+  },
+  "news_4": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Air Quality and Health",
+        "title_kr": "대기 질과 건강",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "<span class=kw>Air quality</span> describes how clean or polluted the air is. The report says air quality reached emergency levels on New Year, and another headline identified eight areas in NCR and Bulacan after New Year’s Eve celebrations. Very polluted air can be harmful, so people should pay attention to reliable local advisories. The report summary does not name all the pollutants or explain each area’s exact measurements.",
+        "text_kr": "<span class=kw>대기 질</span>은 공기가 얼마나 깨끗하거나 오염되었는지를 나타냅니다. 보도에 따르면 새해에 대기 오염이 비상 수준에 이르렀고, 별도의 보도 제목은 새해 전야 행사 뒤 NCR과 불라칸의 여덟 지역을 언급했습니다. 심하게 오염된 공기는 건강에 해로울 수 있으므로 신뢰할 수 있는 지역 안내에 주의를 기울여야 합니다. 제공된 요약에는 오염 물질의 종류나 각 지역의 정확한 측정값이 나오지 않습니다.",
+        "bilingual_en": "An emergency-level air report is a reason to check local guidance, not to guess the exact pollution level.",
+        "bilingual_kr": "대기 오염이 비상 수준이라는 보도를 보면 정확한 수치를 짐작하기보다 지역 안내를 확인해야 합니다.",
+        "speaking_en": "Explain what air quality measures and name one source of local safety information.",
+        "speaking_kr": "대기 질이 무엇을 나타내는지 설명하고 지역 안전 정보를 얻을 곳 한 군데를 말해 봅시다.",
+        "writing_en": "Write one question you would ask after hearing that air quality reached an emergency level.",
+        "writing_kr": "대기 오염이 비상 수준에 이르렀다는 소식을 들은 뒤 궁금한 점 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "air quality",
+            "kr": "대기 질"
+          },
+          {
+            "en": "pollution",
+            "kr": "오염"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Air quality can change over time and may differ from one place to another. The reports connect the emergency-level readings with the period after New Year’s Eve revelry, but the summary does not establish which specific activity caused each reading. Measurements and official advisories help people understand the seriousness of conditions in their area. It is important to distinguish a reported association from proof of a single cause.",
+        "text_kr": "대기 질은 시간에 따라 달라지고 장소마다 차이가 날 수 있습니다. 보도는 새해 전야 행사 뒤의 대기 오염 비상 수준을 전하지만, 요약만으로는 어떤 활동이 각 측정값을 일으켰는지 확정할 수 없습니다. 측정 자료와 공식 안내를 살펴보면 각 지역의 상황이 얼마나 심각한지 이해하는 데 도움이 됩니다. 보도에서 두 일이 함께 언급되었다는 사실과 원인이 하나로 입증되었다는 주장을 구분해야 합니다.",
+        "bilingual_en": "A report about timing can raise a question about causes without proving one cause by itself.",
+        "bilingual_kr": "시점에 관한 보도는 원인에 대한 질문을 제기할 수 있지만, 그 자체로 원인을 입증하지는 않습니다.",
+        "speaking_en": "Explain the difference between an event happening before a reading and proving that it caused the reading.",
+        "speaking_kr": "어떤 일이 측정 전에 일어난 것과 그 일이 측정값의 원인임을 입증하는 것의 차이를 설명해 봅시다.",
+        "writing_en": "Write two pieces of information that would help investigate why air quality worsened.",
+        "writing_kr": "대기 질이 나빠진 이유를 살펴보는 데 필요한 정보 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "measurement",
+            "kr": "측정값"
+          },
+          {
+            "en": "cause",
+            "kr": "원인"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report summary establish about the connection to New Year’s Eve revelry?",
+          "q_kr": "보도 요약은 새해 전야 행사와의 관련성에 대해 무엇을 확인해 주나요?",
+          "opts": [
+            {
+              "en": "It proves one specific activity caused every reading.",
+              "kr": "특정 활동 하나가 모든 측정값의 원인임을 입증한다.",
+              "correct": false
+            },
+            {
+              "en": "It reports emergency-level air quality after the celebrations but does not establish each cause.",
+              "kr": "행사 뒤 대기 질이 비상 수준이었다고 전하지만 각각의 원인을 확정하지는 않는다.",
+              "correct": true
+            },
+            {
+              "en": "It gives exact pollutant measurements for every area.",
+              "kr": "모든 지역의 정확한 오염 물질 측정값을 제시한다.",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines, including those in NCR or Bulacan, can use local air-quality advisories to make informed daily plans. They should check whether a warning applies to their specific area and follow guidance from trusted local authorities. Families can also share clear, confirmed information with Korean-speaking neighbors rather than forwarding unverified claims. The article summary does not provide personal medical advice or exact readings for each neighborhood.",
+        "text_kr": "NCR이나 불라칸을 포함해 필리핀에 사는 한인 가족은 지역 대기 질 안내를 확인해 하루 계획을 세울 수 있습니다. 경보가 자신이 사는 지역에도 해당하는지 살펴보고 신뢰할 수 있는 현지 당국의 안내를 따라야 합니다. 확인되지 않은 주장을 퍼뜨리기보다 확실한 정보를 한국어를 사용하는 이웃과 나누는 것도 좋습니다. 기사 요약에는 개인별 의료 조언이나 동네마다 다른 정확한 측정값은 나오지 않습니다.",
+        "bilingual_en": "For Korean residents in the Philippines, the useful question is whether an official warning applies to their own area.",
+        "bilingual_kr": "필리핀에 사는 한인에게 중요한 것은 공식 경보가 자신이 있는 지역에 해당하는지 확인하는 일입니다.",
+        "speaking_en": "Describe how you would help a Korean-speaking neighbor find a reliable local air-quality update.",
+        "speaking_kr": "한국어를 사용하는 이웃이 신뢰할 수 있는 지역 대기 질 안내를 찾도록 돕는 방법을 말해 봅시다.",
+        "writing_en": "Write a short message reminding a family member to check local guidance before making plans.",
+        "writing_kr": "외출 계획을 세우기 전에 지역 안내를 확인하라고 가족에게 전하는 짧은 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "advisory",
+            "kr": "안내·주의보"
+          },
+          {
+            "en": "reliable",
+            "kr": "신뢰할 수 있는"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Emergency-level air quality raises questions about public communication and shared responsibility. Authorities can provide timely measurements and clear guidance, while residents can make informed choices and avoid spreading unsupported claims. The reported timing after New Year’s Eve may prompt investigation, but evidence is needed before assigning blame to one activity or group. Good decisions depend on both trustworthy data and careful interpretation.",
+        "text_kr": "대기 질이 비상 수준에 이르면 공공 안내와 공동의 책임에 관한 질문이 생깁니다. 당국은 제때 측정 자료와 명확한 지침을 제공할 수 있고, 주민은 정보를 바탕으로 선택하며 근거 없는 주장을 퍼뜨리지 않을 수 있습니다. 새해 전야 행사 뒤라는 보도 시점은 조사의 계기가 될 수 있지만, 특정 활동이나 집단에 책임을 돌리려면 근거가 필요합니다. 좋은 판단은 신뢰할 수 있는 자료와 신중한 해석 모두에 달려 있습니다.",
+        "bilingual_en": "Protecting public health requires reliable measurements, clear guidance, and evidence-based conclusions about causes.",
+        "bilingual_kr": "공중 보건을 지키려면 신뢰할 수 있는 측정과 명확한 안내, 근거에 바탕을 둔 원인 판단이 필요합니다.",
+        "speaking_en": "State your position on what authorities should communicate during an emergency-level air-quality event.",
+        "speaking_kr": "대기 질이 비상 수준일 때 당국이 어떤 정보를 알려야 하는지 자신의 입장을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how officials and residents should share responsibility during an air-quality emergency.",
+        "writing_kr": "대기 오염 비상 상황에서 당국과 주민이 책임을 어떻게 나누어야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "After emergency-level air quality is reported following New Year’s Eve celebrations, should authorities restrict certain activities immediately or wait for stronger evidence about their effects?",
+        "debate_kr": "새해 전야 행사 뒤 대기 질이 비상 수준으로 보고되면, 당국은 특정 활동을 즉시 제한해야 할까요, 아니면 그 영향에 대한 더 강한 근거를 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "public health",
+            "kr": "공중 보건"
+          },
+          {
+            "en": "evidence-based",
+            "kr": "근거에 바탕을 둔"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why should people check whether an air-quality warning applies to their own area?",
+      "What evidence would help identify the causes of an emergency-level reading?",
+      "How can residents share safety information without spreading rumors?"
+    ],
+    "suggestions_kr": [
+      "대기 질 경보가 자신이 있는 지역에 해당하는지 왜 확인해야 할까요?",
+      "비상 수준 측정값의 원인을 알아보려면 어떤 근거가 필요할까요?",
+      "주민들은 소문을 퍼뜨리지 않으면서 안전 정보를 어떻게 나눌 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know whether New Year’s Eve celebrations caused the reported emergency-level air quality rather than simply occurring before it?",
+      "question_kr": "새해 전야 행사가 비상 수준의 대기 오염을 일으켰는지, 아니면 그 전에 있었을 뿐인지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Natural Sciences, Human Sciences",
+      "aok_kr": "자연과학, 인간과학",
+      "wok_en": "Sense perception, Reason",
+      "wok_kr": "감각 지각, 이성",
+      "task_en": "Test the claim that New Year’s Eve revelry caused the emergency readings against a counter-example: another pollution source was active at the same time. List the measurements or comparisons needed to assess both explanations.",
+      "task_kr": "새해 전야 행사가 비상 측정값의 원인이라는 주장을 같은 시간에 다른 오염원이 작동했다는 반례와 비교해 검토하고, 두 설명을 평가하는 데 필요한 측정이나 비교 자료를 적어 봅시다."
+    }
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "cover": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Understanding Fireworks Injuries",
+        "title_kr": "불꽃놀이 부상 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "Manila's local government hospitals recorded 248 <span class=kw>fireworks-related injuries</span> after New Year celebrations. This means that 248 people were reported injured in incidents connected to fireworks. Fireworks can cause burns or other harm if they are used carelessly. The report reminds us that celebrations also need safety planning.",
+        "text_kr": "마닐라의 지방정부 병원들은 새해 축하 행사 뒤 <span class=kw>불꽃놀이 관련 부상</span> 248건을 기록했습니다. 이는 불꽃놀이와 관련된 사고로 248명이 다친 것으로 보고되었다는 뜻입니다. 불꽃놀이를 조심해서 다루지 않으면 화상이나 다른 부상을 입을 수 있습니다. 이 보도는 즐거운 행사에도 안전 계획이 필요하다는 점을 일깨웁니다.",
+        "bilingual_en": "A celebration is safer when people plan for possible injuries, not just for the fun.",
+        "bilingual_kr": "즐거움뿐 아니라 사고 가능성까지 준비해야 축제가 더 안전해집니다.",
+        "speaking_en": "In one sentence, explain what the number 248 tells us.",
+        "speaking_kr": "숫자 248이 무엇을 알려 주는지 한 문장으로 말해 봅시다.",
+        "writing_en": "Write one safety reminder for someone attending a fireworks celebration.",
+        "writing_kr": "불꽃놀이 행사에 가는 사람을 위한 안전 수칙 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "injury",
+            "kr": "부상"
+          },
+          {
+            "en": "record",
+            "kr": "기록하다"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "A hospital count can help people understand the scale of a safety problem. However, the report does not explain how serious each injury was or how the cases happened. Hospitals treat injuries, while public agencies may also use reports to plan prevention and emergency responses. Clear information about what is counted helps readers interpret a number responsibly.",
+        "text_kr": "병원이 집계한 수치는 안전 문제의 규모를 파악하는 데 도움이 됩니다. 하지만 이 보도만으로는 부상의 심각도나 사고가 일어난 경위를 알 수 없습니다. 병원은 부상자를 치료하고, 공공기관은 관련 자료를 예방 대책이나 긴급 대응 계획에 활용할 수 있습니다. 무엇을 어떻게 집계했는지 알아야 숫자를 책임 있게 해석할 수 있습니다.",
+        "bilingual_en": "A count tells us how many cases were recorded, but not the full story behind each case.",
+        "bilingual_kr": "집계된 숫자는 기록된 사례의 수를 알려 주지만, 각 사례의 모든 사정까지 알려 주지는 않습니다.",
+        "speaking_en": "Name one thing the injury count tells us and one thing it does not tell us.",
+        "speaking_kr": "부상자 집계가 알려 주는 점과 알려 주지 않는 점을 하나씩 말해 봅시다.",
+        "writing_en": "Write two questions you would ask before comparing this count with another year.",
+        "writing_kr": "이 수치를 다른 해와 비교하기 전에 확인할 질문 두 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "scale",
+            "kr": "규모"
+          },
+          {
+            "en": "prevention",
+            "kr": "예방"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the report directly tell us?",
+          "q_kr": "이 보도가 직접 알려 주는 내용은 무엇인가요?",
+          "opts": [
+            {
+              "en": "The exact cause of every injury",
+              "kr": "모든 부상의 정확한 원인",
+              "correct": false
+            },
+            {
+              "en": "Hospitals recorded 248 fireworks-related injuries",
+              "kr": "병원들이 불꽃놀이 관련 부상 248건을 기록했다는 사실",
+              "correct": true
+            },
+            {
+              "en": "The number of injuries in every Philippine city",
+              "kr": "필리핀 모든 도시의 부상자 수",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families living in the Philippines may attend local New Year events or celebrate at home. They can check local safety guidance, keep children away from fireworks being set off, and know how to contact emergency services. Families should also make sure that safety information is understood by everyone, including people who are more comfortable in Korean than in English or Filipino. These are practical precautions, not a claim that any particular family was involved in the reported cases.",
+        "text_kr": "필리핀에 사는 한인 가정은 지역의 새해 행사에 참석하거나 집에서 축하할 수 있습니다. 현지 안전 안내를 확인하고, 불꽃을 터뜨리는 장소에서 아이들을 멀리 두며, 응급 상황에서 어디에 연락할지 알아 두면 좋습니다. 영어보다 한국어가 더 편한 가족 구성원도 안전 정보를 이해할 수 있도록 확인해야 합니다. 이는 실천할 수 있는 예방책이며, 특정 한인 가정이 보도된 사고에 연루되었다는 뜻은 아닙니다.",
+        "bilingual_en": "For families far from home, clear local safety information can make a celebration safer.",
+        "bilingual_kr": "낯선 지역에서 생활하는 가족에게 분명한 현지 안전 정보는 축제를 더 안전하게 만드는 데 도움이 됩니다.",
+        "speaking_en": "Give a Korean family in the Philippines two practical fireworks-safety tips.",
+        "speaking_kr": "필리핀에 사는 한인 가족에게 실천할 수 있는 불꽃놀이 안전 수칙 두 가지를 말해 봅시다.",
+        "writing_en": "Write a short bilingual safety notice for a community New Year gathering.",
+        "writing_kr": "지역 새해 모임에서 사용할 짧은 안전 안내문을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "precaution",
+            "kr": "예방 조치"
+          },
+          {
+            "en": "emergency services",
+            "kr": "응급 구조 기관"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "The reported total raises questions about how communities should balance celebration and safety. Rules, public education, and emergency readiness may all play a part, but this report alone does not show which measures were in place or what caused the injuries. Good public discussion separates what the evidence shows from what people still need to investigate. It also asks who should take responsibility: event organizers, sellers, users, or public authorities.",
+        "text_kr": "보도된 부상자 수는 지역사회가 축하 행사와 안전을 어떻게 조화시켜야 하는지 생각하게 합니다. 규정, 안전 교육, 응급 대응 준비가 모두 역할을 할 수 있지만, 이 보도만으로는 어떤 대책이 시행되었는지 또는 부상의 원인이 무엇이었는지 알 수 없습니다. 건설적인 논의는 자료가 보여 주는 사실과 추가로 조사해야 할 점을 구분합니다. 행사 주최자, 판매자, 사용자, 공공기관 가운데 누가 어떤 책임을 져야 하는지도 따져볼 수 있습니다.",
+        "bilingual_en": "Safety decisions are stronger when responsibility is shared and evidence is clear.",
+        "bilingual_kr": "책임을 나누고 근거를 분명히 할 때 더 나은 안전 대책을 세울 수 있습니다.",
+        "speaking_en": "State whether you think event organizers or individual users should carry more responsibility, and give one reason.",
+        "speaking_kr": "행사 주최자와 개인 사용자 중 누가 더 큰 책임을 져야 한다고 생각하는지 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph proposing one fair way to reduce fireworks injuries.",
+        "writing_kr": "불꽃놀이 부상을 줄일 공정한 방법 한 가지를 제안하는 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should cities restrict fireworks more strongly when hospitals report many related injuries, or should the focus be on education and safer use?",
+        "debate_kr": "병원에서 불꽃놀이 관련 부상이 많이 보고되면 도시가 불꽃놀이를 더 엄격히 제한해야 할까요, 아니면 교육과 안전한 사용에 더 힘써야 할까요?",
+        "vocab": [
+          {
+            "en": "accountability",
+            "kr": "책임성"
+          },
+          {
+            "en": "evidence",
+            "kr": "근거"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "What does the reported count tell us—and what does it leave unknown?",
+      "Which safety steps could families take before a public celebration?",
+      "How should a city balance tradition, enjoyment, and injury prevention?"
+    ],
+    "suggestions_kr": [
+      "보도된 집계는 무엇을 알려 주며, 무엇은 알려 주지 않나요?",
+      "공공 축제에 가기 전에 가족이 실천할 수 있는 안전 대책은 무엇인가요?",
+      "도시는 전통과 즐거움, 부상 예방 사이의 균형을 어떻게 잡아야 할까요?"
+    ],
+    "tok": {
+      "question_en": "How do we know what a hospital injury count can—and cannot—tell us about fireworks safety?",
+      "question_kr": "병원의 부상자 집계는 불꽃놀이 안전에 대해 무엇을 알려 주고, 무엇은 알려 주지 않는지 우리는 어떻게 알 수 있을까요?",
+      "aok_en": "Human Sciences; Ethics",
+      "aok_kr": "인간과학; 윤리",
+      "wok_en": "Sense perception; Reason",
+      "wok_kr": "감각 지각; 이성",
+      "task_en": "Test the claim that the reported count proves fireworks are always unsafe against the counter-example that the report gives no details about the injuries or how they happened.",
+      "task_kr": "이 집계가 불꽃놀이는 언제나 위험하다는 것을 증명한다는 주장을, 보도에 부상 경위나 세부 정보가 없다는 반례와 비교해 살펴봅시다."
+    }
+  },
+  "featured": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Reports of Explosions",
+        "title_kr": "폭발 보도 이해하기",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "GMA News reported that explosions were heard in Tehran and other Iranian cities. Separate headlines said the United States and Israel launched new strikes against Iran after a months-long lull. The headlines do not provide further details about the explosions or the strikes. It is important not to treat missing information as a confirmed explanation.",
+        "text_kr": "GMA 뉴스는 테헤란과 이란의 다른 도시에서 폭발음이 들렸다고 보도했습니다. 별도의 헤드라인은 수개월간 소강 상태가 이어진 뒤 미국과 이스라엘이 이란에 새로운 공격을 시작했다고 전했습니다. 하지만 헤드라인에는 폭발이나 공격에 관한 추가 정보가 없습니다. 설명이 부족한 부분을 확인된 사실처럼 받아들이지 않는 것이 중요합니다.",
+        "bilingual_en": "A report that explosions were heard does not, by itself, explain what caused them.",
+        "bilingual_kr": "폭발음이 들렸다는 보도만으로는 그 원인을 알 수 없습니다.",
+        "speaking_en": "Say one fact reported in the headlines and one detail that remains unknown.",
+        "speaking_kr": "헤드라인에 나온 사실 한 가지와 아직 알 수 없는 점 한 가지를 말해 봅시다.",
+        "writing_en": "Write two sentences separating what the headlines say from what they do not explain.",
+        "writing_kr": "헤드라인에 나온 내용과 설명되지 않은 내용을 구분해 두 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "explosion",
+            "kr": "폭발"
+          },
+          {
+            "en": "headline",
+            "kr": "헤드라인"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "The reports mention two related but distinct things: explosions heard in Iranian cities and headlines about new strikes by the United States and Israel. The available information does not explain the exact relationship between them. In fast-moving events, early reports can be incomplete and may change as more evidence becomes available. Readers should check reliable updates and distinguish confirmed information from claims that still need verification.",
+        "text_kr": "보도에는 서로 관련이 있을 수 있지만 구분해야 할 두 가지 내용이 나옵니다. 이란 도시에서 폭발음이 들렸다는 내용과 미국·이스라엘의 새로운 공격에 관한 헤드라인입니다. 현재 알려진 정보만으로는 둘 사이의 정확한 관계를 알 수 없습니다. 상황이 빠르게 변할 때 초기 보도는 불완전할 수 있고, 새로운 근거가 나오면 내용이 달라질 수 있습니다. 신뢰할 만한 후속 보도를 확인하고 확인된 정보와 검증이 필요한 주장을 구분해야 합니다.",
+        "bilingual_en": "When events are unfolding, careful readers keep facts, claims, and unanswered questions separate.",
+        "bilingual_kr": "상황이 진행 중일 때는 사실, 주장, 아직 답을 모르는 질문을 구분해야 합니다.",
+        "speaking_en": "Explain why the headlines alone cannot confirm the cause of the reported explosions.",
+        "speaking_kr": "헤드라인만으로 보도된 폭발의 원인을 확정할 수 없는 이유를 설명해 봅시다.",
+        "writing_en": "Write one follow-up question a reporter should answer to clarify the events.",
+        "writing_kr": "상황을 더 명확히 파악하기 위해 기자가 답을 찾아야 할 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "verification",
+            "kr": "검증"
+          },
+          {
+            "en": "strike",
+            "kr": "공격"
+          }
+        ],
+        "quiz": {
+          "q_en": "What do the provided headlines leave unclear?",
+          "q_kr": "제시된 헤드라인에서 분명히 알 수 없는 점은 무엇인가요?",
+          "opts": [
+            {
+              "en": "Whether explosions were reported in Iranian cities",
+              "kr": "이란 도시에서 폭발음이 보도되었는지 여부",
+              "correct": false
+            },
+            {
+              "en": "The exact details and relationship between the explosions and strikes",
+              "kr": "폭발과 공격의 정확한 세부 내용 및 둘 사이의 관계",
+              "correct": true
+            },
+            {
+              "en": "Whether the headlines mention Iran",
+              "kr": "헤드라인에 이란이 언급되었는지 여부",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "For Korean residents and families in the Philippines, this report is a chance to practise careful news reading rather than assume a direct local impact. People with relatives, travel plans, or work connections in the region may need to follow verified updates and official guidance. Families can discuss what is known and what remains uncertain before sharing a dramatic headline. They should avoid passing on unconfirmed details as facts.",
+        "text_kr": "필리핀에 사는 한인 주민과 가족에게 이 보도는 현지에 직접적인 영향이 있다고 단정하기보다 신중하게 뉴스를 읽는 연습이 될 수 있습니다. 해당 지역에 친척이 있거나 여행·업무 계획이 있는 사람은 검증된 소식과 공식 안내를 확인할 필요가 있습니다. 가족끼리 극적인 헤드라인을 공유하기 전에 확인된 내용과 아직 불확실한 내용을 함께 살펴볼 수 있습니다. 확인되지 않은 세부 정보를 사실처럼 퍼뜨리지 않도록 주의해야 합니다.",
+        "bilingual_en": "In a distant crisis, responsible sharing starts with checking what is actually known.",
+        "bilingual_kr": "먼 곳에서 일어난 위기일수록 실제로 확인된 내용을 살핀 뒤 책임 있게 공유해야 합니다.",
+        "speaking_en": "Describe how a Korean family in the Philippines could check a dramatic breaking-news post before sharing it.",
+        "speaking_kr": "필리핀 한인 가족이 긴급 속보 게시물을 공유하기 전에 어떻게 확인할지 말해 봅시다.",
+        "writing_en": "Draft a short message advising a community group to wait for verified details.",
+        "writing_kr": "확인된 정보가 나올 때까지 기다리자고 안내하는 짧은 공동체 메시지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "verified",
+            "kr": "검증된"
+          },
+          {
+            "en": "uncertain",
+            "kr": "불확실한"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "The headlines raise a difficult challenge for news readers: how to inform people quickly without presenting uncertain details as settled facts. Reporting too little may leave audiences confused, while reporting unverified explanations can mislead them. Careful language, transparent sourcing, and updates as evidence changes can help. Readers also have a role in avoiding sensational claims that go beyond the available information.",
+        "text_kr": "이 헤드라인은 불확실한 내용을 확정된 사실처럼 전하지 않으면서 사람들에게 신속히 알리는 방법이 무엇인지 생각하게 합니다. 정보가 너무 적으면 독자들이 혼란스러울 수 있지만, 검증되지 않은 설명을 보도하면 오해를 낳을 수 있습니다. 신중한 표현, 투명한 출처 공개, 근거 변화에 따른 후속 보도가 도움이 될 수 있습니다. 독자도 주어진 정보보다 앞서 나가는 자극적인 주장을 퍼뜨리지 않을 책임이 있습니다.",
+        "bilingual_en": "Fast reporting matters, but speed should not turn uncertainty into false certainty.",
+        "bilingual_kr": "신속한 보도는 중요하지만, 속도가 불확실한 정보를 확정된 사실로 바꾸어서는 안 됩니다.",
+        "speaking_en": "State whether news outlets should publish an early report with limited details, and explain your reason.",
+        "speaking_kr": "언론이 세부 정보가 부족한 초기 보도를 내야 하는지, 이유와 함께 입장을 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how reporters should describe uncertain events.",
+        "writing_kr": "불확실한 사건을 기자가 어떻게 설명해야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "During a fast-moving international crisis, should news outlets publish brief early reports or wait for stronger confirmation before reporting?",
+        "debate_kr": "국제 위기가 빠르게 전개될 때 언론은 짧은 초기 보도를 먼저 내야 할까요, 아니면 더 확실한 확인을 기다려야 할까요?",
+        "vocab": [
+          {
+            "en": "source",
+            "kr": "출처"
+          },
+          {
+            "en": "sensational",
+            "kr": "선정적인"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Which details in the reports are stated, and which remain unknown?",
+      "How can readers check a breaking international news story?",
+      "What is the risk of sharing an unverified explanation?"
+    ],
+    "suggestions_kr": [
+      "보도에서 확인된 내용과 아직 알 수 없는 내용은 각각 무엇인가요?",
+      "독자는 긴급 국제 뉴스를 어떻게 확인할 수 있을까요?",
+      "검증되지 않은 설명을 공유하면 어떤 문제가 생길 수 있나요?"
+    ],
+    "tok": {
+      "question_en": "When two headlines appear related, what evidence would justify knowing that the reported explosions were caused by the reported strikes?",
+      "question_kr": "서로 관련 있어 보이는 두 헤드라인이 있을 때, 보도된 폭발이 보도된 공격 때문에 일어났다고 알기 위해서는 어떤 근거가 필요할까요?",
+      "aok_en": "Human Sciences; History",
+      "aok_kr": "인간과학; 역사",
+      "wok_en": "Language; Reason",
+      "wok_kr": "언어; 이성",
+      "task_en": "Test the claim that the explosions were caused by the strikes against the counter-example that the headlines provide no details establishing a link between them.",
+      "task_kr": "폭발이 공격 때문에 일어났다는 주장을 두 사건의 연관성을 입증하는 세부 정보가 헤드라인에 없다는 반례와 비교해 살펴봅시다."
+    }
+  },
+  "news_1": {
+    "layers": [
+      {
+        "depth": 1,
+        "title_en": "Different Directions for Fuel Prices",
+        "title_kr": "엇갈리는 연료 가격 전망",
+        "sub_en": "Foundation",
+        "sub_kr": "기초 개념",
+        "badge": "Beginner",
+        "text_en": "A Philstar headline says gasoline prices may rise next week, while diesel prices are expected to have a <span class=kw>rollback</span>, meaning a price reduction. Gasoline and diesel are different fuels, so their prices do not always move in the same direction. The headline gives no price amounts. It describes an expectation, not a confirmed final price.",
+        "text_kr": "필스타 헤드라인에 따르면 다음 주 휘발유 가격은 오를 수 있지만, 경유 가격은 <span class=kw>인하</span>될 것으로 예상됩니다. 휘발유와 경유는 서로 다른 연료이므로 가격이 항상 같은 방향으로 움직이는 것은 아닙니다. 헤드라인에는 구체적인 가격이 나오지 않습니다. 이는 예상에 관한 보도이지, 확정된 최종 가격을 알리는 내용은 아닙니다.",
+        "bilingual_en": "Gasoline and diesel prices can move in different directions during the same week.",
+        "bilingual_kr": "같은 주에도 휘발유와 경유 가격은 서로 다른 방향으로 움직일 수 있습니다.",
+        "speaking_en": "Summarize the expected direction of gasoline and diesel prices in one sentence.",
+        "speaking_kr": "휘발유와 경유 가격의 예상 변화를 한 문장으로 정리해 봅시다.",
+        "writing_en": "Write one sentence explaining why the headline does not tell you the exact cost of a fuel purchase.",
+        "writing_kr": "이 헤드라인만으로 연료 구매의 정확한 비용을 알 수 없는 이유를 한 문장으로 써 봅시다.",
+        "vocab": [
+          {
+            "en": "gasoline",
+            "kr": "휘발유"
+          },
+          {
+            "en": "rollback",
+            "kr": "가격 인하"
+          }
+        ]
+      },
+      {
+        "depth": 2,
+        "title_en": "Context & Why it matters",
+        "title_kr": "맥락과 중요성",
+        "sub_en": "Context",
+        "sub_kr": "맥락",
+        "badge": "Intermediate",
+        "text_en": "Fuel-price expectations matter to drivers and businesses that use vehicles. A change in fuel costs may affect transport budgets, but this headline does not say how large the changes will be or how long they will last. It also gives no price amounts, so readers should not guess the new cost from the headline alone. Checking a later price announcement can show whether the expectation became an actual change.",
+        "text_kr": "연료 가격 전망은 운전자와 차량을 사용하는 사업체에 중요합니다. 연료비가 달라지면 교통비 예산에도 영향을 줄 수 있지만, 이 헤드라인은 변화 폭이나 지속 기간을 알려 주지 않습니다. 구체적인 가격도 나오지 않으므로 헤드라인만 보고 새 비용을 추측해서는 안 됩니다. 이후의 가격 발표를 확인하면 예상이 실제 변화로 이어졌는지 알 수 있습니다.",
+        "bilingual_en": "A price forecast can guide planning, but it is not the same as a confirmed price.",
+        "bilingual_kr": "가격 전망은 계획을 세우는 데 도움이 되지만, 확정 가격과 같지는 않습니다.",
+        "speaking_en": "Explain why a driver should wait for actual price details before calculating next week's fuel budget.",
+        "speaking_kr": "다음 주 연료 예산을 계산하기 전에 실제 가격 정보를 기다려야 하는 이유를 설명해 봅시다.",
+        "writing_en": "Write one question you would ask to learn how the expected price changes may affect commuters.",
+        "writing_kr": "예상된 가격 변화가 통근자에게 어떤 영향을 줄지 알아보기 위해 확인할 질문 한 가지를 써 봅시다.",
+        "vocab": [
+          {
+            "en": "forecast",
+            "kr": "전망"
+          },
+          {
+            "en": "budget",
+            "kr": "예산"
+          }
+        ],
+        "quiz": {
+          "q_en": "What does the headline say about diesel?",
+          "q_kr": "헤드라인은 경유 가격에 대해 무엇이라고 하나요?",
+          "opts": [
+            {
+              "en": "A rollback is expected",
+              "kr": "가격 인하가 예상된다",
+              "correct": true
+            },
+            {
+              "en": "A specific new price is confirmed",
+              "kr": "새 가격이 구체적으로 확정되었다",
+              "correct": false
+            },
+            {
+              "en": "Diesel is expected to rise by a stated amount",
+              "kr": "경유가 특정 금액만큼 오를 것으로 예상된다",
+              "correct": false
+            }
+          ]
+        }
+      },
+      {
+        "depth": 3,
+        "title_en": "Impact for Koreans in PH",
+        "title_kr": "필리핀 한인 사회 영향",
+        "sub_en": "Application",
+        "sub_kr": "실생활 적용",
+        "badge": "Advanced",
+        "text_en": "Korean families in the Philippines who drive or arrange regular transport may want to check the actual local fuel prices before adjusting their budgets. Families that use vehicles running on different fuels should remember that gasoline and diesel may change differently. Small businesses in the Korean community that depend on deliveries or transport can also review expenses once confirmed prices are available. The headline alone does not show how much any household or business will pay.",
+        "text_kr": "필리핀에서 운전하거나 정기적으로 교통편을 이용하는 한인 가정은 예산을 조정하기 전에 실제 현지 연료 가격을 확인할 수 있습니다. 서로 다른 연료를 쓰는 차량을 이용하는 가정은 휘발유와 경유 가격이 다르게 변할 수 있다는 점을 기억해야 합니다. 배달이나 운송에 의존하는 한인 사회의 소규모 사업체도 확정된 가격이 나온 뒤 지출을 살펴볼 수 있습니다. 이 헤드라인만으로는 각 가정이나 사업체가 얼마를 내게 될지 알 수 없습니다.",
+        "bilingual_en": "For household planning, check the confirmed price that matches the fuel your vehicle uses.",
+        "bilingual_kr": "가계 계획을 세울 때는 내 차량이 사용하는 연료의 확정 가격을 확인해야 합니다.",
+        "speaking_en": "Give a Korean household in the Philippines one sensible step to take before changing its transport budget.",
+        "speaking_kr": "교통비 예산을 바꾸기 전에 필리핀 한인 가정이 할 수 있는 합리적인 행동 한 가지를 말해 봅시다.",
+        "writing_en": "Write a short note reminding a community group not to treat a price forecast as a confirmed price.",
+        "writing_kr": "가격 전망을 확정 가격처럼 받아들이지 말라고 안내하는 짧은 글을 써 봅시다.",
+        "vocab": [
+          {
+            "en": "transport",
+            "kr": "교통"
+          },
+          {
+            "en": "expense",
+            "kr": "지출"
+          }
+        ]
+      },
+      {
+        "depth": 4,
+        "title_en": "Debate & Insight",
+        "title_kr": "토론과 통찰",
+        "sub_en": "Insight",
+        "sub_kr": "심화",
+        "badge": "Expert",
+        "text_en": "Fuel-price forecasts can help households and businesses prepare, but they can also be mistaken or incomplete. People may have limited choices about when or how they travel, so a price change can affect different groups in different ways. Useful discussion asks what additional information is needed, such as the size of the change, the timing, and the fuels affected. It also considers how to help people plan without presenting an expectation as certainty.",
+        "text_kr": "연료 가격 전망은 가정과 사업체가 미리 준비하는 데 도움이 되지만, 틀리거나 불완전할 수도 있습니다. 사람마다 이동 시기나 방법을 선택할 여지가 다르므로 가격 변화가 각 집단에 미치는 영향도 다를 수 있습니다. 제대로 논의하려면 변화 폭과 적용 시점, 영향을 받는 연료 등 추가 정보가 필요합니다. 또한 전망을 확정된 사실처럼 말하지 않으면서 사람들이 계획을 세우도록 돕는 방법을 생각해야 합니다.",
+        "bilingual_en": "Good economic planning uses forecasts while staying ready to update them.",
+        "bilingual_kr": "좋은 경제 계획은 전망을 참고하되 새로운 정보에 맞춰 수정할 준비도 합니다.",
+        "speaking_en": "State whether households should change their budgets based on this headline alone, and explain why.",
+        "speaking_kr": "이 헤드라인만으로 가계 예산을 바꿔야 한다고 생각하는지, 이유와 함께 말해 봅시다.",
+        "writing_en": "Write a short opinion paragraph about how news outlets should present fuel-price forecasts.",
+        "writing_kr": "언론이 연료 가격 전망을 어떻게 보도해야 하는지 짧은 의견 단락을 써 봅시다.",
+        "debate_en": "Should governments or news outlets do more to help households prepare for fuel-price changes, even when the exact amounts are not yet known?",
+        "debate_kr": "정확한 인상·인하 폭이 아직 알려지지 않았더라도 정부나 언론이 가계의 연료 가격 변화 대비를 더 도와야 할까요?",
+        "vocab": [
+          {
+            "en": "estimate",
+            "kr": "추정"
+          },
+          {
+            "en": "certainty",
+            "kr": "확실성"
+          }
+        ]
+      }
+    ],
+    "suggestions_en": [
+      "Why might gasoline and diesel prices change in different directions?",
+      "What information is missing from this fuel-price headline?",
+      "How could a household plan while waiting for confirmed prices?"
+    ],
+    "suggestions_kr": [
+      "휘발유와 경유 가격은 왜 서로 다른 방향으로 변할 수 있을까요?",
+      "이 연료 가격 헤드라인에는 어떤 정보가 빠져 있나요?",
+      "확정 가격을 기다리는 동안 가정은 어떻게 계획을 세울 수 있을까요?"
+    ],
+    "tok": {
+      "question_en": "How should we decide whether a reported fuel-price expectation is reliable enough to use in planning before the actual prices are announced?",
+      "question_kr": "실제 가격이 발표되기 전에 보도된 연료 가격 전망을 계획에 활용할 만큼 믿을 만한지 우리는 어떻게 판단해야 할까요?",
+      "aok_en": "Mathematics; Human Sciences",
+      "aok_kr": "수학; 인간과학",
+      "wok_en": "Reason; Language",
+      "wok_kr": "이성; 언어",
+      "task_en": "Test the claim that gasoline and diesel will change by known amounts against the counter-example that the headline gives no price figures and describes expectations rather than confirmed prices.",
+      "task_kr": "휘발유와 경유가 이미 알려진 금액만큼 변할 것이라는 주장을, 헤드라인에 가격 수치가 없고 확정이 아닌 전망만 제시되었다는 반례와 비교해 살펴봅시다."
+    }
+  }
+}

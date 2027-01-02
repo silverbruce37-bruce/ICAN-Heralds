@@ -1,0 +1,23 @@
+{
+  "fetched_at": "2027-01-02T08:24:58+08:00",
+  "apod": {
+    "date": "2027-01-01",
+    "title": "An Atlas of the Southern Summer Sky",
+    "explanation": "If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula, the Carina Nebula, and both Magellanic Clouds. This image was taken over the rocky coastline of Te Arai, in New Zealand, during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the brightest star in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6 light-years away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many \"countries\" in this \"atlas\" may be too far to visit, but luckily they are not too far to observe, gracing the night sky with beauty.",
+    "image_url": "",
+    "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+    "credit": "Zihang Zhou",
+    "page_url": "https://science.nasa.gov/image-article/apod-2026-march-2-the-dusty-surroundings-of-orion-and-the-pleiades/",
+    "source": "NASA Astronomy Picture of the Day",
+    "media_type": "image",
+    "fetched_via": "apod-page",
+    "license_status": "copyrighted",
+    "license_basis": "individual copyright holder named",
+    "reuse_confirmed": false,
+    "fetched_at": "2027-01-02T08:23:26+08:00",
+    "image_mode": "link_only",
+    "local_image": "",
+    "ai_generated": false,
+    "ai_error": "dall-e-3 HTTP 400: The model 'dall-e-3' does not exist."
+  }
+}

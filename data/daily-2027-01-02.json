@@ -1,0 +1,980 @@
+{
+  "edition_date": "2027-01-02",
+  "header_date_line": "SATURDAY, JANUARY 2, 2027 | PHILIPPINES | VOL. 245",
+  "dashboard": {
+    "php_krw_rate": "20.66",
+    "weather_en": "28°C Clear",
+    "weather_kr": "28°C 맑음",
+    "date": "2027.01.02",
+    "embassy_en": "Normal",
+    "embassy_kr": "정상 운영",
+    "rate_source_en": "via exchangerate-api.com",
+    "rate_source_kr": "exchangerate-api.com 기준",
+    "weather_code": "wmo:0",
+    "weather_source": "Open-Meteo",
+    "weather_range_en": "High 34° / Low 25°",
+    "weather_range_kr": "최고 34° / 최저 25°",
+    "weather_pop": 94,
+    "date_iso": "2027-01-02",
+    "updated_at_pht": "2027-01-02 08:22 PHT"
+  },
+  "cover_story": {
+    "headline_en": "Manila hospitals log 248 fireworks-related injuries",
+    "headline_kr": "마닐라 병원, 불꽃놀이 관련 부상 248건 접수",
+    "subtitle_en": "The city’s local government hospitals recorded 248 fireworks-related injuries after New Year celebrations. The figure is a reminder that public safety and clear accountability matter beyond the holiday itself.",
+    "subtitle_kr": "마닐라 지방정부 병원들이 새해 축하 행사 뒤 불꽃놀이 관련 부상 248건을 기록했습니다. 이번 수치는 연휴가 끝난 뒤에도 공공 안전과 분명한 책임 소재가 중요하다는 점을 보여 줍니다.",
+    "body_en": [
+      "Manila LGU hospitals logged 248 fireworks-related injuries following New Year 2027 celebrations, according to GMA News. The headline gives the total recorded at those hospitals; it does not describe the severity of the injuries or identify their causes in individual cases.",
+      "A separate GMA News report said the Department of Health logged 306 fireworks-related injuries after New Year’s Eve nationwide, up 26%. Philstar also reported emergency-level air quality on New Year. These are distinct reports with different scopes, and together they put health and safety in focus for residents, including the Korean community in Metro Manila.",
+      "For city officials and residents, accountability means making safety decisions that can be explained and checked. The headlines do not establish what measures were taken or what caused each injury, so readers should avoid assuming more than the reports say. They do show why public information and careful follow-up matter after a major celebration."
+    ],
+    "body_kr": [
+      "GMA News에 따르면 마닐라 지방정부 병원들은 2027년 새해 축하 행사 뒤 불꽃놀이 관련 부상 248건을 기록했습니다. 이 보도 제목은 해당 병원들의 집계 건수를 전할 뿐, 부상의 정도나 개별 사고 원인을 설명하지는 않습니다.",
+      "GMA News의 별도 보도에 따르면 보건부는 새해 전야 뒤 전국에서 불꽃놀이 관련 부상 306건을 집계했으며, 이는 26% 증가한 수치입니다. Philstar는 새해에 대기질이 비상 수준에 이르렀다고도 보도했습니다. 서로 범위가 다른 보도들이지만, 마닐라에 거주하는 한인 사회를 포함해 주민들의 건강과 안전에 관심을 기울일 필요가 있습니다.",
+      "시 당국과 주민에게 책임성이란 안전 관련 결정을 설명하고 확인할 수 있게 하는 일입니다. 보도 제목만으로 어떤 조치가 취해졌는지, 각각의 부상이 무엇 때문에 발생했는지 알 수 없으므로 기사에 없는 내용을 단정해서는 안 됩니다. 다만 큰 축하 행사가 끝난 뒤에도 정확한 공공 안내와 꾸준한 점검이 중요하다는 점은 분명합니다."
+    ],
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014346/248-fireworks-related-injuries-logged-in-manila-lgu-hospitals-after-new-year-2027-revelry/story/",
+    "image_seed": "cover-2027-01-02",
+    "image_query": "Manila hospital entrance fireworks safety",
+    "image_caption": "Photo: Illustrative view of a Manila hospital entrance after New Year; image generated for this edition, January 2, 2027.",
+    "author": "By ICAN Herald Editorial",
+    "read_time_min": 5
+  },
+  "featured_news": {
+    "tag": "Security",
+    "tag_class": "tag-security",
+    "headline_en": "Explosions reported in Tehran and other Iranian cities",
+    "headline_kr": "테헤란 등 이란 여러 도시에서 폭발음 보도",
+    "lead_en": "GMA News reported explosions heard in Tehran and other Iranian cities as separate headlines said the US and Israel launched new strikes against Iran after a months-long lull. The headlines provide no further details on the reported explosions or the strikes.",
+    "lead_kr": "GMA News는 미국과 이스라엘이 수개월간의 소강 상태 뒤 이란을 새로 공습했다는 별도 보도와 함께 테헤란 등 이란 여러 도시에서 폭발음이 들렸다고 전했습니다. 보도 제목에는 폭발음이나 공습에 관한 추가 세부 사항은 담기지 않았습니다.",
+    "source_name": "GMA News",
+    "source_url": "https://www.gmanetwork.com/news/topstories/world/1014347/explosions-heard-in-tehran-other-iranian-cities/story/",
+    "image_seed": "feat-2027-01-02",
+    "image_query": "Tehran city skyline distant smoke",
+    "desk": "Security Desk",
+    "read_time_min": 3
+  },
+  "news_grid": [
+    {
+      "tag": "Economy",
+      "tag_class": "tag-economy",
+      "headline_en": "Gas prices may rise next week; diesel rollback expected",
+      "headline_kr": "다음 주 휘발유값 인상 전망, 경유는 인하 예상",
+      "summary_en": "Philstar reports that higher gas prices are expected next week, while diesel is expected to have a rollback. The headline gives no price amounts.",
+      "summary_kr": "Philstar는 다음 주 휘발유 가격이 오르고 경유 가격은 인하될 것으로 보인다고 전했습니다. 보도 제목에는 가격 변동 폭이 제시되지 않았습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2027/01/02/2580445/higher-gas-prices-seen-next-week-rollback-diesel",
+      "image_seed": "news1-2027-01-02",
+      "image_query": "gas station fuel pump",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Culture",
+      "tag_class": "tag-culture",
+      "headline_en": "Cebu archbishop says algorithms do not decide whom to love or hate",
+      "headline_kr": "세부 대주교 “누구를 사랑하고 미워할지는 알고리즘이 정하지 않아”",
+      "summary_en": "Philstar reports that Cebu’s archbishop spoke about the limits of algorithms in deciding whom people love or hate. The headline frames the issue as a reflection on human judgment.",
+      "summary_kr": "Philstar는 세부 대주교가 알고리즘이 누구를 사랑하거나 미워할지 결정하지는 않는다고 말했다고 보도했습니다. 보도 제목은 인간의 판단이 지닌 역할을 짚습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2027/01/02/2580414/cebu-archbishop-algorithms-dont-decide-who-love-hate",
+      "image_seed": "news2-2027-01-02",
+      "image_query": "person viewing digital feed",
+      "read_time_min": 2
+    },
+    {
+      "tag": "Cooperation",
+      "tag_class": "tag-diplomacy",
+      "headline_en": "GSIS rolls out El Niño-READY Ginhawa Loan",
+      "headline_kr": "GSIS, 엘니뇨 대비 ‘Ginhawa Loan’ 출시",
+      "summary_en": "The Philippine News Agency headline says GSIS has rolled out an El Niño-READY Ginhawa Loan. It does not provide eligibility or loan terms.",
+      "summary_kr": "필리핀 통신(PNA) 보도 제목에 따르면 GSIS가 엘니뇨 대비 ‘Ginhawa Loan’을 출시했습니다. 자격 요건이나 대출 조건은 제목에 나오지 않았습니다.",
+      "image_seed": "news3-2027-01-02",
+      "image_query": "loan documents desk",
+      "read_time_min": 3
+    },
+    {
+      "tag": "Safety",
+      "tag_class": "tag-safety",
+      "headline_en": "Emergency-level air quality reported on New Year",
+      "headline_kr": "새해 대기질 비상 수준 기록",
+      "summary_en": "Philstar reports that air quality hit emergency levels on New Year. A separate GMA News headline identified eight areas in NCR and Bulacan with emergency-level air quality after New Year’s Eve revelry.",
+      "summary_kr": "Philstar는 새해에 대기질이 비상 수준에 이르렀다고 보도했습니다. GMA News의 별도 보도는 새해 전야 행사 뒤 NCR과 불라칸의 8개 지역에서 비상 수준 대기질이 나타났다고 전했습니다.",
+      "source_name": "Philstar",
+      "source_url": "https://www.philstar.com/headlines/2027/01/02/2580438/air-quality-hits-emergency-levels-new-year",
+      "image_seed": "news4-2027-01-02",
+      "image_query": "hazy Manila skyline",
+      "read_time_min": 2
+    }
+  ],
+  "word_of_day": {
+    "word": "accountability",
+    "pronunciation": "uh-kown-tuh-BIL-uh-tee",
+    "type": "noun",
+    "definition_en": "The state of being responsible for actions and expected to explain them.",
+    "definition_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+    "example_en": "Clear accountability helps residents understand how safety decisions are made.",
+    "example_kr": "분명한 책임성은 주민들이 안전 관련 결정이 어떻게 내려지는지 이해하는 데 도움이 됩니다.",
+    "grade": "A+",
+    "concept_algorithm": {
+      "rule_en": "A community needs a way to ask who made a decision and who must explain it. Accountability names that shared rule.",
+      "rule_kr": "공동체는 누가 결정을 내렸고 누가 설명해야 하는지 물을 수 있어야 합니다. accountability는 그 약속을 가리킵니다.",
+      "reality_en": "The value is trust: people can see who is responsible and ask for reasons. In real life, that means decisions and follow-up can be checked.",
+      "reality_kr": "이 말이 지키려는 가치는 신뢰입니다. 누가 책임자인지 알고 이유를 물을 수 있어야 합니다. 실제로는 결정과 후속 조치를 확인할 수 있다는 뜻입니다.",
+      "sandcastle_en": "The rule cracks when nobody can explain a decision or check what happened afterward. Then the word is only a label, not a real promise.",
+      "sandcastle_kr": "누구도 결정을 설명하지 못하거나 이후 상황을 확인할 수 없으면 약속은 흔들립니다. 그때 이 말은 실제 약속이 아니라 이름표에 그칩니다.",
+      "new_axis_en": "After Manila hospitals logged fireworks-related injuries, a useful new axis is accountable prevention: explain safety choices and check whether follow-up happens.",
+      "new_axis_kr": "마닐라 병원들이 불꽃놀이 관련 부상을 집계한 오늘, 새 기준은 ‘책임 있게 예방하기’입니다. 안전 결정을 설명하고 후속 조치가 이뤄지는지 확인해야 합니다.",
+      "kid_prompt_en": "Connect accountability to today’s Manila injury report and write one line about who should explain a safety decision—what would you say?",
+      "kid_prompt_kr": "오늘 마닐라 부상 보도와 accountability를 연결해, 안전 결정을 누가 설명해야 하는지 한 문장으로 써 보세요. 어떤 문장을 쓰겠나요?"
+    }
+  },
+  "practice": {
+    "det_question_en": "Do you agree that city officials should explain how they respond to public safety reports? Use today’s fireworks-injury story and the word accountability to support your answer.",
+    "det_question_kr": "시 당국이 공공 안전 관련 보도에 어떻게 대응하는지 설명해야 한다는 데 동의하나요? 오늘의 불꽃놀이 부상 기사와 accountability를 활용해 답하세요.",
+    "det_structure_en": "1. State your view. 2. Give a reason using accountability. 3. Use the Manila injury report as an example. 4. End with what should happen next.",
+    "det_structure_kr": "1. 입장을 밝힙니다. 2. accountability를 활용해 이유를 제시합니다. 3. 마닐라 부상 보도를 예로 듭니다. 4. 다음에 무엇이 이뤄져야 하는지 덧붙입니다.",
+    "det_link_en": "Use the cover story’s report that Manila LGU hospitals logged 248 fireworks-related injuries as your evidence.",
+    "det_link_kr": "마닐라 지방정부 병원들이 불꽃놀이 관련 부상 248건을 기록했다는 커버 스토리 내용을 근거로 활용하세요."
+  },
+  "knowledge_layer": {
+    "tok_question_en": "How does the way a news report defines the scope of a number affect what we can know from it?",
+    "tok_question_kr": "뉴스 보도에서 수치의 집계 범위를 정하는 방식은 우리가 그 수치로 알 수 있는 것에 어떤 영향을 미치는가?",
+    "aok_en": "Human Sciences · Ethics",
+    "aok_kr": "인간과학 · 윤리",
+    "wok_en": "Language · Reason",
+    "wok_kr": "언어 · 이성",
+    "claim_en": "The headline supports the claim that Manila LGU hospitals logged 248 fireworks-related injuries, but it does not establish the severity or cause of each injury.",
+    "claim_kr": "보도 제목으로 마닐라 지방정부 병원들이 불꽃놀이 관련 부상 248건을 집계했다는 점은 알 수 있지만, 각 부상의 정도나 원인까지 확인할 수는 없습니다.",
+    "counterclaim_en": "Even without details about each case, a carefully scoped count can still alert readers that fireworks-related injuries were recorded at Manila LGU hospitals.",
+    "counterclaim_kr": "사례별 세부 정보가 없더라도, 범위가 분명한 집계는 마닐라 지방정부 병원에서 불꽃놀이 관련 부상이 기록됐다는 점을 독자에게 알릴 수 있습니다.",
+    "teded_keyword": "Risk communication",
+    "teded_why_en": "Look for how public messages explain risk clearly without claiming more than the evidence shows.",
+    "teded_why_kr": "근거가 보여 주는 범위를 넘지 않으면서 공공 안내가 위험을 어떻게 명확히 설명하는지 살펴보세요.",
+    "think_task_en": "Compare the Manila hospital count in the cover story with the separate nationwide count: what can each number tell you, and what can neither number tell you on its own?",
+    "think_task_kr": "커버 스토리의 마닐라 병원 집계와 별도의 전국 집계를 비교해 보세요. 각 수치가 알려 주는 것은 무엇이며, 어느 수치만으로도 알 수 없는 것은 무엇인가요?",
+    "dig_deeper_en": "Find the original GMA News report and, if available, the primary statement or data it cites; note the reporting period, location, and what the count includes.",
+    "dig_deeper_kr": "GMA News 원문을 찾아 읽고, 확인할 수 있다면 기사에서 인용한 원자료나 공식 발표도 찾아보세요. 집계 기간과 장소, 집계 대상이 무엇인지 기록하세요.",
+    "essay_task_en": "Write about 150 words on how we should judge public safety numbers. Use Human Sciences and Ethics as your Areas of Knowledge, and Language and Reason as your Ways of Knowing. Refer to the Manila headline and distinguish what its count supports from what it leaves unknown.",
+    "essay_task_kr": "공공 안전 수치를 어떻게 판단해야 하는지 약 150단어로 쓰세요. 지식 영역으로 인간과학과 윤리를, 인식 방법으로 언어와 이성을 활용하세요. 마닐라 보도 제목을 근거로 삼고, 그 집계가 뒷받침하는 내용과 여전히 알 수 없는 내용을 구분하세요.",
+    "complex_dilemma": {
+      "title_en": "Conundrum · Complex Problem-Solving",
+      "title_kr": "Conundrum · 복합 난제 해결 과제",
+      "scenario_en": "Manila LGU hospitals logged 248 fireworks-related injuries after New Year celebrations. City officials must decide how to communicate about the count and what follow-up to prioritize. Residents need clear safety information, while hospitals need attention to the injuries they recorded. If staff time and public attention are limited, giving more to one task can leave less for another; the headline does not say what response was already taken.",
+      "scenario_kr": "마닐라 지방정부 병원들은 새해 축하 행사 뒤 불꽃놀이 관련 부상 248건을 집계했습니다. 시 당국은 이 수치를 어떻게 알리고 어떤 후속 조치를 우선할지 정해야 합니다. 주민들은 분명한 안전 정보를 원하고, 병원은 집계한 부상 사례에 대한 관심과 대응이 필요합니다. 인력의 시간과 대중의 관심이 제한된다면 한 업무에 더 배정할수록 다른 업무에 쓸 몫은 줄어들 수 있습니다. 보도 제목에는 이미 어떤 대응이 이뤄졌는지 나오지 않습니다.",
+      "constraints": [
+        {
+          "en": "Residents’ need for clear safety information competes with hospitals’ need to focus attention on the injuries they recorded.",
+          "kr": "주민들이 분명한 안전 정보를 원하는 것과 병원이 집계한 부상에 관심을 기울여야 하는 일이 서로 경쟁합니다."
+        },
+        {
+          "en": "Limited staff time and public attention mean not every follow-up task can receive the same priority.",
+          "kr": "인력의 시간과 대중의 관심이 제한돼 모든 후속 업무를 똑같이 우선할 수는 없습니다."
+        },
+        {
+          "en": "If officials prioritize public messaging, hospital follow-up may receive less attention; if they prioritize hospital follow-up, residents may receive less immediate explanation.",
+          "kr": "시 당국이 대중 안내를 우선하면 병원 후속 조치에 쏟을 관심이 줄 수 있고, 병원 후속 조치를 우선하면 주민들이 즉시 설명을 듣기 어려울 수 있습니다."
+        }
+      ],
+      "question_en": "Design a plan for how officials should divide limited staff time and public attention between explaining the injury count and supporting hospital follow-up. Weigh the trade-offs, then state what you would sacrifice and what you would safeguard first, and why.",
+      "question_kr": "부상 집계를 설명하는 일과 병원의 후속 대응을 지원하는 일 사이에서 제한된 인력의 시간과 대중의 관심을 어떻게 나눌지 계획을 세우세요. 상충하는 점을 따진 뒤, 무엇을 포기하고 무엇을 먼저 지킬지 이유와 함께 밝히세요.",
+      "evaluation_lens": [
+        {
+          "en": "Feasibility — can the plan actually be carried out with the people, money and time available?",
+          "kr": "실현 가능성 — 가용한 사람·예산·시간으로 실제 실행할 수 있는가"
+        },
+        {
+          "en": "Unintended consequences — who bears the cost of this choice, and what could go wrong?",
+          "kr": "의도하지 않은 결과 — 이 선택의 비용은 누가 부담하며 무엇이 잘못될 수 있는가"
+        },
+        {
+          "en": "Evidence and accountability — how would we know it worked, and who answers if it fails?",
+          "kr": "근거와 책임 — 성과를 어떻게 확인하며 실패하면 누가 책임지는가"
+        }
+      ],
+      "linked_vocab": [
+        {
+          "word": "accountability",
+          "meaning_en": "Responsibility for actions and explanations",
+          "meaning_kr": "행동과 설명에 대한 책임",
+          "role_in_dilemma_en": "It asks city officials to explain how they use limited attention and what follow-up they choose.",
+          "role_in_dilemma_kr": "시 당국이 제한된 관심을 어떻게 배분하고 어떤 후속 조치를 선택했는지 설명하게 하는 말입니다."
+        },
+        {
+          "word": "priority",
+          "meaning_en": "Something treated as more important",
+          "meaning_kr": "다른 것보다 더 중요하게 다루는 일",
+          "role_in_dilemma_en": "It identifies whether clear public information or hospital follow-up receives attention first.",
+          "role_in_dilemma_kr": "공공 안내와 병원 후속 조치 가운데 무엇을 먼저 살필지 드러내는 말입니다."
+        },
+        {
+          "word": "trade-off",
+          "meaning_en": "A gain balanced against a cost",
+          "meaning_kr": "얻는 것과 치르는 비용 사이의 맞바꿈",
+          "role_in_dilemma_en": "It makes visible that more attention for one task can leave less for the other.",
+          "role_in_dilemma_kr": "한 업무에 관심을 더 주면 다른 업무에 쓸 몫이 줄 수 있다는 점을 보여 주는 말입니다."
+        }
+      ],
+      "solving_algorithm": [
+        {
+          "step": "01",
+          "title_en": "Decode with Vocabulary",
+          "title_kr": "어휘로 난제 해독",
+          "body_en": "Accountability names the duty to explain a choice; priority names what comes first, and trade-off names what may be left with less. Here, officials must weigh residents’ information needs against hospital follow-up.",
+          "body_kr": "accountability는 선택을 설명할 책임, priority는 먼저 할 일, trade-off는 그 선택으로 줄어들 수 있는 몫을 가리킵니다. 이 상황에서 시 당국은 주민의 정보 요구와 병원의 후속 조치 사이에서 판단해야 합니다."
+        },
+        {
+          "step": "02",
+          "title_en": "Map Constraints & Cracks",
+          "title_kr": "제약·사상누각 점검",
+          "body_en": "Residents need clear information and hospitals need attention to recorded injuries, but limited staff time and public attention constrain both. The headline gives a count, not the response already taken, so the current follow-up remains unknown.",
+          "body_kr": "주민은 분명한 정보를, 병원은 집계한 부상에 대한 관심을 필요로 하지만 인력의 시간과 대중의 관심은 제한돼 있습니다. 보도 제목은 집계 건수만 전하고 이미 취한 대응은 밝히지 않으므로 후속 조치는 확인되지 않습니다."
+        },
+        {
+          "step": "03",
+          "title_en": "IF → THEN Path Search",
+          "title_kr": "IF → THEN 경로 탐색",
+          "body_en": "IF officials prioritize public messaging, THEN residents may receive clearer information, but hospital follow-up may get less attention. IF they prioritize hospital follow-up, THEN the recorded injuries receive more focus, but residents may wait longer for an explanation; either path requires accountability for the trade-off.",
+          "body_kr": "IF 시 당국이 대중 안내를 우선하면 THEN 주민들이 더 분명한 정보를 얻을 수 있지만 병원 후속 조치에 쏟을 관심은 줄 수 있습니다. IF 병원 후속 조치를 우선하면 THEN 집계된 부상에 더 집중할 수 있지만 주민들은 설명을 더 기다릴 수 있습니다. 어느 쪽이든 trade-off를 설명할 accountability가 필요합니다."
+        },
+        {
+          "step": "04",
+          "title_en": "Build a New Axis · Decide",
+          "title_kr": "새로운 축 세우기 · 최종 결정",
+          "body_en": "Choose a standard of visible accountability: protect essential hospital follow-up and provide residents with a clear explanation of what the count does and does not show. Judge the plan by whether both groups can see what was prioritized and why.",
+          "body_kr": "새 기준은 눈에 보이는 책임성입니다. 병원의 필수 후속 조치를 지키면서 집계가 보여 주는 것과 보여 주지 않는 것을 주민에게 분명히 설명하세요. 두 집단 모두 무엇을 우선했는지, 그 이유가 무엇인지 알 수 있는지를 기준으로 계획을 판단합니다."
+        }
+      ]
+    }
+  },
+  "learning_boost": {
+    "edition_date": "2027-01-02",
+    "think_gate": {
+      "steps": [
+        {
+          "step": "01",
+          "kind": "choice",
+          "question_en": "In this dilemma, which word helps identify who must explain a decision?",
+          "question_kr": "이 난제에서 결정의 이유를 누가 설명해야 하는지 나타내는 단어는 무엇인가요?",
+          "options": [
+            {
+              "en": "Accountability",
+              "kr": "Accountability",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Priority",
+              "kr": "Priority",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Trade-off",
+              "kr": "Trade-off",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This lets you see that officials must answer for the choices they make.",
+          "explain_kr": "이 단어를 통해 시 당국이 내린 선택에 대해 설명해야 한다는 점을 볼 수 있습니다.",
+          "open": false
+        },
+        {
+          "step": "02",
+          "kind": "choice",
+          "question_en": "What is the main crack in the existing response information?",
+          "question_kr": "현재 대응에 관한 정보에서 가장 큰 빈틈은 무엇인가요?",
+          "options": [
+            {
+              "en": "The headline gives a count but not what response was already taken.",
+              "kr": "The headline gives a count but not what response was already taken.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline gives the severity of every injury.",
+              "kr": "The headline gives the severity of every injury.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The headline identifies the cause of each injury.",
+              "kr": "The headline identifies the cause of each injury.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This shows the difference between knowing a count and knowing how officials followed up.",
+          "explain_kr": "집계 건수를 아는 것과 당국의 후속 조치를 아는 것은 다르다는 점을 보여 줍니다.",
+          "open": false
+        },
+        {
+          "step": "03",
+          "kind": "choice",
+          "question_en": "Which branch names the real trade-off if officials put public messaging first?",
+          "question_kr": "시 당국이 대중 안내를 우선할 때 실제 맞바꿈을 설명하는 선택지는 무엇인가요?",
+          "options": [
+            {
+              "en": "Residents may get clearer information, while hospital follow-up may get less attention.",
+              "kr": "Residents may get clearer information, while hospital follow-up may get less attention.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Both tasks become unlimited and need no priority.",
+              "kr": "Both tasks become unlimited and need no priority.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "The injury count proves the cause of every case.",
+              "kr": "The injury count proves the cause of every case.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This helps you see what one choice may gain and what it may cost.",
+          "explain_kr": "한 선택으로 얻을 수 있는 것과 그 대가로 줄어들 수 있는 것을 살펴보게 합니다.",
+          "open": false
+        },
+        {
+          "step": "04",
+          "kind": "choice",
+          "question_en": "Which standard goes beyond a simple vote for one task?",
+          "question_kr": "한 업무만 고르는 데 그치지 않는 판단 기준은 무엇인가요?",
+          "options": [
+            {
+              "en": "Protect essential follow-up and clearly explain what the count can show.",
+              "kr": "Protect essential follow-up and clearly explain what the count can show.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Choose whichever task sounds easiest.",
+              "kr": "Choose whichever task sounds easiest.",
+              "note_en": "",
+              "note_kr": ""
+            },
+            {
+              "en": "Avoid explaining how attention was divided.",
+              "kr": "Avoid explaining how attention was divided.",
+              "note_en": "",
+              "note_kr": ""
+            }
+          ],
+          "answer": 0,
+          "explain_en": "This standard protects follow-up while making the decision visible and answerable.",
+          "explain_kr": "이 기준은 후속 조치를 지키면서 결정 내용을 공개하고 설명할 수 있게 합니다.",
+          "open": false
+        }
+      ]
+    },
+    "steelman": {
+      "headline_en": "Steelman Counter · survive the sharpest attack",
+      "headline_kr": "반대편 반격 방어전 · 가장 날카로운 반론을 견디기",
+      "prompt_en": "Your opponent pushes back like this. How do you answer?",
+      "prompt_kr": "상대가 이렇게 반격합니다. 어떻게 막을래요?",
+      "stances": [
+        {
+          "id": "stance_a",
+          "label_en": "Explain the count to residents first",
+          "label_kr": "주민에게 집계 내용을 먼저 설명하기",
+          "summary_en": "Make clear what the reported number does and does not show.",
+          "summary_kr": "보도된 수치가 보여 주는 것과 보여 주지 않는 것을 분명히 합니다.",
+          "attack_en": "If officials give public messaging priority, hospitals may receive less attention for follow-up, and injured residents bear that cost.",
+          "attack_kr": "시 당국이 대중 안내를 우선하면 병원 후속 조치에 쏟을 관심이 줄 수 있고, 그 비용은 부상한 주민들이 부담할 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        },
+        {
+          "id": "stance_b",
+          "label_en": "Prioritize hospital follow-up first",
+          "label_kr": "병원 후속 조치를 먼저 우선하기",
+          "summary_en": "Direct attention first to the injuries hospitals recorded.",
+          "summary_kr": "병원이 집계한 부상에 먼저 관심을 기울입니다.",
+          "attack_en": "If officials prioritize hospital follow-up, residents may wait longer for an explanation of the count and the safety choices around it.",
+          "attack_kr": "시 당국이 병원 후속 조치를 우선하면 주민들은 집계 내용과 관련 안전 결정에 대한 설명을 더 오래 기다릴 수 있습니다.",
+          "frames": [
+            {
+              "label_en": "Concede, then pivot",
+              "label_kr": "인정하고 전환",
+              "template_en": "It is true that ______, but ______ because ______.",
+              "template_kr": "______라는 점은 맞습니다. 그러나 ______ 때문에 ______입니다."
+            },
+            {
+              "label_en": "Reframe the choice",
+              "label_kr": "선택의 틀 다시 잡기",
+              "template_en": "The real choice is not ______ but ______, so ______.",
+              "template_kr": "진짜 선택은 ______가 아니라 ______이며, 그래서 ______입니다."
+            },
+            {
+              "label_en": "Name the cost of giving in",
+              "label_kr": "양보의 비용 짚기",
+              "template_en": "Without ______, ______ will happen, and ______ pays for it most.",
+              "template_kr": "______이 없다면 ______이 일어나고, 그 비용은 ______가 가장 크게 냅니다."
+            }
+          ]
+        }
+      ]
+    },
+    "vocab_transfer": {
+      "word": "accountability",
+      "stage1": {
+        "sentence_en": "Clear ______ means explaining safety decisions and checking what happens next.",
+        "sentence_kr": "분명한 ______이란 안전 관련 결정을 설명하고 이후 상황을 확인하는 것입니다.",
+        "answer": "accountability",
+        "accept": [
+          "accountability",
+          "accountabilities"
+        ],
+        "explain_en": "Accountability fits because the sentence is about responsibility for explaining decisions and follow-up.",
+        "explain_kr": "결정과 후속 조치를 설명할 책임을 말하므로 accountability가 알맞습니다."
+      },
+      "stage2": {
+        "prompt_en": "What is one thing you can take accountability for in your school day?",
+        "prompt_kr": "학교생활에서 스스로 책임질 수 있는 일 한 가지는 무엇인가요?",
+        "example_en": "I can take accountability for finishing my group project task on time.",
+        "example_kr": "나는 모둠 과제를 제시간에 끝내는 일에 책임을 질 수 있습니다."
+      },
+      "stage3": {
+        "prompt_en": "Do you agree that people should explain how they use shared time and money?",
+        "prompt_kr": "함께 쓰는 시간과 돈을 어떻게 사용하는지 사람들이 설명해야 한다는 데 동의하나요?",
+        "skeleton": [
+          {
+            "label_en": "Position",
+            "label_kr": "입장",
+            "hint_en": "I agree / disagree that …",
+            "hint_kr": "나는 …에 동의한다 / 동의하지 않는다"
+          },
+          {
+            "label_en": "Reason with today's word",
+            "label_kr": "오늘의 단어로 이유",
+            "hint_en": "… because the accountability of …",
+            "hint_kr": "… 왜냐하면 …에 대한 책임성이 …"
+          },
+          {
+            "label_en": "Close",
+            "label_kr": "마무리",
+            "hint_en": "For this reason, …",
+            "hint_kr": "이런 이유로 …"
+          }
+        ],
+        "example_en": "I agree that people should explain shared choices because accountability builds trust; for this reason, I would make the reasons clear."
+      }
+    },
+    "rubric": {
+      "word_forms": [
+        "accountability",
+        "accountabilitys",
+        "accountabilityed",
+        "accountabilitying",
+        "the accountability",
+        "accountabil",
+        "accountabile",
+        "accountabiles",
+        "accountabiled",
+        "accountabiling"
+      ],
+      "evidence_words": [
+        "Manila",
+        "hospitals",
+        "fireworks",
+        "injuries",
+        "residents",
+        "follow-up"
+      ],
+      "linkers": [
+        "however",
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "points": {
+        "word": 40,
+        "evidence": 35,
+        "linker": 25
+      },
+      "target_sentences": 3,
+      "sentence_range": [
+        2,
+        4
+      ]
+    }
+  },
+  "ted_ed_daily_lesson": {
+    "date": "2027-01-01",
+    "source": "TED-Ed Daily <education@ted.com>",
+    "message_id": "1a2cce197a5661e4",
+    "title": "How does alcohol make you drunk?",
+    "title_kr": "술은 어떻게 취하게 만들까?",
+    "speaker": "Judy Grisel",
+    "summary_en": "Ethanol: this molecule, made of little more than a few carbon atoms, is responsible for drunkenness. Often simply referred to as alcohol, ethanol is the active ingredient in alcoholic beverages. So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people? Judy Grisel explores alcohol's journey through the body.",
+    "summary_kr": "탄소 원자 몇 개로 이루어진 에탄올은 취하게 만드는 분자입니다. 흔히 알코올이라고 부르는 에탄올은 술에 들어 있는 주요 성분입니다. 에탄올은 몸속을 어떻게 지나가며 취한 상태를 일으킬까요? 또 왜 사람마다 그 영향이 크게 다를까요? 주디 그리젤이 알코올이 몸속을 이동하는 과정을 살펴봅니다.",
+    "youtube_url": "https://www.youtube.com/watch?v=gCrmFbgT37I",
+    "youtube_id": "gCrmFbgT37I",
+    "thumbnail": "https://img.youtube.com/vi/gCrmFbgT37I/maxresdefault.jpg",
+    "core_questions": [
+      {
+        "q_en": "So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people?",
+        "q_kr": "에탄올은 어떻게 취한 상태를 일으키며, 왜 사람마다 그 영향이 크게 다를까요?"
+      }
+    ],
+    "layer1": {
+      "title_en": "Core Mechanism — open each answer step by step",
+      "title_kr": "핵심 원리 풀이 — 단계별로 답 열기",
+      "intro_en": "Follow ethanol from the drink to the brain, then connect its effects to what we can observe.",
+      "intro_kr": "술에 든 에탄올이 뇌에 이르는 과정을 따라가며, 그 영향이 어떻게 드러나는지 살펴보세요.",
+      "mechanisms": [
+        {
+          "index": 0,
+          "q_en": "So how exactly does it cause drunkenness, and why does it have dramatically different effects on different people?",
+          "q_kr": "에탄올은 어떻게 취한 상태를 일으키며, 왜 사람마다 그 영향이 크게 다를까요?",
+          "steps": [
+            {
+              "step": "01",
+              "title_en": "Ethanol enters the body",
+              "title_kr": "에탄올이 몸에 들어와요",
+              "text_en": "After a person drinks, ethanol is absorbed into the bloodstream. The blood carries it around the body, including to the brain.",
+              "text_kr": "술을 마시면 에탄올이 혈액으로 흡수됩니다. 혈액은 에탄올을 온몸으로 운반하고, 그중에는 뇌도 포함됩니다."
+            },
+            {
+              "step": "02",
+              "title_en": "Brain signaling changes",
+              "title_kr": "뇌의 신호 전달이 달라져요",
+              "text_en": "In the brain, ethanol changes the activity of systems that control communication between nerve cells. This can disrupt judgment, coordination, reaction time, and memory.",
+              "text_kr": "뇌에서 에탄올은 신경세포 사이의 신호 전달을 조절하는 체계의 활동을 바꿉니다. 그 결과 판단력, 협응력, 반응 속도, 기억력이 흐트러질 수 있습니다."
+            },
+            {
+              "step": "03",
+              "title_en": "Effects vary from person to person",
+              "title_kr": "사람마다 영향이 달라요",
+              "text_en": "The amount and speed of drinking, food in the stomach, body composition, biology, and drinking experience can all affect alcohol's impact. A person may seem less coordinated or less able to make safe decisions, but the exact effects differ.",
+              "text_kr": "마신 양과 속도, 위에 음식이 있는지, 체성분과 생물학적 차이, 음주 경험 등이 알코올의 영향에 관여할 수 있습니다. 몸을 잘 가누지 못하거나 안전한 판단을 하기 어려워질 수 있지만, 나타나는 영향은 사람마다 다릅니다."
+            }
+          ],
+          "answer_en": "Ethanol causes drunkenness by changing brain signaling, and its effects differ because people and drinking situations differ.",
+          "answer_kr": "에탄올은 뇌의 신호 전달을 바꾸어 취한 상태를 일으키며, 사람과 음주 상황이 다르기 때문에 그 영향도 달라집니다."
+        }
+      ]
+    },
+    "layer2": {
+      "title_en": "Concept Cross-Link — one principle, many worlds",
+      "title_kr": "개념 확장 레이어 — 원리 하나, 여러 세상",
+      "intro_en": "Explore how changes in a system can connect biology, mathematics, and everyday safety.",
+      "intro_kr": "한 체계의 변화가 생물학, 수학, 일상 속 안전과 어떻게 이어지는지 살펴보세요.",
+      "crosslinks": [
+        {
+          "tag_en": "biology",
+          "tag_kr": "생물",
+          "title_en": "Signals between brain cells",
+          "title_kr": "뇌세포 사이의 신호",
+          "text_en": "Nerve cells communicate through chemical and electrical signals. When a substance changes that communication, abilities such as coordination and judgment can change too.",
+          "text_kr": "신경세포는 화학적·전기적 신호로 서로 소통합니다. 어떤 물질이 이 소통을 바꾸면 협응력이나 판단력 같은 능력도 달라질 수 있습니다."
+        },
+        {
+          "tag_en": "mathematics",
+          "tag_kr": "수학",
+          "title_en": "Dose and effect",
+          "title_kr": "양과 영향의 관계",
+          "text_en": "Scientists can compare how an effect changes as exposure changes, while remembering that people may respond differently. A graph can show a general pattern without predicting exactly what will happen to every individual.",
+          "text_kr": "과학자들은 노출량에 따라 영향이 어떻게 달라지는지 비교할 수 있지만, 사람마다 반응이 다를 수 있다는 점도 고려합니다. 그래프는 전반적인 경향을 보여 주지만 개인에게 일어날 일을 정확히 예측하지는 못합니다."
+        },
+        {
+          "tag_en": "health",
+          "tag_kr": "보건",
+          "title_en": "Safety and accountability",
+          "title_kr": "안전과 책임",
+          "text_en": "Because alcohol can affect judgment and coordination, drinking can make everyday activities less safe. Accountability means taking responsibility for choices and explaining them, but it does not make alcohol's effects predictable or harmless.",
+          "text_kr": "알코올은 판단력과 협응력에 영향을 줄 수 있어 일상적인 활동도 더 위험해질 수 있습니다. 책임감은 자신의 선택을 책임지고 설명하는 태도이지만, 그렇다고 알코올의 영향이 예측 가능하거나 무해해지는 것은 아닙니다."
+        }
+      ],
+      "paper_link": {
+        "tag_en": "Today’s Paper",
+        "tag_kr": "오늘의 신문과 연결",
+        "title_en": "Today’s word: accountability",
+        "title_kr": "오늘의 단어: accountability",
+        "text_en": "Today’s paper word is “accountability” — The state of being responsible for actions and expected to explain them. Connect it with today’s cover story: Manila hospitals log 248 fireworks-related injuries",
+        "text_kr": "오늘의 신문 단어는 ‘accountability’ — 자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태. 오늘의 커버 스토리와 연결해 보세요: 마닐라 병원, 불꽃놀이 관련 부상 248건 접수",
+        "word": "accountability",
+        "word_def_en": "The state of being responsible for actions and expected to explain them.",
+        "word_def_kr": "자신의 행동에 책임을 지고 그 이유를 설명해야 하는 상태.",
+        "cover_en": "Manila hospitals log 248 fireworks-related injuries",
+        "cover_kr": "마닐라 병원, 불꽃놀이 관련 부상 248건 접수",
+        "links": [
+          {
+            "href": "#word-alg",
+            "en": "Go to Word of the Day",
+            "kr": "오늘의 단어로 이동"
+          },
+          {
+            "href": "#coverStory",
+            "en": "Read today’s cover story",
+            "kr": "오늘의 커버 스토리 보기"
+          }
+        ]
+      }
+    },
+    "layer3": {
+      "title_en": "Dig Deeper — three related TED-Ed talks",
+      "title_kr": "Dig Deeper 탐구 — 이어지는 TED-Ed 3편",
+      "intro_en": "Use each question to guide your viewing of the related talk.",
+      "intro_kr": "질문을 길잡이 삼아 관련 영상을 살펴보세요.",
+      "items": [
+        {
+          "index": 0,
+          "title": "How does alcohol cause hangovers?",
+          "url": "https://www.youtube.com/watch?v=FZc-Y9gqjHI",
+          "youtube_id": "FZc-Y9gqjHI",
+          "thumbnail": "https://img.youtube.com/vi/FZc-Y9gqjHI/maxresdefault.jpg",
+          "question_en": "How do alcohol's effects on the body contribute to a hangover?",
+          "question_kr": "알코올이 몸에 미치는 영향은 어떻게 숙취로 이어질까요?"
+        },
+        {
+          "index": 1,
+          "title": "How does alcohol cause blackouts?",
+          "url": "https://www.youtube.com/watch?v=rkXMdJY1SXQ",
+          "youtube_id": "rkXMdJY1SXQ",
+          "thumbnail": "https://img.youtube.com/vi/rkXMdJY1SXQ/maxresdefault.jpg",
+          "question_en": "How can alcohol disrupt the brain processes needed to form memories?",
+          "question_kr": "알코올은 기억을 만드는 데 필요한 뇌의 과정에 어떻게 혼란을 일으킬까요?"
+        },
+        {
+          "index": 2,
+          "title": "A brief history of alcohol",
+          "url": "https://www.youtube.com/watch?v=y5XEwTDlriE",
+          "youtube_id": "y5XEwTDlriE",
+          "thumbnail": "https://img.youtube.com/vi/y5XEwTDlriE/maxresdefault.jpg",
+          "question_en": "How have people's uses and ideas about alcohol changed over history?",
+          "question_kr": "역사 속에서 사람들의 알코올 사용 방식과 생각은 어떻게 달라졌을까요?"
+        }
+      ]
+    },
+    "layer4": {
+      "title_en": "Layered Output Practice — write it yourself",
+      "title_kr": "나만의 레이어드 출력 — 직접 써 보기",
+      "intro_en": "Combine the science mechanism with a connection to another subject and a safety idea.",
+      "intro_kr": "과학적 원리에 다른 교과 개념과 안전에 관한 생각을 연결해 보세요.",
+      "prompt_en": "Write 2–3 English sentences explaining how ethanol affects the brain, why effects can vary, and one connection to safety or another subject. Use at least two of the concepts below.",
+      "prompt_kr": "에탄올이 뇌에 미치는 영향, 그 영향이 사람마다 달라질 수 있는 이유, 그리고 안전이나 다른 교과와의 연결을 영어 2~3문장으로 써 보세요. 아래 개념 중 두 가지 이상을 사용하세요.",
+      "min_sentences": 2,
+      "max_sentences": 3,
+      "min_words": 12,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "ethanol",
+          "label_en": "Ethanol and the brain",
+          "label_kr": "에탄올과 뇌",
+          "keywords": [
+            "ethanol",
+            "alcohol",
+            "brain",
+            "nerve signals"
+          ]
+        },
+        {
+          "id": "variation",
+          "label_en": "Different effects",
+          "label_kr": "서로 다른 영향",
+          "keywords": [
+            "variation",
+            "individual differences",
+            "dose",
+            "response"
+          ]
+        },
+        {
+          "id": "safety",
+          "label_en": "Safety and responsibility",
+          "label_kr": "안전과 책임",
+          "keywords": [
+            "safety",
+            "judgment",
+            "coordination",
+            "accountability"
+          ]
+        }
+      ],
+      "model_en": "Ethanol travels in the blood to the brain, where it changes nerve signaling and can affect judgment and coordination. Its effects vary among people, so understanding alcohol matters for making safer choices.",
+      "model_kr": "에탄올은 혈액을 타고 뇌로 이동해 신경 신호를 바꾸며, 판단력과 협응력에 영향을 줄 수 있습니다. 사람마다 영향이 다르므로, 알코올을 이해하는 것은 더 안전한 선택을 하는 데 중요합니다."
+    }
+  },
+  "space_lab": {
+    "schema": "ican-heralds/space-lab/v1",
+    "date": "2027-01-02",
+    "theme": {
+      "id": "space_quiz",
+      "icon": "🧠",
+      "en": "Space Quiz Review",
+      "kr": "우주 퀴즈 복습",
+      "weekday_index": 5,
+      "weekday_en": "Saturday",
+      "weekday_kr": "토요일"
+    },
+    "apod": {
+      "date": "2027-01-01",
+      "title": "An Atlas of the Southern Summer Sky",
+      "title_kr": "An Atlas of the Southern Summer Sky",
+      "image_url": "",
+      "source_image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/june/eagle.jpg?w=960&h=1024&fit=clip",
+      "local_image": "",
+      "image_mode": "link_only",
+      "ai_generated": false,
+      "ai_prompt": "",
+      "ai_provider": "",
+      "ai_model": "",
+      "ai_note_en": "An AI-generated reference image inspired by today’s space scene — not the original NASA photo.",
+      "ai_note_kr": "오늘의 우주 장면을 바탕으로 AI가 새로 그린 참고 이미지입니다. NASA 원본 사진이 아닙니다.",
+      "credit": "Zihang Zhou",
+      "credit_line": "NASA APOD · 2027.01.01 · Credit & Copyright: Zihang Zhou",
+      "reference_credit": "NASA APOD · 2027.01.01 · Zihang Zhou",
+      "license_status": "copyrighted",
+      "license_basis": "individual copyright holder named",
+      "reuse_confirmed": false,
+      "explanation_en": "If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula, the Carina Nebula, and both Magellanic Clouds. This image was taken over the rocky coastline of Te Arai, in New Zealand, during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the brightest star in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6 light-years away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many \"countries\" in this \"atlas\" may be too far to visit, but luckily they are not too far to observe, gracing the night sky with beauty.",
+      "explanation_kr": "If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula, the Carina Nebula, and both Magellanic Clouds. This image was taken over the rocky coastline of Te Arai, in New Zealand, during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the brightest star in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6 light-years away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many \"countries\" in this \"atlas\" may be too far to visit, but luckily they are not too far to observe, gracing the night sky with beauty.",
+      "page_url": "https://science.nasa.gov/image-article/apod-2026-march-2-the-dusty-surroundings-of-orion-and-the-pleiades/",
+      "source": "NASA Astronomy Picture of the Day",
+      "media_type": "image"
+    },
+    "observe": {
+      "title_en": "Today’s space scene",
+      "title_kr": "오늘의 우주 장면",
+      "summary_en": "If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula, the Carina Nebula, and both Magellanic Clouds.",
+      "summary_kr": "If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the Milky Way arches across the sky, mapping many of the Southern Hemisphere’s most iconic summer deep-sky objects, from the Eridanus Loop and Barnard’s Loop to the immense Gum Nebula, the Carina Nebula, and both Magellanic Clouds.",
+      "caption_note_en": "Tap the photo to open the original NASA APOD page.",
+      "caption_note_kr": "사진을 누르면 NASA APOD 원문 페이지가 열립니다."
+    },
+    "decode": {
+      "title_en": "Decode the principle",
+      "title_kr": "원리 해독",
+      "intro_en": "Light, gravity, distance and temperature run today’s space scene. Read each lens with a simple everyday picture.",
+      "intro_kr": "빛·중력·거리·온도가 오늘의 우주 장면을 움직입니다. 각 원리를 일상 속 비유로 풀어 봅니다.",
+      "principles": [
+        {
+          "icon": "💡",
+          "tag_en": "Light",
+          "tag_kr": "빛",
+          "title_en": "We read the sky by its light",
+          "title_kr": "우리는 빛으로 우주를 읽는다",
+          "text_en": "Almost everything we know about space arrives as light. A photo is a record of photons that travelled across space and were caught by a lens or a mirror — like a letter that took years to reach your mailbox.",
+          "text_kr": "우주에 대해 아는 거의 모든 것은 빛으로 옵니다. 사진은 먼 우주를 지나와 렌즈나 거울에 잡힌 빛 알갱이의 기록입니다. 몇 년이 걸려 도착한 편지와 같습니다."
+        },
+        {
+          "icon": "🧭",
+          "tag_en": "Distance",
+          "tag_kr": "거리",
+          "title_en": "Looking far means looking back in time",
+          "title_kr": "멀리 본다는 것은 과거를 보는 것",
+          "text_en": "Light has a speed limit: about 300,000 km per second. So the farther an object is, the older the picture is — the Sun you see is already 8 minutes old.",
+          "text_kr": "빛에는 속도 한계가 있습니다. 초속 약 30만 km입니다. 그래서 먼 곳을 볼수록 오래된 모습을 보게 됩니다. 지금 보는 태양도 8분 전의 태양입니다."
+        },
+        {
+          "icon": "🧲",
+          "tag_en": "Gravity",
+          "tag_kr": "중력",
+          "title_en": "Gravity writes the rules",
+          "title_kr": "중력이 규칙을 쓴다",
+          "text_en": "Gravity pulls gas, dust, planets and stars together and keeps them moving in orbits. Where gravity squeezes material tightly enough, new stars and planets are born.",
+          "text_kr": "중력은 가스와 먼지, 행성과 별을 서로 끌어당기며 궤도를 돌게 합니다. 중력이 물질을 충분히 꽉 눌러 주는 곳에서는 새로운 별과 행성이 태어납니다."
+        }
+      ]
+    },
+    "scale": {
+      "title_en": "Scale & Link",
+      "title_kr": "지구와 크기 연결",
+      "intro_en": "Numbers make space feel real. Compare today’s object with Earth and with a trip you know.",
+      "intro_kr": "숫자는 우주를 실감 나게 만듭니다. 오늘의 천체를 지구와 우리가 아는 거리와 비교해 보세요.",
+      "facts": [
+        {
+          "label_en": "Light speed",
+          "label_kr": "빛의 속도",
+          "value": "300,000 km/s",
+          "note_en": "Light could circle Earth about 7.5 times in a single second.",
+          "note_kr": "빛은 1초에 지구를 약 7.5바퀴 돌 수 있습니다."
+        },
+        {
+          "label_en": "Earth–Sun distance",
+          "label_kr": "지구–태양 거리",
+          "value": "1 AU",
+          "note_en": "Sunlight needs about 8 minutes and 20 seconds to reach us.",
+          "note_kr": "햇빛이 우리에게 오는 데 약 8분 20초가 걸립니다."
+        },
+        {
+          "label_en": "Light-year",
+          "label_kr": "1광년",
+          "value": "≈ 9.46 trillion km",
+          "note_en": "The distance light travels in one year — a ruler for the night sky.",
+          "note_kr": "빛이 1년 동안 가는 거리, 밤하늘을 재는 자입니다."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "light-year",
+          "meaning_en": "the distance light travels in one year (about 9.46 trillion km)",
+          "meaning_kr": "빛이 1년 동안 가는 거리(약 9조 4,600억 km)",
+          "example_en": "Astronomers used the idea of “light-year” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘light-year’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "nebula",
+          "meaning_en": "a cloud of gas and dust in space",
+          "meaning_kr": "우주 공간의 가스와 먼지 구름",
+          "example_en": "Astronomers used the idea of “nebula” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘nebula’이라는 개념을 썼습니다."
+        },
+        {
+          "word": "star",
+          "meaning_en": "a huge ball of hot gas that makes its own light",
+          "meaning_kr": "스스로 빛을 내는 거대한 뜨거운 가스 덩어리",
+          "example_en": "Astronomers used the idea of “star” to describe what they saw.",
+          "example_kr": "천문학자들은 본 것을 설명할 때 ‘star’이라는 개념을 썼습니다."
+        }
+      ]
+    },
+    "think": {
+      "title_en": "Think & Write",
+      "title_kr": "우주 사고 질문",
+      "question_en": "If you could send a small experiment or message to space to study “An Atlas of the Southern Summer Sky”, what would you send and what would you hope to learn? Write 1–2 English sentences.",
+      "question_kr": "‘An Atlas of the Southern Summer Sky’을 연구하기 위해 우주로 작은 실험이나 메시지를 보낼 수 있다면, 무엇을 보내고 무엇을 알고 싶나요? 영어로 1~2문장으로 써 보세요.",
+      "hint_en": "Start with “I would send …” and give a reason with “because …”.",
+      "hint_kr": "‘I would send …’로 시작하고 ‘because …’로 이유를 이어 보세요.",
+      "min_sentences": 1,
+      "max_sentences": 2,
+      "min_words": 8,
+      "pass_at_least": 2,
+      "concepts": [
+        {
+          "id": "what",
+          "label_en": "What you would send or ask",
+          "label_kr": "보낼 것 또는 묻고 싶은 것",
+          "keywords": [
+            "send",
+            "ask",
+            "telescope",
+            "experiment",
+            "message",
+            "probe",
+            "camera",
+            "rocket"
+          ]
+        },
+        {
+          "id": "because",
+          "label_en": "A reason (because / so / to learn)",
+          "label_kr": "이유 (because / so / to learn)",
+          "keywords": [
+            "because",
+            "so",
+            "to learn",
+            "in order to",
+            "so that",
+            "reason"
+          ]
+        },
+        {
+          "id": "learn",
+          "label_en": "What you hope to learn",
+          "label_kr": "알고 싶은 것",
+          "keywords": [
+            "learn",
+            "discover",
+            "understand",
+            "find out",
+            "know",
+            "study"
+          ]
+        }
+      ],
+      "model_en": "I would send a small telescope to take a sharper picture of An Atlas of the Southern Summer Sky because clearer images could show what it is made of. I would like to learn how this object is connected to the rest of the universe.",
+      "model_kr": "더 선명한 사진을 찍을 수 있는 작은 망원경을 보내겠습니다. 무엇으로 이루어졌는지 알 수 있기 때문입니다. 그리고 이 천체가 우주의 다른 것들과 어떻게 이어져 있는지 알고 싶습니다."
+    },
+    "quiz": [
+      {
+        "q_en": "How long does light from the Sun take to reach Earth?",
+        "q_kr": "태양의 빛이 지구에 도착하기까지 얼마나 걸릴까요?",
+        "options": [
+          {
+            "en": "About 8 minutes",
+            "kr": "약 8분"
+          },
+          {
+            "en": "About 8 seconds",
+            "kr": "약 8초"
+          },
+          {
+            "en": "About 8 hours",
+            "kr": "약 8시간"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Sunlight crosses about 150 million km at 300,000 km/s — roughly 8 minutes.",
+        "explain_kr": "햇빛은 약 1억 5천만 km를 초속 30만 km로 날아와 약 8분이 걸립니다."
+      },
+      {
+        "q_en": "Why does ice float on liquid water?",
+        "q_kr": "얼음은 왜 액체 물 위에 뜰까요?",
+        "options": [
+          {
+            "en": "Ice is less dense than liquid water",
+            "kr": "얼음이 액체 물보다 밀도가 작기 때문에"
+          },
+          {
+            "en": "Ice is colder, so it becomes lighter",
+            "kr": "얼음은 차가워서 가벼워지므로"
+          },
+          {
+            "en": "Water pushes ice upward by magnetism",
+            "kr": "물이 자력으로 얼음을 밀어 올리므로"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "Hydrogen bonds hold ice in an open hexagonal structure, so the same mass takes more space and floats.",
+        "explain_kr": "수소 결합이 얼음을 열린 육각 구조로 잡아 주어 같은 질량이 더 큰 부피를 차지해 뜹니다."
+      },
+      {
+        "q_en": "What force keeps planets in orbit around the Sun?",
+        "q_kr": "행성이 태양 주위를 도는 것을 붙잡아 주는 힘은 무엇일까요?",
+        "options": [
+          {
+            "en": "Gravity",
+            "kr": "중력"
+          },
+          {
+            "en": "Friction",
+            "kr": "마찰력"
+          },
+          {
+            "en": "Magnetism",
+            "kr": "자력"
+          }
+        ],
+        "answer": 0,
+        "explain_en": "The Sun’s gravity continuously pulls the planets inward, bending their straight-line motion into orbits.",
+        "explain_kr": "태양의 중력이 행성을 계속 안쪽으로 당겨, 직진하던 운동이 궤도로 휘어집니다."
+      }
+    ]
+  }
+}

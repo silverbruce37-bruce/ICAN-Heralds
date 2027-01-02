@@ -1,5 +1,32 @@
 [
   {
+    "date": "2027-01-02",
+    "vol": 245,
+    "cover_en": "Manila hospitals log 248 fireworks-related injuries",
+    "cover_kr": "마닐라 병원, 불꽃놀이 관련 부상 248건 접수",
+    "headlines_en": [
+      "Explosions reported in Tehran and other Iranian cities",
+      "Gas prices may rise next week; diesel rollback expected",
+      "Cebu archbishop says algorithms do not decide whom to love or hate",
+      "GSIS rolls out El Niño-READY Ginhawa Loan",
+      "Emergency-level air quality reported on New Year"
+    ],
+    "headlines_kr": [
+      "테헤란 등 이란 여러 도시에서 폭발음 보도",
+      "다음 주 휘발유값 인상 전망, 경유는 인하 예상",
+      "세부 대주교 “누구를 사랑하고 미워할지는 알고리즘이 정하지 않아”",
+      "GSIS, 엘니뇨 대비 ‘Ginhawa Loan’ 출시",
+      "새해 대기질 비상 수준 기록"
+    ],
+    "tags": [
+      "Economy",
+      "Culture",
+      "Cooperation",
+      "Safety",
+      "Security"
+    ]
+  },
+  {
     "date": "2027-01-01",
     "vol": 244,
     "cover_en": "Fireworks injuries put New Year safety in focus",

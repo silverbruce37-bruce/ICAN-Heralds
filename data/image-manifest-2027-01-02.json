@@ -1,0 +1,201 @@
+{
+ "version": 1,
+ "date": "2027-01-02",
+ "items": {
+  "cover": {
+   "key": "cover",
+   "src": "images/editions/2027-01-02/cover.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "Manila hospital entrance fireworks safety",
+   "prompt": "Subject: Manila hospital entrance fireworks safety. Story context: The city’s local government hospitals recorded 248 fireworks-related injuries after New Year celebrations. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "EpicFireworks",
+   "source_url": "https://www.gmanetwork.com/news/topstories/metro/1014346/248-fireworks-related-injuries-logged-in-manila-lgu-hospitals-after-new-year-2027-revelry/story/",
+   "image_url": "https://live.staticflickr.com/7541/15577562589_c1baf19f51_b.jpg",
+   "bytes": 136645,
+   "width": 1440,
+   "height": 960,
+   "luma": 96.3,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.4s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [3.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [2.2s]"
+    }
+   ],
+   "created_at": "2027-01-02T00:26:44Z"
+  },
+  "feat": {
+   "key": "feat",
+   "src": "images/editions/2027-01-02/feat.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "Tehran city skyline distant smoke",
+   "prompt": "Subject: Tehran city skyline distant smoke. Story context: GMA News reported explosions heard in Tehran and other Iranian cities as separate headlines said the US and Israel launched new strikes against Iran after a months-long lull. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "GMA News",
+   "source_url": "https://www.gmanetwork.com/news/topstories/world/1014347/explosions-heard-in-tehran-other-iranian-cities/story/",
+   "image_url": "https://images.gmanews.tv/webpics/2025/06/tehraniran_2025_06_17_07_45_38.jpg",
+   "bytes": 73806,
+   "width": 1200,
+   "height": 800,
+   "luma": 184.6,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [1.6s]"
+    }
+   ],
+   "created_at": "2027-01-02T00:26:40Z"
+  },
+  "news1": {
+   "key": "news1",
+   "src": "images/editions/2027-01-02/news1.jpg",
+   "provider": "og",
+   "model": "",
+   "query": "gas station fuel pump",
+   "prompt": "Subject: gas station fuel pump. Story context: Philstar reports that higher gas prices are expected next week, while diesel is expected to have a rollback. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Philstar",
+   "source_url": "https://www.philstar.com/headlines/2027/01/02/2580445/higher-gas-prices-seen-next-week-rollback-diesel",
+   "image_url": "https://media.philstar.com/photos/2027/01/01/diesel_2027-01-01_23-24-42.jpg",
+   "bytes": 56308,
+   "width": 960,
+   "height": 720,
+   "luma": 149.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.6s]"
+    },
+    {
+     "provider": "og",
+     "result": "ok [0.5s]"
+    }
+   ],
+   "created_at": "2027-01-02T00:26:41Z"
+  },
+  "news2": {
+   "key": "news2",
+   "src": "images/editions/2027-01-02/news2.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "person viewing digital feed",
+   "prompt": "Subject: person viewing digital feed. Story context: Philstar reports that Cebu’s archbishop spoke about the limits of algorithms in deciding whom people love or hate. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Thomas Hawk",
+   "source_url": "https://www.philstar.com/headlines/2027/01/02/2580414/cebu-archbishop-algorithms-dont-decide-who-love-hate",
+   "image_url": "https://live.staticflickr.com/33/65260985_21362aa0c5_b.jpg",
+   "bytes": 38905,
+   "width": 960,
+   "height": 720,
+   "luma": 95.0,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.8s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.4s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [1.7s]"
+    }
+   ],
+   "created_at": "2027-01-02T00:26:44Z"
+  },
+  "news3": {
+   "key": "news3",
+   "src": "images/editions/2027-01-02/news3.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "loan documents desk",
+   "prompt": "Subject: loan documents desk. Story context: The Philippine News Agency headline says GSIS has rolled out an El Niño-READY Ginhawa Loan. Set in the Philippines, Southeast Asia. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "Jun Acullador",
+   "source_url": "",
+   "image_url": "https://live.staticflickr.com/2561/3703326589_d0b7d2712f_b.jpg",
+   "bytes": 92590,
+   "width": 960,
+   "height": 720,
+   "luma": 137.8,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.5s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no source_url) [0.0s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.3s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.9s]"
+    }
+   ],
+   "created_at": "2027-01-02T00:26:45Z"
+  },
+  "news4": {
+   "key": "news4",
+   "src": "images/editions/2027-01-02/news4.jpg",
+   "provider": "openverse",
+   "model": "",
+   "query": "hazy Manila skyline",
+   "prompt": "Subject: hazy Manila skyline. Story context: Philstar reports that air quality hit emergency levels on New Year. A real press photograph. CRITICAL: the picture contains no words, letters, numbers, logos or brand marks anywhere — no signage, posters, banners, badges, number plates, product labels, newspaper mastheads, news tickers or on-screen graphics; any screen, board or display is blank or soft out-of-focus light. Photorealistic editorial news photograph, natural bright daylight, well-lit clean scene, true-to-life colours, sharp focus, shallow depth of field, 35mm lens, wide landscape framing. No illustration, no 3D render, no digital art, no collage. Bright and optimistic tone; avoid night scenes, heavy shadows, neon and abstract patterns. Show anonymous everyday people only — no recognizable public figures or politicians.",
+   "credit": "brownpau",
+   "source_url": "https://www.philstar.com/headlines/2027/01/02/2580438/air-quality-hits-emergency-levels-new-year",
+   "image_url": "https://live.staticflickr.com/7461/15478892353_e7da97b9d4_b.jpg",
+   "bytes": 31505,
+   "width": 960,
+   "height": 720,
+   "luma": 157.7,
+   "status": "created",
+   "attempts": [
+    {
+     "provider": "openai",
+     "result": "miss (dall-e-3 HTTP 400: Unknown parameter: 'response_format'.) [0.7s]"
+    },
+    {
+     "provider": "og",
+     "result": "miss (no usable og:image) [0.3s]"
+    },
+    {
+     "provider": "wikimedia",
+     "result": "miss (no usable commons image) [0.8s]"
+    },
+    {
+     "provider": "openverse",
+     "result": "ok [0.4s]"
+    }
+   ],
+   "created_at": "2027-01-02T00:26:46Z"
+  }
+ },
+ "generated_at": "2027-01-02T00:26:46Z"
+}
